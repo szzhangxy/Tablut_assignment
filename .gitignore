@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.zip
+*.tmp
+*.live
+/data/observations.csv
+/data/batches/
+/data/human-games/
+/data/runs/*
+!/data/runs/B-04.json
+!/data/runs/batch-7e471678215e-00001.json

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "course_rules": "required_files/Tablut.py",
+  "python_version": "3.12",
+  "per_player_time_budget_seconds": 60,
+  "default_opening_id": "standard",
+  "default_repetitions_per_role_assignment": 20,
+  "default_seed_start": 42000,
+  "role_swap": true,
+  "results": {
+    "win_points": 2,
+    "draw_points": 1,
+    "loss_points": 0,
+    "score_rate": "(wins + 0.5 * draws) / completed_games"
+  },
+  "primary_metrics": [
+    "attacker_win_draw_loss",
+    "defender_win_draw_loss",
+    "points_by_role",
+    "score_rate_by_role",
+    "timeout_rate",
+    "illegal_move_rate",
+    "exception_rate",
+    "repetition_rate",
+    "elapsed_mean_seconds",
+    "elapsed_p95_seconds",
+    "elapsed_max_seconds"
+  ],
+  "controls": {
+    "pair_versions_on_same_seed": true,
+    "keep_complete_game_logs": true,
+    "record_bot_sha256": true,
+    "keep_human_games_out_of_standard_strength_summary": true
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "current": "v1-telemetry",
+  "versions": [
+    {
+      "id": "v1-telemetry",
+      "name": "v1 · MCTS + Alpha-Beta + 决策记录",
+      "module": "TeamXX.py",
+      "path": "v1-telemetry/TeamXX.py",
+      "description": "B-04 使用的机器人版本。攻击方使用 MCTS，防守方使用 Alpha-Beta，并记录每步搜索候选。"
+    },
+    {
+      "id": "v0-original",
+      "name": "v0 · 原始搜索版本",
+      "path": "v0-original/TeamXX.py",
+      "description": "原始项目压缩包中的 TeamXX.py。"
+    },
+    {
+      "id": "random",
+      "name": "随机合法走子 · 测试基线",
+      "path": "random/RandomBot.py"
+    }
+  ]
+}

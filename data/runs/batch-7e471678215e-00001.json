@@ -1,0 +1,9287 @@
+{
+  "schema_version": 1,
+  "experiment_id": "batch-7e471678215e-00001",
+  "batch_id": "batch-7e471678215e",
+  "date": "2026-12-02T16:11:33+08:00",
+  "source": "observer",
+  "python_version": "3.12.16",
+  "seed": 42137,
+  "players": {
+    "attacker": "v1-telemetry",
+    "defender": "random"
+  },
+  "version_hashes": {
+    "attacker": "2ce5f85050a99df67170392c5c2b4a64099b1143765c89b89ff5c2020693675c",
+    "defender": "1ac80f2a8e1e04b34e07182f986fb545d7d192c68ec960c176f75ac40168fc17"
+  },
+  "result": "defender_win",
+  "end_reason": "timeout",
+  "attacker_elapsed_seconds": 60.29310390000319,
+  "defender_elapsed_seconds": 0.007650699993973831,
+  "elapsed_wall_seconds": 61.14462139999887,
+  "opening_id": "standard",
+  "budget_seconds": 60.0,
+  "plies": 142,
+  "timeout": true,
+  "illegal_move": false,
+  "exception": null,
+  "framework_output": "Attackers exceeded time limit!\nGame over, Defenders won!\nRounds played: 72\n",
+  "final_board": [
+    "..AD..A..",
+    "DD......A",
+    "A..ADD.A.",
+    ".AA......",
+    ".A..XKD.A",
+    ".......A.",
+    "..A..D...",
+    "..A......",
+    ".DA......"
+  ],
+  "moves": [
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          4,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "elapsed_seconds": 1.5022446000002674
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "elapsed_seconds": 7.610000102431513e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          2
+        ]
+      ],
+      "elapsed_seconds": 1.5000183999982255
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          5,
+          2
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "elapsed_seconds": 0.0004461999997147359
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          5
+        ],
+        [
+          8,
+          6
+        ]
+      ],
+      "elapsed_seconds": 1.506059200000891
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          4,
+          6
+        ],
+        [
+          7,
+          6
+        ]
+      ],
+      "elapsed_seconds": 7.089999780873768e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "elapsed_seconds": 1.500715999998647
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "elapsed_seconds": 6.200000279932283e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          4,
+          7
+        ],
+        [
+          7,
+          7
+        ]
+      ],
+      "elapsed_seconds": 1.5046019000001252
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          4,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "elapsed_seconds": 6.330000178422779e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "elapsed_seconds": 1.5023416000003635
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "elapsed_seconds": 6.290000237640925e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          7
+        ]
+      ],
+      "elapsed_seconds": 1.5017032999967341
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          2,
+          3
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "elapsed_seconds": 0.00037510000038309954
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "elapsed_seconds": 1.5013389000014286
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          4,
+          5
+        ],
+        [
+          8,
+          5
+        ]
+      ],
+      "elapsed_seconds": 0.0003956000000471249
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          0,
+          2
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "elapsed_seconds": 1.5019408999978623
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          6,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "elapsed_seconds": 0.00012119999882997945
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          4,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "elapsed_seconds": 1.503784699998505
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          5
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "elapsed_seconds": 6.939999730093405e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "elapsed_seconds": 1.5006145000006654
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "elapsed_seconds": 7.749999713269062e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "elapsed_seconds": 1.5039360000009765
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "elapsed_seconds": 8.140000136336312e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "elapsed_seconds": 1.5036016999983985
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "elapsed_seconds": 7.199999890872277e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          7,
+          7
+        ],
+        [
+          1,
+          7
+        ]
+      ],
+      "elapsed_seconds": 1.5028917999989062
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "elapsed_seconds": 7.640000330866314e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          7
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "elapsed_seconds": 1.502291900000273
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "elapsed_seconds": 5.5500000598840415e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "elapsed_seconds": 1.5024405000003753
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "elapsed_seconds": 6.200000279932283e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "elapsed_seconds": 1.5018632999999681
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "elapsed_seconds": 8.170000000973232e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "elapsed_seconds": 1.5035068999968644
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          7
+        ]
+      ],
+      "elapsed_seconds": 6.089999806135893e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "elapsed_seconds": 1.501582299999427
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "elapsed_seconds": 6.89999978931155e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          8
+        ]
+      ],
+      "elapsed_seconds": 1.5023111000009521
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "elapsed_seconds": 5.500000042957254e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          3
+        ]
+      ],
+      "elapsed_seconds": 1.4997379000014917
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "elapsed_seconds": 0.00010320000001229346
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          7,
+          4
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "elapsed_seconds": 1.4259965000019292
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "elapsed_seconds": 7.340000229305588e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ]
+      ],
+      "elapsed_seconds": 1.3524729000018851
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          7,
+          7
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "elapsed_seconds": 6.0999998822808266e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          4
+        ],
+        [
+          7,
+          4
+        ]
+      ],
+      "elapsed_seconds": 1.2847419000027003
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "elapsed_seconds": 6.86999992467463e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "elapsed_seconds": 1.2209053000005952
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "elapsed_seconds": 6.450000000768341e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          0
+        ]
+      ],
+      "elapsed_seconds": 1.1628234999989218
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          3,
+          6
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "elapsed_seconds": 9.040000077220611e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          6
+        ]
+      ],
+      "elapsed_seconds": 1.1019338000005519
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          6,
+          6
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "elapsed_seconds": 6.629999916185625e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          3,
+          8
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "elapsed_seconds": 1.046938699997554
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "elapsed_seconds": 0.00011939999967580661
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "elapsed_seconds": 0.9981890000017302
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "elapsed_seconds": 7.710000136285089e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          5,
+          2
+        ],
+        [
+          8,
+          2
+        ]
+      ],
+      "elapsed_seconds": 0.9460742000010214
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "elapsed_seconds": 0.0001593000015418511
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          2
+        ],
+        [
+          7,
+          2
+        ]
+      ],
+      "elapsed_seconds": 0.8999494000017876
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          5,
+          7
+        ],
+        [
+          7,
+          7
+        ]
+      ],
+      "elapsed_seconds": 5.539999983739108e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "elapsed_seconds": 0.8533566999976756
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          3,
+          5
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "elapsed_seconds": 8.259999958681874e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          3,
+          7
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "elapsed_seconds": 0.8109788000001572
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          7,
+          7
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "elapsed_seconds": 7.539999933214858e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          7,
+          5
+        ],
+        [
+          6,
+          5
+        ]
+      ],
+      "elapsed_seconds": 0.7724282999988645
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "elapsed_seconds": 9.230000068782829e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          7
+        ]
+      ],
+      "elapsed_seconds": 0.7315182000020286
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "elapsed_seconds": 5.859999873791821e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "elapsed_seconds": 0.6941327000022284
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          8
+        ]
+      ],
+      "elapsed_seconds": 8.669999806443229e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          7
+        ],
+        [
+          8,
+          6
+        ]
+      ],
+      "elapsed_seconds": 0.6589354999996431
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "elapsed_seconds": 6.839999696239829e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          5,
+          7
+        ],
+        [
+          8,
+          7
+        ]
+      ],
+      "elapsed_seconds": 0.62911990000066
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "elapsed_seconds": 8.099999831756577e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          7
+        ],
+        [
+          2,
+          7
+        ]
+      ],
+      "elapsed_seconds": 0.5961336000000301
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "elapsed_seconds": 0.00013310000213095918
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "elapsed_seconds": 0.5653819999970437
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "elapsed_seconds": 6.0299997130641714e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "elapsed_seconds": 0.5394314999975904
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          5,
+          4
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "elapsed_seconds": 0.00016340000001946464
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          0
+        ]
+      ],
+      "elapsed_seconds": 0.5125731999978598
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          5
+        ]
+      ],
+      "elapsed_seconds": 8.710000111022964e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          8
+        ]
+      ],
+      "elapsed_seconds": 0.4853326999982528
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          6,
+          5
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "elapsed_seconds": 0.00015899999925750308
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          4
+        ]
+      ],
+      "elapsed_seconds": 0.46140270000250894
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "elapsed_seconds": 0.00012290000086068176
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          8
+        ]
+      ],
+      "elapsed_seconds": 0.4381708000000799
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "elapsed_seconds": 9.180000051856041e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          7,
+          4
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "elapsed_seconds": 0.41456580000158283
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "elapsed_seconds": 9.399999908055179e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          0
+        ]
+      ],
+      "elapsed_seconds": 0.3943293000011181
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "elapsed_seconds": 0.00010819999806699343
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          8
+        ]
+      ],
+      "elapsed_seconds": 0.3728765000014391
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          3,
+          8
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "elapsed_seconds": 6.289999873843044e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          0
+        ]
+      ],
+      "elapsed_seconds": 0.35876160000043456
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          5
+        ]
+      ],
+      "elapsed_seconds": 0.0001526000014564488
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          8
+        ]
+      ],
+      "elapsed_seconds": 0.33821890000035637
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          6,
+          5
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "elapsed_seconds": 6.690000009257346e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          0
+        ]
+      ],
+      "elapsed_seconds": 0.3208654000009119
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          7,
+          8
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "elapsed_seconds": 8.209999941755086e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          8
+        ]
+      ],
+      "elapsed_seconds": 0.3045940000010887
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "elapsed_seconds": 7.879999975557439e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          0
+        ]
+      ],
+      "elapsed_seconds": 0.3021926000001258
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "elapsed_seconds": 8.009999874047935e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          8
+        ]
+      ],
+      "elapsed_seconds": 0.3016045000003942
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "elapsed_seconds": 6.209999992279336e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          0
+        ]
+      ],
+      "elapsed_seconds": 0.30449919999955455
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          4
+        ]
+      ],
+      "elapsed_seconds": 0.0001359999987471383
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          8
+        ]
+      ],
+      "elapsed_seconds": 0.3029831000021659
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "elapsed_seconds": 0.00012450000212993473
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          0
+        ]
+      ],
+      "elapsed_seconds": 0.30224119999911636
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "elapsed_seconds": 6.240000220714137e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          8
+        ]
+      ],
+      "elapsed_seconds": 0.30208399999901303
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          5,
+          3
+        ],
+        [
+          8,
+          3
+        ]
+      ],
+      "elapsed_seconds": 0.0002649000016390346
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          4
+        ]
+      ],
+      "elapsed_seconds": 0.30280430000129854
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "elapsed_seconds": 6.089999806135893e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          8
+        ]
+      ],
+      "elapsed_seconds": 0.3021633999996993
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "elapsed_seconds": 0.00023529999816673808
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          4
+        ]
+      ],
+      "elapsed_seconds": 0.3025785999998334
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          6,
+          6
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "elapsed_seconds": 0.0001359999987471383
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          8
+        ]
+      ],
+      "elapsed_seconds": 0.299440599999798
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "elapsed_seconds": 0.00010520000068936497
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          4
+        ]
+      ],
+      "elapsed_seconds": 0.3024187000009988
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "elapsed_seconds": 0.00013630000103148632
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          8
+        ]
+      ],
+      "elapsed_seconds": 0.3017309999995632
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          6
+        ]
+      ],
+      "elapsed_seconds": 8.659999730298296e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          4
+        ]
+      ],
+      "elapsed_seconds": 0.30427380000037374
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          5
+        ]
+      ],
+      "elapsed_seconds": 0.0001331999992544297
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          8
+        ]
+      ],
+      "elapsed_seconds": 0.30706690000079107
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "elapsed_seconds": 0.00010280000060447492
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          4
+        ]
+      ],
+      "elapsed_seconds": 0.3027418999990914
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "elapsed_seconds": 6.880000000819564e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          8
+        ]
+      ],
+      "elapsed_seconds": 0.30308359999980894
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          7,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "elapsed_seconds": 0.00010630000178935006
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          2
+        ]
+      ],
+      "elapsed_seconds": 0.30171340000015334
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "elapsed_seconds": 6.7299999500392e-05
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          8
+        ]
+      ],
+      "elapsed_seconds": 0.30075489999944693
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "elapsed_seconds": 0.00020669999867095612
+    },
+    {
+      "side": "attacker",
+      "kind": "bot",
+      "move": [
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          2
+        ]
+      ],
+      "elapsed_seconds": 0.30234700000073644
+    },
+    {
+      "side": "defender",
+      "kind": "bot",
+      "move": [
+        [
+          7,
+          6
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "elapsed_seconds": 9.440000212634914e-05
+    }
+  ],
+  "boards": [
+    [
+      "...AAA...",
+      "....A....",
+      "....D....",
+      "A...D...A",
+      "AADDKDDAA",
+      "A...D...A",
+      "....D....",
+      "....A....",
+      "...AAA..."
+    ],
+    [
+      "...AAA...",
+      "....A....",
+      "....D....",
+      "AA..D...A",
+      "A.DDKDDAA",
+      "A...D...A",
+      "....D....",
+      "....A....",
+      "...AAA..."
+    ],
+    [
+      "...AAA...",
+      "....A....",
+      "....D....",
+      "AA..D...A",
+      "A..DKDDAA",
+      "A.D.D...A",
+      "....D....",
+      "....A....",
+      "...AAA..."
+    ],
+    [
+      "...AAA...",
+      "....A....",
+      "....D....",
+      "AA..D...A",
+      "A..DKDDAA",
+      "A.D.D...A",
+      "....D....",
+      "....A....",
+      "..A.AA..."
+    ],
+    [
+      "...AAA...",
+      "....A....",
+      "....D....",
+      "AAD.D...A",
+      "A..DKDDAA",
+      "A...D...A",
+      "....D....",
+      "....A....",
+      "..A.AA..."
+    ],
+    [
+      "...AAA...",
+      "....A....",
+      "....D....",
+      "AAD.D...A",
+      "A..DKDDAA",
+      "A...D...A",
+      "....D....",
+      "....A....",
+      "..A.A.A.."
+    ],
+    [
+      "...AAA...",
+      "....A....",
+      "....D....",
+      "AAD.D...A",
+      "A..DKD.AA",
+      "A...D...A",
+      "....D....",
+      "....A.D..",
+      "..A.A.A.."
+    ],
+    [
+      "...AAA...",
+      ".A.......",
+      "....D....",
+      "AAD.D...A",
+      "A..DKD.AA",
+      "A...D...A",
+      "....D....",
+      "....A.D..",
+      "..A.A.A.."
+    ],
+    [
+      "...AAA...",
+      ".A.......",
+      "....D....",
+      "AAD..D..A",
+      "A..DKD.AA",
+      "A...D...A",
+      "....D....",
+      "....A.D..",
+      "..A.A.A.."
+    ],
+    [
+      "...AAA...",
+      ".A.......",
+      "....D....",
+      "AAD..D..A",
+      "A..DKD..A",
+      "A...D...A",
+      "....D....",
+      "....A.DA.",
+      "..A.A.A.."
+    ],
+    [
+      "...AAA...",
+      ".A.......",
+      "...DD....",
+      "AAD..D..A",
+      "A...KD..A",
+      "A...D...A",
+      "....D....",
+      "....A.DA.",
+      "..A.A.A.."
+    ],
+    [
+      "...AAA...",
+      ".A.......",
+      "...DD....",
+      "AAD..D..A",
+      "A...KD..A",
+      "A...D..A.",
+      "....D....",
+      "....A.DA.",
+      "..A.A.A.."
+    ],
+    [
+      "...AAA...",
+      ".A.......",
+      "...DD....",
+      "AA..DD..A",
+      "A...KD..A",
+      "A...D..A.",
+      "....D....",
+      "....A.DA.",
+      "..A.A.A.."
+    ],
+    [
+      "...AAA...",
+      ".A.......",
+      "...DD....",
+      "AA..DD..A",
+      "A...KD..A",
+      "A...D..A.",
+      "....D....",
+      "....A.DA.",
+      "..A.A..A."
+    ],
+    [
+      "...AAA...",
+      ".A.......",
+      "....D....",
+      "AA..DD..A",
+      "A...KD..A",
+      "A...D..A.",
+      "...DD....",
+      "....A.DA.",
+      "..A.A..A."
+    ],
+    [
+      "..A.AA...",
+      ".A.......",
+      "....D....",
+      "AA..DD..A",
+      "A...KD..A",
+      "A...D..A.",
+      "...DD....",
+      "....A.DA.",
+      "..A.A..A."
+    ],
+    [
+      "..A.AA...",
+      ".A.......",
+      "....D....",
+      "AA..DD..A",
+      "A...K...A",
+      "A...D..A.",
+      "...DD....",
+      "....A.DA.",
+      "..A.AD.A."
+    ],
+    [
+      "....AA...",
+      ".A.......",
+      "....D....",
+      "AA..DD..A",
+      "A.A.K...A",
+      "A...D..A.",
+      "...DD....",
+      "....A.DA.",
+      "..A.AD.A."
+    ],
+    [
+      "....AA...",
+      ".A.......",
+      "...DD....",
+      "AA..DD..A",
+      "A.A.K...A",
+      "A...D..A.",
+      "....D....",
+      "....A.DA.",
+      "..A.AD.A."
+    ],
+    [
+      "..A.AA...",
+      ".A.......",
+      "...DD....",
+      "AA..DD..A",
+      "A...K...A",
+      "A...D..A.",
+      "....D....",
+      "....A.DA.",
+      "..A.AD.A."
+    ],
+    [
+      "..A.AA...",
+      ".A.......",
+      "...DD....",
+      "AA..DD..A",
+      "A...KD..A",
+      "A...D..A.",
+      "....D....",
+      "....A.DA.",
+      "..A.A..A."
+    ],
+    [
+      "..A.AA...",
+      "..A......",
+      "...DD....",
+      "AA..DD..A",
+      "A...KD..A",
+      "A...D..A.",
+      "....D....",
+      "....A.DA.",
+      "..A.A..A."
+    ],
+    [
+      "..A.AA...",
+      "..A......",
+      "...DD....",
+      "AA..DD..A",
+      "A...K...A",
+      "A...DD.A.",
+      "....D....",
+      "....A.DA.",
+      "..A.A..A."
+    ],
+    [
+      "..A.AA...",
+      "..A......",
+      "...DD....",
+      "AA..DD..A",
+      "A...K...A",
+      "A...DDA..",
+      "....D....",
+      "....A.DA.",
+      "..A.A..A."
+    ],
+    [
+      "..A.AA...",
+      "..A......",
+      ".D..D....",
+      "AA..DD..A",
+      "A...K...A",
+      "A...DDA..",
+      "....D....",
+      "....A.DA.",
+      "..A.A..A."
+    ],
+    [
+      "..A.AA...",
+      ".........",
+      ".D..D....",
+      "AAA.DD..A",
+      "A...K...A",
+      "A...DDA..",
+      "....D....",
+      "....A.DA.",
+      "..A.A..A."
+    ],
+    [
+      "..A.AA...",
+      ".........",
+      ".D.D.....",
+      "AAA.DD..A",
+      "A...K...A",
+      "A...DDA..",
+      "....D....",
+      "....A.DA.",
+      "..A.A..A."
+    ],
+    [
+      "..A.AA...",
+      ".......A.",
+      ".D.D.....",
+      "AAA.DD..A",
+      "A...K...A",
+      "A...DDA..",
+      "....D....",
+      "....A.D..",
+      "..A.A..A."
+    ],
+    [
+      "..A.AA...",
+      ".......A.",
+      ".D....D..",
+      "AAA.DD..A",
+      "A...K...A",
+      "A...DDA..",
+      "....D....",
+      "....A.D..",
+      "..A.A..A."
+    ],
+    [
+      "..A.AA...",
+      ".......A.",
+      ".D....D..",
+      "AAA.DD..A",
+      "A...K..AA",
+      "A...DDA..",
+      "....D....",
+      "....A.D..",
+      "..A.A...."
+    ],
+    [
+      "..A.AA...",
+      ".......A.",
+      ".D....D..",
+      "AAA.DD..A",
+      "A...K..AA",
+      "A...DDA..",
+      "..D......",
+      "....A.D..",
+      "..A.A...."
+    ],
+    [
+      "..A.AA...",
+      ".......A.",
+      ".D....D..",
+      "AAA.DD..A",
+      ".A..K..AA",
+      "A...DDA..",
+      "..D......",
+      "....A.D..",
+      "..A.A...."
+    ],
+    [
+      "..A.AA...",
+      ".......A.",
+      ".D....D..",
+      "AAA.DD..A",
+      ".A..K..AA",
+      "A...DDA..",
+      "...D.....",
+      "....A.D..",
+      "..A.A...."
+    ],
+    [
+      "..A.AA...",
+      ".......A.",
+      ".D....D..",
+      "AAA.DD..A",
+      ".A..KA..A",
+      "A...DDA..",
+      "...D.....",
+      "....A.D..",
+      "..A.A...."
+    ],
+    [
+      "..A.AA...",
+      ".......A.",
+      ".D....D..",
+      "AAA.DD..A",
+      ".A..KA..A",
+      "A...DDA..",
+      "...D.....",
+      "....AD...",
+      "..A.A...."
+    ],
+    [
+      "..A.AA...",
+      ".......A.",
+      ".D....D..",
+      "AAA.DD..A",
+      ".A..KA..A",
+      ".A..DDA..",
+      "...D.....",
+      "....AD...",
+      "..A.A...."
+    ],
+    [
+      "..A.AA...",
+      ".......A.",
+      ".D....D..",
+      "AAA.DD..A",
+      ".A..KA..A",
+      ".A..DDA..",
+      "...D.....",
+      "....A..D.",
+      "..A.A...."
+    ],
+    [
+      "..A..A...",
+      ".......A.",
+      ".D..A.D..",
+      "AAA.DD..A",
+      ".A..KA..A",
+      ".A..DDA..",
+      "...D.....",
+      "....A..D.",
+      "..A.A...."
+    ],
+    [
+      "..A..A...",
+      ".......A.",
+      ".D..A.D..",
+      "AAA.DD..A",
+      ".A..KA..A",
+      ".A..DDA..",
+      "....D....",
+      "....A..D.",
+      "..A.A...."
+    ],
+    [
+      "..A..A...",
+      ".......A.",
+      ".D..A.D..",
+      "AAA.DD..A",
+      ".A..KA..A",
+      ".A..DD..A",
+      "....D....",
+      "....A..D.",
+      "..A.A...."
+    ],
+    [
+      "..A..A...",
+      ".......A.",
+      ".D..A.D..",
+      "AAA.DD..A",
+      ".A..KA..A",
+      ".A..DD..A",
+      "...D.....",
+      "....A..D.",
+      "..A.A...."
+    ],
+    [
+      "..A..A...",
+      ".......A.",
+      ".D..A.D..",
+      "AAA.DD..A",
+      ".A..KA..A",
+      ".A..DD..A",
+      "...D.....",
+      "....A..D.",
+      "...AA...."
+    ],
+    [
+      "..A..A...",
+      ".......A.",
+      ".D..A.D..",
+      "AAA.D.D.A",
+      ".A..KA..A",
+      ".A..DD..A",
+      "...D.....",
+      "....A..D.",
+      "...AA...."
+    ],
+    [
+      "..A..A...",
+      ".......A.",
+      ".D..A.D..",
+      "AAA.D.D.A",
+      ".A..KA..A",
+      ".A..DD..A",
+      "...D.....",
+      ".....A.D.",
+      "...AA...."
+    ],
+    [
+      "..A..A...",
+      ".D.....A.",
+      "....A.D..",
+      "AAA.D.D.A",
+      ".A..KA..A",
+      ".A..DD..A",
+      "...D.....",
+      ".....A.D.",
+      "...AA...."
+    ],
+    [
+      "..A..A...",
+      ".D......A",
+      "....A.D..",
+      "AAA.D.D.A",
+      ".A..KA..A",
+      ".A..DD..A",
+      "...D.....",
+      ".....A.D.",
+      "...AA...."
+    ],
+    [
+      "..A..A...",
+      ".D......A",
+      "....A.D..",
+      "AAA.D.D.A",
+      ".A..KA..A",
+      ".A..DD.DA",
+      "...D.....",
+      ".....A...",
+      "...AA...."
+    ],
+    [
+      "..A..A...",
+      ".D......A",
+      "....A.D..",
+      "AAA.D.D.A",
+      ".A..KA..A",
+      ".A..DD.DA",
+      "...D.....",
+      "....AA...",
+      "...A....."
+    ],
+    [
+      "..A..A...",
+      ".D......A",
+      "....A.D..",
+      "AAA.D.D.A",
+      ".A.KXA..A",
+      ".A..DD.DA",
+      "...D.....",
+      "....AA...",
+      "...A....."
+    ],
+    [
+      "..A...A..",
+      ".D......A",
+      "....A.D..",
+      "AAA.D.D.A",
+      ".A.KXA..A",
+      ".A..DD.DA",
+      "...D.....",
+      "....AA...",
+      "...A....."
+    ],
+    [
+      "..A...A..",
+      ".D......A",
+      "....A.D..",
+      "AAA.D.D.A",
+      ".A.KXA..A",
+      ".A.DDD.DA",
+      ".........",
+      "....AA...",
+      "...A....."
+    ],
+    [
+      "..A...A..",
+      ".D......A",
+      "....A.D..",
+      "AAA.D.D.A",
+      ".A.KXA..A",
+      ".A.DDD.DA",
+      ".........",
+      "....AA...",
+      "A........"
+    ],
+    [
+      "..A...A..",
+      ".D......A",
+      "....A.D..",
+      "AAA.D...A",
+      ".A.KXA..A",
+      ".A.DDD.DA",
+      "......D..",
+      "....AA...",
+      "A........"
+    ],
+    [
+      "..A...A..",
+      ".D......A",
+      "....A.D..",
+      "AAA.D...A",
+      ".A.KXA..A",
+      ".A.DDD.DA",
+      "......D..",
+      "....AA...",
+      "......A.."
+    ],
+    [
+      "..A...A..",
+      ".D......A",
+      "....A.D..",
+      "AAA.D...A",
+      ".A.KX.D.A",
+      ".A.DDD.DA",
+      ".........",
+      "....AA...",
+      "......A.."
+    ],
+    [
+      "..A...A..",
+      ".D......A",
+      "....A.D..",
+      "AAA.D..A.",
+      ".A.KX.D.A",
+      ".A.DDD.DA",
+      ".........",
+      "....AA...",
+      "......A.."
+    ],
+    [
+      "..A...A..",
+      ".D......A",
+      "....A.D..",
+      "AAA.D..A.",
+      ".A.KX...A",
+      ".A.DDDDDA",
+      ".........",
+      "....AA...",
+      "......A.."
+    ],
+    [
+      "..A...A..",
+      ".D......A",
+      "....A.D..",
+      "AAA.D..A.",
+      ".A.KX...A",
+      "..ADDDDDA",
+      ".........",
+      "....AA...",
+      "......A.."
+    ],
+    [
+      "..A...A..",
+      ".D......A",
+      "....A.D..",
+      "AAA..D.A.",
+      ".A.KX...A",
+      "..ADDDDDA",
+      ".........",
+      "....AA...",
+      "......A.."
+    ],
+    [
+      "..A...A..",
+      ".D......A",
+      "....A.D..",
+      "AAA..D.A.",
+      ".A.KX...A",
+      "...DDDDDA",
+      ".........",
+      "....AA...",
+      "..A...A.."
+    ],
+    [
+      "..A...A..",
+      ".D......A",
+      "....A....",
+      "AAA..DDA.",
+      ".A.KX...A",
+      "...DDDDDA",
+      ".........",
+      "....AA...",
+      "..A...A.."
+    ],
+    [
+      "..A...A..",
+      ".D......A",
+      "....A....",
+      "AAA..DDA.",
+      ".A.KX...A",
+      "...DDDDDA",
+      ".........",
+      "..A.AA...",
+      "......A.."
+    ],
+    [
+      "..A...A..",
+      ".D......A",
+      "....A....",
+      "AAA..DDA.",
+      ".A.KX...A",
+      "...DDDD.A",
+      ".........",
+      "..A.AA.D.",
+      "......A.."
+    ],
+    [
+      "..A...A..",
+      ".D......A",
+      "...A.....",
+      "AAA..DDA.",
+      ".A.KX...A",
+      "...DDDD.A",
+      ".........",
+      "..A.AA.D.",
+      "......A.."
+    ],
+    [
+      "..A..DA..",
+      ".D......A",
+      "...A.....",
+      "AAA...DA.",
+      ".A.KX...A",
+      "...DDDD.A",
+      ".........",
+      "..A.AA.D.",
+      "......A.."
+    ],
+    [
+      "..A..DA..",
+      ".D......A",
+      "...A.....",
+      "AAA...D..",
+      ".A.KX...A",
+      "...DDDDAA",
+      ".........",
+      "..A.AA.D.",
+      "......A.."
+    ],
+    [
+      "..A..DA..",
+      ".D......A",
+      "...A.....",
+      "AAA...D..",
+      ".A.KX...A",
+      "...DDDDAA",
+      ".........",
+      "..A.AA..D",
+      "......A.."
+    ],
+    [
+      "..A..DA..",
+      ".D......A",
+      "...A.....",
+      "AAA...D..",
+      ".A.KX...A",
+      "...DDDDAA",
+      ".....A...",
+      "..A.A...D",
+      "......A.."
+    ],
+    [
+      "..A..DA..",
+      ".D......A",
+      "...A.....",
+      "AAA.D....",
+      ".A.KX...A",
+      "...DDDDAA",
+      ".....A...",
+      "..A.A...D",
+      "......A.."
+    ],
+    [
+      "..A..DA..",
+      ".D......A",
+      "...A.....",
+      "AAA.D....",
+      ".A.KX...A",
+      "...DDDDAA",
+      ".....A...",
+      "..A.A...D",
+      ".......A."
+    ],
+    [
+      "..A..DA..",
+      ".D......A",
+      "...A.....",
+      "AAA.D....",
+      ".A..XK..A",
+      "...DDDDAA",
+      ".....A...",
+      "..A.A...D",
+      ".......A."
+    ],
+    [
+      "..A..DA..",
+      ".D......A",
+      "A..A.....",
+      ".AA.D....",
+      ".A..XK..A",
+      "...DDDDAA",
+      ".....A...",
+      "..A.A...D",
+      ".......A."
+    ],
+    [
+      "..A..DA..",
+      ".D......A",
+      "A..A.....",
+      ".AA.....D",
+      ".A..XK..A",
+      "...DDDDAA",
+      ".....A...",
+      "..A.A...D",
+      ".......A."
+    ],
+    [
+      "..A..DA..",
+      ".D......A",
+      "A..A.....",
+      ".AA.....D",
+      ".A..XK..A",
+      "...DDDDAA",
+      ".....A...",
+      "..A.A...D",
+      "......A.."
+    ],
+    [
+      "..AD..A..",
+      ".D......A",
+      "A..A.....",
+      ".AA.....D",
+      ".A..XK..A",
+      "...DDDDAA",
+      ".....A...",
+      "..A.A...D",
+      "......A.."
+    ],
+    [
+      "..AD..A..",
+      ".D......A",
+      "A..A.....",
+      ".AA.....D",
+      ".A..XK..A",
+      "...DDDD.A",
+      ".....A...",
+      "..A.A...D",
+      "......AA."
+    ],
+    [
+      "..AD..A..",
+      "........A",
+      "AD.A.....",
+      ".AA.....D",
+      ".A..XK..A",
+      "...DDDD.A",
+      ".....A...",
+      "..A.A...D",
+      "......AA."
+    ],
+    [
+      "..AD..A..",
+      "........A",
+      "AD.A...A.",
+      ".AA.....D",
+      ".A..XK..A",
+      "...DDDD.A",
+      ".....A...",
+      "..A.A...D",
+      "......A.."
+    ],
+    [
+      "..A...A..",
+      "...D....A",
+      "AD.A...A.",
+      ".AA.....D",
+      ".A..XK..A",
+      "...DDDD.A",
+      ".....A...",
+      "..A.A...D",
+      "......A.."
+    ],
+    [
+      "..A...A..",
+      "...D....A",
+      "AD.A...A.",
+      ".AA.....D",
+      ".A..XK..A",
+      "...DDDD.A",
+      "..A......",
+      "..A.A...D",
+      "......A.."
+    ],
+    [
+      "..A...A..",
+      "...D....A",
+      "AD.A...A.",
+      ".AA.....D",
+      ".A..X.K.A",
+      "...DDDD.A",
+      "..A......",
+      "..A.A...D",
+      "......A.."
+    ],
+    [
+      "..A...A..",
+      "...D....A",
+      "AD.A...A.",
+      ".AA.....D",
+      ".A..X.K.A",
+      "...DDDDA.",
+      "..A......",
+      "..A.A...D",
+      "......A.."
+    ],
+    [
+      "..A...A..",
+      "...DD...A",
+      "AD.A...A.",
+      ".AA.....D",
+      ".A..X.K.A",
+      "...D.DDA.",
+      "..A......",
+      "..A.A...D",
+      "......A.."
+    ],
+    [
+      "..A...A..",
+      "...DD...A",
+      "AD.A...A.",
+      ".AA.....D",
+      ".A..X.K.A",
+      "...D.DDA.",
+      "..A......",
+      "..A.A...D",
+      "A........"
+    ],
+    [
+      "..A...A..",
+      "...DD...A",
+      "AD.A...A.",
+      ".AA.....D",
+      ".A..X.K.A",
+      "...D..DA.",
+      "..A..D...",
+      "..A.A...D",
+      "A........"
+    ],
+    [
+      "..A...A..",
+      "...DD...A",
+      "AD.A...A.",
+      ".AA.....D",
+      ".A..X.K.A",
+      "...D..DA.",
+      "..A..D...",
+      "..A.A...D",
+      "........A"
+    ],
+    [
+      "..A...A..",
+      "...DD...A",
+      "AD.A...A.",
+      ".AA.....D",
+      ".A..X.K.A",
+      "...D.DDA.",
+      "..A......",
+      "..A.A...D",
+      "........A"
+    ],
+    [
+      "..A...A..",
+      "...DD...A",
+      "AD.A...A.",
+      ".AA.....D",
+      ".A..X.K.A",
+      "...D.DDA.",
+      "..A......",
+      "..A.A...D",
+      "....A...."
+    ],
+    [
+      "..AD..A..",
+      "....D...A",
+      "AD.A...A.",
+      ".AA.....D",
+      ".A..X.K.A",
+      "...D.DDA.",
+      "..A......",
+      "..A.A...D",
+      "....A...."
+    ],
+    [
+      "..AD..A..",
+      "....D...A",
+      "AD.A...A.",
+      ".AA.....D",
+      ".A..X.K.A",
+      "...D.DDA.",
+      "..A......",
+      "..A.A...D",
+      "........A"
+    ],
+    [
+      "..AD..A..",
+      "....D...A",
+      "AD.A...A.",
+      ".AA.....D",
+      ".A..XK..A",
+      "...D.DDA.",
+      "..A......",
+      "..A.A...D",
+      "........A"
+    ],
+    [
+      "..AD..A..",
+      "....D...A",
+      "AD.A...A.",
+      ".AA.....D",
+      ".A..XK..A",
+      "...DADDA.",
+      "..A......",
+      "..A.....D",
+      "........A"
+    ],
+    [
+      "..AD..A..",
+      "D.......A",
+      "AD.A...A.",
+      ".AA.....D",
+      ".A..XK..A",
+      "...DADDA.",
+      "..A......",
+      "..A.....D",
+      "........A"
+    ],
+    [
+      "..AD..A..",
+      "D.......A",
+      "AD.A...A.",
+      ".AA.....D",
+      ".A..XK..A",
+      "...DADDA.",
+      "..A......",
+      "..A.....D",
+      "A........"
+    ],
+    [
+      "..A...A..",
+      "D..D....A",
+      "AD.A...A.",
+      ".AA.....D",
+      ".A..XK..A",
+      "...DADDA.",
+      "..A......",
+      "..A.....D",
+      "A........"
+    ],
+    [
+      "..A...A..",
+      "D..D....A",
+      "AD.A...A.",
+      ".AA.....D",
+      ".A..XK..A",
+      "...DADDA.",
+      "..A......",
+      "..A.....D",
+      "........A"
+    ],
+    [
+      "..A...A..",
+      "D..D....A",
+      "AD.A...A.",
+      ".AA..D...",
+      ".A..XK..A",
+      "...DADDA.",
+      "..A......",
+      "..A.....D",
+      "........A"
+    ],
+    [
+      "..A...A..",
+      "D..D....A",
+      "AD.A...A.",
+      ".AA..D...",
+      ".A..XK..A",
+      "...DADDA.",
+      "..A......",
+      "..A.....D",
+      "A........"
+    ],
+    [
+      "..A...A..",
+      "D..D....A",
+      "AD.A...A.",
+      ".AA..D...",
+      ".A..XK..A",
+      "...DA.DA.",
+      "..A..D...",
+      "..A.....D",
+      "A........"
+    ],
+    [
+      "..A...A..",
+      "D..D....A",
+      "AD.A...A.",
+      ".AA..D...",
+      ".A..XK..A",
+      "...DA.DA.",
+      "..A..D...",
+      "..A.....D",
+      "........A"
+    ],
+    [
+      "..A...A..",
+      "D..D....A",
+      "AD.A...A.",
+      ".AA..D...",
+      ".A..XK..A",
+      "...D.DDA.",
+      "..A......",
+      "..A.....D",
+      "........A"
+    ],
+    [
+      "..A...A..",
+      "D..D....A",
+      "AD.A...A.",
+      ".AA..D...",
+      ".A..XK..A",
+      "...D.DDA.",
+      "..A......",
+      "..A.....D",
+      "A........"
+    ],
+    [
+      "..A...A..",
+      "D..D....A",
+      "AD.A...A.",
+      ".AA..D...",
+      ".A..XK..A",
+      "...D.DDA.",
+      "..A.....D",
+      "..A......",
+      "A........"
+    ],
+    [
+      "..A...A..",
+      "D..D....A",
+      "AD.A...A.",
+      ".AA..D...",
+      ".A..XK..A",
+      "...D.DDA.",
+      "..A.....D",
+      "..A......",
+      "........A"
+    ],
+    [
+      "..A...A..",
+      "D..D....A",
+      "AD.A...A.",
+      ".AA..D...",
+      ".A..XK..A",
+      "...D.DDA.",
+      "..A....D.",
+      "..A......",
+      "........A"
+    ],
+    [
+      "..A...A..",
+      "D..D....A",
+      "AD.A...A.",
+      ".AA..D...",
+      ".A..XK..A",
+      "...D.DDA.",
+      "..A....D.",
+      "..A......",
+      "A........"
+    ],
+    [
+      "..A...A..",
+      "D..D....A",
+      "AD.A...A.",
+      ".AA..D...",
+      ".A..XK..A",
+      "...D.DDA.",
+      "..A.D....",
+      "..A......",
+      "A........"
+    ],
+    [
+      "..A...A..",
+      "D..D....A",
+      "AD.A...A.",
+      ".AA..D...",
+      ".A..XK..A",
+      "...D.DDA.",
+      "..A.D....",
+      "..A......",
+      "........A"
+    ],
+    [
+      "..AD..A..",
+      "D.......A",
+      "AD.A...A.",
+      ".AA..D...",
+      ".A..XK..A",
+      "...D.DDA.",
+      "..A.D....",
+      "..A......",
+      "........A"
+    ],
+    [
+      "..AD..A..",
+      "D.......A",
+      "AD.A...A.",
+      ".AA..D...",
+      ".A..XK..A",
+      "...D.DDA.",
+      "..A.D....",
+      "..A......",
+      "A........"
+    ],
+    [
+      "..AD..A..",
+      "D.......A",
+      "AD.A...A.",
+      ".AA..D...",
+      ".A..XK..A",
+      "...D.DDA.",
+      "..A......",
+      "..A.D....",
+      "A........"
+    ],
+    [
+      "..AD..A..",
+      "D.......A",
+      "AD.A...A.",
+      ".AA..D...",
+      ".A..XK..A",
+      "...D.DDA.",
+      "..A......",
+      "..A.D....",
+      "........A"
+    ],
+    [
+      "..AD..A..",
+      "D....D..A",
+      "AD.A...A.",
+      ".AA......",
+      ".A..XK..A",
+      "...D.DDA.",
+      "..A......",
+      "..A.D....",
+      "........A"
+    ],
+    [
+      "..AD..A..",
+      "D....D..A",
+      "AD.A...A.",
+      ".AA......",
+      ".A..XK..A",
+      "...D.DDA.",
+      "..A......",
+      "..A.D....",
+      "A........"
+    ],
+    [
+      "..AD..A..",
+      "D.D.....A",
+      "AD.A...A.",
+      ".AA......",
+      ".A..XK..A",
+      "...D.DDA.",
+      "..A......",
+      "..A.D....",
+      "A........"
+    ],
+    [
+      "..AD..A..",
+      "D.D.....A",
+      "AD.A...A.",
+      ".AA......",
+      ".A..XK..A",
+      "...D.DDA.",
+      "..A......",
+      "..A.D....",
+      "........A"
+    ],
+    [
+      "..AD..A..",
+      "D.D.....A",
+      "AD.A...A.",
+      ".AA......",
+      ".A..XK..A",
+      ".....DDA.",
+      "..A......",
+      "..A.D....",
+      "...D....A"
+    ],
+    [
+      "..AD..A..",
+      "D.D.....A",
+      "AD.A...A.",
+      ".AA......",
+      ".A..XK..A",
+      ".....DDA.",
+      "..A......",
+      "..A.D....",
+      "...DA...."
+    ],
+    [
+      "..AD..A..",
+      "D...D...A",
+      "AD.A...A.",
+      ".AA......",
+      ".A..XK..A",
+      ".....DDA.",
+      "..A......",
+      "..A.D....",
+      "...DA...."
+    ],
+    [
+      "..AD..A..",
+      "D...D...A",
+      "AD.A...A.",
+      ".AA......",
+      ".A..XK..A",
+      ".....DDA.",
+      "..A......",
+      "..A.D....",
+      "...D....A"
+    ],
+    [
+      "..AD..A..",
+      "D...D...A",
+      "AD.A...A.",
+      ".AA......",
+      ".A..XK..A",
+      ".....D.A.",
+      "..A...D..",
+      "..A.D....",
+      "...D....A"
+    ],
+    [
+      "..AD..A..",
+      "D...D...A",
+      "AD.A...A.",
+      ".AA......",
+      ".A..XK..A",
+      ".....D.A.",
+      "..A...D..",
+      "..A.D....",
+      "...DA...."
+    ],
+    [
+      "..AD..A..",
+      "D...D...A",
+      "AD.A...A.",
+      ".AA......",
+      ".A..XKD.A",
+      ".....D.A.",
+      "..A......",
+      "..A.D....",
+      "...DA...."
+    ],
+    [
+      "..AD..A..",
+      "D...D...A",
+      "AD.A...A.",
+      ".AA......",
+      ".A..XKD.A",
+      ".....D.A.",
+      "..A......",
+      "..A.D....",
+      "...D....A"
+    ],
+    [
+      "..AD..A..",
+      "D....D..A",
+      "AD.A...A.",
+      ".AA......",
+      ".A..XKD.A",
+      ".....D.A.",
+      "..A......",
+      "..A.D....",
+      "...D....A"
+    ],
+    [
+      "..AD..A..",
+      "D....D..A",
+      "AD.A...A.",
+      ".AA......",
+      ".A..XKD.A",
+      ".....D.A.",
+      "..A......",
+      "..A.D....",
+      "...DA...."
+    ],
+    [
+      "..AD..A..",
+      "D....D..A",
+      "AD.A...A.",
+      ".AA......",
+      ".A..XK..A",
+      ".....DDA.",
+      "..A......",
+      "..A.D....",
+      "...DA...."
+    ],
+    [
+      "..AD..A..",
+      "D....D..A",
+      "AD.A...A.",
+      ".AA......",
+      ".A..XK..A",
+      ".....DDA.",
+      "..A......",
+      "..A.D....",
+      "...D....A"
+    ],
+    [
+      "..AD..A..",
+      "D....D..A",
+      "AD.A...A.",
+      ".AA......",
+      ".A..XK..A",
+      ".....D.A.",
+      "..A......",
+      "..A.D.D..",
+      "...D....A"
+    ],
+    [
+      "..AD..A..",
+      "D....D..A",
+      "AD.A...A.",
+      ".AA......",
+      ".A..XK..A",
+      ".....D.A.",
+      "..A......",
+      "..A.D.D..",
+      "...DA...."
+    ],
+    [
+      "..AD..A..",
+      "D....D..A",
+      "AD.A...A.",
+      ".AA......",
+      ".A..XK..A",
+      ".......A.",
+      "..A..D...",
+      "..A.D.D..",
+      "...DA...."
+    ],
+    [
+      "..AD..A..",
+      "D....D..A",
+      "AD.A...A.",
+      ".AA......",
+      ".A..XK..A",
+      ".......A.",
+      "..A..D...",
+      "..A.D.D..",
+      "...D....A"
+    ],
+    [
+      "..AD..A..",
+      "DD...D..A",
+      "A..A...A.",
+      ".AA......",
+      ".A..XK..A",
+      ".......A.",
+      "..A..D...",
+      "..A.D.D..",
+      "...D....A"
+    ],
+    [
+      "..AD..A..",
+      "DD...D..A",
+      "A..A...A.",
+      ".AA......",
+      ".A..XK..A",
+      ".......A.",
+      "..A..D...",
+      "..A.D.D..",
+      "...DA...."
+    ],
+    [
+      "..AD..A..",
+      "DD...D..A",
+      "A..A...A.",
+      ".AA......",
+      ".A..XK..A",
+      ".......A.",
+      "..A..D...",
+      "..A.D.D..",
+      ".D..A...."
+    ],
+    [
+      "..AD..A..",
+      "DD...D..A",
+      "A..A...A.",
+      ".AA......",
+      ".A..XK..A",
+      ".......A.",
+      "..A..D...",
+      "..A.D.D..",
+      ".D......A"
+    ],
+    [
+      "..AD..A..",
+      "DD...D..A",
+      "A..A...A.",
+      ".AA.D....",
+      ".A..XK..A",
+      ".......A.",
+      "..A..D...",
+      "..A...D..",
+      ".D......A"
+    ],
+    [
+      "..AD..A..",
+      "DD...D..A",
+      "A..A...A.",
+      ".AA.D....",
+      ".A..XK..A",
+      ".......A.",
+      "..A..D...",
+      "..A...D..",
+      ".DA......"
+    ],
+    [
+      "..AD..A..",
+      "DD......A",
+      "A..A.D.A.",
+      ".AA.D....",
+      ".A..XK..A",
+      ".......A.",
+      "..A..D...",
+      "..A...D..",
+      ".DA......"
+    ],
+    [
+      "..AD..A..",
+      "DD......A",
+      "A..A.D.A.",
+      ".AA.D....",
+      ".A..XK..A",
+      ".......A.",
+      "..A..D...",
+      "..A...D..",
+      ".D......A"
+    ],
+    [
+      "..AD..A..",
+      "DD......A",
+      "A..ADD.A.",
+      ".AA......",
+      ".A..XK..A",
+      ".......A.",
+      "..A..D...",
+      "..A...D..",
+      ".D......A"
+    ],
+    [
+      "..AD..A..",
+      "DD......A",
+      "A..ADD.A.",
+      ".AA......",
+      ".A..XK..A",
+      ".......A.",
+      "..A..D...",
+      "..A...D..",
+      ".DA......"
+    ],
+    [
+      "..AD..A..",
+      "DD......A",
+      "A..ADD.A.",
+      ".AA......",
+      ".A..XKD.A",
+      ".......A.",
+      "..A..D...",
+      "..A......",
+      ".DA......"
+    ]
+  ],
+  "decisions": [
+    {
+      "algorithm": "MCTS",
+      "simulations": 416,
+      "candidates": [
+        {
+          "move": [
+            4,
+            1,
+            3,
+            1
+          ],
+          "visits": 13,
+          "attacker_win_rate": 0.6923076923076923
+        },
+        {
+          "move": [
+            8,
+            5,
+            8,
+            6
+          ],
+          "visits": 11,
+          "attacker_win_rate": 0.45454545454545453
+        },
+        {
+          "move": [
+            7,
+            4,
+            7,
+            8
+          ],
+          "visits": 11,
+          "attacker_win_rate": 0.45454545454545453
+        },
+        {
+          "move": [
+            7,
+            4,
+            7,
+            0
+          ],
+          "visits": 11,
+          "attacker_win_rate": 0.45454545454545453
+        },
+        {
+          "move": [
+            5,
+            8,
+            5,
+            7
+          ],
+          "visits": 11,
+          "attacker_win_rate": 0.45454545454545453
+        }
+      ],
+      "chosen_move": [
+        4,
+        1,
+        3,
+        1
+      ],
+      "side": "attacker",
+      "board": [
+        "...AAA...",
+        "....A....",
+        "....D....",
+        "A...D...A",
+        "AADDKDDAA",
+        "A...D...A",
+        "....D....",
+        "....A....",
+        "...AAA..."
+      ],
+      "elapsed_seconds": 1.5022446000002674,
+      "remaining_seconds": 58.498345375061035,
+      "fallback_used": false,
+      "ply": 1
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 394,
+      "candidates": [
+        {
+          "move": [
+            8,
+            3,
+            8,
+            2
+          ],
+          "visits": 12,
+          "attacker_win_rate": 0.5
+        },
+        {
+          "move": [
+            0,
+            3,
+            0,
+            0
+          ],
+          "visits": 12,
+          "attacker_win_rate": 0.5
+        },
+        {
+          "move": [
+            8,
+            5,
+            7,
+            5
+          ],
+          "visits": 11,
+          "attacker_win_rate": 0.45454545454545453
+        },
+        {
+          "move": [
+            4,
+            7,
+            7,
+            7
+          ],
+          "visits": 10,
+          "attacker_win_rate": 0.4
+        },
+        {
+          "move": [
+            0,
+            5,
+            0,
+            6
+          ],
+          "visits": 10,
+          "attacker_win_rate": 0.4
+        }
+      ],
+      "chosen_move": [
+        8,
+        3,
+        8,
+        2
+      ],
+      "side": "attacker",
+      "board": [
+        "...AAA...",
+        "....A....",
+        "....D....",
+        "AA..D...A",
+        "A..DKDDAA",
+        "A.D.D...A",
+        "....D....",
+        "....A....",
+        "...AAA..."
+      ],
+      "elapsed_seconds": 1.5000183999982255,
+      "remaining_seconds": 56.99801802635193,
+      "fallback_used": false,
+      "ply": 3
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 276,
+      "candidates": [
+        {
+          "move": [
+            8,
+            5,
+            8,
+            6
+          ],
+          "visits": 5,
+          "attacker_win_rate": 0.2
+        },
+        {
+          "move": [
+            8,
+            5,
+            5,
+            5
+          ],
+          "visits": 5,
+          "attacker_win_rate": 0.2
+        },
+        {
+          "move": [
+            8,
+            5,
+            6,
+            5
+          ],
+          "visits": 5,
+          "attacker_win_rate": 0.6
+        },
+        {
+          "move": [
+            8,
+            2,
+            4,
+            2
+          ],
+          "visits": 5,
+          "attacker_win_rate": 0.6
+        },
+        {
+          "move": [
+            8,
+            2,
+            6,
+            2
+          ],
+          "visits": 5,
+          "attacker_win_rate": 0.2
+        }
+      ],
+      "chosen_move": [
+        8,
+        5,
+        8,
+        6
+      ],
+      "side": "attacker",
+      "board": [
+        "...AAA...",
+        "....A....",
+        "....D....",
+        "AAD.D...A",
+        "A..DKDDAA",
+        "A...D...A",
+        "....D....",
+        "....A....",
+        "..A.AA..."
+      ],
+      "elapsed_seconds": 1.506059200000891,
+      "remaining_seconds": 55.49186587333679,
+      "fallback_used": false,
+      "ply": 5
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 344,
+      "candidates": [
+        {
+          "move": [
+            1,
+            4,
+            1,
+            1
+          ],
+          "visits": 12,
+          "attacker_win_rate": 0.5
+        },
+        {
+          "move": [
+            5,
+            0,
+            5,
+            2
+          ],
+          "visits": 10,
+          "attacker_win_rate": 0.4
+        },
+        {
+          "move": [
+            7,
+            4,
+            7,
+            0
+          ],
+          "visits": 9,
+          "attacker_win_rate": 0.3333333333333333
+        },
+        {
+          "move": [
+            3,
+            0,
+            0,
+            0
+          ],
+          "visits": 9,
+          "attacker_win_rate": 0.3333333333333333
+        },
+        {
+          "move": [
+            4,
+            7,
+            4,
+            6
+          ],
+          "visits": 8,
+          "attacker_win_rate": 0.25
+        }
+      ],
+      "chosen_move": [
+        1,
+        4,
+        1,
+        1
+      ],
+      "side": "attacker",
+      "board": [
+        "...AAA...",
+        "....A....",
+        "....D....",
+        "AAD.D...A",
+        "A..DKD.AA",
+        "A...D...A",
+        "....D....",
+        "....A.D..",
+        "..A.A.A.."
+      ],
+      "elapsed_seconds": 1.500715999998647,
+      "remaining_seconds": 53.99122881889343,
+      "fallback_used": false,
+      "ply": 7
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 369,
+      "candidates": [
+        {
+          "move": [
+            4,
+            7,
+            7,
+            7
+          ],
+          "visits": 13,
+          "attacker_win_rate": 0.38461538461538464
+        },
+        {
+          "move": [
+            4,
+            7,
+            1,
+            7
+          ],
+          "visits": 12,
+          "attacker_win_rate": 0.3333333333333333
+        },
+        {
+          "move": [
+            8,
+            2,
+            5,
+            2
+          ],
+          "visits": 11,
+          "attacker_win_rate": 0.2727272727272727
+        },
+        {
+          "move": [
+            8,
+            2,
+            8,
+            1
+          ],
+          "visits": 10,
+          "attacker_win_rate": 0.2
+        },
+        {
+          "move": [
+            0,
+            4,
+            1,
+            4
+          ],
+          "visits": 10,
+          "attacker_win_rate": 0.2
+        }
+      ],
+      "chosen_move": [
+        4,
+        7,
+        7,
+        7
+      ],
+      "side": "attacker",
+      "board": [
+        "...AAA...",
+        ".A.......",
+        "....D....",
+        "AAD..D..A",
+        "A..DKD.AA",
+        "A...D...A",
+        "....D....",
+        "....A.D..",
+        "..A.A.A.."
+      ],
+      "elapsed_seconds": 1.5046019000001252,
+      "remaining_seconds": 52.48668670654297,
+      "fallback_used": false,
+      "ply": 9
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 371,
+      "candidates": [
+        {
+          "move": [
+            5,
+            8,
+            5,
+            7
+          ],
+          "visits": 15,
+          "attacker_win_rate": 0.4666666666666667
+        },
+        {
+          "move": [
+            5,
+            0,
+            6,
+            0
+          ],
+          "visits": 13,
+          "attacker_win_rate": 0.38461538461538464
+        },
+        {
+          "move": [
+            5,
+            0,
+            5,
+            3
+          ],
+          "visits": 12,
+          "attacker_win_rate": 0.3333333333333333
+        },
+        {
+          "move": [
+            7,
+            4,
+            7,
+            1
+          ],
+          "visits": 11,
+          "attacker_win_rate": 0.2727272727272727
+        },
+        {
+          "move": [
+            3,
+            0,
+            0,
+            0
+          ],
+          "visits": 10,
+          "attacker_win_rate": 0.2
+        }
+      ],
+      "chosen_move": [
+        5,
+        8,
+        5,
+        7
+      ],
+      "side": "attacker",
+      "board": [
+        "...AAA...",
+        ".A.......",
+        "...DD....",
+        "AAD..D..A",
+        "A...KD..A",
+        "A...D...A",
+        "....D....",
+        "....A.DA.",
+        "..A.A.A.."
+      ],
+      "elapsed_seconds": 1.5023416000003635,
+      "remaining_seconds": 50.98362851142883,
+      "fallback_used": false,
+      "ply": 11
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 370,
+      "candidates": [
+        {
+          "move": [
+            8,
+            6,
+            8,
+            7
+          ],
+          "visits": 13,
+          "attacker_win_rate": 0.38461538461538464
+        },
+        {
+          "move": [
+            8,
+            4,
+            8,
+            3
+          ],
+          "visits": 12,
+          "attacker_win_rate": 0.5
+        },
+        {
+          "move": [
+            8,
+            2,
+            7,
+            2
+          ],
+          "visits": 10,
+          "attacker_win_rate": 0.4
+        },
+        {
+          "move": [
+            7,
+            7,
+            7,
+            8
+          ],
+          "visits": 9,
+          "attacker_win_rate": 0.3333333333333333
+        },
+        {
+          "move": [
+            7,
+            4,
+            7,
+            1
+          ],
+          "visits": 9,
+          "attacker_win_rate": 0.3333333333333333
+        }
+      ],
+      "chosen_move": [
+        8,
+        6,
+        8,
+        7
+      ],
+      "side": "attacker",
+      "board": [
+        "...AAA...",
+        ".A.......",
+        "...DD....",
+        "AA..DD..A",
+        "A...KD..A",
+        "A...D..A.",
+        "....D....",
+        "....A.DA.",
+        "..A.A.A.."
+      ],
+      "elapsed_seconds": 1.5017032999967341,
+      "remaining_seconds": 49.48138093948364,
+      "fallback_used": false,
+      "ply": 13
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 365,
+      "candidates": [
+        {
+          "move": [
+            0,
+            3,
+            0,
+            2
+          ],
+          "visits": 11,
+          "attacker_win_rate": 0.6363636363636364
+        },
+        {
+          "move": [
+            8,
+            7,
+            8,
+            5
+          ],
+          "visits": 9,
+          "attacker_win_rate": 0.5555555555555556
+        },
+        {
+          "move": [
+            8,
+            2,
+            8,
+            3
+          ],
+          "visits": 9,
+          "attacker_win_rate": 0.3333333333333333
+        },
+        {
+          "move": [
+            8,
+            2,
+            8,
+            1
+          ],
+          "visits": 9,
+          "attacker_win_rate": 0.3333333333333333
+        },
+        {
+          "move": [
+            8,
+            2,
+            7,
+            2
+          ],
+          "visits": 9,
+          "attacker_win_rate": 0.3333333333333333
+        }
+      ],
+      "chosen_move": [
+        0,
+        3,
+        0,
+        2
+      ],
+      "side": "attacker",
+      "board": [
+        "...AAA...",
+        ".A.......",
+        "....D....",
+        "AA..DD..A",
+        "A...KD..A",
+        "A...D..A.",
+        "...DD....",
+        "....A.DA.",
+        "..A.A..A."
+      ],
+      "elapsed_seconds": 1.5013389000014286,
+      "remaining_seconds": 47.980239152908325,
+      "fallback_used": false,
+      "ply": 15
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 385,
+      "candidates": [
+        {
+          "move": [
+            0,
+            2,
+            4,
+            2
+          ],
+          "visits": 13,
+          "attacker_win_rate": 0.38461538461538464
+        },
+        {
+          "move": [
+            0,
+            2,
+            0,
+            0
+          ],
+          "visits": 12,
+          "attacker_win_rate": 0.3333333333333333
+        },
+        {
+          "move": [
+            5,
+            0,
+            7,
+            0
+          ],
+          "visits": 11,
+          "attacker_win_rate": 0.2727272727272727
+        },
+        {
+          "move": [
+            4,
+            8,
+            7,
+            8
+          ],
+          "visits": 9,
+          "attacker_win_rate": 0.3333333333333333
+        },
+        {
+          "move": [
+            1,
+            1,
+            1,
+            6
+          ],
+          "visits": 9,
+          "attacker_win_rate": 0.3333333333333333
+        }
+      ],
+      "chosen_move": [
+        0,
+        2,
+        4,
+        2
+      ],
+      "side": "attacker",
+      "board": [
+        "..A.AA...",
+        ".A.......",
+        "....D....",
+        "AA..DD..A",
+        "A...K...A",
+        "A...D..A.",
+        "...DD....",
+        "....A.DA.",
+        "..A.AD.A."
+      ],
+      "elapsed_seconds": 1.5019408999978623,
+      "remaining_seconds": 46.479039669036865,
+      "fallback_used": false,
+      "ply": 17
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 393,
+      "candidates": [
+        {
+          "move": [
+            4,
+            2,
+            0,
+            2
+          ],
+          "visits": 13,
+          "attacker_win_rate": 0.38461538461538464
+        },
+        {
+          "move": [
+            5,
+            0,
+            5,
+            1
+          ],
+          "visits": 12,
+          "attacker_win_rate": 0.3333333333333333
+        },
+        {
+          "move": [
+            4,
+            8,
+            4,
+            7
+          ],
+          "visits": 12,
+          "attacker_win_rate": 0.3333333333333333
+        },
+        {
+          "move": [
+            1,
+            1,
+            1,
+            8
+          ],
+          "visits": 12,
+          "attacker_win_rate": 0.3333333333333333
+        },
+        {
+          "move": [
+            3,
+            1,
+            6,
+            1
+          ],
+          "visits": 10,
+          "attacker_win_rate": 0.2
+        }
+      ],
+      "chosen_move": [
+        4,
+        2,
+        0,
+        2
+      ],
+      "side": "attacker",
+      "board": [
+        "....AA...",
+        ".A.......",
+        "...DD....",
+        "AA..DD..A",
+        "A.A.K...A",
+        "A...D..A.",
+        "....D....",
+        "....A.DA.",
+        "..A.AD.A."
+      ],
+      "elapsed_seconds": 1.503784699998505,
+      "remaining_seconds": 44.975117444992065,
+      "fallback_used": false,
+      "ply": 19
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 384,
+      "candidates": [
+        {
+          "move": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "visits": 12,
+          "attacker_win_rate": 0.5
+        },
+        {
+          "move": [
+            5,
+            7,
+            2,
+            7
+          ],
+          "visits": 11,
+          "attacker_win_rate": 0.45454545454545453
+        },
+        {
+          "move": [
+            4,
+            8,
+            4,
+            7
+          ],
+          "visits": 10,
+          "attacker_win_rate": 0.4
+        },
+        {
+          "move": [
+            8,
+            2,
+            7,
+            2
+          ],
+          "visits": 9,
+          "attacker_win_rate": 0.3333333333333333
+        },
+        {
+          "move": [
+            5,
+            0,
+            5,
+            2
+          ],
+          "visits": 8,
+          "attacker_win_rate": 0.25
+        }
+      ],
+      "chosen_move": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "side": "attacker",
+      "board": [
+        "..A.AA...",
+        ".A.......",
+        "...DD....",
+        "AA..DD..A",
+        "A...KD..A",
+        "A...D..A.",
+        "....D....",
+        "....A.DA.",
+        "..A.A..A."
+      ],
+      "elapsed_seconds": 1.5006145000006654,
+      "remaining_seconds": 43.474942207336426,
+      "fallback_used": false,
+      "ply": 21
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 393,
+      "candidates": [
+        {
+          "move": [
+            5,
+            7,
+            5,
+            6
+          ],
+          "visits": 11,
+          "attacker_win_rate": 0.2727272727272727
+        },
+        {
+          "move": [
+            3,
+            1,
+            3,
+            3
+          ],
+          "visits": 11,
+          "attacker_win_rate": 0.2727272727272727
+        },
+        {
+          "move": [
+            7,
+            4,
+            7,
+            0
+          ],
+          "visits": 10,
+          "attacker_win_rate": 0.2
+        },
+        {
+          "move": [
+            7,
+            4,
+            7,
+            3
+          ],
+          "visits": 9,
+          "attacker_win_rate": 0.1111111111111111
+        },
+        {
+          "move": [
+            0,
+            5,
+            0,
+            7
+          ],
+          "visits": 9,
+          "attacker_win_rate": 0.1111111111111111
+        }
+      ],
+      "chosen_move": [
+        5,
+        7,
+        5,
+        6
+      ],
+      "side": "attacker",
+      "board": [
+        "..A.AA...",
+        "..A......",
+        "...DD....",
+        "AA..DD..A",
+        "A...K...A",
+        "A...DD.A.",
+        "....D....",
+        "....A.DA.",
+        "..A.A..A."
+      ],
+      "elapsed_seconds": 1.5039360000009765,
+      "remaining_seconds": 41.97143292427063,
+      "fallback_used": false,
+      "ply": 23
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 393,
+      "candidates": [
+        {
+          "move": [
+            1,
+            2,
+            3,
+            2
+          ],
+          "visits": 14,
+          "attacker_win_rate": 0.5714285714285714
+        },
+        {
+          "move": [
+            7,
+            7,
+            0,
+            7
+          ],
+          "visits": 12,
+          "attacker_win_rate": 0.3333333333333333
+        },
+        {
+          "move": [
+            0,
+            4,
+            1,
+            4
+          ],
+          "visits": 12,
+          "attacker_win_rate": 0.3333333333333333
+        },
+        {
+          "move": [
+            4,
+            8,
+            6,
+            8
+          ],
+          "visits": 11,
+          "attacker_win_rate": 0.2727272727272727
+        },
+        {
+          "move": [
+            3,
+            1,
+            5,
+            1
+          ],
+          "visits": 11,
+          "attacker_win_rate": 0.2727272727272727
+        }
+      ],
+      "chosen_move": [
+        1,
+        2,
+        3,
+        2
+      ],
+      "side": "attacker",
+      "board": [
+        "..A.AA...",
+        "..A......",
+        ".D..D....",
+        "AA..DD..A",
+        "A...K...A",
+        "A...DDA..",
+        "....D....",
+        "....A.DA.",
+        "..A.A..A."
+      ],
+      "elapsed_seconds": 1.5036016999983985,
+      "remaining_seconds": 40.468220233917236,
+      "fallback_used": false,
+      "ply": 25
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 373,
+      "candidates": [
+        {
+          "move": [
+            7,
+            7,
+            1,
+            7
+          ],
+          "visits": 11,
+          "attacker_win_rate": 0.2727272727272727
+        },
+        {
+          "move": [
+            5,
+            6,
+            0,
+            6
+          ],
+          "visits": 11,
+          "attacker_win_rate": 0.2727272727272727
+        },
+        {
+          "move": [
+            3,
+            8,
+            3,
+            6
+          ],
+          "visits": 11,
+          "attacker_win_rate": 0.2727272727272727
+        },
+        {
+          "move": [
+            3,
+            1,
+            8,
+            1
+          ],
+          "visits": 10,
+          "attacker_win_rate": 0.2
+        },
+        {
+          "move": [
+            8,
+            2,
+            7,
+            2
+          ],
+          "visits": 9,
+          "attacker_win_rate": 0.1111111111111111
+        }
+      ],
+      "chosen_move": [
+        7,
+        7,
+        1,
+        7
+      ],
+      "side": "attacker",
+      "board": [
+        "..A.AA...",
+        ".........",
+        ".D.D.....",
+        "AAA.DD..A",
+        "A...K...A",
+        "A...DDA..",
+        "....D....",
+        "....A.DA.",
+        "..A.A..A."
+      ],
+      "elapsed_seconds": 1.5028917999989062,
+      "remaining_seconds": 38.965561866760254,
+      "fallback_used": false,
+      "ply": 27
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 382,
+      "candidates": [
+        {
+          "move": [
+            8,
+            7,
+            4,
+            7
+          ],
+          "visits": 9,
+          "attacker_win_rate": 0.3333333333333333
+        },
+        {
+          "move": [
+            3,
+            1,
+            6,
+            1
+          ],
+          "visits": 9,
+          "attacker_win_rate": 0.3333333333333333
+        },
+        {
+          "move": [
+            8,
+            2,
+            5,
+            2
+          ],
+          "visits": 8,
+          "attacker_win_rate": 0.25
+        },
+        {
+          "move": [
+            4,
+            0,
+            4,
+            3
+          ],
+          "visits": 8,
+          "attacker_win_rate": 0.25
+        },
+        {
+          "move": [
+            8,
+            7,
+            6,
+            7
+          ],
+          "visits": 7,
+          "attacker_win_rate": 0.14285714285714285
+        }
+      ],
+      "chosen_move": [
+        8,
+        7,
+        4,
+        7
+      ],
+      "side": "attacker",
+      "board": [
+        "..A.AA...",
+        ".......A.",
+        ".D....D..",
+        "AAA.DD..A",
+        "A...K...A",
+        "A...DDA..",
+        "....D....",
+        "....A.D..",
+        "..A.A..A."
+      ],
+      "elapsed_seconds": 1.502291900000273,
+      "remaining_seconds": 37.46357226371765,
+      "fallback_used": false,
+      "ply": 29
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 385,
+      "candidates": [
+        {
+          "move": [
+            4,
+            0,
+            4,
+            1
+          ],
+          "visits": 16,
+          "attacker_win_rate": 0.5
+        },
+        {
+          "move": [
+            1,
+            7,
+            1,
+            3
+          ],
+          "visits": 11,
+          "attacker_win_rate": 0.2727272727272727
+        },
+        {
+          "move": [
+            5,
+            6,
+            6,
+            6
+          ],
+          "visits": 10,
+          "attacker_win_rate": 0.2
+        },
+        {
+          "move": [
+            8,
+            4,
+            8,
+            5
+          ],
+          "visits": 9,
+          "attacker_win_rate": 0.1111111111111111
+        },
+        {
+          "move": [
+            5,
+            0,
+            8,
+            0
+          ],
+          "visits": 8,
+          "attacker_win_rate": 0.0
+        }
+      ],
+      "chosen_move": [
+        4,
+        0,
+        4,
+        1
+      ],
+      "side": "attacker",
+      "board": [
+        "..A.AA...",
+        ".......A.",
+        ".D....D..",
+        "AAA.DD..A",
+        "A...K..AA",
+        "A...DDA..",
+        "..D......",
+        "....A.D..",
+        "..A.A...."
+      ],
+      "elapsed_seconds": 1.5024405000003753,
+      "remaining_seconds": 35.96111226081848,
+      "fallback_used": false,
+      "ply": 31
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 389,
+      "candidates": [
+        {
+          "move": [
+            4,
+            7,
+            4,
+            5
+          ],
+          "visits": 15,
+          "attacker_win_rate": 0.4666666666666667
+        },
+        {
+          "move": [
+            8,
+            4,
+            8,
+            3
+          ],
+          "visits": 12,
+          "attacker_win_rate": 0.3333333333333333
+        },
+        {
+          "move": [
+            3,
+            0,
+            4,
+            0
+          ],
+          "visits": 12,
+          "attacker_win_rate": 0.3333333333333333
+        },
+        {
+          "move": [
+            7,
+            4,
+            7,
+            0
+          ],
+          "visits": 11,
+          "attacker_win_rate": 0.2727272727272727
+        },
+        {
+          "move": [
+            5,
+            6,
+            5,
+            7
+          ],
+          "visits": 11,
+          "attacker_win_rate": 0.2727272727272727
+        }
+      ],
+      "chosen_move": [
+        4,
+        7,
+        4,
+        5
+      ],
+      "side": "attacker",
+      "board": [
+        "..A.AA...",
+        ".......A.",
+        ".D....D..",
+        "AAA.DD..A",
+        ".A..K..AA",
+        "A...DDA..",
+        "...D.....",
+        "....A.D..",
+        "..A.A...."
+      ],
+      "elapsed_seconds": 1.5018632999999681,
+      "remaining_seconds": 34.45964694023132,
+      "fallback_used": false,
+      "ply": 33
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 398,
+      "candidates": [
+        {
+          "move": [
+            5,
+            0,
+            5,
+            1
+          ],
+          "visits": 11,
+          "attacker_win_rate": 0.45454545454545453
+        },
+        {
+          "move": [
+            5,
+            6,
+            8,
+            6
+          ],
+          "visits": 10,
+          "attacker_win_rate": 0.2
+        },
+        {
+          "move": [
+            5,
+            0,
+            6,
+            0
+          ],
+          "visits": 10,
+          "attacker_win_rate": 0.2
+        },
+        {
+          "move": [
+            4,
+            5,
+            4,
+            6
+          ],
+          "visits": 10,
+          "attacker_win_rate": 0.2
+        },
+        {
+          "move": [
+            1,
+            7,
+            0,
+            7
+          ],
+          "visits": 10,
+          "attacker_win_rate": 0.2
+        }
+      ],
+      "chosen_move": [
+        5,
+        0,
+        5,
+        1
+      ],
+      "side": "attacker",
+      "board": [
+        "..A.AA...",
+        ".......A.",
+        ".D....D..",
+        "AAA.DD..A",
+        ".A..KA..A",
+        "A...DDA..",
+        "...D.....",
+        "....AD...",
+        "..A.A...."
+      ],
+      "elapsed_seconds": 1.5035068999968644,
+      "remaining_seconds": 32.956061363220215,
+      "fallback_used": false,
+      "ply": 35
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 387,
+      "candidates": [
+        {
+          "move": [
+            0,
+            4,
+            2,
+            4
+          ],
+          "visits": 12,
+          "attacker_win_rate": 0.6666666666666666
+        },
+        {
+          "move": [
+            7,
+            4,
+            6,
+            4
+          ],
+          "visits": 9,
+          "attacker_win_rate": 0.5555555555555556
+        },
+        {
+          "move": [
+            5,
+            1,
+            5,
+            3
+          ],
+          "visits": 8,
+          "attacker_win_rate": 0.25
+        },
+        {
+          "move": [
+            5,
+            1,
+            8,
+            1
+          ],
+          "visits": 8,
+          "attacker_win_rate": 0.25
+        },
+        {
+          "move": [
+            5,
+            1,
+            5,
+            0
+          ],
+          "visits": 8,
+          "attacker_win_rate": 0.25
+        }
+      ],
+      "chosen_move": [
+        0,
+        4,
+        2,
+        4
+      ],
+      "side": "attacker",
+      "board": [
+        "..A.AA...",
+        ".......A.",
+        ".D....D..",
+        "AAA.DD..A",
+        ".A..KA..A",
+        ".A..DDA..",
+        "...D.....",
+        "....A..D.",
+        "..A.A...."
+      ],
+      "elapsed_seconds": 1.501582299999427,
+      "remaining_seconds": 31.4547119140625,
+      "fallback_used": false,
+      "ply": 37
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 380,
+      "candidates": [
+        {
+          "move": [
+            5,
+            6,
+            5,
+            8
+          ],
+          "visits": 10,
+          "attacker_win_rate": 0.6
+        },
+        {
+          "move": [
+            1,
+            7,
+            3,
+            7
+          ],
+          "visits": 10,
+          "attacker_win_rate": 0.6
+        },
+        {
+          "move": [
+            4,
+            8,
+            4,
+            6
+          ],
+          "visits": 9,
+          "attacker_win_rate": 0.5555555555555556
+        },
+        {
+          "move": [
+            2,
+            4,
+            1,
+            4
+          ],
+          "visits": 9,
+          "attacker_win_rate": 0.5555555555555556
+        },
+        {
+          "move": [
+            3,
+            0,
+            2,
+            0
+          ],
+          "visits": 8,
+          "attacker_win_rate": 0.5
+        }
+      ],
+      "chosen_move": [
+        5,
+        6,
+        5,
+        8
+      ],
+      "side": "attacker",
+      "board": [
+        "..A..A...",
+        ".......A.",
+        ".D..A.D..",
+        "AAA.DD..A",
+        ".A..KA..A",
+        ".A..DDA..",
+        "....D....",
+        "....A..D.",
+        "..A.A...."
+      ],
+      "elapsed_seconds": 1.5023111000009521,
+      "remaining_seconds": 29.952844381332397,
+      "fallback_used": false,
+      "ply": 39
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 369,
+      "candidates": [
+        {
+          "move": [
+            8,
+            2,
+            8,
+            3
+          ],
+          "visits": 8,
+          "attacker_win_rate": 0.25
+        },
+        {
+          "move": [
+            7,
+            4,
+            7,
+            5
+          ],
+          "visits": 8,
+          "attacker_win_rate": 0.25
+        },
+        {
+          "move": [
+            7,
+            4,
+            6,
+            4
+          ],
+          "visits": 8,
+          "attacker_win_rate": 0.25
+        },
+        {
+          "move": [
+            5,
+            8,
+            7,
+            8
+          ],
+          "visits": 8,
+          "attacker_win_rate": 0.25
+        },
+        {
+          "move": [
+            5,
+            1,
+            6,
+            1
+          ],
+          "visits": 8,
+          "attacker_win_rate": 0.25
+        }
+      ],
+      "chosen_move": [
+        8,
+        2,
+        8,
+        3
+      ],
+      "side": "attacker",
+      "board": [
+        "..A..A...",
+        ".......A.",
+        ".D..A.D..",
+        "AAA.DD..A",
+        ".A..KA..A",
+        ".A..DD..A",
+        "...D.....",
+        "....A..D.",
+        "..A.A...."
+      ],
+      "elapsed_seconds": 1.4997379000014917,
+      "remaining_seconds": 28.45248055458069,
+      "fallback_used": false,
+      "ply": 41
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 362,
+      "candidates": [
+        {
+          "move": [
+            7,
+            4,
+            7,
+            5
+          ],
+          "visits": 9,
+          "attacker_win_rate": 0.3333333333333333
+        },
+        {
+          "move": [
+            5,
+            8,
+            5,
+            6
+          ],
+          "visits": 9,
+          "attacker_win_rate": 0.5555555555555556
+        },
+        {
+          "move": [
+            3,
+            2,
+            8,
+            2
+          ],
+          "visits": 9,
+          "attacker_win_rate": 0.5555555555555556
+        },
+        {
+          "move": [
+            2,
+            4,
+            0,
+            4
+          ],
+          "visits": 9,
+          "attacker_win_rate": 0.5555555555555556
+        },
+        {
+          "move": [
+            0,
+            2,
+            1,
+            2
+          ],
+          "visits": 9,
+          "attacker_win_rate": 0.3333333333333333
+        }
+      ],
+      "chosen_move": [
+        7,
+        4,
+        7,
+        5
+      ],
+      "side": "attacker",
+      "board": [
+        "..A..A...",
+        ".......A.",
+        ".D..A.D..",
+        "AAA.D.D.A",
+        ".A..KA..A",
+        ".A..DD..A",
+        "...D.....",
+        "....A..D.",
+        "...AA...."
+      ],
+      "elapsed_seconds": 1.4259965000019292,
+      "remaining_seconds": 27.0265052318573,
+      "fallback_used": false,
+      "ply": 43
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 341,
+      "candidates": [
+        {
+          "move": [
+            1,
+            7,
+            1,
+            8
+          ],
+          "visits": 12,
+          "attacker_win_rate": 0.6666666666666666
+        },
+        {
+          "move": [
+            8,
+            4,
+            8,
+            6
+          ],
+          "visits": 10,
+          "attacker_win_rate": 0.6
+        },
+        {
+          "move": [
+            3,
+            2,
+            4,
+            2
+          ],
+          "visits": 8,
+          "attacker_win_rate": 0.5
+        },
+        {
+          "move": [
+            2,
+            4,
+            2,
+            0
+          ],
+          "visits": 8,
+          "attacker_win_rate": 0.5
+        },
+        {
+          "move": [
+            7,
+            5,
+            7,
+            0
+          ],
+          "visits": 7,
+          "attacker_win_rate": 0.14285714285714285
+        }
+      ],
+      "chosen_move": [
+        1,
+        7,
+        1,
+        8
+      ],
+      "side": "attacker",
+      "board": [
+        "..A..A...",
+        ".D.....A.",
+        "....A.D..",
+        "AAA.D.D.A",
+        ".A..KA..A",
+        ".A..DD..A",
+        "...D.....",
+        ".....A.D.",
+        "...AA...."
+      ],
+      "elapsed_seconds": 1.3524729000018851,
+      "remaining_seconds": 25.674654722213745,
+      "fallback_used": false,
+      "ply": 45
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 319,
+      "candidates": [
+        {
+          "move": [
+            8,
+            4,
+            7,
+            4
+          ],
+          "visits": 9,
+          "attacker_win_rate": 0.3333333333333333
+        },
+        {
+          "move": [
+            7,
+            5,
+            7,
+            7
+          ],
+          "visits": 9,
+          "attacker_win_rate": 0.3333333333333333
+        },
+        {
+          "move": [
+            4,
+            1,
+            4,
+            3
+          ],
+          "visits": 9,
+          "attacker_win_rate": 0.3333333333333333
+        },
+        {
+          "move": [
+            3,
+            0,
+            7,
+            0
+          ],
+          "visits": 9,
+          "attacker_win_rate": 0.5555555555555556
+        },
+        {
+          "move": [
+            2,
+            4,
+            2,
+            1
+          ],
+          "visits": 9,
+          "attacker_win_rate": 0.5555555555555556
+        }
+      ],
+      "chosen_move": [
+        8,
+        4,
+        7,
+        4
+      ],
+      "side": "attacker",
+      "board": [
+        "..A..A...",
+        ".D......A",
+        "....A.D..",
+        "AAA.D.D.A",
+        ".A..KA..A",
+        ".A..DD.DA",
+        "...D.....",
+        ".....A...",
+        "...AA...."
+      ],
+      "elapsed_seconds": 1.2847419000027003,
+      "remaining_seconds": 24.390296936035156,
+      "fallback_used": false,
+      "ply": 47
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 350,
+      "candidates": [
+        {
+          "move": [
+            0,
+            5,
+            0,
+            6
+          ],
+          "visits": 13,
+          "attacker_win_rate": 0.38461538461538464
+        },
+        {
+          "move": [
+            7,
+            4,
+            7,
+            1
+          ],
+          "visits": 10,
+          "attacker_win_rate": 0.2
+        },
+        {
+          "move": [
+            3,
+            2,
+            7,
+            2
+          ],
+          "visits": 9,
+          "attacker_win_rate": 0.1111111111111111
+        },
+        {
+          "move": [
+            3,
+            0,
+            7,
+            0
+          ],
+          "visits": 9,
+          "attacker_win_rate": 0.1111111111111111
+        },
+        {
+          "move": [
+            7,
+            5,
+            7,
+            6
+          ],
+          "visits": 6,
+          "attacker_win_rate": 0.0
+        }
+      ],
+      "chosen_move": [
+        0,
+        5,
+        0,
+        6
+      ],
+      "side": "attacker",
+      "board": [
+        "..A..A...",
+        ".D......A",
+        "....A.D..",
+        "AAA.D.D.A",
+        ".A.KXA..A",
+        ".A..DD.DA",
+        "...D.....",
+        "....AA...",
+        "...A....."
+      ],
+      "elapsed_seconds": 1.2209053000005952,
+      "remaining_seconds": 23.169783353805542,
+      "fallback_used": false,
+      "ply": 49
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 345,
+      "candidates": [
+        {
+          "move": [
+            8,
+            3,
+            8,
+            0
+          ],
+          "visits": 11,
+          "attacker_win_rate": 0.2727272727272727
+        },
+        {
+          "move": [
+            7,
+            5,
+            7,
+            6
+          ],
+          "visits": 11,
+          "attacker_win_rate": 0.2727272727272727
+        },
+        {
+          "move": [
+            4,
+            8,
+            4,
+            7
+          ],
+          "visits": 10,
+          "attacker_win_rate": 0.2
+        },
+        {
+          "move": [
+            2,
+            4,
+            0,
+            4
+          ],
+          "visits": 10,
+          "attacker_win_rate": 0.2
+        },
+        {
+          "move": [
+            3,
+            0,
+            8,
+            0
+          ],
+          "visits": 9,
+          "attacker_win_rate": 0.1111111111111111
+        }
+      ],
+      "chosen_move": [
+        8,
+        3,
+        8,
+        0
+      ],
+      "side": "attacker",
+      "board": [
+        "..A...A..",
+        ".D......A",
+        "....A.D..",
+        "AAA.D.D.A",
+        ".A.KXA..A",
+        ".A.DDD.DA",
+        ".........",
+        "....AA...",
+        "...A....."
+      ],
+      "elapsed_seconds": 1.1628234999989218,
+      "remaining_seconds": 22.007458448410034,
+      "fallback_used": false,
+      "ply": 51
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 278,
+      "candidates": [
+        {
+          "move": [
+            8,
+            0,
+            8,
+            6
+          ],
+          "visits": 6,
+          "attacker_win_rate": 0.6666666666666666
+        },
+        {
+          "move": [
+            8,
+            0,
+            6,
+            0
+          ],
+          "visits": 6,
+          "attacker_win_rate": 0.3333333333333333
+        },
+        {
+          "move": [
+            4,
+            5,
+            4,
+            7
+          ],
+          "visits": 6,
+          "attacker_win_rate": 0.6666666666666666
+        },
+        {
+          "move": [
+            3,
+            8,
+            3,
+            7
+          ],
+          "visits": 6,
+          "attacker_win_rate": 0.6666666666666666
+        },
+        {
+          "move": [
+            2,
+            4,
+            2,
+            0
+          ],
+          "visits": 6,
+          "attacker_win_rate": 0.6666666666666666
+        }
+      ],
+      "chosen_move": [
+        8,
+        0,
+        8,
+        6
+      ],
+      "side": "attacker",
+      "board": [
+        "..A...A..",
+        ".D......A",
+        "....A.D..",
+        "AAA.D...A",
+        ".A.KXA..A",
+        ".A.DDD.DA",
+        "......D..",
+        "....AA...",
+        "A........"
+      ],
+      "elapsed_seconds": 1.1019338000005519,
+      "remaining_seconds": 20.906185150146484,
+      "fallback_used": false,
+      "ply": 53
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 284,
+      "candidates": [
+        {
+          "move": [
+            3,
+            8,
+            3,
+            7
+          ],
+          "visits": 7,
+          "attacker_win_rate": 0.14285714285714285
+        },
+        {
+          "move": [
+            3,
+            8,
+            2,
+            8
+          ],
+          "visits": 7,
+          "attacker_win_rate": 0.14285714285714285
+        },
+        {
+          "move": [
+            2,
+            4,
+            1,
+            4
+          ],
+          "visits": 7,
+          "attacker_win_rate": 0.14285714285714285
+        },
+        {
+          "move": [
+            0,
+            2,
+            1,
+            2
+          ],
+          "visits": 7,
+          "attacker_win_rate": 0.14285714285714285
+        },
+        {
+          "move": [
+            8,
+            6,
+            8,
+            2
+          ],
+          "visits": 6,
+          "attacker_win_rate": 0.0
+        }
+      ],
+      "chosen_move": [
+        3,
+        8,
+        3,
+        7
+      ],
+      "side": "attacker",
+      "board": [
+        "..A...A..",
+        ".D......A",
+        "....A.D..",
+        "AAA.D...A",
+        ".A.KX.D.A",
+        ".A.DDD.DA",
+        ".........",
+        "....AA...",
+        "......A.."
+      ],
+      "elapsed_seconds": 1.046938699997554,
+      "remaining_seconds": 19.858303546905518,
+      "fallback_used": false,
+      "ply": 55
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 256,
+      "candidates": [
+        {
+          "move": [
+            5,
+            1,
+            5,
+            2
+          ],
+          "visits": 9,
+          "attacker_win_rate": 0.3333333333333333
+        },
+        {
+          "move": [
+            8,
+            6,
+            8,
+            3
+          ],
+          "visits": 8,
+          "attacker_win_rate": 0.25
+        },
+        {
+          "move": [
+            3,
+            2,
+            1,
+            2
+          ],
+          "visits": 8,
+          "attacker_win_rate": 0.25
+        },
+        {
+          "move": [
+            2,
+            4,
+            0,
+            4
+          ],
+          "visits": 8,
+          "attacker_win_rate": 0.25
+        },
+        {
+          "move": [
+            3,
+            7,
+            4,
+            7
+          ],
+          "visits": 7,
+          "attacker_win_rate": 0.14285714285714285
+        }
+      ],
+      "chosen_move": [
+        5,
+        1,
+        5,
+        2
+      ],
+      "side": "attacker",
+      "board": [
+        "..A...A..",
+        ".D......A",
+        "....A.D..",
+        "AAA.D..A.",
+        ".A.KX...A",
+        ".A.DDDDDA",
+        ".........",
+        "....AA...",
+        "......A.."
+      ],
+      "elapsed_seconds": 0.9981890000017302,
+      "remaining_seconds": 18.860153436660767,
+      "fallback_used": false,
+      "ply": 57
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 251,
+      "candidates": [
+        {
+          "move": [
+            5,
+            2,
+            8,
+            2
+          ],
+          "visits": 6,
+          "attacker_win_rate": 0.3333333333333333
+        },
+        {
+          "move": [
+            3,
+            2,
+            1,
+            2
+          ],
+          "visits": 6,
+          "attacker_win_rate": 0.3333333333333333
+        },
+        {
+          "move": [
+            2,
+            4,
+            0,
+            4
+          ],
+          "visits": 6,
+          "attacker_win_rate": 0.6666666666666666
+        },
+        {
+          "move": [
+            0,
+            6,
+            1,
+            6
+          ],
+          "visits": 6,
+          "attacker_win_rate": 0.3333333333333333
+        },
+        {
+          "move": [
+            7,
+            5,
+            7,
+            6
+          ],
+          "visits": 5,
+          "attacker_win_rate": 0.2
+        }
+      ],
+      "chosen_move": [
+        5,
+        2,
+        8,
+        2
+      ],
+      "side": "attacker",
+      "board": [
+        "..A...A..",
+        ".D......A",
+        "....A.D..",
+        "AAA..D.A.",
+        ".A.KX...A",
+        "..ADDDDDA",
+        ".........",
+        "....AA...",
+        "......A.."
+      ],
+      "elapsed_seconds": 0.9460742000010214,
+      "remaining_seconds": 17.913974046707153,
+      "fallback_used": false,
+      "ply": 59
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 243,
+      "candidates": [
+        {
+          "move": [
+            8,
+            2,
+            7,
+            2
+          ],
+          "visits": 4,
+          "attacker_win_rate": 0.0
+        },
+        {
+          "move": [
+            7,
+            5,
+            7,
+            7
+          ],
+          "visits": 4,
+          "attacker_win_rate": 0.0
+        },
+        {
+          "move": [
+            7,
+            5,
+            6,
+            5
+          ],
+          "visits": 4,
+          "attacker_win_rate": 0.5
+        },
+        {
+          "move": [
+            7,
+            4,
+            7,
+            0
+          ],
+          "visits": 4,
+          "attacker_win_rate": 0.0
+        },
+        {
+          "move": [
+            7,
+            4,
+            7,
+            3
+          ],
+          "visits": 4,
+          "attacker_win_rate": 0.0
+        }
+      ],
+      "chosen_move": [
+        8,
+        2,
+        7,
+        2
+      ],
+      "side": "attacker",
+      "board": [
+        "..A...A..",
+        ".D......A",
+        "....A....",
+        "AAA..DDA.",
+        ".A.KX...A",
+        "...DDDDDA",
+        ".........",
+        "....AA...",
+        "..A...A.."
+      ],
+      "elapsed_seconds": 0.8999494000017876,
+      "remaining_seconds": 17.013951063156128,
+      "fallback_used": false,
+      "ply": 61
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 236,
+      "candidates": [
+        {
+          "move": [
+            2,
+            4,
+            2,
+            3
+          ],
+          "visits": 7,
+          "attacker_win_rate": 0.7142857142857143
+        },
+        {
+          "move": [
+            8,
+            6,
+            8,
+            8
+          ],
+          "visits": 3,
+          "attacker_win_rate": 0.3333333333333333
+        },
+        {
+          "move": [
+            8,
+            6,
+            8,
+            0
+          ],
+          "visits": 3,
+          "attacker_win_rate": 0.3333333333333333
+        },
+        {
+          "move": [
+            8,
+            6,
+            8,
+            1
+          ],
+          "visits": 3,
+          "attacker_win_rate": -0.3333333333333333
+        },
+        {
+          "move": [
+            8,
+            6,
+            8,
+            2
+          ],
+          "visits": 3,
+          "attacker_win_rate": -0.3333333333333333
+        }
+      ],
+      "chosen_move": [
+        2,
+        4,
+        2,
+        3
+      ],
+      "side": "attacker",
+      "board": [
+        "..A...A..",
+        ".D......A",
+        "....A....",
+        "AAA..DDA.",
+        ".A.KX...A",
+        "...DDDD.A",
+        ".........",
+        "..A.AA.D.",
+        "......A.."
+      ],
+      "elapsed_seconds": 0.8533566999976756,
+      "remaining_seconds": 16.161094903945923,
+      "fallback_used": false,
+      "ply": 63
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 188,
+      "candidates": [
+        {
+          "move": [
+            3,
+            7,
+            5,
+            7
+          ],
+          "visits": 7,
+          "attacker_win_rate": 0.7142857142857143
+        },
+        {
+          "move": [
+            3,
+            2,
+            4,
+            2
+          ],
+          "visits": 5,
+          "attacker_win_rate": 0.6
+        },
+        {
+          "move": [
+            0,
+            6,
+            1,
+            6
+          ],
+          "visits": 4,
+          "attacker_win_rate": 0.5
+        },
+        {
+          "move": [
+            8,
+            6,
+            8,
+            0
+          ],
+          "visits": 3,
+          "attacker_win_rate": -0.3333333333333333
+        },
+        {
+          "move": [
+            8,
+            6,
+            8,
+            1
+          ],
+          "visits": 3,
+          "attacker_win_rate": -0.3333333333333333
+        }
+      ],
+      "chosen_move": [
+        3,
+        7,
+        5,
+        7
+      ],
+      "side": "attacker",
+      "board": [
+        "..A..DA..",
+        ".D......A",
+        "...A.....",
+        "AAA...DA.",
+        ".A.KX...A",
+        "...DDDD.A",
+        ".........",
+        "..A.AA.D.",
+        "......A.."
+      ],
+      "elapsed_seconds": 0.8109788000001572,
+      "remaining_seconds": 15.350396156311035,
+      "fallback_used": false,
+      "ply": 65
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 203,
+      "candidates": [
+        {
+          "move": [
+            7,
+            5,
+            6,
+            5
+          ],
+          "visits": 5,
+          "attacker_win_rate": 0.6
+        },
+        {
+          "move": [
+            8,
+            6,
+            8,
+            7
+          ],
+          "visits": 4,
+          "attacker_win_rate": 0.5
+        },
+        {
+          "move": [
+            8,
+            6,
+            8,
+            0
+          ],
+          "visits": 4,
+          "attacker_win_rate": 0.5
+        },
+        {
+          "move": [
+            5,
+            7,
+            4,
+            7
+          ],
+          "visits": 4,
+          "attacker_win_rate": 0.5
+        },
+        {
+          "move": [
+            8,
+            6,
+            8,
+            3
+          ],
+          "visits": 3,
+          "attacker_win_rate": 0.3333333333333333
+        }
+      ],
+      "chosen_move": [
+        7,
+        5,
+        6,
+        5
+      ],
+      "side": "attacker",
+      "board": [
+        "..A..DA..",
+        ".D......A",
+        "...A.....",
+        "AAA...D..",
+        ".A.KX...A",
+        "...DDDDAA",
+        ".........",
+        "..A.AA..D",
+        "......A.."
+      ],
+      "elapsed_seconds": 0.7724282999988645,
+      "remaining_seconds": 14.577611207962036,
+      "fallback_used": false,
+      "ply": 67
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 183,
+      "candidates": [
+        {
+          "move": [
+            8,
+            6,
+            8,
+            7
+          ],
+          "visits": 4,
+          "attacker_win_rate": 0.5
+        },
+        {
+          "move": [
+            7,
+            4,
+            7,
+            3
+          ],
+          "visits": 4,
+          "attacker_win_rate": 0.0
+        },
+        {
+          "move": [
+            7,
+            2,
+            5,
+            2
+          ],
+          "visits": 4,
+          "attacker_win_rate": 0.0
+        },
+        {
+          "move": [
+            7,
+            2,
+            6,
+            2
+          ],
+          "visits": 4,
+          "attacker_win_rate": 0.0
+        },
+        {
+          "move": [
+            0,
+            6,
+            0,
+            8
+          ],
+          "visits": 4,
+          "attacker_win_rate": 0.0
+        }
+      ],
+      "chosen_move": [
+        8,
+        6,
+        8,
+        7
+      ],
+      "side": "attacker",
+      "board": [
+        "..A..DA..",
+        ".D......A",
+        "...A.....",
+        "AAA.D....",
+        ".A.KX...A",
+        "...DDDDAA",
+        ".....A...",
+        "..A.A...D",
+        "......A.."
+      ],
+      "elapsed_seconds": 0.7315182000020286,
+      "remaining_seconds": 13.846516132354736,
+      "fallback_used": false,
+      "ply": 69
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 168,
+      "candidates": [
+        {
+          "move": [
+            3,
+            0,
+            2,
+            0
+          ],
+          "visits": 5,
+          "attacker_win_rate": 0.6
+        },
+        {
+          "move": [
+            6,
+            5,
+            6,
+            3
+          ],
+          "visits": 4,
+          "attacker_win_rate": 0.5
+        },
+        {
+          "move": [
+            0,
+            2,
+            2,
+            2
+          ],
+          "visits": 4,
+          "attacker_win_rate": 0.5
+        },
+        {
+          "move": [
+            8,
+            7,
+            8,
+            1
+          ],
+          "visits": 3,
+          "attacker_win_rate": -0.3333333333333333
+        },
+        {
+          "move": [
+            8,
+            7,
+            8,
+            2
+          ],
+          "visits": 3,
+          "attacker_win_rate": -0.3333333333333333
+        }
+      ],
+      "chosen_move": [
+        3,
+        0,
+        2,
+        0
+      ],
+      "side": "attacker",
+      "board": [
+        "..A..DA..",
+        ".D......A",
+        "...A.....",
+        "AAA.D....",
+        ".A..XK..A",
+        "...DDDDAA",
+        ".....A...",
+        "..A.A...D",
+        ".......A."
+      ],
+      "elapsed_seconds": 0.6941327000022284,
+      "remaining_seconds": 13.152767896652222,
+      "fallback_used": false,
+      "ply": 71
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 143,
+      "candidates": [
+        {
+          "move": [
+            8,
+            7,
+            8,
+            6
+          ],
+          "visits": 3,
+          "attacker_win_rate": 0.3333333333333333
+        },
+        {
+          "move": [
+            7,
+            4,
+            6,
+            4
+          ],
+          "visits": 3,
+          "attacker_win_rate": 0.3333333333333333
+        },
+        {
+          "move": [
+            6,
+            5,
+            6,
+            1
+          ],
+          "visits": 3,
+          "attacker_win_rate": 0.3333333333333333
+        },
+        {
+          "move": [
+            6,
+            5,
+            6,
+            2
+          ],
+          "visits": 3,
+          "attacker_win_rate": 1.0
+        },
+        {
+          "move": [
+            5,
+            7,
+            7,
+            7
+          ],
+          "visits": 3,
+          "attacker_win_rate": 0.3333333333333333
+        }
+      ],
+      "chosen_move": [
+        8,
+        7,
+        8,
+        6
+      ],
+      "side": "attacker",
+      "board": [
+        "..A..DA..",
+        ".D......A",
+        "A..A.....",
+        ".AA.....D",
+        ".A..XK..A",
+        "...DDDDAA",
+        ".....A...",
+        "..A.A...D",
+        ".......A."
+      ],
+      "elapsed_seconds": 0.6589354999996431,
+      "remaining_seconds": 12.494483232498169,
+      "fallback_used": false,
+      "ply": 73
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 171,
+      "candidates": [
+        {
+          "move": [
+            5,
+            7,
+            8,
+            7
+          ],
+          "visits": 4,
+          "attacker_win_rate": 0.5
+        },
+        {
+          "move": [
+            8,
+            6,
+            8,
+            7
+          ],
+          "visits": 3,
+          "attacker_win_rate": -0.3333333333333333
+        },
+        {
+          "move": [
+            8,
+            6,
+            8,
+            0
+          ],
+          "visits": 3,
+          "attacker_win_rate": -0.3333333333333333
+        },
+        {
+          "move": [
+            8,
+            6,
+            8,
+            1
+          ],
+          "visits": 3,
+          "attacker_win_rate": -0.3333333333333333
+        },
+        {
+          "move": [
+            8,
+            6,
+            8,
+            2
+          ],
+          "visits": 3,
+          "attacker_win_rate": -0.3333333333333333
+        }
+      ],
+      "chosen_move": [
+        5,
+        7,
+        8,
+        7
+      ],
+      "side": "attacker",
+      "board": [
+        "..AD..A..",
+        ".D......A",
+        "A..A.....",
+        ".AA.....D",
+        ".A..XK..A",
+        "...DDDDAA",
+        ".....A...",
+        "..A.A...D",
+        "......A.."
+      ],
+      "elapsed_seconds": 0.62911990000066,
+      "remaining_seconds": 11.865339994430542,
+      "fallback_used": false,
+      "ply": 75
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 167,
+      "candidates": [
+        {
+          "move": [
+            8,
+            7,
+            2,
+            7
+          ],
+          "visits": 4,
+          "attacker_win_rate": 0.5
+        },
+        {
+          "move": [
+            8,
+            6,
+            6,
+            6
+          ],
+          "visits": 4,
+          "attacker_win_rate": 0.0
+        },
+        {
+          "move": [
+            8,
+            6,
+            7,
+            6
+          ],
+          "visits": 4,
+          "attacker_win_rate": 0.5
+        },
+        {
+          "move": [
+            8,
+            7,
+            0,
+            7
+          ],
+          "visits": 3,
+          "attacker_win_rate": -0.3333333333333333
+        },
+        {
+          "move": [
+            8,
+            7,
+            1,
+            7
+          ],
+          "visits": 3,
+          "attacker_win_rate": -0.3333333333333333
+        }
+      ],
+      "chosen_move": [
+        8,
+        7,
+        2,
+        7
+      ],
+      "side": "attacker",
+      "board": [
+        "..AD..A..",
+        "........A",
+        "AD.A.....",
+        ".AA.....D",
+        ".A..XK..A",
+        "...DDDD.A",
+        ".....A...",
+        "..A.A...D",
+        "......AA."
+      ],
+      "elapsed_seconds": 0.5961336000000301,
+      "remaining_seconds": 11.268572330474854,
+      "fallback_used": false,
+      "ply": 77
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 155,
+      "candidates": [
+        {
+          "move": [
+            6,
+            5,
+            6,
+            2
+          ],
+          "visits": 4,
+          "attacker_win_rate": 0.5
+        },
+        {
+          "move": [
+            4,
+            1,
+            6,
+            1
+          ],
+          "visits": 4,
+          "attacker_win_rate": 0.5
+        },
+        {
+          "move": [
+            7,
+            2,
+            7,
+            1
+          ],
+          "visits": 3,
+          "attacker_win_rate": 0.3333333333333333
+        },
+        {
+          "move": [
+            7,
+            2,
+            4,
+            2
+          ],
+          "visits": 3,
+          "attacker_win_rate": 0.3333333333333333
+        },
+        {
+          "move": [
+            6,
+            5,
+            6,
+            6
+          ],
+          "visits": 3,
+          "attacker_win_rate": 0.3333333333333333
+        }
+      ],
+      "chosen_move": [
+        6,
+        5,
+        6,
+        2
+      ],
+      "side": "attacker",
+      "board": [
+        "..A...A..",
+        "...D....A",
+        "AD.A...A.",
+        ".AA.....D",
+        ".A..XK..A",
+        "...DDDD.A",
+        ".....A...",
+        "..A.A...D",
+        "......A.."
+      ],
+      "elapsed_seconds": 0.5653819999970437,
+      "remaining_seconds": 10.703936100006104,
+      "fallback_used": false,
+      "ply": 79
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 148,
+      "candidates": [
+        {
+          "move": [
+            5,
+            8,
+            5,
+            7
+          ],
+          "visits": 4,
+          "attacker_win_rate": 0.5
+        },
+        {
+          "move": [
+            4,
+            1,
+            6,
+            1
+          ],
+          "visits": 4,
+          "attacker_win_rate": 0.0
+        },
+        {
+          "move": [
+            3,
+            2,
+            2,
+            2
+          ],
+          "visits": 4,
+          "attacker_win_rate": 0.0
+        },
+        {
+          "move": [
+            2,
+            3,
+            2,
+            6
+          ],
+          "visits": 4,
+          "attacker_win_rate": 0.5
+        },
+        {
+          "move": [
+            2,
+            3,
+            2,
+            5
+          ],
+          "visits": 4,
+          "attacker_win_rate": 0.0
+        }
+      ],
+      "chosen_move": [
+        5,
+        8,
+        5,
+        7
+      ],
+      "side": "attacker",
+      "board": [
+        "..A...A..",
+        "...D....A",
+        "AD.A...A.",
+        ".AA.....D",
+        ".A..X.K.A",
+        "...DDDD.A",
+        "..A......",
+        "..A.A...D",
+        "......A.."
+      ],
+      "elapsed_seconds": 0.5394314999975904,
+      "remaining_seconds": 10.164167165756226,
+      "fallback_used": false,
+      "ply": 81
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 122,
+      "candidates": [
+        {
+          "move": [
+            8,
+            6,
+            8,
+            0
+          ],
+          "visits": 2,
+          "attacker_win_rate": 0.0
+        },
+        {
+          "move": [
+            8,
+            6,
+            6,
+            6
+          ],
+          "visits": 2,
+          "attacker_win_rate": 0.0
+        },
+        {
+          "move": [
+            7,
+            4,
+            8,
+            4
+          ],
+          "visits": 2,
+          "attacker_win_rate": 0.0
+        },
+        {
+          "move": [
+            7,
+            4,
+            3,
+            4
+          ],
+          "visits": 2,
+          "attacker_win_rate": 0.0
+        },
+        {
+          "move": [
+            6,
+            2,
+            6,
+            6
+          ],
+          "visits": 2,
+          "attacker_win_rate": 0.0
+        }
+      ],
+      "chosen_move": [
+        8,
+        6,
+        8,
+        0
+      ],
+      "side": "attacker",
+      "board": [
+        "..A...A..",
+        "...DD...A",
+        "AD.A...A.",
+        ".AA.....D",
+        ".A..X.K.A",
+        "...D.DDA.",
+        "..A......",
+        "..A.A...D",
+        "......A.."
+      ],
+      "elapsed_seconds": 0.5125731999978598,
+      "remaining_seconds": 9.651435852050781,
+      "fallback_used": false,
+      "ply": 83
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 123,
+      "candidates": [
+        {
+          "move": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "visits": 2,
+          "attacker_win_rate": 0.0
+        },
+        {
+          "move": [
+            8,
+            0,
+            8,
+            5
+          ],
+          "visits": 2,
+          "attacker_win_rate": 0.0
+        },
+        {
+          "move": [
+            8,
+            0,
+            8,
+            2
+          ],
+          "visits": 2,
+          "attacker_win_rate": 1.0
+        },
+        {
+          "move": [
+            8,
+            0,
+            5,
+            0
+          ],
+          "visits": 2,
+          "attacker_win_rate": 1.0
+        },
+        {
+          "move": [
+            7,
+            4,
+            7,
+            3
+          ],
+          "visits": 2,
+          "attacker_win_rate": 1.0
+        }
+      ],
+      "chosen_move": [
+        8,
+        0,
+        8,
+        8
+      ],
+      "side": "attacker",
+      "board": [
+        "..A...A..",
+        "...DD...A",
+        "AD.A...A.",
+        ".AA.....D",
+        ".A..X.K.A",
+        "...D..DA.",
+        "..A..D...",
+        "..A.A...D",
+        "A........"
+      ],
+      "elapsed_seconds": 0.4853326999982528,
+      "remaining_seconds": 9.1662757396698,
+      "fallback_used": false,
+      "ply": 85
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 114,
+      "candidates": [
+        {
+          "move": [
+            8,
+            8,
+            8,
+            4
+          ],
+          "visits": 2,
+          "attacker_win_rate": 0.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            6
+          ],
+          "visits": 2,
+          "attacker_win_rate": 0.0
+        },
+        {
+          "move": [
+            7,
+            4,
+            7,
+            7
+          ],
+          "visits": 2,
+          "attacker_win_rate": 0.0
+        },
+        {
+          "move": [
+            7,
+            2,
+            7,
+            1
+          ],
+          "visits": 2,
+          "attacker_win_rate": 1.0
+        },
+        {
+          "move": [
+            6,
+            2,
+            6,
+            8
+          ],
+          "visits": 2,
+          "attacker_win_rate": 1.0
+        }
+      ],
+      "chosen_move": [
+        8,
+        8,
+        8,
+        4
+      ],
+      "side": "attacker",
+      "board": [
+        "..A...A..",
+        "...DD...A",
+        "AD.A...A.",
+        ".AA.....D",
+        ".A..X.K.A",
+        "...D.DDA.",
+        "..A......",
+        "..A.A...D",
+        "........A"
+      ],
+      "elapsed_seconds": 0.46140270000250894,
+      "remaining_seconds": 8.705093622207642,
+      "fallback_used": false,
+      "ply": 87
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 111,
+      "candidates": [
+        {
+          "move": [
+            8,
+            4,
+            8,
+            8
+          ],
+          "visits": 2,
+          "attacker_win_rate": 1.0
+        },
+        {
+          "move": [
+            8,
+            4,
+            8,
+            7
+          ],
+          "visits": 2,
+          "attacker_win_rate": 0.0
+        },
+        {
+          "move": [
+            8,
+            4,
+            8,
+            0
+          ],
+          "visits": 2,
+          "attacker_win_rate": 1.0
+        },
+        {
+          "move": [
+            8,
+            4,
+            8,
+            2
+          ],
+          "visits": 2,
+          "attacker_win_rate": 0.0
+        },
+        {
+          "move": [
+            8,
+            4,
+            8,
+            3
+          ],
+          "visits": 2,
+          "attacker_win_rate": 0.0
+        }
+      ],
+      "chosen_move": [
+        8,
+        4,
+        8,
+        8
+      ],
+      "side": "attacker",
+      "board": [
+        "..AD..A..",
+        "....D...A",
+        "AD.A...A.",
+        ".AA.....D",
+        ".A..X.K.A",
+        "...D.DDA.",
+        "..A......",
+        "..A.A...D",
+        "....A...."
+      ],
+      "elapsed_seconds": 0.4381708000000799,
+      "remaining_seconds": 8.266128778457642,
+      "fallback_used": false,
+      "ply": 89
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 126,
+      "candidates": [
+        {
+          "move": [
+            7,
+            4,
+            5,
+            4
+          ],
+          "visits": 3,
+          "attacker_win_rate": 0.3333333333333333
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            0
+          ],
+          "visits": 2,
+          "attacker_win_rate": 0.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            5
+          ],
+          "visits": 2,
+          "attacker_win_rate": 0.0
+        },
+        {
+          "move": [
+            7,
+            4,
+            8,
+            4
+          ],
+          "visits": 2,
+          "attacker_win_rate": 0.0
+        },
+        {
+          "move": [
+            7,
+            4,
+            2,
+            4
+          ],
+          "visits": 2,
+          "attacker_win_rate": 0.0
+        }
+      ],
+      "chosen_move": [
+        7,
+        4,
+        5,
+        4
+      ],
+      "side": "attacker",
+      "board": [
+        "..AD..A..",
+        "....D...A",
+        "AD.A...A.",
+        ".AA.....D",
+        ".A..XK..A",
+        "...D.DDA.",
+        "..A......",
+        "..A.A...D",
+        "........A"
+      ],
+      "elapsed_seconds": 0.41456580000158283,
+      "remaining_seconds": 7.851518869400024,
+      "fallback_used": false,
+      "ply": 91
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 109,
+      "candidates": [
+        {
+          "move": [
+            8,
+            8,
+            8,
+            0
+          ],
+          "visits": 2,
+          "attacker_win_rate": 1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            1
+          ],
+          "visits": 2,
+          "attacker_win_rate": 1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            5
+          ],
+          "visits": 2,
+          "attacker_win_rate": 1.0
+        },
+        {
+          "move": [
+            7,
+            2,
+            7,
+            3
+          ],
+          "visits": 2,
+          "attacker_win_rate": 0.0
+        },
+        {
+          "move": [
+            7,
+            2,
+            7,
+            0
+          ],
+          "visits": 2,
+          "attacker_win_rate": 1.0
+        }
+      ],
+      "chosen_move": [
+        8,
+        8,
+        8,
+        0
+      ],
+      "side": "attacker",
+      "board": [
+        "..AD..A..",
+        "D.......A",
+        "AD.A...A.",
+        ".AA.....D",
+        ".A..XK..A",
+        "...DADDA.",
+        "..A......",
+        "..A.....D",
+        "........A"
+      ],
+      "elapsed_seconds": 0.3943293000011181,
+      "remaining_seconds": 7.457851886749268,
+      "fallback_used": false,
+      "ply": 93
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 104,
+      "candidates": [
+        {
+          "move": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            0,
+            8,
+            7
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            0,
+            8,
+            6
+          ],
+          "visits": 1,
+          "attacker_win_rate": 1.0
+        },
+        {
+          "move": [
+            8,
+            0,
+            8,
+            5
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            0,
+            8,
+            4
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        }
+      ],
+      "chosen_move": [
+        8,
+        0,
+        8,
+        8
+      ],
+      "side": "attacker",
+      "board": [
+        "..A...A..",
+        "D..D....A",
+        "AD.A...A.",
+        ".AA.....D",
+        ".A..XK..A",
+        "...DADDA.",
+        "..A......",
+        "..A.....D",
+        "A........"
+      ],
+      "elapsed_seconds": 0.3728765000014391,
+      "remaining_seconds": 7.084774017333984,
+      "fallback_used": false,
+      "ply": 95
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 90,
+      "candidates": [
+        {
+          "move": [
+            8,
+            8,
+            8,
+            0
+          ],
+          "visits": 1,
+          "attacker_win_rate": 1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            1
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            2
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            3
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            4
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        }
+      ],
+      "chosen_move": [
+        8,
+        8,
+        8,
+        0
+      ],
+      "side": "attacker",
+      "board": [
+        "..A...A..",
+        "D..D....A",
+        "AD.A...A.",
+        ".AA..D...",
+        ".A..XK..A",
+        "...DADDA.",
+        "..A......",
+        "..A.....D",
+        "........A"
+      ],
+      "elapsed_seconds": 0.35876160000043456,
+      "remaining_seconds": 6.726112365722656,
+      "fallback_used": false,
+      "ply": 97
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 94,
+      "candidates": [
+        {
+          "move": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            0,
+            8,
+            7
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            0,
+            8,
+            6
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            0,
+            8,
+            5
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            0,
+            8,
+            4
+          ],
+          "visits": 1,
+          "attacker_win_rate": 1.0
+        }
+      ],
+      "chosen_move": [
+        8,
+        0,
+        8,
+        8
+      ],
+      "side": "attacker",
+      "board": [
+        "..A...A..",
+        "D..D....A",
+        "AD.A...A.",
+        ".AA..D...",
+        ".A..XK..A",
+        "...DA.DA.",
+        "..A..D...",
+        "..A.....D",
+        "A........"
+      ],
+      "elapsed_seconds": 0.33821890000035637,
+      "remaining_seconds": 6.388521194458008,
+      "fallback_used": false,
+      "ply": 99
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 90,
+      "candidates": [
+        {
+          "move": [
+            8,
+            8,
+            8,
+            0
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            1
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            2
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            3
+          ],
+          "visits": 1,
+          "attacker_win_rate": 1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            4
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        }
+      ],
+      "chosen_move": [
+        8,
+        8,
+        8,
+        0
+      ],
+      "side": "attacker",
+      "board": [
+        "..A...A..",
+        "D..D....A",
+        "AD.A...A.",
+        ".AA..D...",
+        ".A..XK..A",
+        "...D.DDA.",
+        "..A......",
+        "..A.....D",
+        "........A"
+      ],
+      "elapsed_seconds": 0.3208654000009119,
+      "remaining_seconds": 6.067932367324829,
+      "fallback_used": false,
+      "ply": 101
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 80,
+      "candidates": [
+        {
+          "move": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            0,
+            8,
+            7
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            0,
+            8,
+            6
+          ],
+          "visits": 1,
+          "attacker_win_rate": 1.0
+        },
+        {
+          "move": [
+            8,
+            0,
+            8,
+            5
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            0,
+            8,
+            4
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        }
+      ],
+      "chosen_move": [
+        8,
+        0,
+        8,
+        8
+      ],
+      "side": "attacker",
+      "board": [
+        "..A...A..",
+        "D..D....A",
+        "AD.A...A.",
+        ".AA..D...",
+        ".A..XK..A",
+        "...D.DDA.",
+        "..A.....D",
+        "..A......",
+        "A........"
+      ],
+      "elapsed_seconds": 0.3045940000010887,
+      "remaining_seconds": 5.763646364212036,
+      "fallback_used": false,
+      "ply": 103
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 76,
+      "candidates": [
+        {
+          "move": [
+            8,
+            8,
+            8,
+            0
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            1
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            2
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            3
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            4
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        }
+      ],
+      "chosen_move": [
+        8,
+        8,
+        8,
+        0
+      ],
+      "side": "attacker",
+      "board": [
+        "..A...A..",
+        "D..D....A",
+        "AD.A...A.",
+        ".AA..D...",
+        ".A..XK..A",
+        "...D.DDA.",
+        "..A....D.",
+        "..A......",
+        "........A"
+      ],
+      "elapsed_seconds": 0.3021926000001258,
+      "remaining_seconds": 5.4618401527404785,
+      "fallback_used": false,
+      "ply": 105
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 75,
+      "candidates": [
+        {
+          "move": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            0,
+            8,
+            7
+          ],
+          "visits": 1,
+          "attacker_win_rate": 1.0
+        },
+        {
+          "move": [
+            8,
+            0,
+            8,
+            6
+          ],
+          "visits": 1,
+          "attacker_win_rate": 1.0
+        },
+        {
+          "move": [
+            8,
+            0,
+            8,
+            5
+          ],
+          "visits": 1,
+          "attacker_win_rate": 1.0
+        },
+        {
+          "move": [
+            8,
+            0,
+            8,
+            4
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        }
+      ],
+      "chosen_move": [
+        8,
+        0,
+        8,
+        8
+      ],
+      "side": "attacker",
+      "board": [
+        "..A...A..",
+        "D..D....A",
+        "AD.A...A.",
+        ".AA..D...",
+        ".A..XK..A",
+        "...D.DDA.",
+        "..A.D....",
+        "..A......",
+        "A........"
+      ],
+      "elapsed_seconds": 0.3016045000003942,
+      "remaining_seconds": 5.159741163253784,
+      "fallback_used": false,
+      "ply": 107
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 79,
+      "candidates": [
+        {
+          "move": [
+            8,
+            8,
+            8,
+            0
+          ],
+          "visits": 1,
+          "attacker_win_rate": 1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            1
+          ],
+          "visits": 1,
+          "attacker_win_rate": 1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            2
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            3
+          ],
+          "visits": 1,
+          "attacker_win_rate": 1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            4
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        }
+      ],
+      "chosen_move": [
+        8,
+        8,
+        8,
+        0
+      ],
+      "side": "attacker",
+      "board": [
+        "..AD..A..",
+        "D.......A",
+        "AD.A...A.",
+        ".AA..D...",
+        ".A..XK..A",
+        "...D.DDA.",
+        "..A.D....",
+        "..A......",
+        "........A"
+      ],
+      "elapsed_seconds": 0.30449919999955455,
+      "remaining_seconds": 4.854836463928223,
+      "fallback_used": false,
+      "ply": 109
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 83,
+      "candidates": [
+        {
+          "move": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            0,
+            8,
+            7
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            0,
+            8,
+            6
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            0,
+            8,
+            5
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            0,
+            8,
+            4
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        }
+      ],
+      "chosen_move": [
+        8,
+        0,
+        8,
+        8
+      ],
+      "side": "attacker",
+      "board": [
+        "..AD..A..",
+        "D.......A",
+        "AD.A...A.",
+        ".AA..D...",
+        ".A..XK..A",
+        "...D.DDA.",
+        "..A......",
+        "..A.D....",
+        "A........"
+      ],
+      "elapsed_seconds": 0.3029831000021659,
+      "remaining_seconds": 4.551772117614746,
+      "fallback_used": false,
+      "ply": 111
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 69,
+      "candidates": [
+        {
+          "move": [
+            8,
+            8,
+            8,
+            0
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            1
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            2
+          ],
+          "visits": 1,
+          "attacker_win_rate": 1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            3
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            4
+          ],
+          "visits": 1,
+          "attacker_win_rate": 1.0
+        }
+      ],
+      "chosen_move": [
+        8,
+        8,
+        8,
+        0
+      ],
+      "side": "attacker",
+      "board": [
+        "..AD..A..",
+        "D....D..A",
+        "AD.A...A.",
+        ".AA......",
+        ".A..XK..A",
+        "...D.DDA.",
+        "..A......",
+        "..A.D....",
+        "........A"
+      ],
+      "elapsed_seconds": 0.30224119999911636,
+      "remaining_seconds": 4.249198913574219,
+      "fallback_used": false,
+      "ply": 113
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 77,
+      "candidates": [
+        {
+          "move": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            0,
+            8,
+            7
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            0,
+            8,
+            6
+          ],
+          "visits": 1,
+          "attacker_win_rate": 1.0
+        },
+        {
+          "move": [
+            8,
+            0,
+            8,
+            5
+          ],
+          "visits": 1,
+          "attacker_win_rate": 1.0
+        },
+        {
+          "move": [
+            8,
+            0,
+            8,
+            4
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        }
+      ],
+      "chosen_move": [
+        8,
+        0,
+        8,
+        8
+      ],
+      "side": "attacker",
+      "board": [
+        "..AD..A..",
+        "D.D.....A",
+        "AD.A...A.",
+        ".AA......",
+        ".A..XK..A",
+        "...D.DDA.",
+        "..A......",
+        "..A.D....",
+        "A........"
+      ],
+      "elapsed_seconds": 0.30208399999901303,
+      "remaining_seconds": 3.9476304054260254,
+      "fallback_used": false,
+      "ply": 115
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 81,
+      "candidates": [
+        {
+          "move": [
+            8,
+            8,
+            8,
+            4
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            5
+          ],
+          "visits": 1,
+          "attacker_win_rate": 1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            6
+          ],
+          "visits": 1,
+          "attacker_win_rate": 1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            7
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            5,
+            8
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        }
+      ],
+      "chosen_move": [
+        8,
+        8,
+        8,
+        4
+      ],
+      "side": "attacker",
+      "board": [
+        "..AD..A..",
+        "D.D.....A",
+        "AD.A...A.",
+        ".AA......",
+        ".A..XK..A",
+        ".....DDA.",
+        "..A......",
+        "..A.D....",
+        "...D....A"
+      ],
+      "elapsed_seconds": 0.30280430000129854,
+      "remaining_seconds": 3.644636392593384,
+      "fallback_used": false,
+      "ply": 117
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 89,
+      "candidates": [
+        {
+          "move": [
+            8,
+            4,
+            8,
+            8
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            4,
+            8,
+            7
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            4,
+            8,
+            6
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            4,
+            8,
+            5
+          ],
+          "visits": 1,
+          "attacker_win_rate": 1.0
+        },
+        {
+          "move": [
+            7,
+            2,
+            7,
+            3
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        }
+      ],
+      "chosen_move": [
+        8,
+        4,
+        8,
+        8
+      ],
+      "side": "attacker",
+      "board": [
+        "..AD..A..",
+        "D...D...A",
+        "AD.A...A.",
+        ".AA......",
+        ".A..XK..A",
+        ".....DDA.",
+        "..A......",
+        "..A.D....",
+        "...DA...."
+      ],
+      "elapsed_seconds": 0.3021633999996993,
+      "remaining_seconds": 3.342525005340576,
+      "fallback_used": false,
+      "ply": 119
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 81,
+      "candidates": [
+        {
+          "move": [
+            8,
+            8,
+            8,
+            4
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            5
+          ],
+          "visits": 1,
+          "attacker_win_rate": 1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            6
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            7
+          ],
+          "visits": 1,
+          "attacker_win_rate": 1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            5,
+            8
+          ],
+          "visits": 1,
+          "attacker_win_rate": 1.0
+        }
+      ],
+      "chosen_move": [
+        8,
+        8,
+        8,
+        4
+      ],
+      "side": "attacker",
+      "board": [
+        "..AD..A..",
+        "D...D...A",
+        "AD.A...A.",
+        ".AA......",
+        ".A..XK..A",
+        ".....D.A.",
+        "..A...D..",
+        "..A.D....",
+        "...D....A"
+      ],
+      "elapsed_seconds": 0.3025785999998334,
+      "remaining_seconds": 3.0399298667907715,
+      "fallback_used": false,
+      "ply": 121
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 78,
+      "candidates": [
+        {
+          "move": [
+            8,
+            4,
+            8,
+            8
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            4,
+            8,
+            7
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            4,
+            8,
+            6
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            4,
+            8,
+            5
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            7,
+            2,
+            7,
+            3
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        }
+      ],
+      "chosen_move": [
+        8,
+        4,
+        8,
+        8
+      ],
+      "side": "attacker",
+      "board": [
+        "..AD..A..",
+        "D...D...A",
+        "AD.A...A.",
+        ".AA......",
+        ".A..XKD.A",
+        ".....D.A.",
+        "..A......",
+        "..A.D....",
+        "...DA...."
+      ],
+      "elapsed_seconds": 0.299440599999798,
+      "remaining_seconds": 2.739895820617676,
+      "fallback_used": false,
+      "ply": 123
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 70,
+      "candidates": [
+        {
+          "move": [
+            8,
+            8,
+            8,
+            4
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            5
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            6
+          ],
+          "visits": 1,
+          "attacker_win_rate": 1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            7
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            5,
+            8
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        }
+      ],
+      "chosen_move": [
+        8,
+        8,
+        8,
+        4
+      ],
+      "side": "attacker",
+      "board": [
+        "..AD..A..",
+        "D....D..A",
+        "AD.A...A.",
+        ".AA......",
+        ".A..XKD.A",
+        ".....D.A.",
+        "..A......",
+        "..A.D....",
+        "...D....A"
+      ],
+      "elapsed_seconds": 0.3024187000009988,
+      "remaining_seconds": 2.43733549118042,
+      "fallback_used": false,
+      "ply": 125
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 76,
+      "candidates": [
+        {
+          "move": [
+            8,
+            4,
+            8,
+            8
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            4,
+            8,
+            7
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            4,
+            8,
+            6
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            4,
+            8,
+            5
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            7,
+            2,
+            7,
+            3
+          ],
+          "visits": 1,
+          "attacker_win_rate": 1.0
+        }
+      ],
+      "chosen_move": [
+        8,
+        4,
+        8,
+        8
+      ],
+      "side": "attacker",
+      "board": [
+        "..AD..A..",
+        "D....D..A",
+        "AD.A...A.",
+        ".AA......",
+        ".A..XK..A",
+        ".....DDA.",
+        "..A......",
+        "..A.D....",
+        "...DA...."
+      ],
+      "elapsed_seconds": 0.3017309999995632,
+      "remaining_seconds": 2.1357762813568115,
+      "fallback_used": false,
+      "ply": 127
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 85,
+      "candidates": [
+        {
+          "move": [
+            8,
+            8,
+            8,
+            4
+          ],
+          "visits": 1,
+          "attacker_win_rate": 1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            5
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            6
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            7
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            5,
+            8
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        }
+      ],
+      "chosen_move": [
+        8,
+        8,
+        8,
+        4
+      ],
+      "side": "attacker",
+      "board": [
+        "..AD..A..",
+        "D....D..A",
+        "AD.A...A.",
+        ".AA......",
+        ".A..XK..A",
+        ".....D.A.",
+        "..A......",
+        "..A.D.D..",
+        "...D....A"
+      ],
+      "elapsed_seconds": 0.30427380000037374,
+      "remaining_seconds": 1.8310182094573975,
+      "fallback_used": false,
+      "ply": 129
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 78,
+      "candidates": [
+        {
+          "move": [
+            8,
+            4,
+            8,
+            8
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            4,
+            8,
+            7
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            4,
+            8,
+            6
+          ],
+          "visits": 1,
+          "attacker_win_rate": 1.0
+        },
+        {
+          "move": [
+            8,
+            4,
+            8,
+            5
+          ],
+          "visits": 1,
+          "attacker_win_rate": 1.0
+        },
+        {
+          "move": [
+            7,
+            2,
+            7,
+            3
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        }
+      ],
+      "chosen_move": [
+        8,
+        4,
+        8,
+        8
+      ],
+      "side": "attacker",
+      "board": [
+        "..AD..A..",
+        "D....D..A",
+        "AD.A...A.",
+        ".AA......",
+        ".A..XK..A",
+        ".......A.",
+        "..A..D...",
+        "..A.D.D..",
+        "...DA...."
+      ],
+      "elapsed_seconds": 0.30706690000079107,
+      "remaining_seconds": 1.5233738422393799,
+      "fallback_used": false,
+      "ply": 131
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 81,
+      "candidates": [
+        {
+          "move": [
+            8,
+            8,
+            8,
+            4
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            5
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            6
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            7
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            5,
+            8
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        }
+      ],
+      "chosen_move": [
+        8,
+        8,
+        8,
+        4
+      ],
+      "side": "attacker",
+      "board": [
+        "..AD..A..",
+        "DD...D..A",
+        "A..A...A.",
+        ".AA......",
+        ".A..XK..A",
+        ".......A.",
+        "..A..D...",
+        "..A.D.D..",
+        "...D....A"
+      ],
+      "elapsed_seconds": 0.3027418999990914,
+      "remaining_seconds": 1.2208211421966553,
+      "fallback_used": false,
+      "ply": 133
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 74,
+      "candidates": [
+        {
+          "move": [
+            8,
+            4,
+            8,
+            8
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            4,
+            8,
+            7
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            4,
+            8,
+            6
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            4,
+            8,
+            5
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            4,
+            8,
+            2
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        }
+      ],
+      "chosen_move": [
+        8,
+        4,
+        8,
+        8
+      ],
+      "side": "attacker",
+      "board": [
+        "..AD..A..",
+        "DD...D..A",
+        "A..A...A.",
+        ".AA......",
+        ".A..XK..A",
+        ".......A.",
+        "..A..D...",
+        "..A.D.D..",
+        ".D..A...."
+      ],
+      "elapsed_seconds": 0.30308359999980894,
+      "remaining_seconds": 0.9181897640228271,
+      "fallback_used": false,
+      "ply": 135
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 76,
+      "candidates": [
+        {
+          "move": [
+            8,
+            8,
+            8,
+            2
+          ],
+          "visits": 1,
+          "attacker_win_rate": 1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            3
+          ],
+          "visits": 1,
+          "attacker_win_rate": 1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            4
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            5
+          ],
+          "visits": 1,
+          "attacker_win_rate": 1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            6
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        }
+      ],
+      "chosen_move": [
+        8,
+        8,
+        8,
+        2
+      ],
+      "side": "attacker",
+      "board": [
+        "..AD..A..",
+        "DD...D..A",
+        "A..A...A.",
+        ".AA.D....",
+        ".A..XK..A",
+        ".......A.",
+        "..A..D...",
+        "..A...D..",
+        ".D......A"
+      ],
+      "elapsed_seconds": 0.30171340000015334,
+      "remaining_seconds": 0.6160950660705566,
+      "fallback_used": false,
+      "ply": 137
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 89,
+      "candidates": [
+        {
+          "move": [
+            8,
+            2,
+            8,
+            8
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            2,
+            8,
+            7
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            2,
+            8,
+            6
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            2,
+            8,
+            5
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            2,
+            8,
+            4
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        }
+      ],
+      "chosen_move": [
+        8,
+        2,
+        8,
+        8
+      ],
+      "side": "attacker",
+      "board": [
+        "..AD..A..",
+        "DD......A",
+        "A..A.D.A.",
+        ".AA.D....",
+        ".A..XK..A",
+        ".......A.",
+        "..A..D...",
+        "..A...D..",
+        ".DA......"
+      ],
+      "elapsed_seconds": 0.30075489999944693,
+      "remaining_seconds": 0.31487584114074707,
+      "fallback_used": false,
+      "ply": 139
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 84,
+      "candidates": [
+        {
+          "move": [
+            8,
+            8,
+            8,
+            2
+          ],
+          "visits": 1,
+          "attacker_win_rate": 1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            3
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            4
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            5
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            6
+          ],
+          "visits": 1,
+          "attacker_win_rate": -1.0
+        }
+      ],
+      "chosen_move": [
+        8,
+        8,
+        8,
+        2
+      ],
+      "side": "attacker",
+      "board": [
+        "..AD..A..",
+        "DD......A",
+        "A..ADD.A.",
+        ".AA......",
+        ".A..XK..A",
+        ".......A.",
+        "..A..D...",
+        "..A...D..",
+        ".D......A"
+      ],
+      "elapsed_seconds": 0.30234700000073644,
+      "remaining_seconds": 0.013023853302001953,
+      "fallback_used": false,
+      "ply": 141
+    }
+  ]
+}

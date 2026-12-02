@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tablut 实验台</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main>
+<header><div><p class="muted">JC4004 · Tablut</p><h1>机器人实验台</h1><p class="sub">对局、决策复盘、版本互测和数据统计</p></div><span id="service-status" class="tag">连接中</span></header>
+<nav class="tabs" role="tablist" aria-label="实验台功能">
+ <button type="button" role="tab" aria-selected="true" aria-pressed="true" data-tab="play">对弈</button>
+ <button type="button" role="tab" aria-selected="false" aria-pressed="false" data-tab="batch">批量测试</button>
+ <button type="button" role="tab" aria-selected="false" aria-pressed="false" data-tab="stats">统计分析</button>
+ <button type="button" role="tab" aria-selected="false" aria-pressed="false" data-tab="history">对局与决策记录</button>
+</nav>
+
+<section id="panel-play" class="tab-panel" role="tabpanel">
+ <div class="toolbar"><h2>开始一场对弈</h2><div class="fields">
+  <div class="field"><label for="play-first">参与者一</label><select id="play-first"></select></div>
+  <div class="field"><label for="play-second">参与者二</label><select id="play-second"></select></div>
+  <div class="field"><label for="first-side">参与者一执棋方</label><select id="first-side"><option value="attacker">攻击方</option><option value="defender">防守方</option><option value="random" selected>随机分配</option></select></div>
+  <button id="start-match" class="primary" type="button">开始对弈</button>
+ </div></div>
+ <div class="layout">
+  <article class="panel"><div class="panel-head"><div><h3>棋盘</h3><p id="human-status" aria-live="polite">选择双方参与者。机器人对局会自动进行，人类回合可点击棋子。</p></div></div>
+   <div id="human-board" class="board" role="grid" aria-label="Tablut 对弈棋盘"></div>
+   <div class="legend"><span><b>A</b> 攻击方</span><span><b>D</b> 防守方</span><span><b>K</b> 国王</span><span><b>X</b> 城堡</span><span>绿色边框标记棋盘边缘</span></div>
+   <p id="human-message" class="status" aria-live="polite"></p><div class="move-controls"><span id="human-turn" class="muted">尚未开始</span><span id="human-game-id" class="file-note"></span></div>
+  </article>
+  <article class="panel"><div class="panel-head"><div><h3>实时棋谱</h3><p>机器人对机器人时，棋盘会逐步更新。</p></div></div><div id="human-moves" class="table-wrap"></div><div id="live-decision-panel" class="section"><p class="empty">开始对弈后查看最新一步的机器人候选。</p></div></article>
+ </div>
+</section>
+
+<section id="panel-batch" class="tab-panel" role="tabpanel" hidden>
+ <div class="toolbar"><h2>版本批量互测</h2><div class="fields">
+  <div class="field"><label for="batch-attacker">首局攻击方版本</label><select id="batch-attacker"></select></div>
+  <div class="field"><label for="batch-defender">首局防守方版本</label><select id="batch-defender"></select></div>
+  <div class="field"><label for="batch-count">每种执棋分配的局数</label><input id="batch-count" type="number" min="1" max="100" value="2"></div>
+  <div class="field"><label for="batch-seed">起始随机种子</label><input id="batch-seed" type="number" value="42"></div>
+  <button id="start-single" type="button">机器对弈一局</button>
+  <button id="start-batch" class="primary" type="button">双版本换边</button>
+ </div></div>
+ <div class="panel batch-options">
+  <fieldset><legend>循环赛版本池</legend><div id="version-pool" class="inline"></div></fieldset>
+  <button id="start-pool" type="button">运行循环赛</button>
+  <p id="batch-estimate" class="hint"></p>
+ </div>
+ <div class="toolbar"><div class="fields">
+  <div class="field"><label for="batch-select">批次记录</label><select id="batch-select"></select></div>
+  <button id="resume-batch" type="button" disabled>继续批次</button>
+ </div></div>
+ <div class="panel"><div class="panel-head"><div><h3>批次进度</h3><p id="batch-status" aria-live="polite">选择两个不同版本可换边测试。循环赛对每一对版本使用相同种子。</p></div><button id="cancel-batch" type="button" disabled>停止后续对局</button></div><div class="progress" role="progressbar" aria-label="批次完成进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="batch-progress"></i></div><div id="batch-results" class="batch-results"></div></div>
+ <article id="live-match" class="panel section" hidden><div class="panel-head"><div><h3>机器对弈棋盘</h3><p id="live-step" aria-live="polite"></p></div></div><div id="live-board" class="board" aria-label="机器对弈实时棋盘"></div></article>
+</section>
+
+<section id="panel-stats" class="tab-panel" role="tabpanel" hidden>
+ <div class="toolbar"><h2>版本统计</h2><div class="fields"><div class="field"><label for="stats-source">统计数据</label><select id="stats-source"><option value="observer">标准机器人对局</option><option value="interactive_match">实时机器人对弈</option><option value="all">全部已记录对局</option><option value="human_game">人机与双人对局</option><option value="historical">历史导入对局</option></select></div><div class="field"><label for="stats-batch">批次</label><select id="stats-batch"></select></div><div class="field"><label for="stats-version">版本</label><select id="stats-version"></select></div><div class="field"><label for="stats-opponent">对手</label><select id="stats-opponent"></select></div><button id="refresh-stats" type="button">刷新</button><button id="export-data" type="button">导出汇总 CSV</button></div></div>
+ <div class="stats"><div class="stat"><span>对局数</span><strong id="metric-games">0</strong></div><div class="stat"><span>总和棋数</span><strong id="metric-draws">0</strong></div><div class="stat"><span>超时 / 非法 / 异常</span><strong id="metric-errors">0 / 0</strong></div><div class="stat"><span>平均每局机器人用时</span><strong id="metric-time">—</strong></div></div>
+ <div class="split"><article class="panel"><div class="panel-head"><div><h3>版本表现</h3><p>按攻守角色计算得分率，胜 1 分、和 0.5 分。</p></div></div><div id="version-stats" class="table-wrap"></div></article><article class="panel"><div class="panel-head"><div><h3>每方累计思考时间</h3><p>均值和 P95，单位秒。</p></div></div><div id="time-stats" class="chart"></div></article></div>
+</section>
+
+<section id="panel-history" class="tab-panel" role="tabpanel" hidden>
+ <div class="toolbar"><h2>自动发现的对局记录</h2><div class="fields"><div class="field"><label for="run-select">选择对局</label><select id="run-select"></select></div><button id="open-run" type="button">打开复盘</button><a id="run-file" class="file-note" href="#" hidden>JSON 文件</a></div></div>
+ <div id="history-list" class="panel history-list"></div>
+ <article class="panel section"><div class="panel-head"><div><h3>选中对局的决策复盘</h3><p id="replay-summary" aria-live="polite">选择一场历史对局。</p></div><div class="inline"><button id="prev-ply" type="button">上一步</button><button id="next-ply" type="button">下一步</button></div></div>
+  <input id="replay-range" class="range" type="range" min="0" max="0" value="0" aria-label="选择复盘步数">
+  <div class="layout section"><div id="replay-board" class="board" role="grid" aria-label="历史对局棋盘"></div><div><div id="replay-move-list" class="table-wrap"></div><div id="decision-panel" class="section"><p class="empty">选中一步后查看搜索信息。</p></div></div></div>
+ </article>
+</section>
+<footer>对局、批次和人机棋谱自动保存在项目的 data 目录。</footer>
+<noscript>请启用 JavaScript 以使用棋盘和实验记录。</noscript></main>
+<script src="/app.js" defer></script>
+</body>
+</html>

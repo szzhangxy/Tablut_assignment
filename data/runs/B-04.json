@@ -1,0 +1,8171 @@
+{
+  "experiment_id": "B-04",
+  "date": "2026-12-02",
+  "version": "TeamXX decision telemetry",
+  "python_version": "3.12.16",
+  "opponent": "same version self-play",
+  "result": "draw",
+  "end_reason": "repeated_position",
+  "elapsed_wall_seconds": 110.04,
+  "plies": 105,
+  "final_board": [
+    ".A.......",
+    "A.A......",
+    "D........",
+    "..A.A....",
+    "....X....",
+    ".D....D..",
+    "..D..AD..",
+    "..KD.A..A",
+    "..A.....A"
+  ],
+  "decisions": [
+    {
+      "algorithm": "MCTS",
+      "simulations": 959,
+      "candidates": [
+        {
+          "move": [
+            4,
+            1,
+            5,
+            1
+          ],
+          "visits": 30,
+          "attacker_win_rate": 0.3333333333333333
+        },
+        {
+          "move": [
+            5,
+            0,
+            7,
+            0
+          ],
+          "visits": 29,
+          "attacker_win_rate": 0.3103448275862069
+        },
+        {
+          "move": [
+            5,
+            0,
+            6,
+            0
+          ],
+          "visits": 28,
+          "attacker_win_rate": 0.2857142857142857
+        },
+        {
+          "move": [
+            8,
+            3,
+            6,
+            3
+          ],
+          "visits": 24,
+          "attacker_win_rate": 0.25
+        },
+        {
+          "move": [
+            7,
+            4,
+            7,
+            2
+          ],
+          "visits": 24,
+          "attacker_win_rate": 0.25
+        }
+      ],
+      "chosen_move": [
+        4,
+        1,
+        5,
+        1
+      ],
+      "side": "attacker",
+      "board": [
+        "...AAA...",
+        "....A....",
+        "....D....",
+        "A...D...A",
+        "AADDKDDAA",
+        "A...D...A",
+        "....D....",
+        "....A....",
+        "...AAA..."
+      ],
+      "elapsed_seconds": 1.500478982925415,
+      "remaining_seconds": 58.499521017074585,
+      "fallback_used": false,
+      "move_number_for_side": 1,
+      "ply": 1
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 4,
+      "nodes": 32852,
+      "score": 1230.0,
+      "candidates": [
+        {
+          "move": [
+            2,
+            4,
+            2,
+            3
+          ],
+          "score": 1230.0
+        },
+        {
+          "move": [
+            2,
+            4,
+            2,
+            2
+          ],
+          "score": 1230.0
+        },
+        {
+          "move": [
+            2,
+            4,
+            2,
+            1
+          ],
+          "score": 1230.0
+        },
+        {
+          "move": [
+            2,
+            4,
+            2,
+            5
+          ],
+          "score": 1230.0
+        },
+        {
+          "move": [
+            2,
+            4,
+            2,
+            6
+          ],
+          "score": 1230.0
+        }
+      ],
+      "chosen_move": [
+        2,
+        4,
+        2,
+        3
+      ],
+      "side": "defender",
+      "board": [
+        "...AAA...",
+        "....A....",
+        "....D....",
+        "A...D...A",
+        "A.DDKDDAA",
+        "AA..D...A",
+        "....D....",
+        "....A....",
+        "...AAA..."
+      ],
+      "elapsed_seconds": 2.0012500286102295,
+      "remaining_seconds": 57.99874997138977,
+      "fallback_used": false,
+      "move_number_for_side": 1,
+      "ply": 2
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 898,
+      "candidates": [
+        {
+          "move": [
+            4,
+            7,
+            0,
+            7
+          ],
+          "visits": 25,
+          "attacker_win_rate": 0.28
+        },
+        {
+          "move": [
+            3,
+            8,
+            2,
+            8
+          ],
+          "visits": 23,
+          "attacker_win_rate": 0.21739130434782608
+        },
+        {
+          "move": [
+            0,
+            5,
+            1,
+            5
+          ],
+          "visits": 21,
+          "attacker_win_rate": 0.23809523809523808
+        },
+        {
+          "move": [
+            5,
+            1,
+            7,
+            1
+          ],
+          "visits": 19,
+          "attacker_win_rate": 0.15789473684210525
+        },
+        {
+          "move": [
+            5,
+            0,
+            6,
+            0
+          ],
+          "visits": 18,
+          "attacker_win_rate": 0.1111111111111111
+        }
+      ],
+      "chosen_move": [
+        4,
+        7,
+        0,
+        7
+      ],
+      "side": "attacker",
+      "board": [
+        "...AAA...",
+        "....A....",
+        "...D.....",
+        "A...D...A",
+        "A.DDKDDAA",
+        "AA..D...A",
+        "....D....",
+        "....A....",
+        "...AAA..."
+      ],
+      "elapsed_seconds": 1.501208782196045,
+      "remaining_seconds": 56.99831223487854,
+      "fallback_used": false,
+      "move_number_for_side": 2,
+      "ply": 3
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 3,
+      "nodes": 36480,
+      "score": -376.0,
+      "candidates": [
+        {
+          "move": [
+            4,
+            3,
+            7,
+            3
+          ],
+          "score": -376.0
+        },
+        {
+          "move": [
+            2,
+            3,
+            2,
+            4
+          ],
+          "score": -379.0
+        },
+        {
+          "move": [
+            2,
+            3,
+            2,
+            5
+          ],
+          "score": -379.0
+        },
+        {
+          "move": [
+            2,
+            3,
+            2,
+            6
+          ],
+          "score": -379.0
+        },
+        {
+          "move": [
+            4,
+            2,
+            3,
+            2
+          ],
+          "score": -379.0
+        }
+      ],
+      "chosen_move": [
+        4,
+        3,
+        7,
+        3
+      ],
+      "side": "defender",
+      "board": [
+        "...AAA.A.",
+        "....A....",
+        "...D.....",
+        "A...D...A",
+        "A.DDKDD.A",
+        "AA..D...A",
+        "....D....",
+        "....A....",
+        "...AAA..."
+      ],
+      "elapsed_seconds": 2.0001819133758545,
+      "remaining_seconds": 55.998568058013916,
+      "fallback_used": false,
+      "move_number_for_side": 2,
+      "ply": 4
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 864,
+      "candidates": [
+        {
+          "move": [
+            8,
+            5,
+            7,
+            5
+          ],
+          "visits": 25,
+          "attacker_win_rate": 0.2
+        },
+        {
+          "move": [
+            5,
+            0,
+            6,
+            0
+          ],
+          "visits": 23,
+          "attacker_win_rate": 0.13043478260869565
+        },
+        {
+          "move": [
+            0,
+            7,
+            3,
+            7
+          ],
+          "visits": 23,
+          "attacker_win_rate": 0.17391304347826086
+        },
+        {
+          "move": [
+            0,
+            7,
+            1,
+            7
+          ],
+          "visits": 23,
+          "attacker_win_rate": 0.13043478260869565
+        },
+        {
+          "move": [
+            8,
+            5,
+            8,
+            6
+          ],
+          "visits": 20,
+          "attacker_win_rate": 0.1
+        }
+      ],
+      "chosen_move": [
+        8,
+        5,
+        7,
+        5
+      ],
+      "side": "attacker",
+      "board": [
+        "...AAA.A.",
+        "....A....",
+        "...D.....",
+        "A...D...A",
+        "A.D.KDD.A",
+        "AA..D...A",
+        "....D....",
+        "...DA....",
+        "...AAA..."
+      ],
+      "elapsed_seconds": 1.500838041305542,
+      "remaining_seconds": 55.497474193573,
+      "fallback_used": false,
+      "move_number_for_side": 3,
+      "ply": 5
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 3,
+      "nodes": 39910,
+      "score": -18.0,
+      "candidates": [
+        {
+          "move": [
+            4,
+            2,
+            4,
+            1
+          ],
+          "score": -18.0
+        },
+        {
+          "move": [
+            4,
+            2,
+            3,
+            2
+          ],
+          "score": -272.0
+        },
+        {
+          "move": [
+            4,
+            2,
+            2,
+            2
+          ],
+          "score": -272.0
+        },
+        {
+          "move": [
+            4,
+            2,
+            1,
+            2
+          ],
+          "score": -272.0
+        },
+        {
+          "move": [
+            4,
+            2,
+            0,
+            2
+          ],
+          "score": -272.0
+        }
+      ],
+      "chosen_move": [
+        4,
+        2,
+        4,
+        1
+      ],
+      "side": "defender",
+      "board": [
+        "...AAA.A.",
+        "....A....",
+        "...D.....",
+        "A...D...A",
+        "A.D.KDD.A",
+        "AA..D...A",
+        "....D....",
+        "...DAA...",
+        "...AA...."
+      ],
+      "elapsed_seconds": 2.0000932216644287,
+      "remaining_seconds": 53.99847483634949,
+      "fallback_used": false,
+      "move_number_for_side": 3,
+      "ply": 6
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 946,
+      "candidates": [
+        {
+          "move": [
+            7,
+            5,
+            7,
+            8
+          ],
+          "visits": 33,
+          "attacker_win_rate": 0.21212121212121213
+        },
+        {
+          "move": [
+            5,
+            8,
+            6,
+            8
+          ],
+          "visits": 29,
+          "attacker_win_rate": 0.1724137931034483
+        },
+        {
+          "move": [
+            0,
+            7,
+            0,
+            6
+          ],
+          "visits": 29,
+          "attacker_win_rate": 0.1724137931034483
+        },
+        {
+          "move": [
+            8,
+            4,
+            8,
+            8
+          ],
+          "visits": 28,
+          "attacker_win_rate": 0.14285714285714285
+        },
+        {
+          "move": [
+            0,
+            7,
+            0,
+            8
+          ],
+          "visits": 28,
+          "attacker_win_rate": 0.14285714285714285
+        }
+      ],
+      "chosen_move": [
+        7,
+        5,
+        7,
+        8
+      ],
+      "side": "attacker",
+      "board": [
+        "...AAA.A.",
+        "....A....",
+        "...D.....",
+        "A...D...A",
+        "AD..KDD.A",
+        "AA..D...A",
+        "....D....",
+        "...DAA...",
+        "...AA...."
+      ],
+      "elapsed_seconds": 1.5003464221954346,
+      "remaining_seconds": 53.99712777137756,
+      "fallback_used": false,
+      "move_number_for_side": 4,
+      "ply": 7
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 4,
+      "nodes": 26560,
+      "score": 999999,
+      "candidates": [
+        {
+          "move": [
+            4,
+            4,
+            4,
+            2
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            4,
+            4,
+            4,
+            3
+          ],
+          "score": 1650.0
+        },
+        {
+          "move": [
+            4,
+            1,
+            3,
+            1
+          ],
+          "score": 1500.0
+        },
+        {
+          "move": [
+            4,
+            1,
+            2,
+            1
+          ],
+          "score": 1500.0
+        },
+        {
+          "move": [
+            4,
+            1,
+            1,
+            1
+          ],
+          "score": 1500.0
+        }
+      ],
+      "chosen_move": [
+        4,
+        4,
+        4,
+        2
+      ],
+      "side": "defender",
+      "board": [
+        "...AAA.A.",
+        "....A....",
+        "...D.....",
+        "A...D...A",
+        "AD..KDD.A",
+        "AA..D...A",
+        "....D....",
+        "...DA...A",
+        "...AA...."
+      ],
+      "elapsed_seconds": 2.0005452632904053,
+      "remaining_seconds": 51.99792957305908,
+      "fallback_used": false,
+      "move_number_for_side": 4,
+      "ply": 8
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 1171,
+      "candidates": [
+        {
+          "move": [
+            7,
+            4,
+            7,
+            5
+          ],
+          "visits": 33,
+          "attacker_win_rate": -0.3333333333333333
+        },
+        {
+          "move": [
+            5,
+            8,
+            5,
+            7
+          ],
+          "visits": 33,
+          "attacker_win_rate": -0.3333333333333333
+        },
+        {
+          "move": [
+            8,
+            3,
+            8,
+            0
+          ],
+          "visits": 31,
+          "attacker_win_rate": -0.3548387096774194
+        },
+        {
+          "move": [
+            8,
+            4,
+            8,
+            8
+          ],
+          "visits": 29,
+          "attacker_win_rate": -0.3793103448275862
+        },
+        {
+          "move": [
+            8,
+            4,
+            8,
+            7
+          ],
+          "visits": 29,
+          "attacker_win_rate": -0.3793103448275862
+        }
+      ],
+      "chosen_move": [
+        7,
+        4,
+        7,
+        5
+      ],
+      "side": "attacker",
+      "board": [
+        "...AAA.A.",
+        "....A....",
+        "...D.....",
+        "A...D...A",
+        "ADK.XDD.A",
+        "AA..D...A",
+        "....D....",
+        "...DA...A",
+        "...AA...."
+      ],
+      "elapsed_seconds": 1.5004043579101562,
+      "remaining_seconds": 52.49672341346741,
+      "fallback_used": false,
+      "move_number_for_side": 5,
+      "ply": 9
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 4,
+      "nodes": 22899,
+      "score": 999999,
+      "candidates": [
+        {
+          "move": [
+            6,
+            4,
+            6,
+            1
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            4,
+            2,
+            1,
+            2
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            4,
+            2,
+            7,
+            2
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            2,
+            3,
+            1,
+            3
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            2,
+            3,
+            2,
+            2
+          ],
+          "score": 999999
+        }
+      ],
+      "chosen_move": [
+        6,
+        4,
+        6,
+        1
+      ],
+      "side": "defender",
+      "board": [
+        "...AAA.A.",
+        "....A....",
+        "...D.....",
+        "A...D...A",
+        "ADK.XDD.A",
+        "AA..D...A",
+        "....D....",
+        "...D.A..A",
+        "...AA...."
+      ],
+      "elapsed_seconds": 2.0008158683776855,
+      "remaining_seconds": 49.9971137046814,
+      "fallback_used": false,
+      "move_number_for_side": 5,
+      "ply": 10
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 1108,
+      "candidates": [
+        {
+          "move": [
+            0,
+            7,
+            4,
+            7
+          ],
+          "visits": 44,
+          "attacker_win_rate": -0.2727272727272727
+        },
+        {
+          "move": [
+            7,
+            8,
+            7,
+            6
+          ],
+          "visits": 32,
+          "attacker_win_rate": -0.375
+        },
+        {
+          "move": [
+            0,
+            3,
+            1,
+            3
+          ],
+          "visits": 30,
+          "attacker_win_rate": -0.4
+        },
+        {
+          "move": [
+            5,
+            0,
+            5,
+            2
+          ],
+          "visits": 26,
+          "attacker_win_rate": -0.46153846153846156
+        },
+        {
+          "move": [
+            4,
+            8,
+            4,
+            7
+          ],
+          "visits": 26,
+          "attacker_win_rate": -0.46153846153846156
+        }
+      ],
+      "chosen_move": [
+        0,
+        7,
+        4,
+        7
+      ],
+      "side": "attacker",
+      "board": [
+        "...AAA.A.",
+        "....A....",
+        "...D.....",
+        "A...D...A",
+        "ADK.XDD.A",
+        "A...D...A",
+        ".D.......",
+        "...D.A..A",
+        "...AA...."
+      ],
+      "elapsed_seconds": 1.5022263526916504,
+      "remaining_seconds": 50.99449706077576,
+      "fallback_used": false,
+      "move_number_for_side": 6,
+      "ply": 11
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 4,
+      "nodes": 22528,
+      "score": 999999,
+      "candidates": [
+        {
+          "move": [
+            4,
+            2,
+            1,
+            2
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            4,
+            2,
+            7,
+            2
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            2,
+            3,
+            1,
+            3
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            2,
+            3,
+            2,
+            2
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            2,
+            3,
+            2,
+            1
+          ],
+          "score": 999999
+        }
+      ],
+      "chosen_move": [
+        4,
+        2,
+        1,
+        2
+      ],
+      "side": "defender",
+      "board": [
+        "...AAA...",
+        "....A....",
+        "...D.....",
+        "A...D...A",
+        "ADK.XDDAA",
+        "A...D...A",
+        ".D.......",
+        "...D.A..A",
+        "...AA...."
+      ],
+      "elapsed_seconds": 2.000140905380249,
+      "remaining_seconds": 47.99697279930115,
+      "fallback_used": false,
+      "move_number_for_side": 6,
+      "ply": 12
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 1236,
+      "candidates": [
+        {
+          "move": [
+            0,
+            3,
+            0,
+            2
+          ],
+          "visits": 44,
+          "attacker_win_rate": -0.5
+        },
+        {
+          "move": [
+            1,
+            4,
+            1,
+            5
+          ],
+          "visits": 34,
+          "attacker_win_rate": -0.5882352941176471
+        },
+        {
+          "move": [
+            7,
+            8,
+            7,
+            7
+          ],
+          "visits": 31,
+          "attacker_win_rate": -0.6129032258064516
+        },
+        {
+          "move": [
+            3,
+            0,
+            2,
+            0
+          ],
+          "visits": 31,
+          "attacker_win_rate": -0.6129032258064516
+        },
+        {
+          "move": [
+            7,
+            5,
+            6,
+            5
+          ],
+          "visits": 28,
+          "attacker_win_rate": -0.6428571428571429
+        }
+      ],
+      "chosen_move": [
+        0,
+        3,
+        0,
+        2
+      ],
+      "side": "attacker",
+      "board": [
+        "...AAA...",
+        "..K.A....",
+        "...D.....",
+        "A...D...A",
+        "AD..XDDAA",
+        "A...D...A",
+        ".D.......",
+        "...D.A..A",
+        "...AA...."
+      ],
+      "elapsed_seconds": 1.5019710063934326,
+      "remaining_seconds": 49.492526054382324,
+      "fallback_used": false,
+      "move_number_for_side": 7,
+      "ply": 13
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 4,
+      "nodes": 26529,
+      "score": 999999,
+      "candidates": [
+        {
+          "move": [
+            1,
+            2,
+            1,
+            1
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            1,
+            2,
+            7,
+            2
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            2,
+            3,
+            1,
+            3
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            2,
+            3,
+            0,
+            3
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            2,
+            3,
+            2,
+            2
+          ],
+          "score": 999999
+        }
+      ],
+      "chosen_move": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "side": "defender",
+      "board": [
+        "..A.AA...",
+        "..K.A....",
+        "...D.....",
+        "A...D...A",
+        "AD..XDDAA",
+        "A...D...A",
+        ".D.......",
+        "...D.A..A",
+        "...AA...."
+      ],
+      "elapsed_seconds": 2.000462055206299,
+      "remaining_seconds": 45.99651074409485,
+      "fallback_used": false,
+      "move_number_for_side": 7,
+      "ply": 14
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 1273,
+      "candidates": [
+        {
+          "move": [
+            3,
+            0,
+            1,
+            0
+          ],
+          "visits": 61,
+          "attacker_win_rate": -0.3442622950819672
+        },
+        {
+          "move": [
+            3,
+            0,
+            3,
+            1
+          ],
+          "visits": 38,
+          "attacker_win_rate": -0.47368421052631576
+        },
+        {
+          "move": [
+            7,
+            8,
+            7,
+            7
+          ],
+          "visits": 28,
+          "attacker_win_rate": -0.5714285714285714
+        },
+        {
+          "move": [
+            0,
+            2,
+            1,
+            2
+          ],
+          "visits": 28,
+          "attacker_win_rate": -0.5714285714285714
+        },
+        {
+          "move": [
+            5,
+            0,
+            5,
+            2
+          ],
+          "visits": 26,
+          "attacker_win_rate": -0.6153846153846154
+        }
+      ],
+      "chosen_move": [
+        3,
+        0,
+        1,
+        0
+      ],
+      "side": "attacker",
+      "board": [
+        "..A.AA...",
+        ".K..A....",
+        "...D.....",
+        "A...D...A",
+        "AD..XDDAA",
+        "A...D...A",
+        ".D.......",
+        "...D.A..A",
+        "...AA...."
+      ],
+      "elapsed_seconds": 1.500917673110962,
+      "remaining_seconds": 47.99160838127136,
+      "fallback_used": false,
+      "move_number_for_side": 8,
+      "ply": 15
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 5,
+      "nodes": 29876,
+      "score": 1000000,
+      "candidates": [
+        {
+          "move": [
+            1,
+            1,
+            2,
+            1
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            1,
+            1,
+            3,
+            1
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "score": 999996
+        },
+        {
+          "move": [
+            1,
+            1,
+            1,
+            3
+          ],
+          "score": -999997
+        }
+      ],
+      "chosen_move": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "side": "defender",
+      "board": [
+        "..A.AA...",
+        "AK..A....",
+        "...D.....",
+        "....D...A",
+        "AD..XDDAA",
+        "A...D...A",
+        ".D.......",
+        "...D.A..A",
+        "...AA...."
+      ],
+      "elapsed_seconds": 2.0002377033233643,
+      "remaining_seconds": 43.996273040771484,
+      "fallback_used": false,
+      "move_number_for_side": 8,
+      "ply": 16
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 1213,
+      "candidates": [
+        {
+          "move": [
+            8,
+            4,
+            8,
+            5
+          ],
+          "visits": 32,
+          "attacker_win_rate": -0.5
+        },
+        {
+          "move": [
+            0,
+            5,
+            0,
+            6
+          ],
+          "visits": 32,
+          "attacker_win_rate": -0.5
+        },
+        {
+          "move": [
+            5,
+            0,
+            5,
+            2
+          ],
+          "visits": 29,
+          "attacker_win_rate": -0.5172413793103449
+        },
+        {
+          "move": [
+            5,
+            8,
+            5,
+            6
+          ],
+          "visits": 24,
+          "attacker_win_rate": -0.5833333333333334
+        },
+        {
+          "move": [
+            4,
+            7,
+            5,
+            7
+          ],
+          "visits": 24,
+          "attacker_win_rate": -0.5833333333333334
+        }
+      ],
+      "chosen_move": [
+        8,
+        4,
+        8,
+        5
+      ],
+      "side": "attacker",
+      "board": [
+        "..A.AA...",
+        "A...A....",
+        ".K.D.....",
+        "....D...A",
+        "AD..XDDAA",
+        "A...D...A",
+        ".D.......",
+        "...D.A..A",
+        "...AA...."
+      ],
+      "elapsed_seconds": 1.5006413459777832,
+      "remaining_seconds": 46.49096703529358,
+      "fallback_used": false,
+      "move_number_for_side": 9,
+      "ply": 17
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 4,
+      "nodes": 32186,
+      "score": 999999,
+      "candidates": [
+        {
+          "move": [
+            2,
+            1,
+            3,
+            1
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            2,
+            3,
+            1,
+            3
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            2,
+            3,
+            0,
+            3
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            2,
+            3,
+            2,
+            2
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            2,
+            3,
+            3,
+            3
+          ],
+          "score": 999999
+        }
+      ],
+      "chosen_move": [
+        2,
+        1,
+        3,
+        1
+      ],
+      "side": "defender",
+      "board": [
+        "..A.AA...",
+        "A...A....",
+        ".K.D.....",
+        "....D...A",
+        "AD..XDDAA",
+        "A...D...A",
+        ".D.......",
+        "...D.A..A",
+        "...A.A..."
+      ],
+      "elapsed_seconds": 2.0008182525634766,
+      "remaining_seconds": 41.99545478820801,
+      "fallback_used": false,
+      "move_number_for_side": 9,
+      "ply": 18
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 1222,
+      "candidates": [
+        {
+          "move": [
+            4,
+            0,
+            3,
+            0
+          ],
+          "visits": 29,
+          "attacker_win_rate": -0.5172413793103449
+        },
+        {
+          "move": [
+            3,
+            8,
+            3,
+            7
+          ],
+          "visits": 29,
+          "attacker_win_rate": -0.5172413793103449
+        },
+        {
+          "move": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "visits": 27,
+          "attacker_win_rate": -0.5555555555555556
+        },
+        {
+          "move": [
+            5,
+            8,
+            5,
+            6
+          ],
+          "visits": 24,
+          "attacker_win_rate": -0.5833333333333334
+        },
+        {
+          "move": [
+            3,
+            8,
+            0,
+            8
+          ],
+          "visits": 24,
+          "attacker_win_rate": -0.5833333333333334
+        }
+      ],
+      "chosen_move": [
+        4,
+        0,
+        3,
+        0
+      ],
+      "side": "attacker",
+      "board": [
+        "..A.AA...",
+        "A...A....",
+        "...D.....",
+        ".K..D...A",
+        "AD..XDDAA",
+        "A...D...A",
+        ".D.......",
+        "...D.A..A",
+        "...A.A..."
+      ],
+      "elapsed_seconds": 1.501434087753296,
+      "remaining_seconds": 44.98953294754028,
+      "fallback_used": false,
+      "move_number_for_side": 10,
+      "ply": 19
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 5,
+      "nodes": 46800,
+      "score": 999998,
+      "candidates": [
+        {
+          "move": [
+            3,
+            1,
+            2,
+            1
+          ],
+          "score": 999998
+        },
+        {
+          "move": [
+            3,
+            1,
+            0,
+            1
+          ],
+          "score": 999996
+        },
+        {
+          "move": [
+            3,
+            4,
+            3,
+            2
+          ],
+          "score": 3173.0
+        },
+        {
+          "move": [
+            2,
+            3,
+            2,
+            2
+          ],
+          "score": 3062.0
+        },
+        {
+          "move": [
+            3,
+            1,
+            3,
+            2
+          ],
+          "score": 2535.0
+        }
+      ],
+      "chosen_move": [
+        3,
+        1,
+        2,
+        1
+      ],
+      "side": "defender",
+      "board": [
+        "..A.AA...",
+        "A...A....",
+        "...D.....",
+        "AK..D...A",
+        ".D..XDDAA",
+        "A...D...A",
+        ".D.......",
+        "...D.A..A",
+        "...A.A..."
+      ],
+      "elapsed_seconds": 2.0001931190490723,
+      "remaining_seconds": 39.995261669158936,
+      "fallback_used": false,
+      "move_number_for_side": 10,
+      "ply": 20
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 1239,
+      "candidates": [
+        {
+          "move": [
+            0,
+            2,
+            4,
+            2
+          ],
+          "visits": 33,
+          "attacker_win_rate": -0.42424242424242425
+        },
+        {
+          "move": [
+            0,
+            4,
+            0,
+            3
+          ],
+          "visits": 28,
+          "attacker_win_rate": -0.5
+        },
+        {
+          "move": [
+            0,
+            2,
+            6,
+            2
+          ],
+          "visits": 28,
+          "attacker_win_rate": -0.5
+        },
+        {
+          "move": [
+            8,
+            3,
+            8,
+            1
+          ],
+          "visits": 25,
+          "attacker_win_rate": -0.52
+        },
+        {
+          "move": [
+            5,
+            0,
+            5,
+            3
+          ],
+          "visits": 25,
+          "attacker_win_rate": -0.52
+        }
+      ],
+      "chosen_move": [
+        0,
+        2,
+        4,
+        2
+      ],
+      "side": "attacker",
+      "board": [
+        "..A.AA...",
+        "A...A....",
+        ".K.D.....",
+        "A...D...A",
+        ".D..XDDAA",
+        "A...D...A",
+        ".D.......",
+        "...D.A..A",
+        "...A.A..."
+      ],
+      "elapsed_seconds": 1.500305414199829,
+      "remaining_seconds": 43.489227533340454,
+      "fallback_used": false,
+      "move_number_for_side": 11,
+      "ply": 21
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 4,
+      "nodes": 29576,
+      "score": 999999,
+      "candidates": [
+        {
+          "move": [
+            2,
+            3,
+            4,
+            3
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            4,
+            5,
+            4,
+            3
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            7,
+            3,
+            4,
+            3
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            2,
+            3,
+            1,
+            3
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            2,
+            3,
+            0,
+            3
+          ],
+          "score": 999999
+        }
+      ],
+      "chosen_move": [
+        2,
+        3,
+        4,
+        3
+      ],
+      "side": "defender",
+      "board": [
+        "....AA...",
+        "A...A....",
+        ".K.D.....",
+        "A...D...A",
+        ".DA.XDDAA",
+        "A...D...A",
+        ".D.......",
+        "...D.A..A",
+        "...A.A..."
+      ],
+      "elapsed_seconds": 2.0009262561798096,
+      "remaining_seconds": 37.994335412979126,
+      "fallback_used": false,
+      "move_number_for_side": 11,
+      "ply": 22
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 1309,
+      "candidates": [
+        {
+          "move": [
+            1,
+            4,
+            1,
+            1
+          ],
+          "visits": 46,
+          "attacker_win_rate": -0.5217391304347826
+        },
+        {
+          "move": [
+            7,
+            5,
+            7,
+            7
+          ],
+          "visits": 29,
+          "attacker_win_rate": -0.6551724137931034
+        },
+        {
+          "move": [
+            3,
+            8,
+            3,
+            6
+          ],
+          "visits": 29,
+          "attacker_win_rate": -0.6551724137931034
+        },
+        {
+          "move": [
+            3,
+            0,
+            3,
+            3
+          ],
+          "visits": 29,
+          "attacker_win_rate": -0.6551724137931034
+        },
+        {
+          "move": [
+            8,
+            3,
+            8,
+            2
+          ],
+          "visits": 26,
+          "attacker_win_rate": -0.6923076923076923
+        }
+      ],
+      "chosen_move": [
+        1,
+        4,
+        1,
+        1
+      ],
+      "side": "attacker",
+      "board": [
+        "....AA...",
+        "A...A....",
+        ".K.......",
+        "A...D...A",
+        ".D.DXDDAA",
+        "A...D...A",
+        ".D.......",
+        "...D.A..A",
+        "...A.A..."
+      ],
+      "elapsed_seconds": 1.5021045207977295,
+      "remaining_seconds": 41.987123012542725,
+      "fallback_used": false,
+      "move_number_for_side": 12,
+      "ply": 23
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 4,
+      "nodes": 50155,
+      "score": 999999,
+      "candidates": [
+        {
+          "move": [
+            2,
+            1,
+            2,
+            7
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            3,
+            4,
+            3,
+            1
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            4,
+            1,
+            3,
+            1
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            2,
+            1,
+            2,
+            2
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            2,
+            1,
+            2,
+            3
+          ],
+          "score": 999999
+        }
+      ],
+      "chosen_move": [
+        2,
+        1,
+        2,
+        7
+      ],
+      "side": "defender",
+      "board": [
+        "....AA...",
+        "AA.......",
+        ".K.......",
+        "A...D...A",
+        ".D.DXDDAA",
+        "A...D...A",
+        ".D.......",
+        "...D.A..A",
+        "...A.A..."
+      ],
+      "elapsed_seconds": 1.900510311126709,
+      "remaining_seconds": 36.09382510185242,
+      "fallback_used": false,
+      "move_number_for_side": 12,
+      "ply": 24
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 1310,
+      "candidates": [
+        {
+          "move": [
+            7,
+            5,
+            7,
+            4
+          ],
+          "visits": 49,
+          "attacker_win_rate": -0.46938775510204084
+        },
+        {
+          "move": [
+            1,
+            1,
+            1,
+            7
+          ],
+          "visits": 44,
+          "attacker_win_rate": -0.5
+        },
+        {
+          "move": [
+            3,
+            8,
+            3,
+            7
+          ],
+          "visits": 39,
+          "attacker_win_rate": -0.5384615384615384
+        },
+        {
+          "move": [
+            7,
+            8,
+            8,
+            8
+          ],
+          "visits": 31,
+          "attacker_win_rate": -0.6129032258064516
+        },
+        {
+          "move": [
+            5,
+            0,
+            5,
+            1
+          ],
+          "visits": 31,
+          "attacker_win_rate": -0.6129032258064516
+        }
+      ],
+      "chosen_move": [
+        7,
+        5,
+        7,
+        4
+      ],
+      "side": "attacker",
+      "board": [
+        "....AA...",
+        "AA.......",
+        ".......K.",
+        "A...D...A",
+        ".D.DXDDAA",
+        "A...D...A",
+        ".D.......",
+        "...D.A..A",
+        "...A.A..."
+      ],
+      "elapsed_seconds": 1.500765323638916,
+      "remaining_seconds": 40.48635768890381,
+      "fallback_used": false,
+      "move_number_for_side": 13,
+      "ply": 25
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 4,
+      "nodes": 24058,
+      "score": 999999,
+      "candidates": [
+        {
+          "move": [
+            4,
+            5,
+            7,
+            5
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            2,
+            7,
+            1,
+            7
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            2,
+            7,
+            3,
+            7
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            3,
+            4,
+            2,
+            4
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            3,
+            4,
+            1,
+            4
+          ],
+          "score": 999999
+        }
+      ],
+      "chosen_move": [
+        4,
+        5,
+        7,
+        5
+      ],
+      "side": "defender",
+      "board": [
+        "....AA...",
+        "AA.......",
+        ".......K.",
+        "A...D...A",
+        ".D.DXDDAA",
+        "A...D...A",
+        ".D.......",
+        "...DA...A",
+        "...A.A..."
+      ],
+      "elapsed_seconds": 1.805476188659668,
+      "remaining_seconds": 34.28834891319275,
+      "fallback_used": false,
+      "move_number_for_side": 13,
+      "ply": 26
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 1238,
+      "candidates": [
+        {
+          "move": [
+            3,
+            0,
+            2,
+            0
+          ],
+          "visits": 42,
+          "attacker_win_rate": -0.5238095238095238
+        },
+        {
+          "move": [
+            3,
+            8,
+            0,
+            8
+          ],
+          "visits": 34,
+          "attacker_win_rate": -0.5882352941176471
+        },
+        {
+          "move": [
+            5,
+            0,
+            7,
+            0
+          ],
+          "visits": 28,
+          "attacker_win_rate": -0.6428571428571429
+        },
+        {
+          "move": [
+            4,
+            7,
+            6,
+            7
+          ],
+          "visits": 28,
+          "attacker_win_rate": -0.6428571428571429
+        },
+        {
+          "move": [
+            0,
+            5,
+            0,
+            7
+          ],
+          "visits": 28,
+          "attacker_win_rate": -0.6428571428571429
+        }
+      ],
+      "chosen_move": [
+        3,
+        0,
+        2,
+        0
+      ],
+      "side": "attacker",
+      "board": [
+        "....AA...",
+        "AA.......",
+        ".......K.",
+        "A...D...A",
+        ".D.DX.DAA",
+        "A...D...A",
+        ".D.......",
+        "...D.D..A",
+        "...A.A..."
+      ],
+      "elapsed_seconds": 1.5029819011688232,
+      "remaining_seconds": 38.983375787734985,
+      "fallback_used": false,
+      "move_number_for_side": 14,
+      "ply": 27
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 4,
+      "nodes": 20395,
+      "score": 999999,
+      "candidates": [
+        {
+          "move": [
+            2,
+            7,
+            1,
+            7
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            3,
+            4,
+            2,
+            4
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            3,
+            4,
+            1,
+            4
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            3,
+            4,
+            3,
+            3
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            3,
+            4,
+            3,
+            2
+          ],
+          "score": 999999
+        }
+      ],
+      "chosen_move": [
+        2,
+        7,
+        1,
+        7
+      ],
+      "side": "defender",
+      "board": [
+        "....AA...",
+        "AA.......",
+        "A......K.",
+        "....D...A",
+        ".D.DX.DAA",
+        "A...D...A",
+        ".D.......",
+        "...D.D..A",
+        "...A.A..."
+      ],
+      "elapsed_seconds": 1.7151062488555908,
+      "remaining_seconds": 32.57324266433716,
+      "fallback_used": false,
+      "move_number_for_side": 14,
+      "ply": 28
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 1229,
+      "candidates": [
+        {
+          "move": [
+            5,
+            8,
+            5,
+            6
+          ],
+          "visits": 36,
+          "attacker_win_rate": -0.5
+        },
+        {
+          "move": [
+            1,
+            1,
+            1,
+            6
+          ],
+          "visits": 31,
+          "attacker_win_rate": -0.5483870967741935
+        },
+        {
+          "move": [
+            8,
+            5,
+            8,
+            4
+          ],
+          "visits": 29,
+          "attacker_win_rate": -0.5862068965517241
+        },
+        {
+          "move": [
+            7,
+            8,
+            6,
+            8
+          ],
+          "visits": 26,
+          "attacker_win_rate": -0.6153846153846154
+        },
+        {
+          "move": [
+            5,
+            8,
+            6,
+            8
+          ],
+          "visits": 26,
+          "attacker_win_rate": -0.6153846153846154
+        }
+      ],
+      "chosen_move": [
+        5,
+        8,
+        5,
+        6
+      ],
+      "side": "attacker",
+      "board": [
+        "....AA...",
+        "AA.....K.",
+        "A........",
+        "....D...A",
+        ".D.DX.DAA",
+        "A...D...A",
+        ".D.......",
+        "...D.D..A",
+        "...A.A..."
+      ],
+      "elapsed_seconds": 1.5017037391662598,
+      "remaining_seconds": 37.481672048568726,
+      "fallback_used": false,
+      "move_number_for_side": 15,
+      "ply": 29
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 4,
+      "nodes": 23108,
+      "score": 999999,
+      "candidates": [
+        {
+          "move": [
+            6,
+            1,
+            6,
+            6
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            1,
+            7,
+            1,
+            6
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            1,
+            7,
+            1,
+            3
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            1,
+            7,
+            1,
+            2
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            1,
+            7,
+            2,
+            7
+          ],
+          "score": 999999
+        }
+      ],
+      "chosen_move": [
+        6,
+        1,
+        6,
+        6
+      ],
+      "side": "defender",
+      "board": [
+        "....AA...",
+        "AA.....K.",
+        "A........",
+        "....D...A",
+        ".D.DX.DAA",
+        "A...D.A..",
+        ".D.......",
+        "...D.D..A",
+        "...A.A..."
+      ],
+      "elapsed_seconds": 1.629262924194336,
+      "remaining_seconds": 30.943979740142822,
+      "fallback_used": false,
+      "move_number_for_side": 15,
+      "ply": 30
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 1261,
+      "candidates": [
+        {
+          "move": [
+            4,
+            7,
+            6,
+            7
+          ],
+          "visits": 36,
+          "attacker_win_rate": -0.5555555555555556
+        },
+        {
+          "move": [
+            7,
+            8,
+            7,
+            6
+          ],
+          "visits": 30,
+          "attacker_win_rate": -0.6
+        },
+        {
+          "move": [
+            4,
+            7,
+            2,
+            7
+          ],
+          "visits": 30,
+          "attacker_win_rate": -0.6
+        },
+        {
+          "move": [
+            3,
+            8,
+            1,
+            8
+          ],
+          "visits": 30,
+          "attacker_win_rate": -0.6
+        },
+        {
+          "move": [
+            0,
+            5,
+            0,
+            7
+          ],
+          "visits": 30,
+          "attacker_win_rate": -0.6
+        }
+      ],
+      "chosen_move": [
+        4,
+        7,
+        6,
+        7
+      ],
+      "side": "attacker",
+      "board": [
+        "....AA...",
+        "AA.....K.",
+        "A........",
+        "....D...A",
+        ".D.DX.DAA",
+        "A...D....",
+        "......D..",
+        "...D.D..A",
+        "...A.A..."
+      ],
+      "elapsed_seconds": 1.5000591278076172,
+      "remaining_seconds": 35.98161292076111,
+      "fallback_used": false,
+      "move_number_for_side": 16,
+      "ply": 31
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 4,
+      "nodes": 20061,
+      "score": 999999,
+      "candidates": [
+        {
+          "move": [
+            1,
+            7,
+            1,
+            6
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            1,
+            7,
+            1,
+            3
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            1,
+            7,
+            1,
+            2
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            1,
+            7,
+            2,
+            7
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            1,
+            7,
+            3,
+            7
+          ],
+          "score": 999999
+        }
+      ],
+      "chosen_move": [
+        1,
+        7,
+        1,
+        6
+      ],
+      "side": "defender",
+      "board": [
+        "....AA...",
+        "AA.....K.",
+        "A........",
+        "....D...A",
+        ".D.DX.D.A",
+        "A...D....",
+        "......DA.",
+        "...D.D..A",
+        "...A.A..."
+      ],
+      "elapsed_seconds": 1.5472731590270996,
+      "remaining_seconds": 29.396706581115723,
+      "fallback_used": false,
+      "move_number_for_side": 16,
+      "ply": 32
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 1181,
+      "candidates": [
+        {
+          "move": [
+            6,
+            7,
+            1,
+            7
+          ],
+          "visits": 32,
+          "attacker_win_rate": -0.5625
+        },
+        {
+          "move": [
+            5,
+            0,
+            8,
+            0
+          ],
+          "visits": 27,
+          "attacker_win_rate": -0.6296296296296297
+        },
+        {
+          "move": [
+            1,
+            1,
+            1,
+            5
+          ],
+          "visits": 27,
+          "attacker_win_rate": -0.6296296296296297
+        },
+        {
+          "move": [
+            0,
+            4,
+            2,
+            4
+          ],
+          "visits": 27,
+          "attacker_win_rate": -0.6296296296296297
+        },
+        {
+          "move": [
+            5,
+            0,
+            3,
+            0
+          ],
+          "visits": 24,
+          "attacker_win_rate": -0.6666666666666666
+        }
+      ],
+      "chosen_move": [
+        6,
+        7,
+        1,
+        7
+      ],
+      "side": "attacker",
+      "board": [
+        "....AA...",
+        "AA....K..",
+        "A........",
+        "....D...A",
+        ".D.DX.D.A",
+        "A...D....",
+        "......DA.",
+        "...D.D..A",
+        "...A.A..."
+      ],
+      "elapsed_seconds": 1.5001440048217773,
+      "remaining_seconds": 34.48146891593933,
+      "fallback_used": false,
+      "move_number_for_side": 17,
+      "ply": 33
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 4,
+      "nodes": 37251,
+      "score": 999999,
+      "candidates": [
+        {
+          "move": [
+            1,
+            6,
+            2,
+            6
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            1,
+            6,
+            3,
+            6
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            1,
+            6,
+            0,
+            6
+          ],
+          "score": 999997
+        },
+        {
+          "move": [
+            1,
+            6,
+            1,
+            3
+          ],
+          "score": 2610.0
+        },
+        {
+          "move": [
+            7,
+            5,
+            1,
+            5
+          ],
+          "score": 2225.0
+        }
+      ],
+      "chosen_move": [
+        1,
+        6,
+        2,
+        6
+      ],
+      "side": "defender",
+      "board": [
+        "....AA...",
+        "AA....KA.",
+        "A........",
+        "....D...A",
+        ".D.DX.D.A",
+        "A...D....",
+        "......D..",
+        "...D.D..A",
+        "...A.A..."
+      ],
+      "elapsed_seconds": 1.4702773094177246,
+      "remaining_seconds": 27.926429271697998,
+      "fallback_used": false,
+      "move_number_for_side": 17,
+      "ply": 34
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 1206,
+      "candidates": [
+        {
+          "move": [
+            3,
+            8,
+            3,
+            6
+          ],
+          "visits": 38,
+          "attacker_win_rate": -0.42105263157894735
+        },
+        {
+          "move": [
+            5,
+            0,
+            3,
+            0
+          ],
+          "visits": 29,
+          "attacker_win_rate": -0.5172413793103449
+        },
+        {
+          "move": [
+            1,
+            7,
+            3,
+            7
+          ],
+          "visits": 29,
+          "attacker_win_rate": -0.5172413793103449
+        },
+        {
+          "move": [
+            1,
+            1,
+            1,
+            3
+          ],
+          "visits": 27,
+          "attacker_win_rate": -0.5555555555555556
+        },
+        {
+          "move": [
+            5,
+            0,
+            6,
+            0
+          ],
+          "visits": 24,
+          "attacker_win_rate": -0.5833333333333334
+        }
+      ],
+      "chosen_move": [
+        3,
+        8,
+        3,
+        6
+      ],
+      "side": "attacker",
+      "board": [
+        "....AA...",
+        "AA.....A.",
+        "A.....K..",
+        "....D...A",
+        ".D.DX.D.A",
+        "A...D....",
+        "......D..",
+        "...D.D..A",
+        "...A.A..."
+      ],
+      "elapsed_seconds": 1.5003612041473389,
+      "remaining_seconds": 32.98110771179199,
+      "fallback_used": false,
+      "move_number_for_side": 18,
+      "ply": 35
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 4,
+      "nodes": 23283,
+      "score": 999999,
+      "candidates": [
+        {
+          "move": [
+            2,
+            6,
+            2,
+            3
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            2,
+            6,
+            2,
+            2
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            2,
+            6,
+            0,
+            6
+          ],
+          "score": 999997
+        },
+        {
+          "move": [
+            2,
+            6,
+            2,
+            8
+          ],
+          "score": 999997
+        },
+        {
+          "move": [
+            2,
+            6,
+            2,
+            1
+          ],
+          "score": 2595.0
+        }
+      ],
+      "chosen_move": [
+        2,
+        6,
+        2,
+        3
+      ],
+      "side": "defender",
+      "board": [
+        "....AA...",
+        "AA.....A.",
+        "A.....K..",
+        "....D.A..",
+        ".D.DX.D.A",
+        "A...D....",
+        "......D..",
+        "...D.D..A",
+        "...A.A..."
+      ],
+      "elapsed_seconds": 1.3969309329986572,
+      "remaining_seconds": 26.52949833869934,
+      "fallback_used": false,
+      "move_number_for_side": 18,
+      "ply": 36
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 1159,
+      "candidates": [
+        {
+          "move": [
+            1,
+            1,
+            1,
+            3
+          ],
+          "visits": 32,
+          "attacker_win_rate": -0.5
+        },
+        {
+          "move": [
+            2,
+            0,
+            2,
+            2
+          ],
+          "visits": 29,
+          "attacker_win_rate": -0.5172413793103449
+        },
+        {
+          "move": [
+            8,
+            3,
+            8,
+            1
+          ],
+          "visits": 27,
+          "attacker_win_rate": -0.5555555555555556
+        },
+        {
+          "move": [
+            1,
+            7,
+            8,
+            7
+          ],
+          "visits": 27,
+          "attacker_win_rate": -0.5555555555555556
+        },
+        {
+          "move": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "visits": 24,
+          "attacker_win_rate": -0.5833333333333334
+        }
+      ],
+      "chosen_move": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "side": "attacker",
+      "board": [
+        "....AA...",
+        "AA.....A.",
+        "A..K.....",
+        "....D.A..",
+        ".D.DX.D.A",
+        "A...D....",
+        "......D..",
+        "...D.D..A",
+        "...A.A..."
+      ],
+      "elapsed_seconds": 1.500121831893921,
+      "remaining_seconds": 31.48098587989807,
+      "fallback_used": false,
+      "move_number_for_side": 19,
+      "ply": 37
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 4,
+      "nodes": 14268,
+      "score": 999999,
+      "candidates": [
+        {
+          "move": [
+            2,
+            3,
+            2,
+            6
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            2,
+            3,
+            2,
+            1
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            2,
+            3,
+            2,
+            2
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            2,
+            3,
+            2,
+            4
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            2,
+            3,
+            2,
+            5
+          ],
+          "score": 999999
+        }
+      ],
+      "chosen_move": [
+        2,
+        3,
+        2,
+        6
+      ],
+      "side": "defender",
+      "board": [
+        "....AA...",
+        "A..A...A.",
+        "A..K.....",
+        "....D.A..",
+        ".D.DX.D.A",
+        "A...D....",
+        "......D..",
+        "...D.D..A",
+        "...A.A..."
+      ],
+      "elapsed_seconds": 1.3268623352050781,
+      "remaining_seconds": 25.202636003494263,
+      "fallback_used": false,
+      "move_number_for_side": 19,
+      "ply": 38
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 1212,
+      "candidates": [
+        {
+          "move": [
+            7,
+            8,
+            5,
+            8
+          ],
+          "visits": 36,
+          "attacker_win_rate": -0.5555555555555556
+        },
+        {
+          "move": [
+            2,
+            0,
+            2,
+            1
+          ],
+          "visits": 28,
+          "attacker_win_rate": -0.6428571428571429
+        },
+        {
+          "move": [
+            7,
+            8,
+            7,
+            7
+          ],
+          "visits": 25,
+          "attacker_win_rate": -0.68
+        },
+        {
+          "move": [
+            1,
+            3,
+            1,
+            2
+          ],
+          "visits": 25,
+          "attacker_win_rate": -0.68
+        },
+        {
+          "move": [
+            0,
+            4,
+            2,
+            4
+          ],
+          "visits": 25,
+          "attacker_win_rate": -0.68
+        }
+      ],
+      "chosen_move": [
+        7,
+        8,
+        5,
+        8
+      ],
+      "side": "attacker",
+      "board": [
+        "....AA...",
+        "A..A...A.",
+        "A.....K..",
+        "....D....",
+        ".D.DX.D.A",
+        "A...D....",
+        "......D..",
+        "...D.D..A",
+        "...A.A..."
+      ],
+      "elapsed_seconds": 1.5003604888916016,
+      "remaining_seconds": 29.98062539100647,
+      "fallback_used": false,
+      "move_number_for_side": 20,
+      "ply": 39
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 3,
+      "nodes": 13066,
+      "score": 1000000,
+      "candidates": [
+        {
+          "move": [
+            2,
+            6,
+            2,
+            1
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            2,
+            6,
+            2,
+            7
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            2,
+            6,
+            2,
+            5
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            2,
+            6,
+            2,
+            4
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            2,
+            6,
+            2,
+            2
+          ],
+          "score": 1000000
+        }
+      ],
+      "chosen_move": [
+        2,
+        6,
+        2,
+        1
+      ],
+      "side": "defender",
+      "board": [
+        "....AA...",
+        "A..A...A.",
+        "A.....K..",
+        "....D....",
+        ".D.DX.D.A",
+        "A...D...A",
+        "......D..",
+        "...D.D...",
+        "...A.A..."
+      ],
+      "elapsed_seconds": 1.2609004974365234,
+      "remaining_seconds": 23.94173550605774,
+      "fallback_used": false,
+      "move_number_for_side": 20,
+      "ply": 40
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 1198,
+      "candidates": [
+        {
+          "move": [
+            0,
+            4,
+            2,
+            4
+          ],
+          "visits": 42,
+          "attacker_win_rate": -0.47619047619047616
+        },
+        {
+          "move": [
+            0,
+            4,
+            1,
+            4
+          ],
+          "visits": 42,
+          "attacker_win_rate": -0.47619047619047616
+        },
+        {
+          "move": [
+            1,
+            7,
+            1,
+            8
+          ],
+          "visits": 32,
+          "attacker_win_rate": -0.5625
+        },
+        {
+          "move": [
+            1,
+            7,
+            7,
+            7
+          ],
+          "visits": 32,
+          "attacker_win_rate": -0.5625
+        },
+        {
+          "move": [
+            5,
+            8,
+            5,
+            6
+          ],
+          "visits": 29,
+          "attacker_win_rate": -0.5862068965517241
+        }
+      ],
+      "chosen_move": [
+        0,
+        4,
+        2,
+        4
+      ],
+      "side": "attacker",
+      "board": [
+        "....AA...",
+        "A..A...A.",
+        "AK.......",
+        "....D....",
+        ".D.DX.D.A",
+        "A...D...A",
+        "......D..",
+        "...D.D...",
+        "...A.A..."
+      ],
+      "elapsed_seconds": 1.5001766681671143,
+      "remaining_seconds": 28.480448722839355,
+      "fallback_used": false,
+      "move_number_for_side": 21,
+      "ply": 41
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 4,
+      "nodes": 19996,
+      "score": 999999,
+      "candidates": [
+        {
+          "move": [
+            2,
+            1,
+            3,
+            1
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            4,
+            3,
+            2,
+            3
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            2,
+            1,
+            2,
+            2
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            2,
+            1,
+            0,
+            1
+          ],
+          "score": 999997
+        },
+        {
+          "move": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "score": -999998
+        }
+      ],
+      "chosen_move": [
+        2,
+        1,
+        3,
+        1
+      ],
+      "side": "defender",
+      "board": [
+        ".....A...",
+        "A..A...A.",
+        "AK..A....",
+        ".........",
+        ".D.DX.D.A",
+        "A...D...A",
+        "......D..",
+        "...D.D...",
+        "...A.A..."
+      ],
+      "elapsed_seconds": 1.1980047225952148,
+      "remaining_seconds": 22.743730783462524,
+      "fallback_used": false,
+      "move_number_for_side": 21,
+      "ply": 42
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 1194,
+      "candidates": [
+        {
+          "move": [
+            1,
+            3,
+            1,
+            2
+          ],
+          "visits": 28,
+          "attacker_win_rate": -0.5714285714285714
+        },
+        {
+          "move": [
+            4,
+            8,
+            1,
+            8
+          ],
+          "visits": 26,
+          "attacker_win_rate": -0.6153846153846154
+        },
+        {
+          "move": [
+            0,
+            5,
+            0,
+            0
+          ],
+          "visits": 26,
+          "attacker_win_rate": -0.6153846153846154
+        },
+        {
+          "move": [
+            5,
+            8,
+            5,
+            7
+          ],
+          "visits": 23,
+          "attacker_win_rate": -0.6521739130434783
+        },
+        {
+          "move": [
+            5,
+            0,
+            8,
+            0
+          ],
+          "visits": 23,
+          "attacker_win_rate": -0.6521739130434783
+        }
+      ],
+      "chosen_move": [
+        1,
+        3,
+        1,
+        2
+      ],
+      "side": "attacker",
+      "board": [
+        ".....A...",
+        "A..A...A.",
+        "A...A....",
+        ".K.......",
+        ".D.DX.D.A",
+        "A...D...A",
+        "......D..",
+        "...D.D...",
+        "...A.A..."
+      ],
+      "elapsed_seconds": 1.4241340160369873,
+      "remaining_seconds": 27.056314706802368,
+      "fallback_used": false,
+      "move_number_for_side": 22,
+      "ply": 43
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 3,
+      "nodes": 11168,
+      "score": 1000000,
+      "candidates": [
+        {
+          "move": [
+            3,
+            1,
+            3,
+            7
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            4,
+            1,
+            4,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            4,
+            1,
+            5,
+            1
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            4,
+            1,
+            6,
+            1
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            4,
+            1,
+            7,
+            1
+          ],
+          "score": 1000000
+        }
+      ],
+      "chosen_move": [
+        3,
+        1,
+        3,
+        7
+      ],
+      "side": "defender",
+      "board": [
+        ".....A...",
+        "A.A....A.",
+        "A...A....",
+        ".K.......",
+        ".D.DX.D.A",
+        "A...D...A",
+        "......D..",
+        "...D.D...",
+        "...A.A..."
+      ],
+      "elapsed_seconds": 1.137310266494751,
+      "remaining_seconds": 21.606420516967773,
+      "fallback_used": false,
+      "move_number_for_side": 22,
+      "ply": 44
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 1116,
+      "candidates": [
+        {
+          "move": [
+            2,
+            4,
+            2,
+            7
+          ],
+          "visits": 24,
+          "attacker_win_rate": -0.5833333333333334
+        },
+        {
+          "move": [
+            1,
+            7,
+            2,
+            7
+          ],
+          "visits": 24,
+          "attacker_win_rate": -0.5833333333333334
+        },
+        {
+          "move": [
+            5,
+            8,
+            5,
+            7
+          ],
+          "visits": 22,
+          "attacker_win_rate": -0.6363636363636364
+        },
+        {
+          "move": [
+            5,
+            0,
+            6,
+            0
+          ],
+          "visits": 22,
+          "attacker_win_rate": -0.6363636363636364
+        },
+        {
+          "move": [
+            2,
+            4,
+            3,
+            4
+          ],
+          "visits": 22,
+          "attacker_win_rate": -0.6363636363636364
+        }
+      ],
+      "chosen_move": [
+        2,
+        4,
+        2,
+        7
+      ],
+      "side": "attacker",
+      "board": [
+        ".....A...",
+        "A.A....A.",
+        "A...A....",
+        ".......K.",
+        ".D.DX.D.A",
+        "A...D...A",
+        "......D..",
+        "...D.D...",
+        "...A.A..."
+      ],
+      "elapsed_seconds": 1.3534362316131592,
+      "remaining_seconds": 25.70287847518921,
+      "fallback_used": false,
+      "move_number_for_side": 23,
+      "ply": 45
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 4,
+      "nodes": 17067,
+      "score": 999999,
+      "candidates": [
+        {
+          "move": [
+            3,
+            7,
+            3,
+            1
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            3,
+            7,
+            4,
+            7
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            3,
+            7,
+            5,
+            7
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            3,
+            7,
+            6,
+            7
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            3,
+            7,
+            7,
+            7
+          ],
+          "score": 999999
+        }
+      ],
+      "chosen_move": [
+        3,
+        7,
+        3,
+        1
+      ],
+      "side": "defender",
+      "board": [
+        ".....A...",
+        "A.A....A.",
+        "A......A.",
+        ".......K.",
+        ".D.DX.D.A",
+        "A...D...A",
+        "......D..",
+        "...D.D...",
+        "...A.A..."
+      ],
+      "elapsed_seconds": 1.0803775787353516,
+      "remaining_seconds": 20.526042938232422,
+      "fallback_used": false,
+      "move_number_for_side": 23,
+      "ply": 46
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 1149,
+      "candidates": [
+        {
+          "move": [
+            5,
+            0,
+            3,
+            0
+          ],
+          "visits": 24,
+          "attacker_win_rate": -0.5833333333333334
+        },
+        {
+          "move": [
+            1,
+            2,
+            3,
+            2
+          ],
+          "visits": 22,
+          "attacker_win_rate": -0.6363636363636364
+        },
+        {
+          "move": [
+            8,
+            3,
+            8,
+            4
+          ],
+          "visits": 19,
+          "attacker_win_rate": -0.6842105263157895
+        },
+        {
+          "move": [
+            2,
+            7,
+            7,
+            7
+          ],
+          "visits": 19,
+          "attacker_win_rate": -0.6842105263157895
+        },
+        {
+          "move": [
+            2,
+            7,
+            3,
+            7
+          ],
+          "visits": 19,
+          "attacker_win_rate": -0.6842105263157895
+        }
+      ],
+      "chosen_move": [
+        5,
+        0,
+        3,
+        0
+      ],
+      "side": "attacker",
+      "board": [
+        ".....A...",
+        "A.A....A.",
+        "A......A.",
+        ".K.......",
+        ".D.DX.D.A",
+        "A...D...A",
+        "......D..",
+        "...D.D...",
+        "...A.A..."
+      ],
+      "elapsed_seconds": 1.286078929901123,
+      "remaining_seconds": 24.416799545288086,
+      "fallback_used": false,
+      "move_number_for_side": 24,
+      "ply": 47
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 4,
+      "nodes": 13875,
+      "score": 999999,
+      "candidates": [
+        {
+          "move": [
+            3,
+            1,
+            3,
+            2
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            3,
+            1,
+            3,
+            6
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            3,
+            1,
+            3,
+            3
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            3,
+            1,
+            3,
+            4
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            3,
+            1,
+            3,
+            5
+          ],
+          "score": 999999
+        }
+      ],
+      "chosen_move": [
+        3,
+        1,
+        3,
+        2
+      ],
+      "side": "defender",
+      "board": [
+        ".....A...",
+        "A.A....A.",
+        "A......A.",
+        "AK.......",
+        ".D.DX.D.A",
+        "....D...A",
+        "......D..",
+        "...D.D...",
+        "...A.A..."
+      ],
+      "elapsed_seconds": 1.0264928340911865,
+      "remaining_seconds": 19.499550104141235,
+      "fallback_used": false,
+      "move_number_for_side": 24,
+      "ply": 48
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 839,
+      "candidates": [
+        {
+          "move": [
+            2,
+            7,
+            2,
+            1
+          ],
+          "visits": 25,
+          "attacker_win_rate": -0.52
+        },
+        {
+          "move": [
+            2,
+            0,
+            2,
+            2
+          ],
+          "visits": 25,
+          "attacker_win_rate": -0.52
+        },
+        {
+          "move": [
+            8,
+            3,
+            8,
+            2
+          ],
+          "visits": 23,
+          "attacker_win_rate": -0.5652173913043478
+        },
+        {
+          "move": [
+            1,
+            2,
+            1,
+            3
+          ],
+          "visits": 20,
+          "attacker_win_rate": -0.6
+        },
+        {
+          "move": [
+            2,
+            7,
+            2,
+            4
+          ],
+          "visits": 18,
+          "attacker_win_rate": -0.6666666666666666
+        }
+      ],
+      "chosen_move": [
+        2,
+        7,
+        2,
+        1
+      ],
+      "side": "attacker",
+      "board": [
+        ".....A...",
+        "A.A....A.",
+        "A......A.",
+        "A.K......",
+        ".D.DX.D.A",
+        "....D...A",
+        "......D..",
+        "...D.D...",
+        "...A.A..."
+      ],
+      "elapsed_seconds": 1.2217228412628174,
+      "remaining_seconds": 23.19507670402527,
+      "fallback_used": false,
+      "move_number_for_side": 25,
+      "ply": 49
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 3,
+      "nodes": 10925,
+      "score": 1000000,
+      "candidates": [
+        {
+          "move": [
+            3,
+            2,
+            7,
+            2
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            2,
+            3,
+            7
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            2,
+            4,
+            2
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            2,
+            5,
+            2
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            2,
+            6,
+            2
+          ],
+          "score": 1000000
+        }
+      ],
+      "chosen_move": [
+        3,
+        2,
+        7,
+        2
+      ],
+      "side": "defender",
+      "board": [
+        ".....A...",
+        "A.A....A.",
+        "AA.......",
+        "A.K......",
+        ".D.DX.D.A",
+        "....D...A",
+        "......D..",
+        "...D.D...",
+        "...A.A..."
+      ],
+      "elapsed_seconds": 0.9751701354980469,
+      "remaining_seconds": 18.52437996864319,
+      "fallback_used": false,
+      "move_number_for_side": 25,
+      "ply": 50
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 903,
+      "candidates": [
+        {
+          "move": [
+            3,
+            0,
+            3,
+            4
+          ],
+          "visits": 18,
+          "attacker_win_rate": -0.6666666666666666
+        },
+        {
+          "move": [
+            3,
+            0,
+            3,
+            1
+          ],
+          "visits": 18,
+          "attacker_win_rate": -0.6666666666666666
+        },
+        {
+          "move": [
+            5,
+            8,
+            8,
+            8
+          ],
+          "visits": 15,
+          "attacker_win_rate": -0.7333333333333333
+        },
+        {
+          "move": [
+            4,
+            8,
+            3,
+            8
+          ],
+          "visits": 15,
+          "attacker_win_rate": -0.7333333333333333
+        },
+        {
+          "move": [
+            3,
+            0,
+            7,
+            0
+          ],
+          "visits": 15,
+          "attacker_win_rate": -0.7333333333333333
+        }
+      ],
+      "chosen_move": [
+        3,
+        0,
+        3,
+        4
+      ],
+      "side": "attacker",
+      "board": [
+        ".....A...",
+        "A.A....A.",
+        "AA.......",
+        "A........",
+        ".D.DX.D.A",
+        "....D...A",
+        "......D..",
+        "..KD.D...",
+        "...A.A..."
+      ],
+      "elapsed_seconds": 1.1600682735443115,
+      "remaining_seconds": 22.035008430480957,
+      "fallback_used": false,
+      "move_number_for_side": 26,
+      "ply": 51
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 3,
+      "nodes": 7488,
+      "score": 1000000,
+      "candidates": [
+        {
+          "move": [
+            4,
+            1,
+            3,
+            1
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            4,
+            1,
+            4,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            4,
+            1,
+            5,
+            1
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            4,
+            1,
+            6,
+            1
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            4,
+            1,
+            7,
+            1
+          ],
+          "score": 1000000
+        }
+      ],
+      "chosen_move": [
+        4,
+        1,
+        3,
+        1
+      ],
+      "side": "defender",
+      "board": [
+        ".....A...",
+        "A.A....A.",
+        "AA.......",
+        "....A....",
+        ".D.DX.D.A",
+        "....D...A",
+        "......D..",
+        "..KD.D...",
+        "...A.A..."
+      ],
+      "elapsed_seconds": 0.9272274971008301,
+      "remaining_seconds": 17.59715247154236,
+      "fallback_used": false,
+      "move_number_for_side": 26,
+      "ply": 52
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 923,
+      "candidates": [
+        {
+          "move": [
+            2,
+            0,
+            8,
+            0
+          ],
+          "visits": 27,
+          "attacker_win_rate": -0.48148148148148145
+        },
+        {
+          "move": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "visits": 18,
+          "attacker_win_rate": -0.6666666666666666
+        },
+        {
+          "move": [
+            8,
+            3,
+            8,
+            2
+          ],
+          "visits": 15,
+          "attacker_win_rate": -0.7333333333333333
+        },
+        {
+          "move": [
+            5,
+            8,
+            8,
+            8
+          ],
+          "visits": 15,
+          "attacker_win_rate": -0.7333333333333333
+        },
+        {
+          "move": [
+            3,
+            4,
+            3,
+            3
+          ],
+          "visits": 15,
+          "attacker_win_rate": -0.7333333333333333
+        }
+      ],
+      "chosen_move": [
+        2,
+        0,
+        8,
+        0
+      ],
+      "side": "attacker",
+      "board": [
+        ".....A...",
+        "A.A....A.",
+        "AA.......",
+        ".D..A....",
+        "...DX.D.A",
+        "....D...A",
+        "......D..",
+        "..KD.D...",
+        "...A.A..."
+      ],
+      "elapsed_seconds": 1.1024186611175537,
+      "remaining_seconds": 20.932589769363403,
+      "fallback_used": false,
+      "move_number_for_side": 27,
+      "ply": 53
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 3,
+      "nodes": 6935,
+      "score": 1000000,
+      "candidates": [
+        {
+          "move": [
+            3,
+            1,
+            3,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            1,
+            4,
+            1
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            1,
+            5,
+            1
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            1,
+            6,
+            1
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            1,
+            7,
+            1
+          ],
+          "score": 1000000
+        }
+      ],
+      "chosen_move": [
+        3,
+        1,
+        3,
+        0
+      ],
+      "side": "defender",
+      "board": [
+        ".....A...",
+        "A.A....A.",
+        ".A.......",
+        ".D..A....",
+        "...DX.D.A",
+        "....D...A",
+        "......D..",
+        "..KD.D...",
+        "A..A.A..."
+      ],
+      "elapsed_seconds": 0.8802087306976318,
+      "remaining_seconds": 16.716943740844727,
+      "fallback_used": false,
+      "move_number_for_side": 27,
+      "ply": 54
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 834,
+      "candidates": [
+        {
+          "move": [
+            2,
+            1,
+            2,
+            0
+          ],
+          "visits": 18,
+          "attacker_win_rate": -0.5555555555555556
+        },
+        {
+          "move": [
+            0,
+            5,
+            2,
+            5
+          ],
+          "visits": 15,
+          "attacker_win_rate": -0.6
+        },
+        {
+          "move": [
+            5,
+            8,
+            5,
+            5
+          ],
+          "visits": 13,
+          "attacker_win_rate": -0.6923076923076923
+        },
+        {
+          "move": [
+            1,
+            7,
+            7,
+            7
+          ],
+          "visits": 13,
+          "attacker_win_rate": -0.6923076923076923
+        },
+        {
+          "move": [
+            1,
+            2,
+            5,
+            2
+          ],
+          "visits": 13,
+          "attacker_win_rate": -0.6923076923076923
+        }
+      ],
+      "chosen_move": [
+        2,
+        1,
+        2,
+        0
+      ],
+      "side": "attacker",
+      "board": [
+        ".....A...",
+        "A.A....A.",
+        ".A.......",
+        "D...A....",
+        "...DX.D.A",
+        "....D...A",
+        "......D..",
+        "..KD.D...",
+        "A..A.A..."
+      ],
+      "elapsed_seconds": 1.0469071865081787,
+      "remaining_seconds": 19.885682582855225,
+      "fallback_used": false,
+      "move_number_for_side": 28,
+      "ply": 55
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 3,
+      "nodes": 7442,
+      "score": 1000000,
+      "candidates": [
+        {
+          "move": [
+            3,
+            0,
+            4,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            5,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            6,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            7,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            3,
+            1
+          ],
+          "score": 1000000
+        }
+      ],
+      "chosen_move": [
+        3,
+        0,
+        4,
+        0
+      ],
+      "side": "defender",
+      "board": [
+        ".....A...",
+        "A.A....A.",
+        "A........",
+        "D...A....",
+        "...DX.D.A",
+        "....D...A",
+        "......D..",
+        "..KD.D...",
+        "A..A.A..."
+      ],
+      "elapsed_seconds": 0.8367371559143066,
+      "remaining_seconds": 15.88020658493042,
+      "fallback_used": false,
+      "move_number_for_side": 28,
+      "ply": 56
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 813,
+      "candidates": [
+        {
+          "move": [
+            8,
+            0,
+            8,
+            2
+          ],
+          "visits": 16,
+          "attacker_win_rate": -0.625
+        },
+        {
+          "move": [
+            2,
+            0,
+            2,
+            6
+          ],
+          "visits": 16,
+          "attacker_win_rate": -0.625
+        },
+        {
+          "move": [
+            0,
+            5,
+            0,
+            8
+          ],
+          "visits": 16,
+          "attacker_win_rate": -0.625
+        },
+        {
+          "move": [
+            8,
+            3,
+            8,
+            4
+          ],
+          "visits": 14,
+          "attacker_win_rate": -0.7142857142857143
+        },
+        {
+          "move": [
+            3,
+            4,
+            0,
+            4
+          ],
+          "visits": 14,
+          "attacker_win_rate": -0.7142857142857143
+        }
+      ],
+      "chosen_move": [
+        8,
+        0,
+        8,
+        2
+      ],
+      "side": "attacker",
+      "board": [
+        ".....A...",
+        "A.A....A.",
+        "A........",
+        "....A....",
+        "D..DX.D.A",
+        "....D...A",
+        "......D..",
+        "..KD.D...",
+        "A..A.A..."
+      ],
+      "elapsed_seconds": 0.9955029487609863,
+      "remaining_seconds": 18.89017963409424,
+      "fallback_used": false,
+      "move_number_for_side": 29,
+      "ply": 57
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 4,
+      "nodes": 13553,
+      "score": 999999,
+      "candidates": [
+        {
+          "move": [
+            4,
+            3,
+            4,
+            2
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            5,
+            4,
+            5,
+            2
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            6,
+            6,
+            6,
+            2
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            7,
+            2,
+            7,
+            1
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            7,
+            2,
+            6,
+            2
+          ],
+          "score": 999999
+        }
+      ],
+      "chosen_move": [
+        4,
+        3,
+        4,
+        2
+      ],
+      "side": "defender",
+      "board": [
+        ".....A...",
+        "A.A....A.",
+        "A........",
+        "....A....",
+        "D..DX.D.A",
+        "....D...A",
+        "......D..",
+        "..KD.D...",
+        "..AA.A..."
+      ],
+      "elapsed_seconds": 0.7949841022491455,
+      "remaining_seconds": 15.085222482681274,
+      "fallback_used": false,
+      "move_number_for_side": 29,
+      "ply": 58
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 642,
+      "candidates": [
+        {
+          "move": [
+            3,
+            4,
+            3,
+            3
+          ],
+          "visits": 14,
+          "attacker_win_rate": -0.5714285714285714
+        },
+        {
+          "move": [
+            1,
+            7,
+            1,
+            3
+          ],
+          "visits": 14,
+          "attacker_win_rate": -0.5714285714285714
+        },
+        {
+          "move": [
+            1,
+            7,
+            1,
+            4
+          ],
+          "visits": 14,
+          "attacker_win_rate": -0.5714285714285714
+        },
+        {
+          "move": [
+            1,
+            2,
+            1,
+            6
+          ],
+          "visits": 14,
+          "attacker_win_rate": -0.5714285714285714
+        },
+        {
+          "move": [
+            5,
+            8,
+            6,
+            8
+          ],
+          "visits": 12,
+          "attacker_win_rate": -0.6666666666666666
+        }
+      ],
+      "chosen_move": [
+        3,
+        4,
+        3,
+        3
+      ],
+      "side": "attacker",
+      "board": [
+        ".....A...",
+        "A.A....A.",
+        "A........",
+        "....A....",
+        "D.D.X.D.A",
+        "....D...A",
+        "......D..",
+        "..KD.D...",
+        "..AA.A..."
+      ],
+      "elapsed_seconds": 0.9456117153167725,
+      "remaining_seconds": 17.944567918777466,
+      "fallback_used": false,
+      "move_number_for_side": 30,
+      "ply": 59
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 3,
+      "nodes": 6641,
+      "score": 1000000,
+      "candidates": [
+        {
+          "move": [
+            4,
+            0,
+            3,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            4,
+            0,
+            5,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            4,
+            0,
+            6,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            4,
+            0,
+            8,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            4,
+            0,
+            4,
+            1
+          ],
+          "score": 1000000
+        }
+      ],
+      "chosen_move": [
+        4,
+        0,
+        3,
+        0
+      ],
+      "side": "defender",
+      "board": [
+        ".....A...",
+        "A.A....A.",
+        "A........",
+        "...A.....",
+        "D.D.X.D.A",
+        "....D...A",
+        "......D..",
+        "..KD.D...",
+        "..AA.A..."
+      ],
+      "elapsed_seconds": 0.7545790672302246,
+      "remaining_seconds": 14.33064341545105,
+      "fallback_used": false,
+      "move_number_for_side": 30,
+      "ply": 60
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 613,
+      "candidates": [
+        {
+          "move": [
+            5,
+            8,
+            5,
+            5
+          ],
+          "visits": 21,
+          "attacker_win_rate": -0.3333333333333333
+        },
+        {
+          "move": [
+            1,
+            7,
+            1,
+            5
+          ],
+          "visits": 17,
+          "attacker_win_rate": -0.4117647058823529
+        },
+        {
+          "move": [
+            3,
+            3,
+            3,
+            7
+          ],
+          "visits": 13,
+          "attacker_win_rate": -0.5384615384615384
+        },
+        {
+          "move": [
+            2,
+            0,
+            2,
+            1
+          ],
+          "visits": 13,
+          "attacker_win_rate": -0.5384615384615384
+        },
+        {
+          "move": [
+            0,
+            5,
+            6,
+            5
+          ],
+          "visits": 13,
+          "attacker_win_rate": -0.5384615384615384
+        }
+      ],
+      "chosen_move": [
+        5,
+        8,
+        5,
+        5
+      ],
+      "side": "attacker",
+      "board": [
+        ".....A...",
+        "A.A....A.",
+        "A........",
+        "D..A.....",
+        "..D.X.D.A",
+        "....D...A",
+        "......D..",
+        "..KD.D...",
+        "..AA.A..."
+      ],
+      "elapsed_seconds": 0.897674560546875,
+      "remaining_seconds": 17.04689335823059,
+      "fallback_used": false,
+      "move_number_for_side": 31,
+      "ply": 61
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 3,
+      "nodes": 6064,
+      "score": 1000000,
+      "candidates": [
+        {
+          "move": [
+            4,
+            6,
+            5,
+            6
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            6,
+            6,
+            5,
+            6
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            4,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            5,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            6,
+            0
+          ],
+          "score": 1000000
+        }
+      ],
+      "chosen_move": [
+        4,
+        6,
+        5,
+        6
+      ],
+      "side": "defender",
+      "board": [
+        ".....A...",
+        "A.A....A.",
+        "A........",
+        "D..A.....",
+        "..D.X.D.A",
+        "....DA...",
+        "......D..",
+        "..KD.D...",
+        "..AA.A..."
+      ],
+      "elapsed_seconds": 0.7173078060150146,
+      "remaining_seconds": 13.613335609436035,
+      "fallback_used": false,
+      "move_number_for_side": 31,
+      "ply": 62
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 608,
+      "candidates": [
+        {
+          "move": [
+            0,
+            5,
+            0,
+            1
+          ],
+          "visits": 15,
+          "attacker_win_rate": -0.4666666666666667
+        },
+        {
+          "move": [
+            3,
+            3,
+            3,
+            7
+          ],
+          "visits": 13,
+          "attacker_win_rate": -0.5384615384615384
+        },
+        {
+          "move": [
+            3,
+            3,
+            3,
+            1
+          ],
+          "visits": 13,
+          "attacker_win_rate": -0.5384615384615384
+        },
+        {
+          "move": [
+            8,
+            5,
+            8,
+            8
+          ],
+          "visits": 11,
+          "attacker_win_rate": -0.6363636363636364
+        },
+        {
+          "move": [
+            4,
+            8,
+            4,
+            5
+          ],
+          "visits": 11,
+          "attacker_win_rate": -0.6363636363636364
+        }
+      ],
+      "chosen_move": [
+        0,
+        5,
+        0,
+        1
+      ],
+      "side": "attacker",
+      "board": [
+        ".....A...",
+        "A.A....A.",
+        "A........",
+        "D..A.....",
+        "..D.X...A",
+        "....D.D..",
+        "......D..",
+        "..KD.D...",
+        "..AA.A..."
+      ],
+      "elapsed_seconds": 0.8533029556274414,
+      "remaining_seconds": 16.19359040260315,
+      "fallback_used": false,
+      "move_number_for_side": 32,
+      "ply": 63
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 3,
+      "nodes": 7573,
+      "score": 1000000,
+      "candidates": [
+        {
+          "move": [
+            5,
+            4,
+            5,
+            1
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            5,
+            4,
+            5,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            5,
+            4,
+            6,
+            4
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            5,
+            4,
+            7,
+            4
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            5,
+            4,
+            8,
+            4
+          ],
+          "score": 1000000
+        }
+      ],
+      "chosen_move": [
+        5,
+        4,
+        5,
+        1
+      ],
+      "side": "defender",
+      "board": [
+        ".A.......",
+        "A.A....A.",
+        "A........",
+        "D..A.....",
+        "..D.X...A",
+        "....D.D..",
+        "......D..",
+        "..KD.D...",
+        "..AA.A..."
+      ],
+      "elapsed_seconds": 0.6817214488983154,
+      "remaining_seconds": 12.93161416053772,
+      "fallback_used": false,
+      "move_number_for_side": 32,
+      "ply": 64
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 548,
+      "candidates": [
+        {
+          "move": [
+            1,
+            7,
+            1,
+            4
+          ],
+          "visits": 13,
+          "attacker_win_rate": -0.5384615384615384
+        },
+        {
+          "move": [
+            4,
+            8,
+            8,
+            8
+          ],
+          "visits": 11,
+          "attacker_win_rate": -0.6363636363636364
+        },
+        {
+          "move": [
+            4,
+            8,
+            4,
+            7
+          ],
+          "visits": 11,
+          "attacker_win_rate": -0.6363636363636364
+        },
+        {
+          "move": [
+            3,
+            3,
+            3,
+            4
+          ],
+          "visits": 11,
+          "attacker_win_rate": -0.6363636363636364
+        },
+        {
+          "move": [
+            3,
+            3,
+            6,
+            3
+          ],
+          "visits": 11,
+          "attacker_win_rate": -0.6363636363636364
+        }
+      ],
+      "chosen_move": [
+        1,
+        7,
+        1,
+        4
+      ],
+      "side": "attacker",
+      "board": [
+        ".A.......",
+        "A.A....A.",
+        "A........",
+        "D..A.....",
+        "..D.X...A",
+        ".D....D..",
+        "......D..",
+        "..KD.D...",
+        "..AA.A..."
+      ],
+      "elapsed_seconds": 0.8103322982788086,
+      "remaining_seconds": 15.38325810432434,
+      "fallback_used": false,
+      "move_number_for_side": 33,
+      "ply": 65
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 3,
+      "nodes": 6854,
+      "score": 1000000,
+      "candidates": [
+        {
+          "move": [
+            3,
+            0,
+            4,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            5,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            6,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            8,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            3,
+            1
+          ],
+          "score": 1000000
+        }
+      ],
+      "chosen_move": [
+        3,
+        0,
+        4,
+        0
+      ],
+      "side": "defender",
+      "board": [
+        ".A.......",
+        "A.A.A....",
+        "A........",
+        "D..A.....",
+        "..D.X...A",
+        ".D....D..",
+        "......D..",
+        "..KD.D...",
+        "..AA.A..."
+      ],
+      "elapsed_seconds": 0.6469736099243164,
+      "remaining_seconds": 12.284640550613403,
+      "fallback_used": false,
+      "move_number_for_side": 33,
+      "ply": 66
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 590,
+      "candidates": [
+        {
+          "move": [
+            4,
+            8,
+            8,
+            8
+          ],
+          "visits": 13,
+          "attacker_win_rate": -0.5384615384615384
+        },
+        {
+          "move": [
+            4,
+            8,
+            6,
+            8
+          ],
+          "visits": 13,
+          "attacker_win_rate": -0.5384615384615384
+        },
+        {
+          "move": [
+            3,
+            3,
+            0,
+            3
+          ],
+          "visits": 13,
+          "attacker_win_rate": -0.5384615384615384
+        },
+        {
+          "move": [
+            2,
+            0,
+            3,
+            0
+          ],
+          "visits": 13,
+          "attacker_win_rate": -0.5384615384615384
+        },
+        {
+          "move": [
+            1,
+            4,
+            7,
+            4
+          ],
+          "visits": 13,
+          "attacker_win_rate": -0.5384615384615384
+        }
+      ],
+      "chosen_move": [
+        4,
+        8,
+        8,
+        8
+      ],
+      "side": "attacker",
+      "board": [
+        ".A.......",
+        "A.A.A....",
+        "A........",
+        "...A.....",
+        "D.D.X...A",
+        ".D....D..",
+        "......D..",
+        "..KD.D...",
+        "..AA.A..."
+      ],
+      "elapsed_seconds": 0.7702353000640869,
+      "remaining_seconds": 14.613022804260254,
+      "fallback_used": false,
+      "move_number_for_side": 34,
+      "ply": 67
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 3,
+      "nodes": 7097,
+      "score": 1000000,
+      "candidates": [
+        {
+          "move": [
+            4,
+            0,
+            3,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            4,
+            0,
+            5,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            4,
+            0,
+            6,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            4,
+            0,
+            8,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            4,
+            0,
+            4,
+            1
+          ],
+          "score": 1000000
+        }
+      ],
+      "chosen_move": [
+        4,
+        0,
+        3,
+        0
+      ],
+      "side": "defender",
+      "board": [
+        ".A.......",
+        "A.A.A....",
+        "A........",
+        "...A.....",
+        "D.D.X....",
+        ".D....D..",
+        "......D..",
+        "..KD.D...",
+        "..AA.A..A"
+      ],
+      "elapsed_seconds": 0.6143755912780762,
+      "remaining_seconds": 11.670264959335327,
+      "fallback_used": false,
+      "move_number_for_side": 34,
+      "ply": 68
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 563,
+      "candidates": [
+        {
+          "move": [
+            8,
+            8,
+            7,
+            8
+          ],
+          "visits": 16,
+          "attacker_win_rate": -0.5
+        },
+        {
+          "move": [
+            8,
+            5,
+            8,
+            4
+          ],
+          "visits": 16,
+          "attacker_win_rate": -0.5
+        },
+        {
+          "move": [
+            1,
+            4,
+            8,
+            4
+          ],
+          "visits": 16,
+          "attacker_win_rate": -0.5
+        },
+        {
+          "move": [
+            8,
+            8,
+            6,
+            8
+          ],
+          "visits": 14,
+          "attacker_win_rate": -0.5714285714285714
+        },
+        {
+          "move": [
+            1,
+            4,
+            1,
+            8
+          ],
+          "visits": 14,
+          "attacker_win_rate": -0.5714285714285714
+        }
+      ],
+      "chosen_move": [
+        8,
+        8,
+        7,
+        8
+      ],
+      "side": "attacker",
+      "board": [
+        ".A.......",
+        "A.A.A....",
+        "A........",
+        "D..A.....",
+        "..D.X....",
+        ".D....D..",
+        "......D..",
+        "..KD.D...",
+        "..AA.A..A"
+      ],
+      "elapsed_seconds": 0.7310342788696289,
+      "remaining_seconds": 13.881988525390625,
+      "fallback_used": false,
+      "move_number_for_side": 35,
+      "ply": 69
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 3,
+      "nodes": 6943,
+      "score": 1000000,
+      "candidates": [
+        {
+          "move": [
+            3,
+            0,
+            4,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            5,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            6,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            8,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            3,
+            1
+          ],
+          "score": 1000000
+        }
+      ],
+      "chosen_move": [
+        3,
+        0,
+        4,
+        0
+      ],
+      "side": "defender",
+      "board": [
+        ".A.......",
+        "A.A.A....",
+        "A........",
+        "D..A.....",
+        "..D.X....",
+        ".D....D..",
+        "......D..",
+        "..KD.D..A",
+        "..AA.A..."
+      ],
+      "elapsed_seconds": 0.5839643478393555,
+      "remaining_seconds": 11.086300611495972,
+      "fallback_used": false,
+      "move_number_for_side": 35,
+      "ply": 70
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 495,
+      "candidates": [
+        {
+          "move": [
+            1,
+            4,
+            1,
+            7
+          ],
+          "visits": 12,
+          "attacker_win_rate": -0.5
+        },
+        {
+          "move": [
+            1,
+            4,
+            6,
+            4
+          ],
+          "visits": 12,
+          "attacker_win_rate": -0.5
+        },
+        {
+          "move": [
+            8,
+            3,
+            8,
+            4
+          ],
+          "visits": 10,
+          "attacker_win_rate": -0.6
+        },
+        {
+          "move": [
+            3,
+            3,
+            3,
+            6
+          ],
+          "visits": 10,
+          "attacker_win_rate": -0.6
+        },
+        {
+          "move": [
+            3,
+            3,
+            6,
+            3
+          ],
+          "visits": 10,
+          "attacker_win_rate": -0.6
+        }
+      ],
+      "chosen_move": [
+        1,
+        4,
+        1,
+        7
+      ],
+      "side": "attacker",
+      "board": [
+        ".A.......",
+        "A.A.A....",
+        "A........",
+        "...A.....",
+        "D.D.X....",
+        ".D....D..",
+        "......D..",
+        "..KD.D..A",
+        "..AA.A..."
+      ],
+      "elapsed_seconds": 0.6958146095275879,
+      "remaining_seconds": 13.186173915863037,
+      "fallback_used": false,
+      "move_number_for_side": 36,
+      "ply": 71
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 3,
+      "nodes": 6489,
+      "score": 1000000,
+      "candidates": [
+        {
+          "move": [
+            4,
+            0,
+            3,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            4,
+            0,
+            5,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            4,
+            0,
+            6,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            4,
+            0,
+            8,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            4,
+            0,
+            4,
+            1
+          ],
+          "score": 1000000
+        }
+      ],
+      "chosen_move": [
+        4,
+        0,
+        3,
+        0
+      ],
+      "side": "defender",
+      "board": [
+        ".A.......",
+        "A.A....A.",
+        "A........",
+        "...A.....",
+        "D.D.X....",
+        ".D....D..",
+        "......D..",
+        "..KD.D..A",
+        "..AA.A..."
+      ],
+      "elapsed_seconds": 0.5550148487091064,
+      "remaining_seconds": 10.531285762786865,
+      "fallback_used": false,
+      "move_number_for_side": 36,
+      "ply": 72
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 488,
+      "candidates": [
+        {
+          "move": [
+            7,
+            8,
+            5,
+            8
+          ],
+          "visits": 12,
+          "attacker_win_rate": -0.5
+        },
+        {
+          "move": [
+            7,
+            8,
+            8,
+            8
+          ],
+          "visits": 10,
+          "attacker_win_rate": -0.6
+        },
+        {
+          "move": [
+            3,
+            3,
+            6,
+            3
+          ],
+          "visits": 10,
+          "attacker_win_rate": -0.6
+        },
+        {
+          "move": [
+            3,
+            3,
+            3,
+            1
+          ],
+          "visits": 10,
+          "attacker_win_rate": -0.6
+        },
+        {
+          "move": [
+            2,
+            0,
+            2,
+            2
+          ],
+          "visits": 10,
+          "attacker_win_rate": -0.6
+        }
+      ],
+      "chosen_move": [
+        7,
+        8,
+        5,
+        8
+      ],
+      "side": "attacker",
+      "board": [
+        ".A.......",
+        "A.A....A.",
+        "A........",
+        "D..A.....",
+        "..D.X....",
+        ".D....D..",
+        "......D..",
+        "..KD.D..A",
+        "..AA.A..."
+      ],
+      "elapsed_seconds": 0.6600022315979004,
+      "remaining_seconds": 12.526171684265137,
+      "fallback_used": false,
+      "move_number_for_side": 37,
+      "ply": 73
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 3,
+      "nodes": 6527,
+      "score": 1000000,
+      "candidates": [
+        {
+          "move": [
+            3,
+            0,
+            4,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            5,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            6,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            8,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            3,
+            1
+          ],
+          "score": 1000000
+        }
+      ],
+      "chosen_move": [
+        3,
+        0,
+        4,
+        0
+      ],
+      "side": "defender",
+      "board": [
+        ".A.......",
+        "A.A....A.",
+        "A........",
+        "D..A.....",
+        "..D.X....",
+        ".D....D.A",
+        "......D..",
+        "..KD.D...",
+        "..AA.A..."
+      ],
+      "elapsed_seconds": 0.5270340442657471,
+      "remaining_seconds": 10.004251718521118,
+      "fallback_used": false,
+      "move_number_for_side": 37,
+      "ply": 74
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 459,
+      "candidates": [
+        {
+          "move": [
+            2,
+            0,
+            2,
+            2
+          ],
+          "visits": 11,
+          "attacker_win_rate": -0.45454545454545453
+        },
+        {
+          "move": [
+            1,
+            7,
+            0,
+            7
+          ],
+          "visits": 11,
+          "attacker_win_rate": -0.45454545454545453
+        },
+        {
+          "move": [
+            0,
+            1,
+            0,
+            7
+          ],
+          "visits": 11,
+          "attacker_win_rate": -0.45454545454545453
+        },
+        {
+          "move": [
+            5,
+            8,
+            3,
+            8
+          ],
+          "visits": 10,
+          "attacker_win_rate": -0.6
+        },
+        {
+          "move": [
+            5,
+            8,
+            4,
+            8
+          ],
+          "visits": 10,
+          "attacker_win_rate": -0.6
+        }
+      ],
+      "chosen_move": [
+        2,
+        0,
+        2,
+        2
+      ],
+      "side": "attacker",
+      "board": [
+        ".A.......",
+        "A.A....A.",
+        "A........",
+        "...A.....",
+        "D.D.X....",
+        ".D....D.A",
+        "......D..",
+        "..KD.D...",
+        "..AA.A..."
+      ],
+      "elapsed_seconds": 0.6264133453369141,
+      "remaining_seconds": 11.899758338928223,
+      "fallback_used": false,
+      "move_number_for_side": 38,
+      "ply": 75
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 3,
+      "nodes": 5909,
+      "score": 1000000,
+      "candidates": [
+        {
+          "move": [
+            4,
+            0,
+            3,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            4,
+            0,
+            2,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            4,
+            0,
+            5,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            4,
+            0,
+            6,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            4,
+            0,
+            8,
+            0
+          ],
+          "score": 1000000
+        }
+      ],
+      "chosen_move": [
+        4,
+        0,
+        3,
+        0
+      ],
+      "side": "defender",
+      "board": [
+        ".A.......",
+        "A.A....A.",
+        "..A......",
+        "...A.....",
+        "D.D.X....",
+        ".D....D.A",
+        "......D..",
+        "..KD.D...",
+        "..AA.A..."
+      ],
+      "elapsed_seconds": 0.5009901523590088,
+      "remaining_seconds": 9.50326156616211,
+      "fallback_used": false,
+      "move_number_for_side": 38,
+      "ply": 76
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 416,
+      "candidates": [
+        {
+          "move": [
+            1,
+            7,
+            2,
+            7
+          ],
+          "visits": 10,
+          "attacker_win_rate": -0.6
+        },
+        {
+          "move": [
+            8,
+            5,
+            8,
+            8
+          ],
+          "visits": 8,
+          "attacker_win_rate": -0.75
+        },
+        {
+          "move": [
+            8,
+            5,
+            8,
+            7
+          ],
+          "visits": 8,
+          "attacker_win_rate": -0.75
+        },
+        {
+          "move": [
+            8,
+            5,
+            8,
+            6
+          ],
+          "visits": 8,
+          "attacker_win_rate": -0.75
+        },
+        {
+          "move": [
+            5,
+            8,
+            8,
+            8
+          ],
+          "visits": 8,
+          "attacker_win_rate": -0.75
+        }
+      ],
+      "chosen_move": [
+        1,
+        7,
+        2,
+        7
+      ],
+      "side": "attacker",
+      "board": [
+        ".A.......",
+        "A.A....A.",
+        "..A......",
+        "D..A.....",
+        "..D.X....",
+        ".D....D.A",
+        "......D..",
+        "..KD.D...",
+        "..AA.A..."
+      ],
+      "elapsed_seconds": 0.595146894454956,
+      "remaining_seconds": 11.304611444473267,
+      "fallback_used": false,
+      "move_number_for_side": 39,
+      "ply": 77
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 3,
+      "nodes": 6242,
+      "score": 1000000,
+      "candidates": [
+        {
+          "move": [
+            3,
+            0,
+            2,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            4,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            5,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            6,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            8,
+            0
+          ],
+          "score": 1000000
+        }
+      ],
+      "chosen_move": [
+        3,
+        0,
+        2,
+        0
+      ],
+      "side": "defender",
+      "board": [
+        ".A.......",
+        "A.A......",
+        "..A....A.",
+        "D..A.....",
+        "..D.X....",
+        ".D....D.A",
+        "......D..",
+        "..KD.D...",
+        "..AA.A..."
+      ],
+      "elapsed_seconds": 0.47533082962036133,
+      "remaining_seconds": 9.027930736541748,
+      "fallback_used": false,
+      "move_number_for_side": 39,
+      "ply": 78
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 425,
+      "candidates": [
+        {
+          "move": [
+            3,
+            3,
+            3,
+            2
+          ],
+          "visits": 11,
+          "attacker_win_rate": -0.45454545454545453
+        },
+        {
+          "move": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "visits": 11,
+          "attacker_win_rate": -0.45454545454545453
+        },
+        {
+          "move": [
+            5,
+            8,
+            1,
+            8
+          ],
+          "visits": 10,
+          "attacker_win_rate": -0.6
+        },
+        {
+          "move": [
+            0,
+            1,
+            0,
+            8
+          ],
+          "visits": 10,
+          "attacker_win_rate": -0.6
+        },
+        {
+          "move": [
+            8,
+            5,
+            8,
+            8
+          ],
+          "visits": 8,
+          "attacker_win_rate": -0.75
+        }
+      ],
+      "chosen_move": [
+        3,
+        3,
+        3,
+        2
+      ],
+      "side": "attacker",
+      "board": [
+        ".A.......",
+        "A.A......",
+        "D.A....A.",
+        "...A.....",
+        "..D.X....",
+        ".D....D.A",
+        "......D..",
+        "..KD.D...",
+        "..AA.A..."
+      ],
+      "elapsed_seconds": 0.5673937797546387,
+      "remaining_seconds": 10.737217664718628,
+      "fallback_used": false,
+      "move_number_for_side": 40,
+      "ply": 79
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 3,
+      "nodes": 6077,
+      "score": 1000000,
+      "candidates": [
+        {
+          "move": [
+            2,
+            0,
+            3,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            2,
+            0,
+            4,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            2,
+            0,
+            5,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            2,
+            0,
+            6,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            2,
+            0,
+            2,
+            1
+          ],
+          "score": 1000000
+        }
+      ],
+      "chosen_move": [
+        2,
+        0,
+        3,
+        0
+      ],
+      "side": "defender",
+      "board": [
+        ".A.......",
+        "A.A......",
+        "D.A....A.",
+        "..A......",
+        "..D.X....",
+        ".D....D.A",
+        "......D..",
+        "..KD.D...",
+        "..AA.A..."
+      ],
+      "elapsed_seconds": 0.4524106979370117,
+      "remaining_seconds": 8.575520038604736,
+      "fallback_used": false,
+      "move_number_for_side": 40,
+      "ply": 80
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 398,
+      "candidates": [
+        {
+          "move": [
+            2,
+            7,
+            1,
+            7
+          ],
+          "visits": 13,
+          "attacker_win_rate": -0.38461538461538464
+        },
+        {
+          "move": [
+            2,
+            7,
+            2,
+            4
+          ],
+          "visits": 11,
+          "attacker_win_rate": -0.45454545454545453
+        },
+        {
+          "move": [
+            1,
+            2,
+            0,
+            2
+          ],
+          "visits": 11,
+          "attacker_win_rate": -0.45454545454545453
+        },
+        {
+          "move": [
+            8,
+            2,
+            8,
+            1
+          ],
+          "visits": 10,
+          "attacker_win_rate": -0.6
+        },
+        {
+          "move": [
+            2,
+            7,
+            3,
+            7
+          ],
+          "visits": 10,
+          "attacker_win_rate": -0.6
+        }
+      ],
+      "chosen_move": [
+        2,
+        7,
+        1,
+        7
+      ],
+      "side": "attacker",
+      "board": [
+        ".A.......",
+        "A.A......",
+        "..A....A.",
+        "D.A......",
+        "..D.X....",
+        ".D....D.A",
+        "......D..",
+        "..KD.D...",
+        "..AA.A..."
+      ],
+      "elapsed_seconds": 0.5377628803253174,
+      "remaining_seconds": 10.19945478439331,
+      "fallback_used": false,
+      "move_number_for_side": 41,
+      "ply": 81
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 3,
+      "nodes": 6067,
+      "score": 1000000,
+      "candidates": [
+        {
+          "move": [
+            3,
+            0,
+            2,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            4,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            5,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            6,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            3,
+            1
+          ],
+          "score": 1000000
+        }
+      ],
+      "chosen_move": [
+        3,
+        0,
+        2,
+        0
+      ],
+      "side": "defender",
+      "board": [
+        ".A.......",
+        "A.A....A.",
+        "..A......",
+        "D.A......",
+        "..D.X....",
+        ".D....D.A",
+        "......D..",
+        "..KD.D...",
+        "..AA.A..."
+      ],
+      "elapsed_seconds": 0.4296905994415283,
+      "remaining_seconds": 8.145829439163208,
+      "fallback_used": false,
+      "move_number_for_side": 41,
+      "ply": 82
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 355,
+      "candidates": [
+        {
+          "move": [
+            1,
+            7,
+            3,
+            7
+          ],
+          "visits": 10,
+          "attacker_win_rate": -0.4
+        },
+        {
+          "move": [
+            1,
+            7,
+            1,
+            5
+          ],
+          "visits": 10,
+          "attacker_win_rate": -0.4
+        },
+        {
+          "move": [
+            0,
+            1,
+            0,
+            5
+          ],
+          "visits": 10,
+          "attacker_win_rate": -0.4
+        },
+        {
+          "move": [
+            8,
+            2,
+            8,
+            1
+          ],
+          "visits": 9,
+          "attacker_win_rate": -0.5555555555555556
+        },
+        {
+          "move": [
+            3,
+            2,
+            3,
+            3
+          ],
+          "visits": 9,
+          "attacker_win_rate": -0.5555555555555556
+        }
+      ],
+      "chosen_move": [
+        1,
+        7,
+        3,
+        7
+      ],
+      "side": "attacker",
+      "board": [
+        ".A.......",
+        "A.A....A.",
+        "D.A......",
+        "..A......",
+        "..D.X....",
+        ".D....D.A",
+        "......D..",
+        "..KD.D...",
+        "..AA.A..."
+      ],
+      "elapsed_seconds": 0.5119941234588623,
+      "remaining_seconds": 9.687460660934448,
+      "fallback_used": false,
+      "move_number_for_side": 42,
+      "ply": 83
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 3,
+      "nodes": 5776,
+      "score": 1000000,
+      "candidates": [
+        {
+          "move": [
+            2,
+            0,
+            3,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            2,
+            0,
+            4,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            2,
+            0,
+            5,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            2,
+            0,
+            6,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            2,
+            0,
+            2,
+            1
+          ],
+          "score": 1000000
+        }
+      ],
+      "chosen_move": [
+        2,
+        0,
+        3,
+        0
+      ],
+      "side": "defender",
+      "board": [
+        ".A.......",
+        "A.A......",
+        "D.A......",
+        "..A....A.",
+        "..D.X....",
+        ".D....D.A",
+        "......D..",
+        "..KD.D...",
+        "..AA.A..."
+      ],
+      "elapsed_seconds": 0.4085266590118408,
+      "remaining_seconds": 7.737302780151367,
+      "fallback_used": false,
+      "move_number_for_side": 42,
+      "ply": 84
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 339,
+      "candidates": [
+        {
+          "move": [
+            3,
+            7,
+            3,
+            6
+          ],
+          "visits": 9,
+          "attacker_win_rate": -0.5555555555555556
+        },
+        {
+          "move": [
+            3,
+            2,
+            3,
+            6
+          ],
+          "visits": 9,
+          "attacker_win_rate": -0.5555555555555556
+        },
+        {
+          "move": [
+            8,
+            5,
+            8,
+            7
+          ],
+          "visits": 7,
+          "attacker_win_rate": -0.7142857142857143
+        },
+        {
+          "move": [
+            8,
+            5,
+            8,
+            4
+          ],
+          "visits": 7,
+          "attacker_win_rate": -0.7142857142857143
+        },
+        {
+          "move": [
+            8,
+            2,
+            8,
+            0
+          ],
+          "visits": 7,
+          "attacker_win_rate": -0.7142857142857143
+        }
+      ],
+      "chosen_move": [
+        3,
+        7,
+        3,
+        6
+      ],
+      "side": "attacker",
+      "board": [
+        ".A.......",
+        "A.A......",
+        "..A......",
+        "D.A....A.",
+        "..D.X....",
+        ".D....D.A",
+        "......D..",
+        "..KD.D...",
+        "..AA.A..."
+      ],
+      "elapsed_seconds": 0.48575663566589355,
+      "remaining_seconds": 9.201704025268555,
+      "fallback_used": false,
+      "move_number_for_side": 43,
+      "ply": 85
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 3,
+      "nodes": 5502,
+      "score": 1000000,
+      "candidates": [
+        {
+          "move": [
+            3,
+            0,
+            2,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            4,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            5,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            6,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            3,
+            1
+          ],
+          "score": 1000000
+        }
+      ],
+      "chosen_move": [
+        3,
+        0,
+        2,
+        0
+      ],
+      "side": "defender",
+      "board": [
+        ".A.......",
+        "A.A......",
+        "..A......",
+        "D.A...A..",
+        "..D.X....",
+        ".D....D.A",
+        "......D..",
+        "..KD.D...",
+        "..AA.A..."
+      ],
+      "elapsed_seconds": 0.38770270347595215,
+      "remaining_seconds": 7.349600076675415,
+      "fallback_used": false,
+      "move_number_for_side": 43,
+      "ply": 86
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 371,
+      "candidates": [
+        {
+          "move": [
+            2,
+            2,
+            2,
+            5
+          ],
+          "visits": 12,
+          "attacker_win_rate": -0.5
+        },
+        {
+          "move": [
+            3,
+            6,
+            4,
+            6
+          ],
+          "visits": 10,
+          "attacker_win_rate": -0.6
+        },
+        {
+          "move": [
+            1,
+            2,
+            1,
+            6
+          ],
+          "visits": 10,
+          "attacker_win_rate": -0.6
+        },
+        {
+          "move": [
+            8,
+            5,
+            8,
+            8
+          ],
+          "visits": 8,
+          "attacker_win_rate": -0.75
+        },
+        {
+          "move": [
+            8,
+            5,
+            8,
+            6
+          ],
+          "visits": 8,
+          "attacker_win_rate": -0.75
+        }
+      ],
+      "chosen_move": [
+        2,
+        2,
+        2,
+        5
+      ],
+      "side": "attacker",
+      "board": [
+        ".A.......",
+        "A.A......",
+        "D.A......",
+        "..A...A..",
+        "..D.X....",
+        ".D....D.A",
+        "......D..",
+        "..KD.D...",
+        "..AA.A..."
+      ],
+      "elapsed_seconds": 0.46137070655822754,
+      "remaining_seconds": 8.740333318710327,
+      "fallback_used": false,
+      "move_number_for_side": 44,
+      "ply": 87
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 3,
+      "nodes": 5279,
+      "score": 1000000,
+      "candidates": [
+        {
+          "move": [
+            2,
+            0,
+            3,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            2,
+            0,
+            4,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            2,
+            0,
+            5,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            2,
+            0,
+            6,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            2,
+            0,
+            8,
+            0
+          ],
+          "score": 1000000
+        }
+      ],
+      "chosen_move": [
+        2,
+        0,
+        3,
+        0
+      ],
+      "side": "defender",
+      "board": [
+        ".A.......",
+        "A.A......",
+        "D....A...",
+        "..A...A..",
+        "..D.X....",
+        ".D....D.A",
+        "......D..",
+        "..KD.D...",
+        "..AA.A..."
+      ],
+      "elapsed_seconds": 0.3687772750854492,
+      "remaining_seconds": 6.980822801589966,
+      "fallback_used": false,
+      "move_number_for_side": 44,
+      "ply": 88
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 341,
+      "candidates": [
+        {
+          "move": [
+            3,
+            6,
+            3,
+            4
+          ],
+          "visits": 10,
+          "attacker_win_rate": -0.4
+        },
+        {
+          "move": [
+            5,
+            8,
+            3,
+            8
+          ],
+          "visits": 9,
+          "attacker_win_rate": -0.5555555555555556
+        },
+        {
+          "move": [
+            3,
+            6,
+            2,
+            6
+          ],
+          "visits": 9,
+          "attacker_win_rate": -0.5555555555555556
+        },
+        {
+          "move": [
+            2,
+            5,
+            2,
+            6
+          ],
+          "visits": 9,
+          "attacker_win_rate": -0.5555555555555556
+        },
+        {
+          "move": [
+            2,
+            5,
+            2,
+            0
+          ],
+          "visits": 9,
+          "attacker_win_rate": -0.5555555555555556
+        }
+      ],
+      "chosen_move": [
+        3,
+        6,
+        3,
+        4
+      ],
+      "side": "attacker",
+      "board": [
+        ".A.......",
+        "A.A......",
+        ".....A...",
+        "D.A...A..",
+        "..D.X....",
+        ".D....D.A",
+        "......D..",
+        "..KD.D...",
+        "..AA.A..."
+      ],
+      "elapsed_seconds": 0.4373173713684082,
+      "remaining_seconds": 8.303015947341919,
+      "fallback_used": false,
+      "move_number_for_side": 45,
+      "ply": 89
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 3,
+      "nodes": 5231,
+      "score": 1000000,
+      "candidates": [
+        {
+          "move": [
+            3,
+            0,
+            2,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            4,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            5,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            6,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            8,
+            0
+          ],
+          "score": 1000000
+        }
+      ],
+      "chosen_move": [
+        3,
+        0,
+        2,
+        0
+      ],
+      "side": "defender",
+      "board": [
+        ".A.......",
+        "A.A......",
+        ".....A...",
+        "D.A.A....",
+        "..D.X....",
+        ".D....D.A",
+        "......D..",
+        "..KD.D...",
+        "..AA.A..."
+      ],
+      "elapsed_seconds": 0.3495168685913086,
+      "remaining_seconds": 6.631305932998657,
+      "fallback_used": false,
+      "move_number_for_side": 45,
+      "ply": 90
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 290,
+      "candidates": [
+        {
+          "move": [
+            2,
+            5,
+            6,
+            5
+          ],
+          "visits": 9,
+          "attacker_win_rate": -0.3333333333333333
+        },
+        {
+          "move": [
+            2,
+            5,
+            2,
+            3
+          ],
+          "visits": 9,
+          "attacker_win_rate": -0.3333333333333333
+        },
+        {
+          "move": [
+            0,
+            1,
+            4,
+            1
+          ],
+          "visits": 9,
+          "attacker_win_rate": -0.3333333333333333
+        },
+        {
+          "move": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "visits": 9,
+          "attacker_win_rate": -0.3333333333333333
+        },
+        {
+          "move": [
+            3,
+            4,
+            3,
+            8
+          ],
+          "visits": 7,
+          "attacker_win_rate": -0.42857142857142855
+        }
+      ],
+      "chosen_move": [
+        2,
+        5,
+        6,
+        5
+      ],
+      "side": "attacker",
+      "board": [
+        ".A.......",
+        "A.A......",
+        "D....A...",
+        "..A.A....",
+        "..D.X....",
+        ".D....D.A",
+        "......D..",
+        "..KD.D...",
+        "..AA.A..."
+      ],
+      "elapsed_seconds": 0.4162254333496094,
+      "remaining_seconds": 7.88679051399231,
+      "fallback_used": false,
+      "move_number_for_side": 46,
+      "ply": 91
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 4,
+      "nodes": 5164,
+      "score": 999999,
+      "candidates": [
+        {
+          "move": [
+            4,
+            2,
+            6,
+            2
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            7,
+            2,
+            7,
+            1
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            7,
+            3,
+            6,
+            3
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            7,
+            2,
+            6,
+            2
+          ],
+          "score": 999999
+        },
+        {
+          "move": [
+            7,
+            2,
+            7,
+            0
+          ],
+          "score": 999997
+        }
+      ],
+      "chosen_move": [
+        4,
+        2,
+        6,
+        2
+      ],
+      "side": "defender",
+      "board": [
+        ".A.......",
+        "A.A......",
+        "D........",
+        "..A.A....",
+        "..D.X....",
+        ".D....D.A",
+        ".....AD..",
+        "..KD.....",
+        "..AA.A..."
+      ],
+      "elapsed_seconds": 0.33225131034851074,
+      "remaining_seconds": 6.2990546226501465,
+      "fallback_used": false,
+      "move_number_for_side": 46,
+      "ply": 92
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 345,
+      "candidates": [
+        {
+          "move": [
+            8,
+            5,
+            8,
+            8
+          ],
+          "visits": 12,
+          "attacker_win_rate": -0.3333333333333333
+        },
+        {
+          "move": [
+            8,
+            5,
+            8,
+            4
+          ],
+          "visits": 9,
+          "attacker_win_rate": -0.5555555555555556
+        },
+        {
+          "move": [
+            5,
+            8,
+            6,
+            8
+          ],
+          "visits": 9,
+          "attacker_win_rate": -0.5555555555555556
+        },
+        {
+          "move": [
+            3,
+            2,
+            2,
+            2
+          ],
+          "visits": 9,
+          "attacker_win_rate": -0.5555555555555556
+        },
+        {
+          "move": [
+            1,
+            2,
+            1,
+            4
+          ],
+          "visits": 9,
+          "attacker_win_rate": -0.5555555555555556
+        }
+      ],
+      "chosen_move": [
+        8,
+        5,
+        8,
+        8
+      ],
+      "side": "attacker",
+      "board": [
+        ".A.......",
+        "A.A......",
+        "D........",
+        "..A.A....",
+        "....X....",
+        ".D....D.A",
+        "..D..AD..",
+        "..KD.....",
+        "..AA.A..."
+      ],
+      "elapsed_seconds": 0.3956019878387451,
+      "remaining_seconds": 7.4911885261535645,
+      "fallback_used": false,
+      "move_number_for_side": 47,
+      "ply": 93
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 3,
+      "nodes": 4348,
+      "score": 1000000,
+      "candidates": [
+        {
+          "move": [
+            2,
+            0,
+            3,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            2,
+            0,
+            4,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            2,
+            0,
+            5,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            2,
+            0,
+            6,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            2,
+            0,
+            7,
+            0
+          ],
+          "score": 1000000
+        }
+      ],
+      "chosen_move": [
+        2,
+        0,
+        3,
+        0
+      ],
+      "side": "defender",
+      "board": [
+        ".A.......",
+        "A.A......",
+        "D........",
+        "..A.A....",
+        "....X....",
+        ".D....D.A",
+        "..D..AD..",
+        "..KD.....",
+        "..AA....A"
+      ],
+      "elapsed_seconds": 0.31519174575805664,
+      "remaining_seconds": 5.98386287689209,
+      "fallback_used": false,
+      "move_number_for_side": 47,
+      "ply": 94
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 275,
+      "candidates": [
+        {
+          "move": [
+            5,
+            8,
+            7,
+            8
+          ],
+          "visits": 7,
+          "attacker_win_rate": -0.42857142857142855
+        },
+        {
+          "move": [
+            5,
+            8,
+            6,
+            8
+          ],
+          "visits": 7,
+          "attacker_win_rate": -0.42857142857142855
+        },
+        {
+          "move": [
+            5,
+            8,
+            1,
+            8
+          ],
+          "visits": 7,
+          "attacker_win_rate": -0.42857142857142855
+        },
+        {
+          "move": [
+            3,
+            4,
+            3,
+            6
+          ],
+          "visits": 7,
+          "attacker_win_rate": -0.42857142857142855
+        },
+        {
+          "move": [
+            3,
+            2,
+            4,
+            2
+          ],
+          "visits": 7,
+          "attacker_win_rate": -0.42857142857142855
+        }
+      ],
+      "chosen_move": [
+        5,
+        8,
+        7,
+        8
+      ],
+      "side": "attacker",
+      "board": [
+        ".A.......",
+        "A.A......",
+        ".........",
+        "D.A.A....",
+        "....X....",
+        ".D....D.A",
+        "..D..AD..",
+        "..KD.....",
+        "..AA....A"
+      ],
+      "elapsed_seconds": 0.3745734691619873,
+      "remaining_seconds": 7.116615056991577,
+      "fallback_used": false,
+      "move_number_for_side": 48,
+      "ply": 95
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 3,
+      "nodes": 3752,
+      "score": 1000000,
+      "candidates": [
+        {
+          "move": [
+            3,
+            0,
+            2,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            4,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            5,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            6,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            8,
+            0
+          ],
+          "score": 1000000
+        }
+      ],
+      "chosen_move": [
+        3,
+        0,
+        2,
+        0
+      ],
+      "side": "defender",
+      "board": [
+        ".A.......",
+        "A.A......",
+        ".........",
+        "D.A.A....",
+        "....X....",
+        ".D....D..",
+        "..D..AD..",
+        "..KD....A",
+        "..AA....A"
+      ],
+      "elapsed_seconds": 0.3005952835083008,
+      "remaining_seconds": 5.683267593383789,
+      "fallback_used": false,
+      "move_number_for_side": 48,
+      "ply": 96
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 309,
+      "candidates": [
+        {
+          "move": [
+            7,
+            8,
+            7,
+            5
+          ],
+          "visits": 9,
+          "attacker_win_rate": -0.3333333333333333
+        },
+        {
+          "move": [
+            0,
+            1,
+            0,
+            6
+          ],
+          "visits": 9,
+          "attacker_win_rate": -0.3333333333333333
+        },
+        {
+          "move": [
+            0,
+            1,
+            0,
+            8
+          ],
+          "visits": 7,
+          "attacker_win_rate": -0.42857142857142855
+        },
+        {
+          "move": [
+            0,
+            1,
+            3,
+            1
+          ],
+          "visits": 7,
+          "attacker_win_rate": -0.42857142857142855
+        },
+        {
+          "move": [
+            8,
+            3,
+            8,
+            6
+          ],
+          "visits": 5,
+          "attacker_win_rate": -0.6
+        }
+      ],
+      "chosen_move": [
+        7,
+        8,
+        7,
+        5
+      ],
+      "side": "attacker",
+      "board": [
+        ".A.......",
+        "A.A......",
+        "D........",
+        "..A.A....",
+        "....X....",
+        ".D....D..",
+        "..D..AD..",
+        "..KD....A",
+        "..AA....A"
+      ],
+      "elapsed_seconds": 0.35587191581726074,
+      "remaining_seconds": 6.760743141174316,
+      "fallback_used": false,
+      "move_number_for_side": 49,
+      "ply": 97
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 3,
+      "nodes": 3931,
+      "score": 1000000,
+      "candidates": [
+        {
+          "move": [
+            2,
+            0,
+            3,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            2,
+            0,
+            4,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            2,
+            0,
+            5,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            2,
+            0,
+            6,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            2,
+            0,
+            8,
+            0
+          ],
+          "score": 1000000
+        }
+      ],
+      "chosen_move": [
+        2,
+        0,
+        3,
+        0
+      ],
+      "side": "defender",
+      "board": [
+        ".A.......",
+        "A.A......",
+        "D........",
+        "..A.A....",
+        "....X....",
+        ".D....D..",
+        "..D..AD..",
+        "..KD.A...",
+        "..AA....A"
+      ],
+      "elapsed_seconds": 0.3008079528808594,
+      "remaining_seconds": 5.38245964050293,
+      "fallback_used": false,
+      "move_number_for_side": 49,
+      "ply": 98
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 305,
+      "candidates": [
+        {
+          "move": [
+            8,
+            8,
+            7,
+            8
+          ],
+          "visits": 8,
+          "attacker_win_rate": -0.25
+        },
+        {
+          "move": [
+            6,
+            5,
+            0,
+            5
+          ],
+          "visits": 8,
+          "attacker_win_rate": -0.25
+        },
+        {
+          "move": [
+            6,
+            5,
+            2,
+            5
+          ],
+          "visits": 7,
+          "attacker_win_rate": -0.42857142857142855
+        },
+        {
+          "move": [
+            3,
+            4,
+            5,
+            4
+          ],
+          "visits": 7,
+          "attacker_win_rate": -0.42857142857142855
+        },
+        {
+          "move": [
+            1,
+            2,
+            1,
+            5
+          ],
+          "visits": 7,
+          "attacker_win_rate": -0.42857142857142855
+        }
+      ],
+      "chosen_move": [
+        8,
+        8,
+        7,
+        8
+      ],
+      "side": "attacker",
+      "board": [
+        ".A.......",
+        "A.A......",
+        ".........",
+        "D.A.A....",
+        "....X....",
+        ".D....D..",
+        "..D..AD..",
+        "..KD.A...",
+        "..AA....A"
+      ],
+      "elapsed_seconds": 0.33841919898986816,
+      "remaining_seconds": 6.422323942184448,
+      "fallback_used": false,
+      "move_number_for_side": 50,
+      "ply": 99
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 3,
+      "nodes": 3433,
+      "score": 1000000,
+      "candidates": [
+        {
+          "move": [
+            3,
+            0,
+            2,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            4,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            5,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            6,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            8,
+            0
+          ],
+          "score": 1000000
+        }
+      ],
+      "chosen_move": [
+        3,
+        0,
+        2,
+        0
+      ],
+      "side": "defender",
+      "board": [
+        ".A.......",
+        "A.A......",
+        ".........",
+        "D.A.A....",
+        "....X....",
+        ".D....D..",
+        "..D..AD..",
+        "..KD.A..A",
+        "..AA....."
+      ],
+      "elapsed_seconds": 0.3009297847747803,
+      "remaining_seconds": 5.081529855728149,
+      "fallback_used": false,
+      "move_number_for_side": 50,
+      "ply": 100
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 222,
+      "candidates": [
+        {
+          "move": [
+            8,
+            3,
+            8,
+            8
+          ],
+          "visits": 5,
+          "attacker_win_rate": -0.2
+        },
+        {
+          "move": [
+            7,
+            5,
+            8,
+            5
+          ],
+          "visits": 5,
+          "attacker_win_rate": -0.2
+        },
+        {
+          "move": [
+            3,
+            4,
+            6,
+            4
+          ],
+          "visits": 5,
+          "attacker_win_rate": -0.2
+        },
+        {
+          "move": [
+            8,
+            3,
+            8,
+            5
+          ],
+          "visits": 4,
+          "attacker_win_rate": -0.5
+        },
+        {
+          "move": [
+            8,
+            3,
+            8,
+            4
+          ],
+          "visits": 4,
+          "attacker_win_rate": -0.5
+        }
+      ],
+      "chosen_move": [
+        8,
+        3,
+        8,
+        8
+      ],
+      "side": "attacker",
+      "board": [
+        ".A.......",
+        "A.A......",
+        "D........",
+        "..A.A....",
+        "....X....",
+        ".D....D..",
+        "..D..AD..",
+        "..KD.A..A",
+        "..AA....."
+      ],
+      "elapsed_seconds": 0.32119154930114746,
+      "remaining_seconds": 6.101132392883301,
+      "fallback_used": false,
+      "move_number_for_side": 51,
+      "ply": 101
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 3,
+      "nodes": 3934,
+      "score": 1000000,
+      "candidates": [
+        {
+          "move": [
+            2,
+            0,
+            3,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            2,
+            0,
+            4,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            2,
+            0,
+            5,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            2,
+            0,
+            6,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            5,
+            1,
+            4,
+            1
+          ],
+          "score": 1000000
+        }
+      ],
+      "chosen_move": [
+        2,
+        0,
+        3,
+        0
+      ],
+      "side": "defender",
+      "board": [
+        ".A.......",
+        "A.A......",
+        "D........",
+        "..A.A....",
+        "....X....",
+        ".D....D..",
+        "..D..AD..",
+        "..KD.A..A",
+        "..A.....A"
+      ],
+      "elapsed_seconds": 0.3007941246032715,
+      "remaining_seconds": 4.780735731124878,
+      "fallback_used": false,
+      "move_number_for_side": 51,
+      "ply": 102
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 264,
+      "candidates": [
+        {
+          "move": [
+            7,
+            8,
+            6,
+            8
+          ],
+          "visits": 8,
+          "attacker_win_rate": -0.25
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            5
+          ],
+          "visits": 7,
+          "attacker_win_rate": -0.42857142857142855
+        },
+        {
+          "move": [
+            6,
+            5,
+            1,
+            5
+          ],
+          "visits": 7,
+          "attacker_win_rate": -0.42857142857142855
+        },
+        {
+          "move": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "visits": 6,
+          "attacker_win_rate": -0.3333333333333333
+        },
+        {
+          "move": [
+            8,
+            8,
+            8,
+            7
+          ],
+          "visits": 5,
+          "attacker_win_rate": -0.6
+        }
+      ],
+      "chosen_move": [
+        7,
+        8,
+        6,
+        8
+      ],
+      "side": "attacker",
+      "board": [
+        ".A.......",
+        "A.A......",
+        ".........",
+        "D.A.A....",
+        "....X....",
+        ".D....D..",
+        "..D..AD..",
+        "..KD.A..A",
+        "..A.....A"
+      ],
+      "elapsed_seconds": 0.3056516647338867,
+      "remaining_seconds": 5.795480728149414,
+      "fallback_used": false,
+      "move_number_for_side": 52,
+      "ply": 103
+    },
+    {
+      "algorithm": "Alpha-Beta",
+      "completed_depth": 3,
+      "nodes": 3565,
+      "score": 1000000,
+      "candidates": [
+        {
+          "move": [
+            3,
+            0,
+            2,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            4,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            5,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            6,
+            0
+          ],
+          "score": 1000000
+        },
+        {
+          "move": [
+            3,
+            0,
+            8,
+            0
+          ],
+          "score": 1000000
+        }
+      ],
+      "chosen_move": [
+        3,
+        0,
+        2,
+        0
+      ],
+      "side": "defender",
+      "board": [
+        ".A.......",
+        "A.A......",
+        ".........",
+        "D.A.A....",
+        "....X....",
+        ".D....D..",
+        "..D..AD.A",
+        "..KD.A...",
+        "..A.....A"
+      ],
+      "elapsed_seconds": 0.30003809928894043,
+      "remaining_seconds": 4.4806976318359375,
+      "fallback_used": false,
+      "move_number_for_side": 52,
+      "ply": 104
+    },
+    {
+      "algorithm": "MCTS",
+      "simulations": 255,
+      "candidates": [
+        {
+          "move": [
+            6,
+            8,
+            7,
+            8
+          ],
+          "visits": 6,
+          "attacker_win_rate": -0.3333333333333333
+        },
+        {
+          "move": [
+            6,
+            8,
+            2,
+            8
+          ],
+          "visits": 6,
+          "attacker_win_rate": -0.3333333333333333
+        },
+        {
+          "move": [
+            3,
+            4,
+            3,
+            3
+          ],
+          "visits": 6,
+          "attacker_win_rate": -0.3333333333333333
+        },
+        {
+          "move": [
+            3,
+            2,
+            3,
+            3
+          ],
+          "visits": 6,
+          "attacker_win_rate": -0.3333333333333333
+        },
+        {
+          "move": [
+            1,
+            2,
+            1,
+            3
+          ],
+          "visits": 6,
+          "attacker_win_rate": -0.3333333333333333
+        }
+      ],
+      "chosen_move": [
+        6,
+        8,
+        7,
+        8
+      ],
+      "side": "attacker",
+      "board": [
+        ".A.......",
+        "A.A......",
+        "D........",
+        "..A.A....",
+        "....X....",
+        ".D....D..",
+        "..D..AD.A",
+        "..KD.A...",
+        "..A.....A"
+      ],
+      "elapsed_seconds": 0.30066561698913574,
+      "remaining_seconds": 5.494815111160278,
+      "fallback_used": false,
+      "move_number_for_side": 53,
+      "ply": 105
+    }
+  ],
+  "attacker_elapsed_seconds": 54.505,
+  "players": {
+    "attacker": "v1-telemetry",
+    "defender": "v1-telemetry"
+  },
+  "defender_elapsed_seconds": 55.519,
+  "source": "historical",
+  "seed": 42
+}
