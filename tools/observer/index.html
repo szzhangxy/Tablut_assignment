@@ -3,12 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="observer-build" content="2026-12-03-batch-scale">
 <title>Tablut 实验台</title>
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/style.css?v=2026-12-03-batch-scale">
 </head>
 <body>
 <main>
-<header><div><p class="muted">JC4004 · Tablut</p><h1>机器人实验台</h1><p class="sub">对局、决策复盘、版本互测和数据统计</p></div><span id="service-status" class="tag">连接中</span></header>
+<header><div><p class="muted">JC4004 · Tablut</p><h1>机器人实验台</h1><p class="sub">对局、决策复盘、版本互测和数据统计</p></div><div class="header-actions"><span id="service-status" class="tag">连接中</span><button id="goto-batch" class="primary" type="button">批量测试 · 多进程并行</button></div></header>
 <nav class="tabs" role="tablist" aria-label="实验台功能">
  <button type="button" role="tab" aria-selected="true" aria-pressed="true" data-tab="play">对弈</button>
  <button type="button" role="tab" aria-selected="false" aria-pressed="false" data-tab="batch">批量测试</button>
@@ -22,7 +23,9 @@
   <div class="field"><label for="play-second">参与者二</label><select id="play-second"></select></div>
   <div class="field"><label for="first-side">参与者一执棋方</label><select id="first-side"><option value="attacker">攻击方</option><option value="defender">防守方</option><option value="random" selected>随机分配</option></select></div>
   <button id="start-match" class="primary" type="button">开始对弈</button>
+  <button id="goto-batch-inline" type="button">批量测试入口</button>
  </div></div>
+ <p class="hint">批量比赛（版本池、多局种子、并行游戏数）在「批量测试」标签页，点上面的按钮或页面顶部按钮可直接进入。</p>
  <div class="layout">
   <article class="panel"><div class="panel-head"><div><h3>棋盘</h3><p id="human-status" aria-live="polite">选择双方参与者。机器人对局会自动进行，人类回合可点击棋子。</p></div></div>
    <div id="human-board" class="board" role="grid" aria-label="Tablut 对弈棋盘"></div>
@@ -34,24 +37,47 @@
 </section>
 
 <section id="panel-batch" class="tab-panel" role="tabpanel" hidden>
- <div class="toolbar"><h2>版本批量互测</h2><div class="fields">
-  <div class="field"><label for="batch-attacker">首局攻击方版本</label><select id="batch-attacker"></select></div>
-  <div class="field"><label for="batch-defender">首局防守方版本</label><select id="batch-defender"></select></div>
-  <div class="field"><label for="batch-count">每种执棋分配的局数</label><input id="batch-count" type="number" min="1" max="100" value="2"></div>
-  <div class="field"><label for="batch-seed">起始随机种子</label><input id="batch-seed" type="number" value="42"></div>
-  <button id="start-single" type="button">机器对弈一局</button>
-  <button id="start-batch" class="primary" type="button">双版本换边</button>
- </div></div>
+ <div class="toolbar"><h2>版本批量互测</h2></div>
+ <article id="batch-launch" class="panel batch-launch" aria-labelledby="batch-launch-title" aria-busy="false">
+  <div class="panel-head"><h3 id="batch-launch-title">开始测试批次</h3><button id="refresh-versions" type="button">刷新版本</button></div>
+  <p id="version-status" class="status" aria-live="polite">正在读取版本列表…</p>
+  <div class="fields">
+   <div class="field"><label for="batch-attacker">版本甲（首局攻击方）</label><select id="batch-attacker"></select></div>
+   <div class="field"><label for="batch-defender">版本乙（首局防守方）</label><select id="batch-defender"></select></div>
+   <div class="field field-key"><label for="batch-count">种子数量</label><input id="batch-count" type="number" min="1" max="100" step="1" inputmode="numeric" value="2" aria-describedby="pair-estimate"><small class="field-note">不是每个种子的局数</small></div>
+   <div class="field"><label for="batch-seed">起始种子</label><input id="batch-seed" type="number" min="0" max="4294967195" step="1" inputmode="numeric" value="42" aria-describedby="pair-estimate"></div>
+   <div class="field switch"><input id="batch-swap" type="checkbox" checked aria-describedby="pair-estimate"><label for="batch-swap" id="batch-swap-label">换边</label></div>
+   <div class="field"><label for="batch-workers">并行游戏数</label><select id="batch-workers" aria-describedby="pair-estimate"><option value="auto" selected>自动</option><option value="1">1 · 串行</option><option value="2">2</option><option value="4">4</option><option value="8">8</option></select></div>
+  </div>
+  <div class="estimate-strip" aria-live="polite">
+   <div class="estimate-part"><strong id="estimate-seeds">—</strong><span>种子数量</span></div>
+   <span class="estimate-symbol" aria-hidden="true">×</span>
+   <div class="estimate-part"><strong id="estimate-per-seed">—</strong><span>每个种子局数</span></div>
+   <span class="estimate-symbol" aria-hidden="true">=</span>
+   <div class="estimate-part estimate-total"><strong id="estimate-total">—</strong><span>预计总局数</span></div>
+  </div>
+  <p id="pair-estimate" class="hint" aria-live="polite"></p>
+  <div id="batch-device" class="device-card" aria-live="polite">
+   <p><b>运行能力</b><span id="device-model">正在读取运行时能力…</span></p>
+   <p><b>执行设备</b><span id="device-gpu">正在读取…</span></p>
+   <p id="device-note" class="hint"></p>
+  </div>
+  <div class="inline batch-actions">
+   <button id="start-batch" class="primary" type="button">开始测试批次</button>
+   <button id="start-single" type="button">机器对弈一局</button>
+  </div>
+  <p id="batch-submit" class="status" aria-live="polite"></p>
+ </article>
  <div class="panel batch-options">
   <fieldset><legend>循环赛版本池</legend><div id="version-pool" class="inline"></div></fieldset>
   <button id="start-pool" type="button">运行循环赛</button>
-  <p id="batch-estimate" class="hint"></p>
+  <p id="batch-estimate" class="hint" aria-live="polite"></p>
  </div>
  <div class="toolbar"><div class="fields">
   <div class="field"><label for="batch-select">批次记录</label><select id="batch-select"></select></div>
   <button id="resume-batch" type="button" disabled>继续批次</button>
  </div></div>
- <div class="panel"><div class="panel-head"><div><h3>批次进度</h3><p id="batch-status" aria-live="polite">选择两个不同版本可换边测试。循环赛对每一对版本使用相同种子。</p></div><button id="cancel-batch" type="button" disabled>停止后续对局</button></div><div class="progress" role="progressbar" aria-label="批次完成进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="batch-progress"></i></div><div id="batch-results" class="batch-results"></div></div>
+ <div class="panel"><div class="panel-head"><div><h3>批次进度</h3><p id="batch-status" aria-live="polite">选两个不同版本可换边测试；选同一版本时每个种子只跑一局。循环赛对每一对版本使用相同种子。</p></div><button id="cancel-batch" type="button" disabled>停止后续对局</button></div><div class="progress" role="progressbar" aria-label="批次完成进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="batch-progress"></i></div><div id="batch-results" class="batch-results"></div></div>
  <article id="live-match" class="panel section" hidden><div class="panel-head"><div><h3>机器对弈棋盘</h3><p id="live-step" aria-live="polite"></p></div></div><div id="live-board" class="board" aria-label="机器对弈实时棋盘"></div></article>
 </section>
 
@@ -71,6 +97,19 @@
 </section>
 <footer>对局、批次和人机棋谱自动保存在项目的 data 目录。</footer>
 <noscript>请启用 JavaScript 以使用棋盘和实验记录。</noscript></main>
-<script src="/app.js" defer></script>
+<script>
+// Fallback so the top batch entry still works if the browser keeps a cached app.js.
+document.getElementById('goto-batch')?.addEventListener('click', function () {
+    document.querySelectorAll('[data-tab]').forEach(function (button) {
+        var active = button.dataset.tab === 'batch';
+        button.setAttribute('aria-selected', active);
+        button.setAttribute('aria-pressed', active);
+    });
+    document.querySelectorAll('.tab-panel').forEach(function (panel) {
+        panel.hidden = panel.id !== 'panel-batch';
+    });
+});
+</script>
+<script src="/app.js?v=2026-12-03-batch-scale" defer></script>
 </body>
 </html>

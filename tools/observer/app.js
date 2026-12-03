@@ -21,7 +21,11 @@ let runs = [];
 let batches = [];
 let game, selection, targets = [], humanBusy = false, gamePollTimer, gamePollId = null;
 let activeRun, ply = 0, decisionsByPly = new Map(), replayRequest = 0;
-let batch, pollTimer, batchRequest = 0;
+let batch, pollTimer, batchRequest = 0, batchBusy = false;
+let device = null;
+let deviceState = 'loading';
+let buildMismatch = null;
+const BUILD = '2026-12-03-batch-scale';
 
 async function api(path, payload) {
     const options = payload === undefined ? {} : {
@@ -130,6 +134,11 @@ function switchTab(name) {
     document.querySelectorAll('.tab-panel').forEach(panel => {panel.hidden = panel.id !== 'panel-' + name;});
     if (name === 'history' && !activeRun && $('run-select').value) openRun($('run-select').value);
     if (name === 'stats') refreshData().catch(error => status('service-status', error.message, true));
+    if (name === 'batch') {
+        refreshData()
+            .then(() => (batch ? selectBatch(batch.id) : renderBatch()))
+            .catch(error => status('batch-status', error.message, true));
+    }
 }
 
 function participantPayload(value) {
@@ -139,7 +148,10 @@ function participantPayload(value) {
 function paintHuman() {
     drawBoard($('human-board'), game?.board || initial, Boolean(game?.human_turn && !humanBusy), game?.moves.at(-1)?.move);
     $('start-match').disabled = humanBusy || !versions.length;
-    if (!game) return;
+    if (!game) {
+        if (!versions.length) status('human-status', '版本列表不可用：请到「批量测试」页点“刷新版本”重试。', true);
+        return;
+    }
     const next = game.finished ? '对局结束 · ' + (resultLabel[game.result] || game.result) : '轮到' + sideLabel[game.turn];
     $('human-turn').textContent = next;
     $('human-status').textContent = (humanBusy && !game.human_turn ? '机器人正在思考… · ' : '') +
@@ -240,40 +252,268 @@ function chooseSquare(row, column) {
     }
 }
 
-function batchSettings() {
-    const count = $('batch-count').valueAsNumber;
-    const seed = $('batch-seed').valueAsNumber;
-    if (!Number.isInteger(count) || count < 1 || count > 100 || !Number.isSafeInteger(seed) ||
-        seed < 0 || seed > 4294967195) throw new Error('局数须为 1–100，种子须为 0–4294967195 的整数。');
-    return {games_per_pair: count, seed};
-}
-
 function selectedPool() {
     return [...$('version-pool').querySelectorAll('input:checked')].map(input => input.value);
 }
 
+function buildPrefix() {
+    if (!buildMismatch) return '';
+    return '页面与脚本版本不一致（页面 ' + buildMismatch.page + ' / 脚本 ' + buildMismatch.script +
+        '），请 Ctrl+F5 强制刷新。';
+}
+
+function checkBuild() {
+    const declared = document.querySelector('meta[name="observer-build"]')?.content;
+    if (declared && declared !== BUILD) {
+        buildMismatch = {page: declared, script: BUILD};
+        status('service-status', '页面与脚本版本不一致，请 Ctrl+F5 强制刷新', true);
+    }
+}
+
+function populateVersionSelects() {
+    const previous = {
+        'play-first': $('play-first').value, 'play-second': $('play-second').value,
+        'batch-attacker': $('batch-attacker').value, 'batch-defender': $('batch-defender').value,
+    };
+    const checked = new Set(selectedPool());
+    const entries = versions.map(version => [version.id, version.name]);
+    const participants = [...entries, ['__human__', '人类']];
+    for (const id of ['play-first', 'play-second']) options(id, participants);
+    for (const id of ['batch-attacker', 'batch-defender']) options(id, entries);
+    options('stats-version', entries, '全部版本');
+    const current = versions.find(version => version.current) || versions.at(-1);
+    const secondBot = versions.find(version => version.id !== current?.id && version.id.startsWith('v0'))
+        || versions.find(version => version.id !== current?.id && version.id !== 'random')
+        || versions.find(version => version.id !== current?.id)
+        || current;
+    const assign = (id, fallback) => {
+        const select = $(id);
+        if (previous[id] && [...select.options].some(option => option.value === previous[id])) select.value = previous[id];
+        else if (fallback) select.value = fallback.id;
+    };
+    if (current) {
+        assign('play-first', current);
+        assign('batch-attacker', current);
+        assign('play-second', secondBot);
+        assign('batch-defender', secondBot);
+    }
+    const pool = $('version-pool');
+    pool.replaceChildren();
+    for (const version of versions) {
+        const label = document.createElement('label'), check = document.createElement('input');
+        check.type = 'checkbox';
+        check.value = version.id;
+        check.checked = checked.has(version.id);
+        label.append(check, document.createTextNode(version.id));
+        pool.append(label);
+    }
+}
+
+async function loadVersions() {
+    try {
+        versions = await api('/api/versions');
+        populateVersionSelects();
+        updateBatchEstimate();
+        const detail = versions.length
+            ? '版本列表：' + versions.length + ' 个可用版本。'
+            : '未发现可用版本：请检查 bots/versions 与 manifest.json。';
+        status('version-status', buildPrefix() + detail, !versions.length || Boolean(buildMismatch));
+        return versions.length > 0;
+    } catch (error) {
+        versions = [];
+        populateVersionSelects();
+        for (const id of ['start-batch', 'start-single', 'start-pool', 'start-match']) $(id).disabled = true;
+        $('batch-estimate').textContent = '版本列表不可用，无法创建批次。';
+        status('pair-estimate', '版本列表不可用，无法创建批次。', true);
+        status('version-status', buildPrefix() + '版本列表刷新失败：' + error.message + '。请点“刷新版本”重试。', true);
+        paintHuman();
+        return false;
+    }
+}
+
+function workerPlan(totalGames) {
+    const workers = device?.workers;
+    const raw = $('batch-workers').value;
+    const auto = raw === 'auto';
+    if (!workers) return {auto, requested: auto ? 'auto' : Number(raw), effective: null, known: false};
+    const limit = workers.limit ?? 8;
+    let effective = auto ? (workers.auto ?? 1) : Math.min(limit, Math.max(1, Number(raw)));
+    if (Number.isInteger(totalGames) && totalGames > 0) effective = Math.min(effective, totalGames);
+    return {auto, requested: auto ? 'auto' : Number(raw), effective: Math.max(1, effective), known: true};
+}
+
+function workerText(plan) {
+    return plan.known
+        ? '实际并发 ' + plan.effective + ' 个 worker' + (plan.auto ? '（自动）' : '（手动）')
+        : '旧服务版本：并发由服务端决定，重启服务后才能选择并行游戏数';
+}
+
+function workerLabel(workers) {
+    if (!workers) return '并发未知（旧记录或旧服务）';
+    const requested = workers.requested === 'auto' ? '自动' : workers.requested;
+    return '并发 请求 ' + requested + ' / 实际 ' + (workers.effective ?? '—');
+}
+
+function renderDevice() {
+    const execution = device?.execution;
+    if (deviceState === 'loading') {
+        $('device-model').textContent = '正在读取运行时能力…';
+        $('device-gpu').textContent = '正在读取…';
+        $('device-note').textContent = '';
+        return;
+    }
+    if (deviceState === 'legacy') {
+        $('device-model').textContent = '未知（旧服务未提供 workers/execution）';
+        $('device-gpu').textContent = '旧服务版本，请重启服务以启用并行调度';
+        $('device-note').textContent =
+            '当前 /api/health 只返回 ok/python/root：旧服务版本，请重启服务以启用并行调度。' +
+            '重启并刷新本页后，这里会显示 CPU 多进程并发数、可选并行游戏数与设备说明。';
+        $('batch-workers').disabled = true;
+        $('batch-workers').title = '旧服务版本不支持并行游戏数，请重启服务。';
+        return;
+    }
+    if (!execution) {
+        $('device-model').textContent = '不可用（服务未连接）';
+        $('device-gpu').textContent = '不可用';
+        $('device-note').textContent = '无法读取 /api/health：请确认本地服务仍在运行，然后刷新本页。';
+        $('batch-workers').disabled = true;
+        return;
+    }
+    const limit = device.workers?.limit ?? 8;
+    $('batch-workers').disabled = false;
+    $('batch-workers').title = '';
+    $('device-model').textContent = execution.concurrency === 'multiprocess'
+        ? 'CPU 多进程 · 每局一个独立 Python 进程（本地线程只等待子进程）· 上限 ' + limit + ' 个 worker'
+        : 'CPU 串行';
+    $('device-gpu').textContent = execution.gpu_usable
+        ? 'GPU（当前 bot 已声明使用）'
+        : 'CPU · 当前 bot 不使用 GPU';
+    const cuda = execution.cuda || {};
+    const cudaNote = cuda.course_supported
+        ? '课程评测环境支持 CUDA（如 torch 2.5.1+cu121），GPU 执行按 bot 声明再接入。'
+        : '';
+    $('device-note').textContent = execution.note + ' ' + cudaNote;
+}
+
+function batchFormState() {
+    const count = $('batch-count').valueAsNumber;
+    const seed = $('batch-seed').valueAsNumber;
+    const countOk = Number.isInteger(count) && count >= 1 && count <= 100;
+    const seedOk = Number.isSafeInteger(seed) && seed >= 0 && seed <= 4294967195;
+    const known = new Set(versions.map(version => version.id));
+    const attacker = $('batch-attacker').value, defender = $('batch-defender').value;
+    const pool = selectedPool();
+    return {
+        count, seed, countOk, seedOk, known, attacker, defender, pool,
+        sameModel: attacker === defender,
+        swap: $('batch-swap').checked,
+        pairOk: countOk && seedOk && known.has(attacker) && known.has(defender),
+        singleOk: seedOk && known.has(attacker) && known.has(defender),
+        poolOk: countOk && seedOk && pool.length >= 2 && pool.length <= 10 && new Set(pool).size === pool.length,
+    };
+}
+
 function updateBatchEstimate() {
-    const n = selectedPool().length;
-    const count = $('batch-count').valueAsNumber || 0;
-    $('start-pool').disabled = n < 2 || n > 10;
-    $('batch-estimate').textContent = n < 2 ? '至少选择两个版本。' :
-        '循环赛预计 ' + (n * (n - 1) * count) + ' 局，每对版本交换攻守。';
+    const state = batchFormState();
+    $('start-batch').disabled = batchBusy || !state.pairOk;
+    $('start-single').disabled = batchBusy || !state.singleOk;
+    $('start-pool').disabled = batchBusy || !state.poolOk;
+    // The server only adds the swapped game when attacker != defender, so the switch
+    // has no effect for a mirror match: disable it instead of pretending otherwise.
+    $('batch-swap').disabled = state.sameModel;
+    $('batch-swap-label').textContent = state.sameModel ? '换边（同模型不适用）' : '换边';
+    $('batch-swap').title = state.sameModel ? '同模型对弈：每个种子 1 局，换边不适用。' : '';
+    const problem = !state.countOk ? '种子数量须为 1–100 的整数。'
+        : !state.seedOk ? '起始种子须为 0–4294967195 的整数。'
+        : !state.known.has(state.attacker) || !state.known.has(state.defender) ? '请选择两个可用版本。' : '';
+    if (problem) {
+        status('pair-estimate', problem, true);
+        for (const id of ['estimate-seeds', 'estimate-per-seed', 'estimate-total']) $(id).textContent = '—';
+    } else {
+        const perSeed = state.sameModel ? 1 : state.swap ? 2 : 1;
+        const total = state.count * perSeed;
+        $('estimate-seeds').textContent = state.count;
+        $('estimate-per-seed').textContent = perSeed;
+        $('estimate-total').textContent = total;
+        const rule = state.sameModel
+            ? '同模型 ' + state.attacker + '：每个种子 1 局，不换边'
+            : state.swap ? '不同模型：每个种子攻守各 1 局（换边）'
+            : '不同模型：每个种子 1 局（不换边）';
+        status('pair-estimate', '总计 ' + total + ' 局 = ' + state.count + ' 个种子 × 每个种子 ' + perSeed +
+            ' 局 · ' + rule + ' · ' + workerText(workerPlan(total)) + '。');
+    }
+    const n = state.pool.length, count = state.countOk ? state.count : 0;
+    const poolTotal = n * (n - 1) * count;
+    $('batch-estimate').textContent = !state.countOk ? '种子数量须为 1–100 的整数。'
+        : n < 2 ? '至少选择两个版本。'
+        : n > 10 ? '最多选择十个版本。'
+        : '循环赛预计 ' + poolTotal + ' 局（每对版本每个种子攻守各 1 局）· ' +
+            workerText(workerPlan(poolTotal)) + '。';
+    renderDevice();
+}
+
+function requireVersion(id, label) {
+    const value = $(id).value;
+    if (!versions.some(version => version.id === value)) throw new Error(label + '必须选择一个可用版本。');
+    return value;
+}
+
+function workerPayload() {
+    const raw = $('batch-workers').value;
+    return raw === 'auto' ? 'auto' : Number(raw);
+}
+
+function pairPayload() {
+    const state = batchFormState();
+    if (!state.countOk) throw new Error('种子数量须为 1–100 的整数。');
+    if (!state.seedOk) throw new Error('起始种子须为 0–4294967195 的整数。');
+    const attacker = requireVersion('batch-attacker', '版本甲'), defender = requireVersion('batch-defender', '版本乙');
+    // Mirror matches are allowed: the server only adds the swapped game when the two
+    // sides differ, so one game per seed is exactly what this payload asks for.
+    return {attacker, defender, games_per_pair: state.count, seed: state.seed,
+        swap_roles: !state.sameModel && state.swap, workers: workerPayload()};
+}
+
+function poolPayload() {
+    const state = batchFormState();
+    if (!state.countOk) throw new Error('种子数量须为 1–100 的整数。');
+    if (!state.seedOk) throw new Error('起始种子须为 0–4294967195 的整数。');
+    if (state.pool.length < 2 || state.pool.length > 10) throw new Error('循环赛须选择 2–10 个版本。');
+    return {pool: state.pool, games_per_pair: state.count, seed: state.seed, workers: workerPayload()};
+}
+
+function singlePayload() {
+    const state = batchFormState();
+    if (!state.seedOk) throw new Error('起始种子须为 0–4294967195 的整数。');
+    const attacker = requireVersion('batch-attacker', '版本甲'), defender = requireVersion('batch-defender', '版本乙');
+    return {attacker, defender, games_per_pair: 1, seed: state.seed, swap_roles: false,
+        watch_live: true, workers: 1};
 }
 
 async function startBatch(mode) {
+    if (batchBusy) return;
+    let payload;
     try {
-        const payload = batchSettings();
-        if (mode === 'pool') payload.pool = selectedPool();
-        else Object.assign(payload, {
-            attacker: $('batch-attacker').value, defender: $('batch-defender').value,
-            swap_roles: mode !== 'single',
-        });
-        if (mode === 'single') Object.assign(payload, {games_per_pair: 1, watch_live: true});
-        const created = await api('/api/batches', payload);
-        await refreshData();
-        selectBatch(created.id);
+        payload = mode === 'pool' ? poolPayload() : mode === 'single' ? singlePayload() : pairPayload();
     } catch (error) {
-        status('batch-status', error.message, true);
+        status('batch-submit', error.message, true);
+        return;
+    }
+    batchBusy = true;
+    status('batch-submit', '正在提交批次…');
+    $('batch-launch').setAttribute('aria-busy', 'true');
+    updateBatchEstimate();
+    try {
+        const created = await api('/api/batches', payload);
+        status('batch-submit', '已提交 ' + created.id + '，共 ' + created.total_games + ' 局。');
+        await refreshData();
+        await selectBatch(created.id);
+    } catch (error) {
+        status('batch-submit', error.message, true);
+    } finally {
+        batchBusy = false;
+        $('batch-launch').setAttribute('aria-busy', 'false');
+        updateBatchEstimate();
     }
 }
 
@@ -295,11 +535,11 @@ function renderBatch() {
         $('batch-results').replaceChildren();
         return;
     }
-    const pct = batch.total_games ? Math.round(100 * batch.completed_games / batch.total_games) : 0;
+    const pct = batch.total_games ? Math.min(100, Math.round(100 * batch.completed_games / batch.total_games)) : 0;
     $('batch-progress').style.width = pct + '%';
     $('batch-progress').parentElement.setAttribute('aria-valuenow', pct);
     status('batch-status', batchLabel[batch.status] + ' · ' + batch.completed_games + '/' + batch.total_games + ' 局' +
-        (batch.error ? ' · ' + batch.error : ''), batch.status === 'failed');
+        ' · ' + workerLabel(batch.workers) + (batch.error ? ' · ' + batch.error : ''), batch.status === 'failed');
     $('cancel-batch').disabled = !['queued', 'running'].includes(batch.status) || Boolean(batch.cancel_requested);
     $('resume-batch').disabled = !['interrupted', 'cancelled', 'failed'].includes(batch.status);
     const recent = (batch.results || []).slice(-50).reverse();
@@ -499,36 +739,48 @@ async function refreshData() {
     renderStats();
 }
 
+async function healthProbe() {
+    // Never leave the device card spinning: a silent service must time out visibly.
+    let timer;
+    try {
+        return await Promise.race([
+            api('/api/health'),
+            new Promise((resolve, reject) => {
+                timer = setTimeout(() => reject(new Error('健康检查超时（6 秒）')), 6000);
+            }),
+        ]);
+    } finally {
+        clearTimeout(timer);
+    }
+}
+
 async function init() {
-    const [health, available] = await Promise.all([api('/api/health'), api('/api/versions')]);
-    versions = available;
-    status('service-status', '本地服务 · Python ' + health.python);
-    const entries = versions.map(version => [version.id, version.name]);
-    const participants = [...entries, ['__human__', '人类']];
-    for (const id of ['play-first', 'play-second']) options(id, participants);
-    for (const id of ['batch-attacker', 'batch-defender']) options(id, entries);
-    options('stats-version', entries, '全部版本');
-    const current = versions.find(version => version.current) || versions.at(-1);
-    const secondBot = versions.find(version => version.id !== current?.id && version.id.startsWith('v0'))
-        || versions.find(version => version.id !== current?.id && version.id !== 'random')
-        || versions.find(version => version.id !== current?.id)
-        || current;
-    if (current) {
-        $('play-first').value = current.id;
-        $('play-second').value = secondBot.id;
-        $('batch-attacker').value = current.id;
-        $('batch-defender').value = secondBot.id;
+    checkBuild();
+    try {
+        const health = await healthProbe();
+        const hasCapacity = Boolean(health.workers && health.execution);
+        device = {
+            workers: health.workers || null,
+            execution: health.execution || null,
+            cpu_count: Number.isInteger(health.cpu_count) ? health.cpu_count : null,
+        };
+        deviceState = hasCapacity ? 'ok' : 'legacy';
+        status('service-status', hasCapacity
+            ? '本地服务 · Python ' + health.python
+            : '旧服务版本，请重启服务以启用并行调度', !hasCapacity);
+    } catch (error) {
+        deviceState = 'error';
+        device = null;
+        status('service-status', '服务连接失败：' + error.message, true);
     }
-    for (const version of versions) {
-        const label = document.createElement('label'), check = document.createElement('input');
-        check.type = 'checkbox';
-        check.value = version.id;
-        label.append(check, document.createTextNode(version.id));
-        $('version-pool').append(label);
-    }
+    renderDevice();
+    await loadVersions();
     paintHuman();
-    updateBatchEstimate();
-    await refreshData();
+    try {
+        await refreshData();
+    } catch (error) {
+        status('batch-status', '批次与对局列表刷新失败：' + error.message, true);
+    }
     if (runs.some(run => run.id === 'B-04')) $('run-select').value = 'B-04';
 }
 
@@ -541,7 +793,18 @@ $('start-match').addEventListener('click', () => humanAction('/api/games', {
 $('start-single').addEventListener('click', () => startBatch('single'));
 $('start-batch').addEventListener('click', () => startBatch('pair'));
 $('start-pool').addEventListener('click', () => startBatch('pool'));
+$('goto-batch').addEventListener('click', () => switchTab('batch'));
+$('goto-batch-inline').addEventListener('click', () => switchTab('batch'));
+$('refresh-versions').addEventListener('click', async () => {
+    status('version-status', '正在刷新版本列表…');
+    await loadVersions();
+});
+$('batch-workers').addEventListener('change', updateBatchEstimate);
 $('batch-count').addEventListener('input', updateBatchEstimate);
+$('batch-seed').addEventListener('input', updateBatchEstimate);
+$('batch-swap').addEventListener('change', updateBatchEstimate);
+$('batch-attacker').addEventListener('change', updateBatchEstimate);
+$('batch-defender').addEventListener('change', updateBatchEstimate);
 $('version-pool').addEventListener('change', updateBatchEstimate);
 $('batch-select').addEventListener('change', event => selectBatch(event.target.value));
 for (const [id, operation] of [['cancel-batch', 'cancel'], ['resume-batch', 'resume']]) {
@@ -565,6 +828,7 @@ $('prev-ply').addEventListener('click', () => showPly(ply - 1));
 $('next-ply').addEventListener('click', () => showPly(ply + 1));
 
 init().catch(error => {
-    status('service-status', '服务连接失败');
+    status('service-status', '实验台初始化失败：' + error.message, true);
+    status('version-status', '实验台初始化失败：' + error.message + '。请刷新页面或检查服务终端。', true);
     status('human-message', '请从本地服务打开实验台。' + error.message, true);
 });

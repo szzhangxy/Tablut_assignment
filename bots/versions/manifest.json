@@ -1,23 +1,75 @@
 {
-  "current": "v1-telemetry",
+  "current": "zdh-v3-context-search",
   "versions": [
+    {
+      "id": "v2-p0-budget",
+      "name": "阶段 0 历史 ID · 快速棋盘与整局计时",
+      "path": "v2-p0-budget/TeamXX.py",
+      "description": "为保留批次 ID 而留下的阶段 0 历史别名，与 zdh-p0-budget 使用相同源码 SHA-256。",
+      "sha256": "1fc973f2d8372f23bde85086593ee9d523a71a8febac2402ca3a01fff0f2ac11",
+      "provenance": "zdh + DSH 阶段 0，历史别名",
+      "maintainer": "zdh",
+      "status": "alias"
+    },
     {
       "id": "v1-telemetry",
       "name": "v1 · MCTS + Alpha-Beta + 决策记录",
       "module": "TeamXX.py",
       "path": "v1-telemetry/TeamXX.py",
-      "description": "B-04 使用的机器人版本。攻击方使用 MCTS，防守方使用 Alpha-Beta，并记录每步搜索候选。"
+      "description": "项目既有 B-04 机器人版本。攻击方使用 MCTS，防守方使用 Alpha-Beta，并记录每步搜索候选。",
+      "provenance": "项目既有版本，非 Codex 产物",
+      "maintainer": "项目原作者",
+      "status": "baseline"
     },
     {
       "id": "v0-original",
       "name": "v0 · 原始搜索版本",
       "path": "v0-original/TeamXX.py",
-      "description": "原始项目压缩包中的 TeamXX.py。"
+      "description": "项目既有原始项目压缩包中的 TeamXX.py。",
+      "provenance": "项目既有版本，非 Codex 产物",
+      "maintainer": "项目原作者",
+      "status": "baseline"
     },
     {
       "id": "random",
       "name": "随机合法走子 · 测试基线",
-      "path": "random/RandomBot.py"
+      "path": "random/RandomBot.py",
+      "description": "项目既有随机合法走子测试基线。",
+      "provenance": "项目既有版本，非 Codex 产物",
+      "maintainer": "项目原作者",
+      "status": "baseline"
+    },
+    {
+      "id": "zdh-p0-budget",
+      "name": "zdh · P0 预算安全搜索",
+      "path": "zdh-p0-budget/TeamXX.py",
+      "description": "zdh 维护的阶段 0 候选。攻守使用同一迭代加深搜索，按课程规则处理战术与重复局面。",
+      "sha256": "1fc973f2d8372f23bde85086593ee9d523a71a8febac2402ca3a01fff0f2ac11",
+      "provenance": "zdh + DSH 阶段 0",
+      "maintainer": "zdh",
+      "status": "candidate"
+    },
+    {
+      "id": "zdh-v3-classic-search",
+      "name": "zdh · V3 经典搜索（历史评估版）",
+      "module": "TeamXX.py",
+      "path": "zdh-v3-classic-search/TeamXX.py",
+      "description": "已完成 40 局对 v1-telemetry 的阶段 1 评估，后续由 zdh-v3-context-search 替代。",
+      "sha256": "8248d6e94e98c91114de59de746c5cdc59a19788b622f53386ae9e221b58ad67",
+      "provenance": "zdh + DSH 阶段 1，参考 Kyndill 与 Gionnino9000",
+      "maintainer": "zdh",
+      "status": "evaluated"
+    },
+    {
+      "id": "zdh-v3-context-search",
+      "name": "zdh · V3 上下文安全搜索",
+      "module": "TeamXX.py",
+      "path": "zdh-v3-context-search/TeamXX.py",
+      "description": "zdh 维护的阶段 1 候选。将重复历史与祖先路径集合摘要纳入置换表键，避免上下文相关和棋分数互用。",
+      "sha256": "8248d6e94e98c91114de59de746c5cdc59a19788b622f53386ae9e221b58ad67",
+      "provenance": "zdh + DSH 阶段 1 修正版",
+      "maintainer": "zdh",
+      "status": "candidate"
     }
   ]
 }
