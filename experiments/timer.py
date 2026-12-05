@@ -103,7 +103,8 @@ def _warning(code: str, message: str, run_id: str | None = None) -> dict:
 def _side_timing(side: str, data: dict, moves: list | None, decisions: list | None, run_id: str) -> tuple[dict, list[dict]]:
     warnings: list[dict] = []
     side_moves = (
-        [(index + 1, step) for index, step in enumerate(moves) if isinstance(step, dict) and step.get("side") == side]
+        [(index + 1, step) for index, step in enumerate(moves)
+         if isinstance(step, dict) and step.get("side") == side and step.get("kind") != "opening"]
         if isinstance(moves, list)
         else []
     )

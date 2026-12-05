@@ -15,6 +15,11 @@ BATCHES_DIR = PROJECT_ROOT / "data" / "batches"
 HUMAN_GAMES_DIR = PROJECT_ROOT / "data" / "human-games"
 VERSIONS_DIR = PROJECT_ROOT / "bots" / "versions"
 
+# 旧记录（没有 opening_id / opening_plies）一律按标准开局解释，见
+# docs/zdh-v4-plan.md §3.1.4：这保证 verify_records.py 与 observations.csv
+# 的重建逻辑不需要分支。
+DEFAULT_OPENING_ID = "standard"
+
 sys.path.insert(0, str(PROJECT_ROOT / "required_files"))
 from Tablut import Tablut
 
@@ -67,6 +72,29 @@ def current_time() -> str:
     return datetime.now(timezone(timedelta(hours=8))).isoformat(timespec="seconds")
 
 
+def opening_fields(data: dict) -> tuple[str, int]:
+    """``(opening_id, opening_plies)`` with the legacy defaults applied.
+
+    Records written before the multi-opening work have neither field; they were
+    all played from the standard position, so they read back as
+    ``("standard", 0)``.  For records that only carry the prefix in ``moves``
+    (``kind == "opening"``) the ply count is derived from that prefix.
+    """
+    opening_id = data.get("opening_id")
+    if not isinstance(opening_id, str) or not opening_id:
+        opening_id = DEFAULT_OPENING_ID
+    plies = data.get("opening_plies")
+    if type(plies) is int and plies >= 0:
+        return opening_id, plies
+    moves = data.get("moves")
+    if isinstance(moves, list):
+        return opening_id, sum(
+            1 for step in moves
+            if isinstance(step, dict) and step.get("kind") == "opening"
+        )
+    return opening_id, 0
+
+
 def load_run(run_id: str) -> dict:
     if not run_id.replace("-", "").isalnum():
         raise ValueError("Invalid run ID")
@@ -85,6 +113,9 @@ def load_run(run_id: str) -> dict:
                     raise ValueError("Invalid historical move")
                 boards.append(["".join(row) for row in game.board])
             run["boards"] = boards
+    opening_id, opening_plies = opening_fields(run)
+    run["opening_id"] = opening_id
+    run["opening_plies"] = opening_plies
     return run
 
 
@@ -101,11 +132,13 @@ def save_json(path: Path, payload: dict) -> None:
 @lru_cache(maxsize=8192)
 def read_summary(path: Path, modified_ns: int, size: int) -> dict:
     data = json.loads(path.read_text(encoding="utf-8"))
+    opening_id, opening_plies = opening_fields(data)
     return {
         "id": path.stem, "date": data.get("date", ""), "source": data.get("source", "historical"),
         "result": data.get("result", "unknown"), "end_reason": data.get("end_reason"),
         **{side: data.get("players", {}).get(side, "") for side in ("attacker", "defender")},
         **{key: data.get(key) for key in ("attacker_elapsed_seconds", "defender_elapsed_seconds", "plies", "timeout", "illegal_move", "batch_id", "seed")},
+        "opening_id": opening_id, "opening_plies": opening_plies,
         "exception": bool(data.get("exception")), "decision_count": len(data.get("decisions", [])),
     }
 
@@ -126,6 +159,7 @@ def export_observation_index(path: Path) -> None:
         "experiment_id", "date", "source", "batch_id", "seed", "attacker_version",
         "defender_version", "result", "end_reason", "attacker_elapsed_seconds",
         "defender_elapsed_seconds", "plies", "timeout", "illegal_move", "exception", "run_file",
+        "opening_id", "opening_plies",
     )
     temporary = path.with_suffix(f".{uuid.uuid4().hex}.tmp")
     with temporary.open("w", encoding="utf-8-sig", newline="") as stream:
@@ -142,5 +176,7 @@ def export_observation_index(path: Path) -> None:
                 "plies": run["plies"], "timeout": run.get("timeout", False),
                 "illegal_move": run.get("illegal_move", False), "exception": bool(run.get("exception")),
                 "run_file": run["id"] + ".json",
+                "opening_id": run.get("opening_id", DEFAULT_OPENING_ID),
+                "opening_plies": run.get("opening_plies", 0),
             })
     temporary.replace(path)

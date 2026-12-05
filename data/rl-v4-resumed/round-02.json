@@ -1,0 +1,38 @@
+{
+  "round": 2,
+  "gate_games": 42,
+  "gate_games_in_complete_pairs": 30,
+  "gate_score": 0.4666666666666667,
+  "accepted": false,
+  "incumbent_after_round": 0,
+  "outcomes": {
+    "A": 120,
+    "repetition": 19,
+    "D": 47,
+    "truncated": 54
+  },
+  "anchor_games": 120,
+  "plies": 27787,
+  "rollout_seconds": 87.456,
+  "games_per_second": 2.744,
+  "new_labeled_positions": 3708,
+  "weights": [
+    1.5158488750457764,
+    1.2915878295898438,
+    -0.8996743559837341,
+    -0.21893325448036194,
+    -0.09783801436424255,
+    0.5420987606048584,
+    0.07080493867397308,
+    0.24064357578754425,
+    0.1659679412841797,
+    0.035751618444919586,
+    0.3932349979877472
+  ],
+  "bias": 0.06934893876314163,
+  "train_positions": 7207,
+  "validation_positions": 933,
+  "validation_loss": 0.5504360198974609,
+  "validation_brier": 0.13203993439674377,
+  "baseline_validation_loss": 0.6207518577575684
+}

@@ -1,0 +1,32 @@
+{
+  "round": 4,
+  "weights": {
+    "PD_WEIGHT": 67,
+    "ADJ_ATTACKER": 34,
+    "ADJ_DEFENDER": 11,
+    "OPPOSITE_PAIR": 98,
+    "LANE_BLOCK_ATTACKER": 18,
+    "LANE_BLOCK_DEFENDER": 10,
+    "KING_MOBILITY": 24,
+    "NET_DEPLOY": 18
+  },
+  "gradient": [
+    -0.02969697324814043,
+    0.032655317511877675,
+    -0.3610092265254432,
+    0.2066385074148299,
+    0.13789387530371341,
+    -0.07378009175342355,
+    -0.12323507092724069,
+    0.6237620791469792
+  ],
+  "games": 160,
+  "truncated": 20,
+  "matched_terminal_comparisons": 62,
+  "validation": {
+    "score": 0.4444444444444444,
+    "finished_pairs": 9,
+    "scheduled_pairs": 16,
+    "truncated_games": 10
+  }
+}

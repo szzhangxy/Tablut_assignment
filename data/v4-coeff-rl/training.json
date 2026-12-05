@@ -1,0 +1,208 @@
+{
+  "method": "antithetic Gaussian policy gradient on native evaluation coefficients",
+  "reward": {
+    "win": 1,
+    "draw": 0,
+    "loss": -1,
+    "truncated": null
+  },
+  "seed": 20261204,
+  "depth": 2,
+  "cap": 220,
+  "sigma": 0.15,
+  "learning_rate": 0.35,
+  "baseline_sha256": "4a3c481bf423ae538c025ddaceb64cbde3cc2c3df1f229416c96d806985dd945",
+  "evaluation_openings_sha256": "0a45ea32f2f2991e27e718b73b9016aec8ef423aa311eb51d60a0d3e520c9628",
+  "evaluation_candidate_sha256": "1881e422f7afcf8ed110b52d13c8d2763db16e5dc0389cce3bba2742bfc3b3bd",
+  "initial_weights": {
+    "PD_WEIGHT": 70,
+    "ADJ_ATTACKER": 26,
+    "ADJ_DEFENDER": 12,
+    "OPPOSITE_PAIR": 90,
+    "LANE_BLOCK_ATTACKER": 24,
+    "LANE_BLOCK_DEFENDER": 8,
+    "KING_MOBILITY": 34,
+    "NET_DEPLOY": 14
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "weights": {
+        "PD_WEIGHT": 60,
+        "ADJ_ATTACKER": 34,
+        "ADJ_DEFENDER": 12,
+        "OPPOSITE_PAIR": 87,
+        "LANE_BLOCK_ATTACKER": 18,
+        "LANE_BLOCK_DEFENDER": 9,
+        "KING_MOBILITY": 31,
+        "NET_DEPLOY": 18
+      },
+      "gradient": [
+        -0.4473665894793726,
+        0.8471845159267947,
+        0.012548770104636666,
+        -0.09512273378503049,
+        -0.7553723493338473,
+        0.36184243251057263,
+        -0.29638345362888324,
+        0.7884091698502588
+      ],
+      "games": 160,
+      "truncated": 40,
+      "matched_terminal_comparisons": 48,
+      "validation": {
+        "score": 0.20454545454545456,
+        "finished_pairs": 11,
+        "scheduled_pairs": 16,
+        "truncated_games": 6
+      }
+    },
+    {
+      "round": 2,
+      "weights": {
+        "PD_WEIGHT": 61,
+        "ADJ_ATTACKER": 34,
+        "ADJ_DEFENDER": 16,
+        "OPPOSITE_PAIR": 99,
+        "LANE_BLOCK_ATTACKER": 17,
+        "LANE_BLOCK_DEFENDER": 10,
+        "KING_MOBILITY": 24,
+        "NET_DEPLOY": 18
+      },
+      "gradient": [
+        0.03636593536503492,
+        0.3330707038723099,
+        0.9479909641063878,
+        0.3547324483511609,
+        -1.20617655413674,
+        1.4681482482763828,
+        -1.0883565170985723,
+        -0.029622839787475937
+      ],
+      "games": 160,
+      "truncated": 51,
+      "matched_terminal_comparisons": 41,
+      "validation": {
+        "score": 0.45,
+        "finished_pairs": 10,
+        "scheduled_pairs": 16,
+        "truncated_games": 8
+      }
+    },
+    {
+      "round": 3,
+      "weights": {
+        "PD_WEIGHT": 68,
+        "ADJ_ATTACKER": 34,
+        "ADJ_DEFENDER": 13,
+        "OPPOSITE_PAIR": 91,
+        "LANE_BLOCK_ATTACKER": 17,
+        "LANE_BLOCK_DEFENDER": 10,
+        "KING_MOBILITY": 24,
+        "NET_DEPLOY": 16
+      },
+      "gradient": [
+        0.33097688938598,
+        0.2197211785703237,
+        -0.5465461497037247,
+        -0.21684290670599798,
+        0.020863588310662182,
+        0.21868949287274872,
+        0.0682114244234844,
+        -0.37737764200313817
+      ],
+      "games": 160,
+      "truncated": 60,
+      "matched_terminal_comparisons": 40,
+      "validation": {
+        "score": 0.6111111111111112,
+        "finished_pairs": 9,
+        "scheduled_pairs": 16,
+        "truncated_games": 10
+      }
+    },
+    {
+      "round": 4,
+      "weights": {
+        "PD_WEIGHT": 67,
+        "ADJ_ATTACKER": 34,
+        "ADJ_DEFENDER": 11,
+        "OPPOSITE_PAIR": 98,
+        "LANE_BLOCK_ATTACKER": 18,
+        "LANE_BLOCK_DEFENDER": 10,
+        "KING_MOBILITY": 24,
+        "NET_DEPLOY": 18
+      },
+      "gradient": [
+        -0.02969697324814043,
+        0.032655317511877675,
+        -0.3610092265254432,
+        0.2066385074148299,
+        0.13789387530371341,
+        -0.07378009175342355,
+        -0.12323507092724069,
+        0.6237620791469792
+      ],
+      "games": 160,
+      "truncated": 20,
+      "matched_terminal_comparisons": 62,
+      "validation": {
+        "score": 0.4444444444444444,
+        "finished_pairs": 9,
+        "scheduled_pairs": 16,
+        "truncated_games": 10
+      }
+    }
+  ],
+  "selected_round": 3,
+  "selected_weights": {
+    "PD_WEIGHT": 68,
+    "ADJ_ATTACKER": 34,
+    "ADJ_DEFENDER": 13,
+    "OPPOSITE_PAIR": 91,
+    "LANE_BLOCK_ATTACKER": 17,
+    "LANE_BLOCK_DEFENDER": 10,
+    "KING_MOBILITY": 24,
+    "NET_DEPLOY": 16
+  },
+  "training_openings": [
+    "0f8545421cd10e0f",
+    "4858477cca50ac9f",
+    "139a65c089db58d3",
+    "14e3ff2b46b92c8f",
+    "22a65bcb5b56d29a",
+    "09d51bda46c73cf4",
+    "2020099b4289c21e",
+    "09f60ffce37124c2",
+    "1a2c780af51c358e",
+    "34fe7d9f638d81b7",
+    "09430d187d0f8a44",
+    "0868cebab5b72920",
+    "314649b0fba744b4",
+    "1d5cc7660164ccb1",
+    "132c05a1d287651e",
+    "076cae4932061ea4",
+    "0f0f0318224b7069",
+    "224c7ac68e133244",
+    "028e130856de1b31",
+    "497e17a1de23b30d",
+    "1dbacb210a8429b4",
+    "1434e9870dee3043",
+    "0c25c1209e3b9a65",
+    "0f371c2bb3c2c96b",
+    "043b16b4c4878219",
+    "1d5b5f973da421d9",
+    "129b63e40e004fdf",
+    "1fa61911b8160eb5"
+  ],
+  "validation_openings": [
+    "0f63e921f04ffffb",
+    "416cdacd7c27140a",
+    "12e2415767d1d876",
+    "49cd1bc2a380140e",
+    "17109e34eaec5c59",
+    "145599d2c108517f",
+    "35ea5ba5909105cf",
+    "0b54065d29d7d516"
+  ]
+}

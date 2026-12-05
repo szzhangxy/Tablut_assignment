@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "generator": "experiments/build_v4_optimization.py",
+  "base": {
+    "id": "zdh-v4-search",
+    "path": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-search\\TeamXX.py",
+    "sha256": "4a3c481bf423ae538c025ddaceb64cbde3cc2c3df1f229416c96d806985dd945"
+  },
+  "checked_only": false,
+  "candidates": [
+    {
+      "id": "zdh-v5-role",
+      "factor": "time.adaptive_allocator+ordering.pvs+eval.role_switched+sampling.game_ply_parity",
+      "note": "Phase 3 叠加候选：timev5+PVS 之上按执棋方固定静态权重（执守抬 KING_MOBILITY/ADJ_DEFENDER，执攻抬 LANE_BLOCK_ATTACKER），Engine 初始化一次定死、搜索内不切换",
+      "path": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v5-role\\TeamXX.py",
+      "sha256": "49cb13b7ebb8f17fd4b8f70a6441565612bcebf3f0fcdd5995de7c2c6d6a821c",
+      "bytes": 119206,
+      "patches": 19
+    }
+  ],
+  "safety_markers": [
+    "find_immediate_win(",
+    "first_safe_move(",
+    "is_instant_loss(",
+    "best_score >= MATE_BOUND or best_score <= -MATE_BOUND",
+    "hard_deadline = start + min(pool_left, alloc * self.hard_deadline_share)",
+    "if engine.undo:",
+    "self._history[side].add(engine.key(side))"
+  ],
+  "opening_gate": {
+    "search_candidates": "even opening plies only (baseline _game_ply parity)",
+    "odd_opening_special": "test odd-ply openings in a dedicated opening-only batch",
+    "plyfix_candidates": "zdh-v4-plyfix / zdh-v4-opt-fullorder-plyfix: even or mixed books, _game_ply is parity-correct",
+    "game_ply_fix": "offset = 1 for the side to move after the prefix, 2 for the other side (even prefix -> attacker first, odd -> defender first)",
+    "note": "zdh-v4-opt-fullorder-plyfix differs from zdh-v4-plyfix only by USE_MOVE_PICKER = False; run the pair in the same batch"
+  },
+  "manifest_entries": [
+    {
+      "id": "zdh-v5-role",
+      "name": "V4 单因素优化 · time.adaptive_allocator+ordering.pvs+eval.role_switched+sampling.game_ply_parity",
+      "module": "TeamXX.py",
+      "path": "zdh-v5-role/TeamXX.py",
+      "description": "Phase 3 叠加候选：timev5+PVS 之上按执棋方固定静态权重（执守抬 KING_MOBILITY/ADJ_DEFENDER，执攻抬 LANE_BLOCK_ATTACKER），Engine 初始化一次定死、搜索内不切换",
+      "provenance": "由 experiments/build_v4_optimization.py 从冻结 zdh-v4-search 生成",
+      "maintainer": "zdh",
+      "status": "candidate"
+    }
+  ],
+  "arena_example": "py -3.12 -B experiments/arena.py batch-v4-opt-role --versions zdh-v4-search zdh-v5-role --opening-set experiments/openings.json --pairs 16 --workers 4"
+}

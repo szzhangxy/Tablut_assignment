@@ -1,0 +1,1336 @@
+{
+  "batch_id": "batch-v4-opt-screen",
+  "planned_games": 280,
+  "recorded_games": 280,
+  "unreadable_games": 0,
+  "end_reasons": {
+    "king_escaped": 65,
+    "king_captured": 194,
+    "repeated_position": 21
+  },
+  "max_plies": 191,
+  "opening_set": {
+    "path": "data\\v4-optimization\\held-out-mixed.json",
+    "sha256": "12818ec26096f9f7b6fd6248700fa36690bf414c3f214556711b4946197baaff",
+    "count": 20,
+    "frozen": true
+  },
+  "faults": {
+    "games": 280,
+    "clean": 280,
+    "timeout": 0,
+    "illegal_move": 0,
+    "exception": 0,
+    "worker_error": 0,
+    "fault_games": 0,
+    "fault_rate": 0.0
+  },
+  "same_sha": {
+    "aliases": [],
+    "warnings": []
+  },
+  "dedup": {
+    "unique_openings": 20,
+    "unique_prefix_6ply": 32,
+    "unique_full_games": 143,
+    "d4_unique_full_games": 143,
+    "games_without_moves": 0
+  },
+  "matchups": [
+    {
+      "version": "zdh-v4-opt-c2def",
+      "opponent": "zdh-v4-search",
+      "score_rate": 0.5625,
+      "paired_groups": 20,
+      "paired_interval_sample_count": 20,
+      "paired_score_interval_95": [
+        0.4375,
+        0.6875
+      ],
+      "roles": {
+        "attacker": {
+          "games": 20,
+          "win_draw_loss": [
+            14,
+            2,
+            4
+          ],
+          "points": 30.0,
+          "score_rate": 0.75,
+          "score_rate_interval_95": {
+            "n": 20,
+            "mean": 0.75,
+            "low": 0.575,
+            "high": 0.925
+          },
+          "elapsed_mean_seconds": 4.794463470006304,
+          "elapsed_median_seconds": 4.5311662500025705,
+          "elapsed_p95_seconds": 7.586360200017225,
+          "elapsed_max_seconds": 8.448080699978163
+        },
+        "defender": {
+          "games": 20,
+          "win_draw_loss": [
+            7,
+            1,
+            12
+          ],
+          "points": 15.0,
+          "score_rate": 0.375,
+          "score_rate_interval_95": {
+            "n": 20,
+            "mean": 0.375,
+            "low": 0.175,
+            "high": 0.6
+          },
+          "elapsed_mean_seconds": 6.144822839985136,
+          "elapsed_median_seconds": 6.2940116000245325,
+          "elapsed_p95_seconds": 9.017206899996381,
+          "elapsed_max_seconds": 15.628396499931114
+        }
+      },
+      "opponent_roles": {
+        "attacker": {
+          "games": 20,
+          "win_draw_loss": [
+            12,
+            1,
+            7
+          ],
+          "points": 25.0,
+          "score_rate": 0.625,
+          "score_rate_interval_95": {
+            "n": 20,
+            "mean": 0.625,
+            "low": 0.4,
+            "high": 0.825
+          },
+          "elapsed_mean_seconds": 4.803634185002011,
+          "elapsed_median_seconds": 4.648537699977169,
+          "elapsed_p95_seconds": 7.336084900045535,
+          "elapsed_max_seconds": 12.092100700130686
+        },
+        "defender": {
+          "games": 20,
+          "win_draw_loss": [
+            4,
+            2,
+            14
+          ],
+          "points": 10.0,
+          "score_rate": 0.25,
+          "score_rate_interval_95": {
+            "n": 20,
+            "mean": 0.25,
+            "low": 0.075,
+            "high": 0.425
+          },
+          "elapsed_mean_seconds": 5.846742424996046,
+          "elapsed_median_seconds": 5.664110549987527,
+          "elapsed_p95_seconds": 9.220994000002975,
+          "elapsed_max_seconds": 10.890584300010232
+        }
+      },
+      "faults": {
+        "games": 40,
+        "clean": 40,
+        "timeout": 0,
+        "illegal_move": 0,
+        "exception": 0,
+        "worker_error": 0,
+        "fault_games": 0,
+        "fault_rate": 0.0
+      },
+      "score_rate_clean": 0.5625,
+      "clean_games": 40,
+      "openings": [
+        "op_04_egress_03",
+        "op_04_egress_06",
+        "op_04_egress_09",
+        "op_04_flank_02",
+        "op_04_flank_05",
+        "op_04_flank_08",
+        "op_04_press_01",
+        "op_04_press_04",
+        "op_04_press_07",
+        "op_08_egress_03",
+        "op_08_egress_06",
+        "op_08_egress_09",
+        "op_08_flank_02",
+        "op_08_flank_05",
+        "op_08_flank_08",
+        "op_08_press_01",
+        "op_08_press_04",
+        "op_08_press_07",
+        "op_08_press_10",
+        "standard"
+      ],
+      "identity": {
+        "zdh-v4-opt-c2def": {
+          "sha256": [
+            "5f3de7ff87f4bbe4f23e6df203c7331a7325c9391e2ce6dbeeee69f5778b6598"
+          ],
+          "bot_seeds": [
+            44353738,
+            53172521,
+            134960854,
+            146915038,
+            205942489,
+            220446631,
+            658772485,
+            1154378685,
+            1175191913,
+            1225537156,
+            1276215636,
+            1394373007,
+            1503743087,
+            1567599096,
+            1569510707,
+            1619765755,
+            1721171975,
+            1738846949,
+            1977813711,
+            2142218951
+          ]
+        },
+        "zdh-v4-search": {
+          "sha256": [
+            "4a3c481bf423ae538c025ddaceb64cbde3cc2c3df1f229416c96d806985dd945"
+          ],
+          "bot_seeds": [
+            169031279,
+            215441411,
+            254927869,
+            315920150,
+            332993874,
+            623307126,
+            649005194,
+            654727630,
+            741647885,
+            1157305180,
+            1177388070,
+            1233356314,
+            1242370571,
+            1342915613,
+            1451142242,
+            1643413659,
+            1691350224,
+            1706282242,
+            1807415051,
+            1866245476
+          ]
+        }
+      }
+    },
+    {
+      "version": "zdh-v4-opt-c2role",
+      "opponent": "zdh-v4-search",
+      "score_rate": 0.5,
+      "paired_groups": 20,
+      "paired_interval_sample_count": 20,
+      "paired_score_interval_95": [
+        0.3625,
+        0.65
+      ],
+      "roles": {
+        "attacker": {
+          "games": 20,
+          "win_draw_loss": [
+            14,
+            1,
+            5
+          ],
+          "points": 29.0,
+          "score_rate": 0.725,
+          "score_rate_interval_95": {
+            "n": 20,
+            "mean": 0.725,
+            "low": 0.525,
+            "high": 0.9
+          },
+          "elapsed_mean_seconds": 4.070730815007119,
+          "elapsed_median_seconds": 3.411990300010075,
+          "elapsed_p95_seconds": 8.113341999938712,
+          "elapsed_max_seconds": 9.58840710009099
+        },
+        "defender": {
+          "games": 20,
+          "win_draw_loss": [
+            5,
+            1,
+            14
+          ],
+          "points": 11.0,
+          "score_rate": 0.275,
+          "score_rate_interval_95": {
+            "n": 20,
+            "mean": 0.275,
+            "low": 0.1,
+            "high": 0.475
+          },
+          "elapsed_mean_seconds": 6.413808450000943,
+          "elapsed_median_seconds": 6.025564650029992,
+          "elapsed_p95_seconds": 10.109064099902753,
+          "elapsed_max_seconds": 15.15550049993908
+        }
+      },
+      "opponent_roles": {
+        "attacker": {
+          "games": 20,
+          "win_draw_loss": [
+            14,
+            1,
+            5
+          ],
+          "points": 29.0,
+          "score_rate": 0.725,
+          "score_rate_interval_95": {
+            "n": 20,
+            "mean": 0.725,
+            "low": 0.525,
+            "high": 0.9
+          },
+          "elapsed_mean_seconds": 5.189091849997931,
+          "elapsed_median_seconds": 4.814305050022085,
+          "elapsed_p95_seconds": 7.065372700046282,
+          "elapsed_max_seconds": 10.956560699996771
+        },
+        "defender": {
+          "games": 20,
+          "win_draw_loss": [
+            5,
+            1,
+            14
+          ],
+          "points": 11.0,
+          "score_rate": 0.275,
+          "score_rate_interval_95": {
+            "n": 20,
+            "mean": 0.275,
+            "low": 0.1,
+            "high": 0.475
+          },
+          "elapsed_mean_seconds": 5.056785390016739,
+          "elapsed_median_seconds": 4.343606050068047,
+          "elapsed_p95_seconds": 10.638113699969836,
+          "elapsed_max_seconds": 11.041592900030082
+        }
+      },
+      "faults": {
+        "games": 40,
+        "clean": 40,
+        "timeout": 0,
+        "illegal_move": 0,
+        "exception": 0,
+        "worker_error": 0,
+        "fault_games": 0,
+        "fault_rate": 0.0
+      },
+      "score_rate_clean": 0.5,
+      "clean_games": 40,
+      "openings": [
+        "op_04_egress_03",
+        "op_04_egress_06",
+        "op_04_egress_09",
+        "op_04_flank_02",
+        "op_04_flank_05",
+        "op_04_flank_08",
+        "op_04_press_01",
+        "op_04_press_04",
+        "op_04_press_07",
+        "op_08_egress_03",
+        "op_08_egress_06",
+        "op_08_egress_09",
+        "op_08_flank_02",
+        "op_08_flank_05",
+        "op_08_flank_08",
+        "op_08_press_01",
+        "op_08_press_04",
+        "op_08_press_07",
+        "op_08_press_10",
+        "standard"
+      ],
+      "identity": {
+        "zdh-v4-opt-c2role": {
+          "sha256": [
+            "b3dc71241e63917972d651fec2b2a21602ac257ab08487b0fac2b9d718484579"
+          ],
+          "bot_seeds": [
+            44353738,
+            53172521,
+            134960854,
+            146915038,
+            205942489,
+            220446631,
+            658772485,
+            1154378685,
+            1175191913,
+            1225537156,
+            1276215636,
+            1394373007,
+            1503743087,
+            1567599096,
+            1569510707,
+            1619765755,
+            1721171975,
+            1738846949,
+            1977813711,
+            2142218951
+          ]
+        },
+        "zdh-v4-search": {
+          "sha256": [
+            "4a3c481bf423ae538c025ddaceb64cbde3cc2c3df1f229416c96d806985dd945"
+          ],
+          "bot_seeds": [
+            169031279,
+            215441411,
+            254927869,
+            315920150,
+            332993874,
+            623307126,
+            649005194,
+            654727630,
+            741647885,
+            1157305180,
+            1177388070,
+            1233356314,
+            1242370571,
+            1342915613,
+            1451142242,
+            1643413659,
+            1691350224,
+            1706282242,
+            1807415051,
+            1866245476
+          ]
+        }
+      }
+    },
+    {
+      "version": "zdh-v4-opt-exactsample",
+      "opponent": "zdh-v4-search",
+      "score_rate": 0.5125,
+      "paired_groups": 20,
+      "paired_interval_sample_count": 20,
+      "paired_score_interval_95": [
+        0.4125,
+        0.6125
+      ],
+      "roles": {
+        "attacker": {
+          "games": 20,
+          "win_draw_loss": [
+            16,
+            0,
+            4
+          ],
+          "points": 32.0,
+          "score_rate": 0.8,
+          "score_rate_interval_95": {
+            "n": 20,
+            "mean": 0.8,
+            "low": 0.6,
+            "high": 0.95
+          },
+          "elapsed_mean_seconds": 6.926759599994694,
+          "elapsed_median_seconds": 4.129737699957332,
+          "elapsed_p95_seconds": 11.85048419990926,
+          "elapsed_max_seconds": 46.9006091998599
+        },
+        "defender": {
+          "games": 20,
+          "win_draw_loss": [
+            4,
+            1,
+            15
+          ],
+          "points": 9.0,
+          "score_rate": 0.225,
+          "score_rate_interval_95": {
+            "n": 20,
+            "mean": 0.225,
+            "low": 0.05,
+            "high": 0.4
+          },
+          "elapsed_mean_seconds": 6.295379820013477,
+          "elapsed_median_seconds": 5.14020375002292,
+          "elapsed_p95_seconds": 15.3028226000024,
+          "elapsed_max_seconds": 15.512916399922688
+        }
+      },
+      "opponent_roles": {
+        "attacker": {
+          "games": 20,
+          "win_draw_loss": [
+            15,
+            1,
+            4
+          ],
+          "points": 31.0,
+          "score_rate": 0.775,
+          "score_rate_interval_95": {
+            "n": 20,
+            "mean": 0.775,
+            "low": 0.6,
+            "high": 0.95
+          },
+          "elapsed_mean_seconds": 5.087034560018219,
+          "elapsed_median_seconds": 4.257050199987134,
+          "elapsed_p95_seconds": 12.038462400087155,
+          "elapsed_max_seconds": 12.201561100111576
+        },
+        "defender": {
+          "games": 20,
+          "win_draw_loss": [
+            4,
+            0,
+            16
+          ],
+          "points": 8.0,
+          "score_rate": 0.2,
+          "score_rate_interval_95": {
+            "n": 20,
+            "mean": 0.2,
+            "low": 0.05,
+            "high": 0.4
+          },
+          "elapsed_mean_seconds": 7.941406309994636,
+          "elapsed_median_seconds": 5.735120149969589,
+          "elapsed_p95_seconds": 14.67788939998718,
+          "elapsed_max_seconds": 47.08378109979094
+        }
+      },
+      "faults": {
+        "games": 40,
+        "clean": 40,
+        "timeout": 0,
+        "illegal_move": 0,
+        "exception": 0,
+        "worker_error": 0,
+        "fault_games": 0,
+        "fault_rate": 0.0
+      },
+      "score_rate_clean": 0.5125,
+      "clean_games": 40,
+      "openings": [
+        "op_04_egress_03",
+        "op_04_egress_06",
+        "op_04_egress_09",
+        "op_04_flank_02",
+        "op_04_flank_05",
+        "op_04_flank_08",
+        "op_04_press_01",
+        "op_04_press_04",
+        "op_04_press_07",
+        "op_08_egress_03",
+        "op_08_egress_06",
+        "op_08_egress_09",
+        "op_08_flank_02",
+        "op_08_flank_05",
+        "op_08_flank_08",
+        "op_08_press_01",
+        "op_08_press_04",
+        "op_08_press_07",
+        "op_08_press_10",
+        "standard"
+      ],
+      "identity": {
+        "zdh-v4-opt-exactsample": {
+          "sha256": [
+            "36f4ffb0e6579ee3c08af49396021fbcfd8b81c3bc637a97f332403b2f533848"
+          ],
+          "bot_seeds": [
+            44353738,
+            53172521,
+            134960854,
+            146915038,
+            205942489,
+            220446631,
+            658772485,
+            1154378685,
+            1175191913,
+            1225537156,
+            1276215636,
+            1394373007,
+            1503743087,
+            1567599096,
+            1569510707,
+            1619765755,
+            1721171975,
+            1738846949,
+            1977813711,
+            2142218951
+          ]
+        },
+        "zdh-v4-search": {
+          "sha256": [
+            "4a3c481bf423ae538c025ddaceb64cbde3cc2c3df1f229416c96d806985dd945"
+          ],
+          "bot_seeds": [
+            169031279,
+            215441411,
+            254927869,
+            315920150,
+            332993874,
+            623307126,
+            649005194,
+            654727630,
+            741647885,
+            1157305180,
+            1177388070,
+            1233356314,
+            1242370571,
+            1342915613,
+            1451142242,
+            1643413659,
+            1691350224,
+            1706282242,
+            1807415051,
+            1866245476
+          ]
+        }
+      }
+    },
+    {
+      "version": "zdh-v4-opt-fullorder",
+      "opponent": "zdh-v4-search",
+      "score_rate": 0.5875,
+      "paired_groups": 20,
+      "paired_interval_sample_count": 20,
+      "paired_score_interval_95": [
+        0.4625,
+        0.7125
+      ],
+      "roles": {
+        "attacker": {
+          "games": 20,
+          "win_draw_loss": [
+            17,
+            1,
+            2
+          ],
+          "points": 35.0,
+          "score_rate": 0.875,
+          "score_rate_interval_95": {
+            "n": 20,
+            "mean": 0.875,
+            "low": 0.725,
+            "high": 1.0
+          },
+          "elapsed_mean_seconds": 5.204054750004434,
+          "elapsed_median_seconds": 3.7159314499876928,
+          "elapsed_p95_seconds": 8.999069999990752,
+          "elapsed_max_seconds": 26.41203570025391
+        },
+        "defender": {
+          "games": 20,
+          "win_draw_loss": [
+            5,
+            2,
+            13
+          ],
+          "points": 12.0,
+          "score_rate": 0.3,
+          "score_rate_interval_95": {
+            "n": 20,
+            "mean": 0.3,
+            "low": 0.125,
+            "high": 0.5
+          },
+          "elapsed_mean_seconds": 6.4271723699959695,
+          "elapsed_median_seconds": 6.324553849932272,
+          "elapsed_p95_seconds": 12.350078400078928,
+          "elapsed_max_seconds": 13.490402599971276
+        }
+      },
+      "opponent_roles": {
+        "attacker": {
+          "games": 20,
+          "win_draw_loss": [
+            13,
+            2,
+            5
+          ],
+          "points": 28.0,
+          "score_rate": 0.7,
+          "score_rate_interval_95": {
+            "n": 20,
+            "mean": 0.7,
+            "low": 0.5,
+            "high": 0.875
+          },
+          "elapsed_mean_seconds": 4.972807174982154,
+          "elapsed_median_seconds": 4.489229199985857,
+          "elapsed_p95_seconds": 8.967294499831041,
+          "elapsed_max_seconds": 9.583713800035184
+        },
+        "defender": {
+          "games": 20,
+          "win_draw_loss": [
+            2,
+            1,
+            17
+          ],
+          "points": 5.0,
+          "score_rate": 0.125,
+          "score_rate_interval_95": {
+            "n": 20,
+            "mean": 0.125,
+            "low": 0.0,
+            "high": 0.275
+          },
+          "elapsed_mean_seconds": 6.2490807249807405,
+          "elapsed_median_seconds": 4.590702700006659,
+          "elapsed_p95_seconds": 11.691207099996973,
+          "elapsed_max_seconds": 31.011546200112207
+        }
+      },
+      "faults": {
+        "games": 40,
+        "clean": 40,
+        "timeout": 0,
+        "illegal_move": 0,
+        "exception": 0,
+        "worker_error": 0,
+        "fault_games": 0,
+        "fault_rate": 0.0
+      },
+      "score_rate_clean": 0.5875,
+      "clean_games": 40,
+      "openings": [
+        "op_04_egress_03",
+        "op_04_egress_06",
+        "op_04_egress_09",
+        "op_04_flank_02",
+        "op_04_flank_05",
+        "op_04_flank_08",
+        "op_04_press_01",
+        "op_04_press_04",
+        "op_04_press_07",
+        "op_08_egress_03",
+        "op_08_egress_06",
+        "op_08_egress_09",
+        "op_08_flank_02",
+        "op_08_flank_05",
+        "op_08_flank_08",
+        "op_08_press_01",
+        "op_08_press_04",
+        "op_08_press_07",
+        "op_08_press_10",
+        "standard"
+      ],
+      "identity": {
+        "zdh-v4-opt-fullorder": {
+          "sha256": [
+            "42e0d6475f2521cb210cef2eebd0d93253768f292f38409ae7271b8256f0fa21"
+          ],
+          "bot_seeds": [
+            44353738,
+            53172521,
+            134960854,
+            146915038,
+            205942489,
+            220446631,
+            658772485,
+            1154378685,
+            1175191913,
+            1225537156,
+            1276215636,
+            1394373007,
+            1503743087,
+            1567599096,
+            1569510707,
+            1619765755,
+            1721171975,
+            1738846949,
+            1977813711,
+            2142218951
+          ]
+        },
+        "zdh-v4-search": {
+          "sha256": [
+            "4a3c481bf423ae538c025ddaceb64cbde3cc2c3df1f229416c96d806985dd945"
+          ],
+          "bot_seeds": [
+            169031279,
+            215441411,
+            254927869,
+            315920150,
+            332993874,
+            623307126,
+            649005194,
+            654727630,
+            741647885,
+            1157305180,
+            1177388070,
+            1233356314,
+            1242370571,
+            1342915613,
+            1451142242,
+            1643413659,
+            1691350224,
+            1706282242,
+            1807415051,
+            1866245476
+          ]
+        }
+      }
+    },
+    {
+      "version": "zdh-v4-opt-nosample",
+      "opponent": "zdh-v4-search",
+      "score_rate": 0.6,
+      "paired_groups": 20,
+      "paired_interval_sample_count": 20,
+      "paired_score_interval_95": [
+        0.475,
+        0.725
+      ],
+      "roles": {
+        "attacker": {
+          "games": 20,
+          "win_draw_loss": [
+            14,
+            3,
+            3
+          ],
+          "points": 31.0,
+          "score_rate": 0.775,
+          "score_rate_interval_95": {
+            "n": 20,
+            "mean": 0.775,
+            "low": 0.6,
+            "high": 0.925
+          },
+          "elapsed_mean_seconds": 5.525276680001116,
+          "elapsed_median_seconds": 3.778795549966162,
+          "elapsed_p95_seconds": 10.004136000061408,
+          "elapsed_max_seconds": 31.692067999887513
+        },
+        "defender": {
+          "games": 20,
+          "win_draw_loss": [
+            7,
+            3,
+            10
+          ],
+          "points": 17.0,
+          "score_rate": 0.425,
+          "score_rate_interval_95": {
+            "n": 20,
+            "mean": 0.425,
+            "low": 0.225,
+            "high": 0.65
+          },
+          "elapsed_mean_seconds": 6.291554759998689,
+          "elapsed_median_seconds": 5.102602299986756,
+          "elapsed_p95_seconds": 11.948196299985284,
+          "elapsed_max_seconds": 15.312318399955984
+        }
+      },
+      "opponent_roles": {
+        "attacker": {
+          "games": 20,
+          "win_draw_loss": [
+            10,
+            3,
+            7
+          ],
+          "points": 23.0,
+          "score_rate": 0.575,
+          "score_rate_interval_95": {
+            "n": 20,
+            "mean": 0.575,
+            "low": 0.35,
+            "high": 0.775
+          },
+          "elapsed_mean_seconds": 5.109476094985439,
+          "elapsed_median_seconds": 4.110453149973182,
+          "elapsed_p95_seconds": 9.98731749993749,
+          "elapsed_max_seconds": 12.544068199960748
+        },
+        "defender": {
+          "games": 20,
+          "win_draw_loss": [
+            3,
+            3,
+            14
+          ],
+          "points": 9.0,
+          "score_rate": 0.225,
+          "score_rate_interval_95": {
+            "n": 20,
+            "mean": 0.225,
+            "low": 0.075,
+            "high": 0.4
+          },
+          "elapsed_mean_seconds": 6.573876474989811,
+          "elapsed_median_seconds": 4.730875649969676,
+          "elapsed_p95_seconds": 10.924838400038425,
+          "elapsed_max_seconds": 34.84299879978062
+        }
+      },
+      "faults": {
+        "games": 40,
+        "clean": 40,
+        "timeout": 0,
+        "illegal_move": 0,
+        "exception": 0,
+        "worker_error": 0,
+        "fault_games": 0,
+        "fault_rate": 0.0
+      },
+      "score_rate_clean": 0.6,
+      "clean_games": 40,
+      "openings": [
+        "op_04_egress_03",
+        "op_04_egress_06",
+        "op_04_egress_09",
+        "op_04_flank_02",
+        "op_04_flank_05",
+        "op_04_flank_08",
+        "op_04_press_01",
+        "op_04_press_04",
+        "op_04_press_07",
+        "op_08_egress_03",
+        "op_08_egress_06",
+        "op_08_egress_09",
+        "op_08_flank_02",
+        "op_08_flank_05",
+        "op_08_flank_08",
+        "op_08_press_01",
+        "op_08_press_04",
+        "op_08_press_07",
+        "op_08_press_10",
+        "standard"
+      ],
+      "identity": {
+        "zdh-v4-opt-nosample": {
+          "sha256": [
+            "9453a96a875d09b77403b6af8efe2df07c3471cc467f21e65f14668c101fd3df"
+          ],
+          "bot_seeds": [
+            44353738,
+            53172521,
+            134960854,
+            146915038,
+            205942489,
+            220446631,
+            658772485,
+            1154378685,
+            1175191913,
+            1225537156,
+            1276215636,
+            1394373007,
+            1503743087,
+            1567599096,
+            1569510707,
+            1619765755,
+            1721171975,
+            1738846949,
+            1977813711,
+            2142218951
+          ]
+        },
+        "zdh-v4-search": {
+          "sha256": [
+            "4a3c481bf423ae538c025ddaceb64cbde3cc2c3df1f229416c96d806985dd945"
+          ],
+          "bot_seeds": [
+            169031279,
+            215441411,
+            254927869,
+            315920150,
+            332993874,
+            623307126,
+            649005194,
+            654727630,
+            741647885,
+            1157305180,
+            1177388070,
+            1233356314,
+            1242370571,
+            1342915613,
+            1451142242,
+            1643413659,
+            1691350224,
+            1706282242,
+            1807415051,
+            1866245476
+          ]
+        }
+      }
+    },
+    {
+      "version": "zdh-v4-opt-pvs",
+      "opponent": "zdh-v4-search",
+      "score_rate": 0.55,
+      "paired_groups": 20,
+      "paired_interval_sample_count": 20,
+      "paired_score_interval_95": [
+        0.4375,
+        0.6625
+      ],
+      "roles": {
+        "attacker": {
+          "games": 20,
+          "win_draw_loss": [
+            16,
+            1,
+            3
+          ],
+          "points": 33.0,
+          "score_rate": 0.825,
+          "score_rate_interval_95": {
+            "n": 20,
+            "mean": 0.825,
+            "low": 0.65,
+            "high": 0.975
+          },
+          "elapsed_mean_seconds": 4.014550194992625,
+          "elapsed_median_seconds": 3.05381514999317,
+          "elapsed_p95_seconds": 6.44471239997074,
+          "elapsed_max_seconds": 14.49669309973251
+        },
+        "defender": {
+          "games": 20,
+          "win_draw_loss": [
+            5,
+            1,
+            14
+          ],
+          "points": 11.0,
+          "score_rate": 0.275,
+          "score_rate_interval_95": {
+            "n": 20,
+            "mean": 0.275,
+            "low": 0.1,
+            "high": 0.475
+          },
+          "elapsed_mean_seconds": 6.161330140006612,
+          "elapsed_median_seconds": 5.36772120007663,
+          "elapsed_p95_seconds": 11.819182000064757,
+          "elapsed_max_seconds": 24.778466900083004
+        }
+      },
+      "opponent_roles": {
+        "attacker": {
+          "games": 20,
+          "win_draw_loss": [
+            14,
+            1,
+            5
+          ],
+          "points": 29.0,
+          "score_rate": 0.725,
+          "score_rate_interval_95": {
+            "n": 20,
+            "mean": 0.725,
+            "low": 0.525,
+            "high": 0.9
+          },
+          "elapsed_mean_seconds": 5.285698944999604,
+          "elapsed_median_seconds": 3.768828200030839,
+          "elapsed_p95_seconds": 10.727929200045764,
+          "elapsed_max_seconds": 24.960312099865405
+        },
+        "defender": {
+          "games": 20,
+          "win_draw_loss": [
+            3,
+            1,
+            16
+          ],
+          "points": 7.0,
+          "score_rate": 0.175,
+          "score_rate_interval_95": {
+            "n": 20,
+            "mean": 0.175,
+            "low": 0.025,
+            "high": 0.35
+          },
+          "elapsed_mean_seconds": 5.677640250007971,
+          "elapsed_median_seconds": 5.004812950006453,
+          "elapsed_p95_seconds": 9.245783800026402,
+          "elapsed_max_seconds": 18.86523280001711
+        }
+      },
+      "faults": {
+        "games": 40,
+        "clean": 40,
+        "timeout": 0,
+        "illegal_move": 0,
+        "exception": 0,
+        "worker_error": 0,
+        "fault_games": 0,
+        "fault_rate": 0.0
+      },
+      "score_rate_clean": 0.55,
+      "clean_games": 40,
+      "openings": [
+        "op_04_egress_03",
+        "op_04_egress_06",
+        "op_04_egress_09",
+        "op_04_flank_02",
+        "op_04_flank_05",
+        "op_04_flank_08",
+        "op_04_press_01",
+        "op_04_press_04",
+        "op_04_press_07",
+        "op_08_egress_03",
+        "op_08_egress_06",
+        "op_08_egress_09",
+        "op_08_flank_02",
+        "op_08_flank_05",
+        "op_08_flank_08",
+        "op_08_press_01",
+        "op_08_press_04",
+        "op_08_press_07",
+        "op_08_press_10",
+        "standard"
+      ],
+      "identity": {
+        "zdh-v4-opt-pvs": {
+          "sha256": [
+            "712a4c67bb950ef6610ea88c0fdec09a4252a7809f1a4fff1b994f4a14d294a6"
+          ],
+          "bot_seeds": [
+            44353738,
+            53172521,
+            134960854,
+            146915038,
+            205942489,
+            220446631,
+            658772485,
+            1154378685,
+            1175191913,
+            1225537156,
+            1276215636,
+            1394373007,
+            1503743087,
+            1567599096,
+            1569510707,
+            1619765755,
+            1721171975,
+            1738846949,
+            1977813711,
+            2142218951
+          ]
+        },
+        "zdh-v4-search": {
+          "sha256": [
+            "4a3c481bf423ae538c025ddaceb64cbde3cc2c3df1f229416c96d806985dd945"
+          ],
+          "bot_seeds": [
+            169031279,
+            215441411,
+            254927869,
+            315920150,
+            332993874,
+            623307126,
+            649005194,
+            654727630,
+            741647885,
+            1157305180,
+            1177388070,
+            1233356314,
+            1242370571,
+            1342915613,
+            1451142242,
+            1643413659,
+            1691350224,
+            1706282242,
+            1807415051,
+            1866245476
+          ]
+        }
+      }
+    },
+    {
+      "version": "zdh-v4-opt-stop",
+      "opponent": "zdh-v4-search",
+      "score_rate": 0.525,
+      "paired_groups": 20,
+      "paired_interval_sample_count": 20,
+      "paired_score_interval_95": [
+        0.425,
+        0.625
+      ],
+      "roles": {
+        "attacker": {
+          "games": 20,
+          "win_draw_loss": [
+            13,
+            2,
+            5
+          ],
+          "points": 28.0,
+          "score_rate": 0.7,
+          "score_rate_interval_95": {
+            "n": 20,
+            "mean": 0.7,
+            "low": 0.5,
+            "high": 0.875
+          },
+          "elapsed_mean_seconds": 5.666976109995448,
+          "elapsed_median_seconds": 5.234662600050797,
+          "elapsed_p95_seconds": 11.781004200020107,
+          "elapsed_max_seconds": 17.505818499950692
+        },
+        "defender": {
+          "games": 20,
+          "win_draw_loss": [
+            6,
+            2,
+            12
+          ],
+          "points": 14.0,
+          "score_rate": 0.35,
+          "score_rate_interval_95": {
+            "n": 20,
+            "mean": 0.35,
+            "low": 0.175,
+            "high": 0.55
+          },
+          "elapsed_mean_seconds": 6.2722415050171545,
+          "elapsed_median_seconds": 5.804472600037116,
+          "elapsed_p95_seconds": 12.325611400097841,
+          "elapsed_max_seconds": 15.564253600110533
+        }
+      },
+      "opponent_roles": {
+        "attacker": {
+          "games": 20,
+          "win_draw_loss": [
+            12,
+            2,
+            6
+          ],
+          "points": 26.0,
+          "score_rate": 0.65,
+          "score_rate_interval_95": {
+            "n": 20,
+            "mean": 0.65,
+            "low": 0.45,
+            "high": 0.825
+          },
+          "elapsed_mean_seconds": 5.210044710010697,
+          "elapsed_median_seconds": 4.614791600004537,
+          "elapsed_p95_seconds": 9.514564500044798,
+          "elapsed_max_seconds": 12.0354820000357
+        },
+        "defender": {
+          "games": 20,
+          "win_draw_loss": [
+            5,
+            2,
+            13
+          ],
+          "points": 12.0,
+          "score_rate": 0.3,
+          "score_rate_interval_95": {
+            "n": 20,
+            "mean": 0.3,
+            "low": 0.125,
+            "high": 0.5
+          },
+          "elapsed_mean_seconds": 6.92962851999182,
+          "elapsed_median_seconds": 6.411339149999549,
+          "elapsed_p95_seconds": 15.510445700056152,
+          "elapsed_max_seconds": 20.963811499852454
+        }
+      },
+      "faults": {
+        "games": 40,
+        "clean": 40,
+        "timeout": 0,
+        "illegal_move": 0,
+        "exception": 0,
+        "worker_error": 0,
+        "fault_games": 0,
+        "fault_rate": 0.0
+      },
+      "score_rate_clean": 0.525,
+      "clean_games": 40,
+      "openings": [
+        "op_04_egress_03",
+        "op_04_egress_06",
+        "op_04_egress_09",
+        "op_04_flank_02",
+        "op_04_flank_05",
+        "op_04_flank_08",
+        "op_04_press_01",
+        "op_04_press_04",
+        "op_04_press_07",
+        "op_08_egress_03",
+        "op_08_egress_06",
+        "op_08_egress_09",
+        "op_08_flank_02",
+        "op_08_flank_05",
+        "op_08_flank_08",
+        "op_08_press_01",
+        "op_08_press_04",
+        "op_08_press_07",
+        "op_08_press_10",
+        "standard"
+      ],
+      "identity": {
+        "zdh-v4-opt-stop": {
+          "sha256": [
+            "ea0de8c320d0500236233ecac289fdd685d761071f324e84efc12c2e94643a4a"
+          ],
+          "bot_seeds": [
+            44353738,
+            53172521,
+            134960854,
+            146915038,
+            205942489,
+            220446631,
+            658772485,
+            1154378685,
+            1175191913,
+            1225537156,
+            1276215636,
+            1394373007,
+            1503743087,
+            1567599096,
+            1569510707,
+            1619765755,
+            1721171975,
+            1738846949,
+            1977813711,
+            2142218951
+          ]
+        },
+        "zdh-v4-search": {
+          "sha256": [
+            "4a3c481bf423ae538c025ddaceb64cbde3cc2c3df1f229416c96d806985dd945"
+          ],
+          "bot_seeds": [
+            169031279,
+            215441411,
+            254927869,
+            315920150,
+            332993874,
+            623307126,
+            649005194,
+            654727630,
+            741647885,
+            1157305180,
+            1177388070,
+            1233356314,
+            1242370571,
+            1342915613,
+            1451142242,
+            1643413659,
+            1691350224,
+            1706282242,
+            1807415051,
+            1866245476
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -12,3 +12,9 @@ venv/
 /data/runs/*
 !/data/runs/B-04.json
 !/data/runs/batch-7e471678215e-00001.json
+# 阶段 0 复核快照：内嵌一份 Python 运行时（约 2.5 MB），属于本机审计产物，不入库
+/.stage0-review/
+# 隔离目录裁判冒烟：Tablut.py 与 Team00.py 都是运行期复制件，原始文件在 required_files/ 与 submission/
+/data/v5-referee-smoke/
+/data/v4-referee-smoke/
+/data/v4-rl-referee-smoke/

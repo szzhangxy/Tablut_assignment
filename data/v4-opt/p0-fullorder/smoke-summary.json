@@ -1,0 +1,196 @@
+{
+  "batch_id": "batch-p0-fullorder-smoke-20261204",
+  "planned_games": 20,
+  "recorded_games": 20,
+  "unreadable_games": 0,
+  "end_reasons": {
+    "king_captured": 14,
+    "repeated_position": 1,
+    "king_escaped": 5
+  },
+  "max_plies": 63,
+  "opening_set": {
+    "path": "D:\\homework\\\u8ba1\u7b97\u667a\u80fd\\jc4004\\experiments\\openings-release-60.json",
+    "sha256": "6766df6af142b0092a0e1b710658629ba680e1e4cf6c8521099b84be4f4bac80",
+    "count": 60,
+    "frozen": true
+  },
+  "faults": {
+    "games": 20,
+    "clean": 20,
+    "timeout": 0,
+    "illegal_move": 0,
+    "exception": 0,
+    "worker_error": 0,
+    "fault_games": 0,
+    "fault_rate": 0.0
+  },
+  "same_sha": {
+    "aliases": [],
+    "warnings": []
+  },
+  "dedup": {
+    "unique_openings": 10,
+    "unique_prefix_6ply": 13,
+    "unique_full_games": 19,
+    "d4_unique_full_games": 19,
+    "games_without_moves": 0
+  },
+  "matchups": [
+    {
+      "version": "zdh-v4-opt-fullorder",
+      "opponent": "zdh-v4-search",
+      "score_rate": 0.375,
+      "paired_groups": 10,
+      "paired_interval_sample_count": 10,
+      "paired_score_interval_95": [
+        0.2,
+        0.525
+      ],
+      "roles": {
+        "attacker": {
+          "games": 10,
+          "win_draw_loss": [
+            6,
+            0,
+            4
+          ],
+          "points": 12.0,
+          "score_rate": 0.6,
+          "score_rate_interval_95": {
+            "n": 10,
+            "mean": 0.6,
+            "low": 0.3,
+            "high": 0.9
+          },
+          "elapsed_mean_seconds": 4.96040970000904,
+          "elapsed_median_seconds": 4.235346850036876,
+          "elapsed_p95_seconds": 11.118782699952135,
+          "elapsed_max_seconds": 11.118782699952135
+        },
+        "defender": {
+          "games": 10,
+          "win_draw_loss": [
+            1,
+            1,
+            8
+          ],
+          "points": 3.0,
+          "score_rate": 0.15,
+          "score_rate_interval_95": {
+            "n": 10,
+            "mean": 0.15,
+            "low": 0.0,
+            "high": 0.4
+          },
+          "elapsed_mean_seconds": 6.672015839998494,
+          "elapsed_median_seconds": 6.367135249965941,
+          "elapsed_p95_seconds": 10.276979900023434,
+          "elapsed_max_seconds": 10.276979900023434
+        }
+      },
+      "opponent_roles": {
+        "attacker": {
+          "games": 10,
+          "win_draw_loss": [
+            8,
+            1,
+            1
+          ],
+          "points": 17.0,
+          "score_rate": 0.85,
+          "score_rate_interval_95": {
+            "n": 10,
+            "mean": 0.85,
+            "low": 0.6,
+            "high": 1.0
+          },
+          "elapsed_mean_seconds": 4.704629900009604,
+          "elapsed_median_seconds": 4.392841950000729,
+          "elapsed_p95_seconds": 9.234714599995641,
+          "elapsed_max_seconds": 9.234714599995641
+        },
+        "defender": {
+          "games": 10,
+          "win_draw_loss": [
+            4,
+            0,
+            6
+          ],
+          "points": 8.0,
+          "score_rate": 0.4,
+          "score_rate_interval_95": {
+            "n": 10,
+            "mean": 0.4,
+            "low": 0.1,
+            "high": 0.7
+          },
+          "elapsed_mean_seconds": 6.463992849993519,
+          "elapsed_median_seconds": 6.1548387500224635,
+          "elapsed_p95_seconds": 12.266554600093514,
+          "elapsed_max_seconds": 12.266554600093514
+        }
+      },
+      "faults": {
+        "games": 20,
+        "clean": 20,
+        "timeout": 0,
+        "illegal_move": 0,
+        "exception": 0,
+        "worker_error": 0,
+        "fault_games": 0,
+        "fault_rate": 0.0
+      },
+      "score_rate_clean": 0.375,
+      "clean_games": 20,
+      "openings": [
+        "rel60_02_flank_08",
+        "rel60_02_flank_14",
+        "rel60_02_press_01",
+        "rel60_04_egress_06",
+        "rel60_04_egress_12",
+        "rel60_06_press_04",
+        "rel60_06_press_10",
+        "rel60_08_egress_15",
+        "rel60_08_flank_02",
+        "rel60_08_flank_08"
+      ],
+      "identity": {
+        "zdh-v4-opt-fullorder": {
+          "sha256": [
+            "42e0d6475f2521cb210cef2eebd0d93253768f292f38409ae7271b8256f0fa21"
+          ],
+          "bot_seeds": [
+            6753272,
+            837552106,
+            1037173360,
+            1143723001,
+            1267216637,
+            1320658080,
+            1395128747,
+            1404031033,
+            1674412502,
+            1909986461
+          ]
+        },
+        "zdh-v4-search": {
+          "sha256": [
+            "4a3c481bf423ae538c025ddaceb64cbde3cc2c3df1f229416c96d806985dd945"
+          ],
+          "bot_seeds": [
+            39621256,
+            179656832,
+            284358188,
+            343673417,
+            490181787,
+            554463028,
+            816701394,
+            987705364,
+            1161600915,
+            2088570521
+          ]
+        }
+      }
+    }
+  ]
+}

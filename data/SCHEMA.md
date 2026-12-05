@@ -18,11 +18,12 @@ JSON 文件是复盘的依据。CSV 可随时重建，展示版统计也能按�
 | `batch_id` | 所属实验批次。人机对局为空 |
 | `players` | 攻击方和防守方的版本 ID 或 `human` |
 | `version_hashes` | 对局开始时机器人源码 SHA-256 |
-| `seed` | 每个 bot 独立随机数流使用的种子 |
-| `opening_id` | 使用的开局标识，当前为标准初始局面 |
+| `seed` | 换边配对种子 |
+| `seeds` | 生成开局的种子与攻守机器人各自的种子 |
+| `opening_id`、`opening_plies` | 开局标识与预置半回合数。旧记录默认是 `standard` 和 0 |
 | `result` | `attacker_win`、`defender_win`、`draw` 或执行错误 |
 | `end_reason` | 捕王、国王逃脱、重复局面、超时、非法走法、异常等 |
-| `moves` | 所有已接受走法，含执棋方和机器人/人类来源 |
+| `moves` | 所有已接受走法，含执棋方和来源。预置开局标为 `kind=opening`，耗时为空 |
 | `boards` | 初始和每个已接受走法后的棋盘快照 |
 | `decisions` | 有搜索遥测的机器人走法及候选信息 |
 | `attacker_elapsed_seconds` | 攻击方机器人的总耗时；人类执攻时为空 |
@@ -34,6 +35,8 @@ JSON 文件是复盘的依据。CSV 可随时重建，展示版统计也能按�
 ## 搜索遥测说明
 
 Alpha–Beta 的 `score` 是当前代码的内部根节点分数。MCTS 的 `attacker_win_rate` 是本批随机模拟样本的比例。它不是已经校准的胜率。没有计算的遥测字段省略或留空。人类走法不生成机器人搜索分数。
+
+V4 的候选分数带搜索深度与 `bound`。在该深度，`EXACT` 表示确定分数，`UPPER` 表示上界，`LOWER` 表示下界。
 
 ## CSV 注入和复现
 

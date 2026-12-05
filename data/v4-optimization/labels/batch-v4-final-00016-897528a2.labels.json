@@ -1,0 +1,948 @@
+{
+  "schema_version": 1,
+  "source": "label_v4_search",
+  "experiment_id": "batch-v4-final-00016-labels",
+  "labeled_from": "data\\runs\\batch-v4-final-00016.json",
+  "date": "2026-12-04T14:56:38",
+  "players": {
+    "attacker": "zdh-v3-context-search",
+    "defender": "zdh-v4-search"
+  },
+  "version_hashes": {
+    "attacker": "8248d6e94e98c91114de59de746c5cdc59a19788b622f53386ae9e221b58ad67",
+    "defender": "4a3c481bf423ae538c025ddaceb64cbde3cc2c3df1f229416c96d806985dd945"
+  },
+  "opening": {
+    "id": "op_02_press_07",
+    "plies": 2,
+    "side_to_move": "attacker",
+    "opening_seed": 10007,
+    "d4_canonical_hash": "580c211b3cc0ed9e"
+  },
+  "opening_id": "580c211b3cc0ed9e",
+  "seed": 60007,
+  "result": "defender_win",
+  "end_reason": "king_escaped",
+  "timeout": false,
+  "illegal_move": false,
+  "exception": "",
+  "decisions": [
+    {
+      "completed_depth": 4,
+      "side": "defender",
+      "board": [
+        "...AAA...",
+        "....A....",
+        "....D....",
+        "A...DA...",
+        "AADDKDDAA",
+        "A...D...A",
+        "....D....",
+        "....A....",
+        "...AAA..."
+      ],
+      "candidates": [
+        {
+          "move": [
+            2,
+            4,
+            2,
+            5
+          ],
+          "score": -930,
+          "bound": "EXACT",
+          "depth": 4
+        },
+        {
+          "move": [
+            4,
+            6,
+            3,
+            6
+          ],
+          "score": -938,
+          "bound": "EXACT",
+          "depth": 4
+        },
+        {
+          "move": [
+            2,
+            4,
+            2,
+            3
+          ],
+          "score": -1048,
+          "bound": "EXACT",
+          "depth": 4
+        },
+        {
+          "move": [
+            4,
+            2,
+            2,
+            2
+          ],
+          "score": -1048,
+          "bound": "EXACT",
+          "depth": 4
+        },
+        {
+          "move": [
+            4,
+            2,
+            3,
+            2
+          ],
+          "score": -1048,
+          "bound": "EXACT",
+          "depth": 4
+        },
+        {
+          "move": [
+            4,
+            2,
+            5,
+            2
+          ],
+          "score": -1048,
+          "bound": "EXACT",
+          "depth": 4
+        },
+        {
+          "move": [
+            4,
+            6,
+            5,
+            6
+          ],
+          "score": -1048,
+          "bound": "EXACT",
+          "depth": 4
+        },
+        {
+          "move": [
+            6,
+            4,
+            6,
+            3
+          ],
+          "score": -1048,
+          "bound": "EXACT",
+          "depth": 4
+        },
+        {
+          "move": [
+            6,
+            4,
+            6,
+            5
+          ],
+          "score": -1048,
+          "bound": "EXACT",
+          "depth": 4
+        },
+        {
+          "move": [
+            6,
+            4,
+            6,
+            6
+          ],
+          "score": -1048,
+          "bound": "EXACT",
+          "depth": 4
+        }
+      ],
+      "root_sampling": {
+        "applied": false,
+        "reason": "label_v4_search",
+        "researched": [
+          {
+            "move": [
+              2,
+              4,
+              2,
+              6
+            ],
+            "window": [
+              -1051,
+              1000000000
+            ],
+            "value": -1052,
+            "bound": "UPPER"
+          },
+          {
+            "move": [
+              2,
+              4,
+              2,
+              7
+            ],
+            "window": [
+              -1051,
+              1000000000
+            ],
+            "value": -1052,
+            "bound": "UPPER"
+          },
+          {
+            "move": [
+              2,
+              4,
+              2,
+              8
+            ],
+            "window": [
+              -1051,
+              1000000000
+            ],
+            "value": -1052,
+            "bound": "UPPER"
+          },
+          {
+            "move": [
+              2,
+              4,
+              2,
+              3
+            ],
+            "window": [
+              -1051,
+              1000000000
+            ],
+            "value": -1048,
+            "bound": "EXACT"
+          },
+          {
+            "move": [
+              2,
+              4,
+              2,
+              2
+            ],
+            "window": [
+              -1051,
+              1000000000
+            ],
+            "value": -1052,
+            "bound": "UPPER"
+          },
+          {
+            "move": [
+              2,
+              4,
+              2,
+              1
+            ],
+            "window": [
+              -1051,
+              1000000000
+            ],
+            "value": -1052,
+            "bound": "UPPER"
+          },
+          {
+            "move": [
+              2,
+              4,
+              2,
+              0
+            ],
+            "window": [
+              -1051,
+              1000000000
+            ],
+            "value": -1052,
+            "bound": "UPPER"
+          },
+          {
+            "move": [
+              4,
+              2,
+              3,
+              2
+            ],
+            "window": [
+              -1051,
+              1000000000
+            ],
+            "value": -1048,
+            "bound": "EXACT"
+          },
+          {
+            "move": [
+              4,
+              6,
+              2,
+              6
+            ],
+            "window": [
+              -1051,
+              1000000000
+            ],
+            "value": -1052,
+            "bound": "UPPER"
+          },
+          {
+            "move": [
+              4,
+              2,
+              2,
+              2
+            ],
+            "window": [
+              -1051,
+              1000000000
+            ],
+            "value": -1048,
+            "bound": "EXACT"
+          },
+          {
+            "move": [
+              6,
+              4,
+              6,
+              5
+            ],
+            "window": [
+              -1051,
+              1000000000
+            ],
+            "value": -1048,
+            "bound": "EXACT"
+          },
+          {
+            "move": [
+              6,
+              4,
+              6,
+              3
+            ],
+            "window": [
+              -1051,
+              1000000000
+            ],
+            "value": -1048,
+            "bound": "EXACT"
+          },
+          {
+            "move": [
+              4,
+              6,
+              5,
+              6
+            ],
+            "window": [
+              -1051,
+              1000000000
+            ],
+            "value": -1048,
+            "bound": "EXACT"
+          },
+          {
+            "move": [
+              4,
+              2,
+              5,
+              2
+            ],
+            "window": [
+              -1051,
+              1000000000
+            ],
+            "value": -1048,
+            "bound": "EXACT"
+          },
+          {
+            "move": [
+              6,
+              4,
+              6,
+              6
+            ],
+            "window": [
+              -1051,
+              1000000000
+            ],
+            "value": -1048,
+            "bound": "EXACT"
+          },
+          {
+            "move": [
+              6,
+              4,
+              6,
+              2
+            ],
+            "window": [
+              -1051,
+              1000000000
+            ],
+            "value": null,
+            "bound": "timeout"
+          }
+        ]
+      },
+      "nodes": 83200,
+      "budget_seconds": 3.0,
+      "search_seconds": 1.083153
+    },
+    {
+      "completed_depth": 4,
+      "side": "attacker",
+      "board": [
+        "...AAA...",
+        "....A....",
+        "D........",
+        "A...DA...",
+        "AADDKDDAA",
+        "A...D...A",
+        "....D....",
+        "....A....",
+        "...AAA..."
+      ],
+      "candidates": [
+        {
+          "move": [
+            0,
+            5,
+            2,
+            5
+          ],
+          "score": 986,
+          "bound": "EXACT",
+          "depth": 4
+        },
+        {
+          "move": [
+            1,
+            4,
+            1,
+            0
+          ],
+          "score": 972,
+          "bound": "EXACT",
+          "depth": 4
+        },
+        {
+          "move": [
+            0,
+            3,
+            2,
+            3
+          ],
+          "score": 970,
+          "bound": "EXACT",
+          "depth": 4
+        },
+        {
+          "move": [
+            5,
+            8,
+            5,
+            5
+          ],
+          "score": 958,
+          "bound": "EXACT",
+          "depth": 4
+        },
+        {
+          "move": [
+            1,
+            4,
+            2,
+            4
+          ],
+          "score": 930,
+          "bound": "EXACT",
+          "depth": 4
+        },
+        {
+          "move": [
+            3,
+            5,
+            2,
+            5
+          ],
+          "score": 916,
+          "bound": "EXACT",
+          "depth": 4
+        },
+        {
+          "move": [
+            4,
+            1,
+            2,
+            1
+          ],
+          "score": 916,
+          "bound": "EXACT",
+          "depth": 4
+        },
+        {
+          "move": [
+            5,
+            0,
+            5,
+            2
+          ],
+          "score": 916,
+          "bound": "EXACT",
+          "depth": 4
+        },
+        {
+          "move": [
+            5,
+            8,
+            5,
+            6
+          ],
+          "score": 916,
+          "bound": "EXACT",
+          "depth": 4
+        },
+        {
+          "move": [
+            8,
+            3,
+            6,
+            3
+          ],
+          "score": 916,
+          "bound": "EXACT",
+          "depth": 4
+        },
+        {
+          "move": [
+            8,
+            5,
+            6,
+            5
+          ],
+          "score": 916,
+          "bound": "EXACT",
+          "depth": 4
+        },
+        {
+          "move": [
+            3,
+            5,
+            3,
+            7
+          ],
+          "score": 910,
+          "bound": "EXACT",
+          "depth": 4
+        },
+        {
+          "move": [
+            3,
+            5,
+            1,
+            5
+          ],
+          "score": 896,
+          "bound": "EXACT",
+          "depth": 4
+        },
+        {
+          "move": [
+            0,
+            3,
+            3,
+            3
+          ],
+          "score": 872,
+          "bound": "EXACT",
+          "depth": 4
+        },
+        {
+          "move": [
+            3,
+            0,
+            3,
+            3
+          ],
+          "score": 872,
+          "bound": "EXACT",
+          "depth": 4
+        }
+      ],
+      "root_sampling": {
+        "applied": false,
+        "reason": "label_v4_search",
+        "researched": [
+          {
+            "move": [
+              0,
+              3,
+              2,
+              3
+            ],
+            "window": [
+              865,
+              1000000000
+            ],
+            "value": 970,
+            "bound": "EXACT"
+          },
+          {
+            "move": [
+              3,
+              0,
+              3,
+              3
+            ],
+            "window": [
+              865,
+              1000000000
+            ],
+            "value": 872,
+            "bound": "EXACT"
+          },
+          {
+            "move": [
+              0,
+              3,
+              3,
+              3
+            ],
+            "window": [
+              865,
+              1000000000
+            ],
+            "value": 872,
+            "bound": "EXACT"
+          },
+          {
+            "move": [
+              3,
+              5,
+              2,
+              5
+            ],
+            "window": [
+              865,
+              1000000000
+            ],
+            "value": 916,
+            "bound": "EXACT"
+          },
+          {
+            "move": [
+              8,
+              3,
+              6,
+              3
+            ],
+            "window": [
+              865,
+              1000000000
+            ],
+            "value": 916,
+            "bound": "EXACT"
+          },
+          {
+            "move": [
+              4,
+              1,
+              2,
+              1
+            ],
+            "window": [
+              865,
+              1000000000
+            ],
+            "value": 916,
+            "bound": "EXACT"
+          },
+          {
+            "move": [
+              1,
+              4,
+              2,
+              4
+            ],
+            "window": [
+              865,
+              1000000000
+            ],
+            "value": 930,
+            "bound": "EXACT"
+          },
+          {
+            "move": [
+              5,
+              8,
+              5,
+              6
+            ],
+            "window": [
+              865,
+              1000000000
+            ],
+            "value": 916,
+            "bound": "EXACT"
+          },
+          {
+            "move": [
+              3,
+              5,
+              3,
+              7
+            ],
+            "window": [
+              865,
+              1000000000
+            ],
+            "value": 910,
+            "bound": "EXACT"
+          },
+          {
+            "move": [
+              3,
+              5,
+              1,
+              5
+            ],
+            "window": [
+              865,
+              1000000000
+            ],
+            "value": 896,
+            "bound": "EXACT"
+          },
+          {
+            "move": [
+              8,
+              5,
+              6,
+              5
+            ],
+            "window": [
+              865,
+              1000000000
+            ],
+            "value": 916,
+            "bound": "EXACT"
+          },
+          {
+            "move": [
+              5,
+              0,
+              5,
+              2
+            ],
+            "window": [
+              865,
+              1000000000
+            ],
+            "value": 916,
+            "bound": "EXACT"
+          },
+          {
+            "move": [
+              3,
+              0,
+              3,
+              2
+            ],
+            "window": [
+              865,
+              1000000000
+            ],
+            "value": null,
+            "bound": "timeout"
+          }
+        ]
+      },
+      "nodes": 67648,
+      "budget_seconds": 3.0,
+      "search_seconds": 1.855625
+    },
+    {
+      "completed_depth": 4,
+      "side": "defender",
+      "board": [
+        "...AAA...",
+        "....A....",
+        "D....A...",
+        "A...D....",
+        "AADDKDDAA",
+        "A...D...A",
+        "....D....",
+        "....A....",
+        "...AAA..."
+      ],
+      "candidates": [
+        {
+          "move": [
+            2,
+            0,
+            2,
+            3
+          ],
+          "score": -1052,
+          "bound": "EXACT",
+          "depth": 4
+        },
+        {
+          "move": [
+            2,
+            0,
+            2,
+            1
+          ],
+          "score": -1066,
+          "bound": "EXACT",
+          "depth": 4
+        },
+        {
+          "move": [
+            2,
+            0,
+            2,
+            2
+          ],
+          "score": -1122,
+          "bound": "EXACT",
+          "depth": 4
+        },
+        {
+          "move": [
+            4,
+            2,
+            3,
+            2
+          ],
+          "score": -1122,
+          "bound": "EXACT",
+          "depth": 4
+        },
+        {
+          "move": [
+            4,
+            6,
+            3,
+            6
+          ],
+          "score": -1122,
+          "bound": "EXACT",
+          "depth": 4
+        },
+        {
+          "move": [
+            6,
+            4,
+            6,
+            6
+          ],
+          "score": -1122,
+          "bound": "EXACT",
+          "depth": 4
+        }
+      ],
+      "root_sampling": {
+        "applied": false,
+        "reason": "label_v4_search",
+        "researched": [
+          {
+            "move": [
+              2,
+              0,
+              2,
+              2
+            ],
+            "window": [
+              -1173,
+              1000000000
+            ],
+            "value": -1122,
+            "bound": "EXACT"
+          },
+          {
+            "move": [
+              2,
+              0,
+              2,
+              1
+            ],
+            "window": [
+              -1173,
+              1000000000
+            ],
+            "value": -1066,
+            "bound": "EXACT"
+          },
+          {
+            "move": [
+              4,
+              6,
+              3,
+              6
+            ],
+            "window": [
+              -1173,
+              1000000000
+            ],
+            "value": -1122,
+            "bound": "EXACT"
+          },
+          {
+            "move": [
+              4,
+              2,
+              3,
+              2
+            ],
+            "window": [
+              -1173,
+              1000000000
+            ],
+            "value": -1122,
+            "bound": "EXACT"
+          },
+          {
+            "move": [
+              6,
+              4,
+              6,
+              6
+            ],
+            "window": [
+              -1173,
+              1000000000
+            ],
+            "value": -1122,
+            "bound": "EXACT"
+          },
+          {
+            "move": [
+              6,
+              4,
+              6,
+              2
+            ],
+            "window": [
+              -1173,
+              1000000000
+            ],
+            "value": null,
+            "bound": "timeout"
+          }
+        ]
+      },
+      "nodes": 72256,
+      "budget_seconds": 3.0,
+      "search_seconds": 1.947724
+    }
+  ],
+  "label_meta": {
+    "tool": "tools/ml/label_v4_search.py",
+    "engine_version": "zdh-v4-search",
+    "engine_sha256": "4a3c481bf423ae538c025ddaceb64cbde3cc2c3df1f229416c96d806985dd945",
+    "depth": 4,
+    "positions_labeled": 3,
+    "contract": "train_ordering.py reads candidates[].depth/bound and root_sampling.researched[] only"
+  }
+}

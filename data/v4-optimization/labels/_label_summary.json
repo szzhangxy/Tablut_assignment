@@ -1,0 +1,386 @@
+{
+  "schema_version": 1,
+  "ok": true,
+  "engine": {
+    "version": "zdh-v4-search",
+    "sha256": "4a3c481bf423ae538c025ddaceb64cbde3cc2c3df1f229416c96d806985dd945"
+  },
+  "depth": 4,
+  "band": 120,
+  "excluded_groups": 80,
+  "files_requested": 200,
+  "files_used": 151,
+  "files_skipped": 6,
+  "decisions": 550,
+  "error_records": [
+    {
+      "path": "data\\runs\\batch-v4-final-00001.json",
+      "reason": "excluded_group"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00002.json",
+      "reason": "excluded_group"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00081.json",
+      "reason": "excluded_group"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00082.json",
+      "reason": "excluded_group"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00156.json",
+      "reason": "sample_limit"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00157.json",
+      "reason": "sample_limit"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00158.json",
+      "reason": "sample_limit"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00159.json",
+      "reason": "sample_limit"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00160.json",
+      "reason": "sample_limit"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00161.json",
+      "reason": "excluded_group"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00162.json",
+      "reason": "excluded_group"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00163.json",
+      "reason": "sample_limit"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00164.json",
+      "reason": "sample_limit"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00165.json",
+      "reason": "sample_limit"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00166.json",
+      "reason": "sample_limit"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00167.json",
+      "reason": "sample_limit"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00168.json",
+      "reason": "sample_limit"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00169.json",
+      "reason": "sample_limit"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00170.json",
+      "reason": "sample_limit"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00171.json",
+      "reason": "sample_limit"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00172.json",
+      "reason": "sample_limit"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00173.json",
+      "reason": "sample_limit"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00174.json",
+      "reason": "sample_limit"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00175.json",
+      "reason": "sample_limit"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00176.json",
+      "reason": "sample_limit"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00177.json",
+      "reason": "sample_limit"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00178.json",
+      "reason": "sample_limit"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00179.json",
+      "reason": "sample_limit"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00180.json",
+      "reason": "sample_limit"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00181.json",
+      "reason": "sample_limit"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00182.json",
+      "reason": "sample_limit"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00183.json",
+      "reason": "sample_limit"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00184.json",
+      "reason": "sample_limit"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00185.json",
+      "reason": "sample_limit"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00186.json",
+      "reason": "sample_limit"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00187.json",
+      "reason": "sample_limit"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00188.json",
+      "reason": "sample_limit"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00189.json",
+      "reason": "sample_limit"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00190.json",
+      "reason": "sample_limit"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00191.json",
+      "reason": "sample_limit"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00192.json",
+      "reason": "sample_limit"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00193.json",
+      "reason": "sample_limit"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00194.json",
+      "reason": "sample_limit"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00195.json",
+      "reason": "sample_limit"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00196.json",
+      "reason": "sample_limit"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00197.json",
+      "reason": "sample_limit"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00198.json",
+      "reason": "sample_limit"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00199.json",
+      "reason": "sample_limit"
+    },
+    {
+      "path": "data\\runs\\batch-v4-final-00200.json",
+      "reason": "sample_limit"
+    }
+  ],
+  "skip_reasons": {
+    "excluded_group": 6,
+    "sample_limit": 43
+  },
+  "outputs": [
+    "data\\v4-optimization\\labels\\batch-v4-final-00003-f93da514.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00004-11bf3e86.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00005-4c0954e9.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00006-e1e6eab9.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00007-774d02e6.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00008-ff2bc506.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00009-7dd03036.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00010-5b344325.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00011-30a25e17.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00012-fdcab0a7.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00013-2e845136.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00014-09808152.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00015-5d015492.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00016-897528a2.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00017-5ffa89ff.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00018-f7c7fac8.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00019-2d30e7d4.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00020-28a0b8c9.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00021-0abc4dc8.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00022-ee087fa5.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00023-f9c8b7ba.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00024-e8d4f935.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00025-3489a104.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00026-b070d441.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00027-3c634f5e.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00028-a59dd8b8.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00029-2b629684.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00030-792aeb0a.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00031-5066ca90.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00032-f99be32f.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00033-5e3b66a4.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00034-038091ce.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00035-fcc55959.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00036-12081a3f.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00037-0b3af0ba.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00038-b9bfcc6d.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00039-0bb87e81.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00040-925f4822.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00041-e37e1287.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00042-7cfd3f3e.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00043-99003699.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00044-9c4a4a97.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00045-6cda771e.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00046-a9e2b0d0.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00047-3c4ad0b9.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00048-42968cb5.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00049-5a41af01.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00050-cdd88e5e.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00051-1e0c5065.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00052-9b2182c6.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00053-1193a90d.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00054-3bd3a552.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00055-75f8fcae.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00056-cddccf60.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00057-776ab269.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00058-57c9c0a7.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00059-913fdf52.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00060-0a18e298.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00061-dcb67e19.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00062-fab98d89.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00063-3398ae16.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00064-749c4b44.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00065-82e30c3c.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00066-d221897a.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00067-21beb127.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00068-803b1627.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00069-8ac9669d.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00070-c2592d7f.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00071-7c0bff5e.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00072-37b06b58.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00073-b0c29f12.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00074-e9d910b0.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00075-4c89f9f9.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00076-ecb5e815.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00077-a2577363.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00078-7e05d2ff.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00079-d189b2f7.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00080-76e2f385.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00083-6194fa39.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00084-e14c9cd2.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00085-ad47eca3.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00086-3f347f5f.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00087-78c9075b.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00088-8ccf5c69.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00089-bc741a2a.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00090-c15c71bc.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00091-6a94be92.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00092-b05feb74.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00093-e013a72d.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00094-a01ca4b1.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00095-dcc3fa60.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00096-6b795205.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00097-9dbc7ab2.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00098-7e60ded0.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00099-d3e9c043.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00100-e6e1040b.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00101-02a2bebf.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00102-cd32c3a3.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00103-6cbf21d0.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00104-c93b981a.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00105-f7936475.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00106-22d38677.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00107-7c28c5fa.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00108-5e9546d9.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00109-7d671765.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00110-ab1970b7.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00111-dd73bc95.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00112-a48bbf6c.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00113-99524f45.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00114-4d15740b.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00115-9080de07.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00116-509c142e.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00117-443badc9.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00118-95fa5138.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00119-5420c7e9.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00120-8267e344.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00121-2a927687.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00122-fc7fd9a0.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00123-d4214f4b.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00124-ce2d1e23.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00125-f013b400.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00126-5b6dd72f.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00127-a5b391fe.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00128-f686d539.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00129-c96099a9.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00130-54225ed8.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00131-9b23efb1.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00132-dfe5185f.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00133-9092d8c0.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00134-9e2a2f9a.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00135-9e11de56.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00136-515fc568.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00137-faef2def.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00138-f6663208.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00139-243116e0.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00140-333de687.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00141-f4c7bcfe.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00142-10953159.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00143-9ef611b0.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00144-04c5ce36.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00145-2aa02142.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00146-cd4f49a4.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00147-2c5f3eb1.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00148-1de099f8.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00149-3be779cc.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00150-0729e914.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00151-87270fc3.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00152-e89f1cd9.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00153-9065dc2f.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00154-db43ec64.labels.json",
+    "data\\v4-optimization\\labels\\batch-v4-final-00155-aa80165f.labels.json"
+  ],
+  "counts": {
+    "positions": 8407,
+    "labeled_positions": 711,
+    "terminal_positions": 0,
+    "single_move": 0,
+    "no_signal": 24,
+    "incomplete": 235,
+    "excluded": 6,
+    "bad_boards": 0,
+    "bad_moves": 0,
+    "mismatched_frames": 0,
+    "replay_rejected": 0,
+    "no_positions": 0,
+    "exact_candidates": 6422
+  },
+  "seconds": 473.812
+}

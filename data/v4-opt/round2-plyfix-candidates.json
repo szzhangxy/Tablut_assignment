@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "generator": "experiments/build_v4_optimization.py",
+  "base": {
+    "id": "zdh-v4-search",
+    "path": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-search\\TeamXX.py",
+    "sha256": "4a3c481bf423ae538c025ddaceb64cbde3cc2c3df1f229416c96d806985dd945"
+  },
+  "checked_only": false,
+  "candidates": [
+    {
+      "id": "zdh-v4-plyfix",
+      "factor": "sampling.game_ply_parity",
+      "note": "只修 _game_ply 的奇偶偏移：奇数半回合前缀（守方先续赛）下抽样步号与实际手数一致",
+      "path": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-plyfix\\TeamXX.py",
+      "sha256": "e3f55285ec9f019de952830be99fd982c0b5820799d887a2aaf6fdb7426dc17a",
+      "bytes": 116267,
+      "patches": 1
+    },
+    {
+      "id": "zdh-v4-opt-fullorder-plyfix",
+      "factor": "ordering.full_sort+sampling.game_ply_parity",
+      "note": "叠加候选：plyfix 之上再关掉分阶段 MovePicker（相对 plyfix 的唯一变化是全量排序）",
+      "path": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-opt-fullorder-plyfix\\TeamXX.py",
+      "sha256": "2cc1a603253548ce1b379167a78698fed491257276f8784edcef1b006f362276",
+      "bytes": 116286,
+      "patches": 2
+    }
+  ],
+  "safety_markers": [
+    "find_immediate_win(",
+    "first_safe_move(",
+    "is_instant_loss(",
+    "best_score >= MATE_BOUND or best_score <= -MATE_BOUND",
+    "hard_deadline = start + min(pool_left, alloc * self.hard_deadline_share)",
+    "if engine.undo:",
+    "self._history[side].add(engine.key(side))"
+  ],
+  "opening_gate": {
+    "search_candidates": "even opening plies only (baseline _game_ply parity)",
+    "odd_opening_special": "test odd-ply openings in a dedicated opening-only batch",
+    "plyfix_candidates": "zdh-v4-plyfix / zdh-v4-opt-fullorder-plyfix: even or mixed books, _game_ply is parity-correct",
+    "game_ply_fix": "offset = 1 for the side to move after the prefix, 2 for the other side (even prefix -> attacker first, odd -> defender first)",
+    "note": "zdh-v4-opt-fullorder-plyfix differs from zdh-v4-plyfix only by USE_MOVE_PICKER = False; run the pair in the same batch"
+  },
+  "manifest_entries": [
+    {
+      "id": "zdh-v4-plyfix",
+      "name": "V4 单因素优化 · sampling.game_ply_parity",
+      "module": "TeamXX.py",
+      "path": "zdh-v4-plyfix/TeamXX.py",
+      "description": "只修 _game_ply 的奇偶偏移：奇数半回合前缀（守方先续赛）下抽样步号与实际手数一致",
+      "provenance": "由 experiments/build_v4_optimization.py 从冻结 zdh-v4-search 生成",
+      "maintainer": "zdh",
+      "status": "candidate"
+    },
+    {
+      "id": "zdh-v4-opt-fullorder-plyfix",
+      "name": "V4 单因素优化 · ordering.full_sort+sampling.game_ply_parity",
+      "module": "TeamXX.py",
+      "path": "zdh-v4-opt-fullorder-plyfix/TeamXX.py",
+      "description": "叠加候选：plyfix 之上再关掉分阶段 MovePicker（相对 plyfix 的唯一变化是全量排序）",
+      "provenance": "由 experiments/build_v4_optimization.py 从冻结 zdh-v4-search 生成",
+      "maintainer": "zdh",
+      "status": "candidate"
+    }
+  ],
+  "arena_example": "py -3.12 -B experiments/arena.py batch-v4-opt-plyfix --versions zdh-v4-search zdh-v4-plyfix --opening-set experiments/openings.json --pairs 16 --workers 4"
+}

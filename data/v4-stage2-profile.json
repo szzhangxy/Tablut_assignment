@@ -1,0 +1,3039 @@
+{
+  "depth": 5,
+  "positions": [
+    {
+      "name": "few_pieces",
+      "side": "defender",
+      "variants": {
+        "stage1": {
+          "position": "few_pieces",
+          "variant": "stage1",
+          "side": "defender",
+          "depth": 5,
+          "depth_reached": 3,
+          "score": 999997,
+          "best_move": [
+            4,
+            4,
+            4,
+            5
+          ],
+          "nodes": 302,
+          "seconds": 0.0054,
+          "nodes_per_second": 55786,
+          "stop_reason": null,
+          "depth_stats": [],
+          "picker": null,
+          "sort_share": null,
+          "bounds": {
+            "best_bound": "EXACT",
+            "bounds_ok": true,
+            "exact": 1,
+            "upper": 17,
+            "lower": 0,
+            "best_score": 999997
+          },
+          "legal": true,
+          "illegal": []
+        },
+        "stage2_tt_off": {
+          "position": "few_pieces",
+          "variant": "stage2_tt_off",
+          "side": "defender",
+          "depth": 5,
+          "depth_reached": 3,
+          "score": 999997,
+          "best_move": [
+            4,
+            4,
+            4,
+            5
+          ],
+          "nodes": 655,
+          "seconds": 0.0085,
+          "nodes_per_second": 76949,
+          "stop_reason": "mate_found",
+          "depth_stats": [
+            {
+              "depth": 1,
+              "seconds": 0.00015559999155811965,
+              "nodes": 18,
+              "best_move": [
+                4,
+                4,
+                4,
+                5
+              ],
+              "best_changed": true,
+              "score": 946,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            },
+            {
+              "depth": 2,
+              "seconds": 0.0019000000029336661,
+              "nodes": 76,
+              "best_move": [
+                4,
+                4,
+                4,
+                5
+              ],
+              "best_changed": false,
+              "score": 302,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            },
+            {
+              "depth": 3,
+              "seconds": 0.0064128000230994076,
+              "nodes": 561,
+              "best_move": [
+                4,
+                4,
+                4,
+                5
+              ],
+              "best_changed": false,
+              "score": 999997,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            }
+          ],
+          "picker": {
+            "prepares": 0,
+            "sorts": 0,
+            "sort_seconds": 0.0,
+            "gain_queries": 0,
+            "gain_cache_hits": 0,
+            "pick_nodes": 0
+          },
+          "sort_share": 0.0,
+          "bounds": {
+            "best_bound": "EXACT",
+            "bounds_ok": true,
+            "exact": 1,
+            "upper": 17,
+            "lower": 0,
+            "best_score": 999997
+          },
+          "legal": true,
+          "illegal": []
+        },
+        "stage2_baseline": {
+          "position": "few_pieces",
+          "variant": "stage2_baseline",
+          "side": "defender",
+          "depth": 5,
+          "depth_reached": 3,
+          "score": 999997,
+          "best_move": [
+            4,
+            4,
+            4,
+            5
+          ],
+          "nodes": 616,
+          "seconds": 0.0097,
+          "nodes_per_second": 63386,
+          "stop_reason": "mate_found",
+          "depth_stats": [
+            {
+              "depth": 1,
+              "seconds": 0.0001686000032350421,
+              "nodes": 18,
+              "best_move": [
+                4,
+                4,
+                4,
+                5
+              ],
+              "best_changed": true,
+              "score": 946,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            },
+            {
+              "depth": 2,
+              "seconds": 0.0018810000037774444,
+              "nodes": 76,
+              "best_move": [
+                4,
+                4,
+                4,
+                5
+              ],
+              "best_changed": false,
+              "score": 302,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            },
+            {
+              "depth": 3,
+              "seconds": 0.007607199979247525,
+              "nodes": 522,
+              "best_move": [
+                4,
+                4,
+                4,
+                5
+              ],
+              "best_changed": false,
+              "score": 999997,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            }
+          ],
+          "picker": {
+            "prepares": 0,
+            "sorts": 0,
+            "sort_seconds": 0.0,
+            "gain_queries": 0,
+            "gain_cache_hits": 0,
+            "pick_nodes": 0
+          },
+          "sort_share": 0.0,
+          "bounds": {
+            "best_bound": "EXACT",
+            "bounds_ok": true,
+            "exact": 1,
+            "upper": 17,
+            "lower": 0,
+            "best_score": 999997
+          },
+          "legal": true,
+          "illegal": []
+        },
+        "order": {
+          "position": "few_pieces",
+          "variant": "order",
+          "side": "defender",
+          "depth": 5,
+          "depth_reached": 3,
+          "score": 999997,
+          "best_move": [
+            4,
+            4,
+            4,
+            5
+          ],
+          "nodes": 616,
+          "seconds": 0.0099,
+          "nodes_per_second": 62285,
+          "stop_reason": "mate_found",
+          "depth_stats": [
+            {
+              "depth": 1,
+              "seconds": 0.00016850000247359276,
+              "nodes": 18,
+              "best_move": [
+                4,
+                4,
+                4,
+                5
+              ],
+              "best_changed": true,
+              "score": 946,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            },
+            {
+              "depth": 2,
+              "seconds": 0.0030046000028960407,
+              "nodes": 76,
+              "best_move": [
+                4,
+                4,
+                4,
+                5
+              ],
+              "best_changed": false,
+              "score": 302,
+              "sorts": 18,
+              "picker_seconds": 3.099991590715945e-05
+            },
+            {
+              "depth": 3,
+              "seconds": 0.00665979998302646,
+              "nodes": 522,
+              "best_move": [
+                4,
+                4,
+                4,
+                5
+              ],
+              "best_changed": false,
+              "score": 999997,
+              "sorts": 24,
+              "picker_seconds": 6.769996252842247e-05
+            }
+          ],
+          "picker": {
+            "prepares": 77,
+            "sorts": 42,
+            "sort_seconds": 9.869987843558192e-05,
+            "gain_queries": 1099,
+            "gain_cache_hits": 99,
+            "pick_nodes": 94
+          },
+          "sort_share": 0.01,
+          "bounds": {
+            "best_bound": "EXACT",
+            "bounds_ok": true,
+            "exact": 1,
+            "upper": 17,
+            "lower": 0,
+            "best_score": 999997
+          },
+          "legal": true,
+          "illegal": []
+        },
+        "order_pvs": {
+          "position": "few_pieces",
+          "variant": "order_pvs",
+          "side": "defender",
+          "depth": 5,
+          "depth_reached": 3,
+          "score": 999997,
+          "best_move": [
+            4,
+            4,
+            4,
+            5
+          ],
+          "nodes": 616,
+          "seconds": 0.0064,
+          "nodes_per_second": 96961,
+          "stop_reason": "mate_found",
+          "depth_stats": [
+            {
+              "depth": 1,
+              "seconds": 0.00011910000466741621,
+              "nodes": 18,
+              "best_move": [
+                4,
+                4,
+                4,
+                5
+              ],
+              "best_changed": true,
+              "score": 946,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            },
+            {
+              "depth": 2,
+              "seconds": 0.001836699986597523,
+              "nodes": 76,
+              "best_move": [
+                4,
+                4,
+                4,
+                5
+              ],
+              "best_changed": false,
+              "score": 302,
+              "sorts": 18,
+              "picker_seconds": 1.6900041373446584e-05
+            },
+            {
+              "depth": 3,
+              "seconds": 0.004355599987320602,
+              "nodes": 522,
+              "best_move": [
+                4,
+                4,
+                4,
+                5
+              ],
+              "best_changed": false,
+              "score": 999997,
+              "sorts": 24,
+              "picker_seconds": 4.099999205209315e-05
+            }
+          ],
+          "picker": {
+            "prepares": 77,
+            "sorts": 42,
+            "sort_seconds": 5.790003342553973e-05,
+            "gain_queries": 1099,
+            "gain_cache_hits": 99,
+            "pick_nodes": 94
+          },
+          "sort_share": 0.0091,
+          "bounds": {
+            "best_bound": "EXACT",
+            "bounds_ok": true,
+            "exact": 1,
+            "upper": 17,
+            "lower": 0,
+            "best_score": 999997
+          },
+          "legal": true,
+          "illegal": []
+        }
+      }
+    },
+    {
+      "name": "king_periphery",
+      "side": "attacker",
+      "variants": {
+        "stage1": {
+          "position": "king_periphery",
+          "variant": "stage1",
+          "side": "attacker",
+          "depth": 5,
+          "depth_reached": 5,
+          "score": 999995,
+          "best_move": [
+            6,
+            6,
+            1,
+            6
+          ],
+          "nodes": 2583,
+          "seconds": 0.0571,
+          "nodes_per_second": 45266,
+          "stop_reason": null,
+          "depth_stats": [],
+          "picker": null,
+          "sort_share": null,
+          "bounds": {
+            "best_bound": "EXACT",
+            "bounds_ok": true,
+            "exact": 1,
+            "upper": 55,
+            "lower": 0,
+            "best_score": 999995
+          },
+          "legal": true,
+          "illegal": []
+        },
+        "stage2_tt_off": {
+          "position": "king_periphery",
+          "variant": "stage2_tt_off",
+          "side": "attacker",
+          "depth": 5,
+          "depth_reached": 3,
+          "score": 999997,
+          "best_move": [
+            1,
+            5,
+            1,
+            6
+          ],
+          "nodes": 2664,
+          "seconds": 0.0305,
+          "nodes_per_second": 87364,
+          "stop_reason": "mate_found",
+          "depth_stats": [
+            {
+              "depth": 1,
+              "seconds": 0.000596800004132092,
+              "nodes": 56,
+              "best_move": [
+                3,
+                4,
+                3,
+                3
+              ],
+              "best_changed": true,
+              "score": 724,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            },
+            {
+              "depth": 2,
+              "seconds": 0.004747900005895644,
+              "nodes": 134,
+              "best_move": [
+                3,
+                4,
+                3,
+                3
+              ],
+              "best_changed": false,
+              "score": 702,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            },
+            {
+              "depth": 3,
+              "seconds": 0.024995799991302192,
+              "nodes": 2474,
+              "best_move": [
+                1,
+                5,
+                1,
+                6
+              ],
+              "best_changed": true,
+              "score": 999997,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            }
+          ],
+          "picker": {
+            "prepares": 0,
+            "sorts": 0,
+            "sort_seconds": 0.0,
+            "gain_queries": 0,
+            "gain_cache_hits": 0,
+            "pick_nodes": 0
+          },
+          "sort_share": 0.0,
+          "bounds": {
+            "best_bound": "EXACT",
+            "bounds_ok": true,
+            "exact": 2,
+            "upper": 54,
+            "lower": 0,
+            "best_score": 999997
+          },
+          "legal": true,
+          "illegal": []
+        },
+        "stage2_baseline": {
+          "position": "king_periphery",
+          "variant": "stage2_baseline",
+          "side": "attacker",
+          "depth": 5,
+          "depth_reached": 3,
+          "score": 999997,
+          "best_move": [
+            1,
+            5,
+            1,
+            6
+          ],
+          "nodes": 2609,
+          "seconds": 0.0358,
+          "nodes_per_second": 72907,
+          "stop_reason": "mate_found",
+          "depth_stats": [
+            {
+              "depth": 1,
+              "seconds": 0.0006148999964352697,
+              "nodes": 56,
+              "best_move": [
+                3,
+                4,
+                3,
+                3
+              ],
+              "best_changed": true,
+              "score": 724,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            },
+            {
+              "depth": 2,
+              "seconds": 0.004681199992774054,
+              "nodes": 134,
+              "best_move": [
+                3,
+                4,
+                3,
+                3
+              ],
+              "best_changed": false,
+              "score": 702,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            },
+            {
+              "depth": 3,
+              "seconds": 0.03033860001596622,
+              "nodes": 2419,
+              "best_move": [
+                1,
+                5,
+                1,
+                6
+              ],
+              "best_changed": true,
+              "score": 999997,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            }
+          ],
+          "picker": {
+            "prepares": 0,
+            "sorts": 0,
+            "sort_seconds": 0.0,
+            "gain_queries": 0,
+            "gain_cache_hits": 0,
+            "pick_nodes": 0
+          },
+          "sort_share": 0.0,
+          "bounds": {
+            "best_bound": "EXACT",
+            "bounds_ok": true,
+            "exact": 2,
+            "upper": 54,
+            "lower": 0,
+            "best_score": 999997
+          },
+          "legal": true,
+          "illegal": []
+        },
+        "order": {
+          "position": "king_periphery",
+          "variant": "order",
+          "side": "attacker",
+          "depth": 5,
+          "depth_reached": 3,
+          "score": 999997,
+          "best_move": [
+            1,
+            5,
+            1,
+            6
+          ],
+          "nodes": 2603,
+          "seconds": 0.0312,
+          "nodes_per_second": 83491,
+          "stop_reason": "mate_found",
+          "depth_stats": [
+            {
+              "depth": 1,
+              "seconds": 0.00033760000951588154,
+              "nodes": 56,
+              "best_move": [
+                3,
+                4,
+                3,
+                3
+              ],
+              "best_changed": true,
+              "score": 724,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            },
+            {
+              "depth": 2,
+              "seconds": 0.0023855000035837293,
+              "nodes": 134,
+              "best_move": [
+                3,
+                4,
+                3,
+                3
+              ],
+              "best_changed": false,
+              "score": 702,
+              "sorts": 36,
+              "picker_seconds": 1.7499958630651236e-05
+            },
+            {
+              "depth": 3,
+              "seconds": 0.028365899983327836,
+              "nodes": 2413,
+              "best_move": [
+                1,
+                5,
+                1,
+                6
+              ],
+              "best_changed": true,
+              "score": 999997,
+              "sorts": 61,
+              "picker_seconds": 0.0003235999320168048
+            }
+          ],
+          "picker": {
+            "prepares": 154,
+            "sorts": 97,
+            "sort_seconds": 0.00034109989064745605,
+            "gain_queries": 4016,
+            "gain_cache_hits": 748,
+            "pick_nodes": 205
+          },
+          "sort_share": 0.0109,
+          "bounds": {
+            "best_bound": "EXACT",
+            "bounds_ok": true,
+            "exact": 2,
+            "upper": 54,
+            "lower": 0,
+            "best_score": 999997
+          },
+          "legal": true,
+          "illegal": []
+        },
+        "order_pvs": {
+          "position": "king_periphery",
+          "variant": "order_pvs",
+          "side": "attacker",
+          "depth": 5,
+          "depth_reached": 3,
+          "score": 999997,
+          "best_move": [
+            1,
+            5,
+            1,
+            6
+          ],
+          "nodes": 2467,
+          "seconds": 0.0287,
+          "nodes_per_second": 85850,
+          "stop_reason": "mate_found",
+          "depth_stats": [
+            {
+              "depth": 1,
+              "seconds": 0.00033650000113993883,
+              "nodes": 56,
+              "best_move": [
+                3,
+                4,
+                3,
+                3
+              ],
+              "best_changed": true,
+              "score": 724,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            },
+            {
+              "depth": 2,
+              "seconds": 0.0023833000159356743,
+              "nodes": 134,
+              "best_move": [
+                3,
+                4,
+                3,
+                3
+              ],
+              "best_changed": false,
+              "score": 702,
+              "sorts": 36,
+              "picker_seconds": 1.6799982404336333e-05
+            },
+            {
+              "depth": 3,
+              "seconds": 0.025929199997335672,
+              "nodes": 2277,
+              "best_move": [
+                1,
+                5,
+                1,
+                6
+              ],
+              "best_changed": true,
+              "score": 999997,
+              "sorts": 59,
+              "picker_seconds": 0.0002855999628081918
+            }
+          ],
+          "picker": {
+            "prepares": 156,
+            "sorts": 95,
+            "sort_seconds": 0.0003023999452125281,
+            "gain_queries": 4040,
+            "gain_cache_hits": 749,
+            "pick_nodes": 207
+          },
+          "sort_share": 0.0105,
+          "bounds": {
+            "best_bound": "EXACT",
+            "bounds_ok": true,
+            "exact": 2,
+            "upper": 54,
+            "lower": 0,
+            "best_score": 999997
+          },
+          "legal": true,
+          "illegal": []
+        }
+      }
+    },
+    {
+      "name": "midgame",
+      "side": "attacker",
+      "variants": {
+        "stage1": {
+          "position": "midgame",
+          "variant": "stage1",
+          "side": "attacker",
+          "depth": 5,
+          "depth_reached": 5,
+          "score": 1178,
+          "best_move": [
+            3,
+            8,
+            3,
+            6
+          ],
+          "nodes": 12818,
+          "seconds": 0.2987,
+          "nodes_per_second": 42915,
+          "stop_reason": null,
+          "depth_stats": [],
+          "picker": null,
+          "sort_share": null,
+          "bounds": {
+            "best_bound": "EXACT",
+            "bounds_ok": true,
+            "exact": 1,
+            "upper": 91,
+            "lower": 0,
+            "best_score": 1178
+          },
+          "legal": true,
+          "illegal": []
+        },
+        "stage2_tt_off": {
+          "position": "midgame",
+          "variant": "stage2_tt_off",
+          "side": "attacker",
+          "depth": 5,
+          "depth_reached": 5,
+          "score": 1186,
+          "best_move": [
+            3,
+            8,
+            3,
+            6
+          ],
+          "nodes": 790561,
+          "seconds": 8.8117,
+          "nodes_per_second": 89717,
+          "stop_reason": "max_depth",
+          "depth_stats": [
+            {
+              "depth": 1,
+              "seconds": 0.0006833999941591173,
+              "nodes": 92,
+              "best_move": [
+                3,
+                8,
+                3,
+                6
+              ],
+              "best_changed": true,
+              "score": 1150,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            },
+            {
+              "depth": 2,
+              "seconds": 0.0066621000005397946,
+              "nodes": 221,
+              "best_move": [
+                3,
+                8,
+                3,
+                6
+              ],
+              "best_changed": false,
+              "score": 1128,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            },
+            {
+              "depth": 3,
+              "seconds": 0.07039930002065375,
+              "nodes": 8391,
+              "best_move": [
+                3,
+                8,
+                3,
+                6
+              ],
+              "best_changed": false,
+              "score": 1164,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            },
+            {
+              "depth": 4,
+              "seconds": 0.8708798000006936,
+              "nodes": 20381,
+              "best_move": [
+                3,
+                8,
+                3,
+                6
+              ],
+              "best_changed": false,
+              "score": 1114,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            },
+            {
+              "depth": 5,
+              "seconds": 7.86282919999212,
+              "nodes": 761476,
+              "best_move": [
+                3,
+                8,
+                3,
+                6
+              ],
+              "best_changed": false,
+              "score": 1186,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            }
+          ],
+          "picker": {
+            "prepares": 0,
+            "sorts": 0,
+            "sort_seconds": 0.0,
+            "gain_queries": 0,
+            "gain_cache_hits": 0,
+            "pick_nodes": 0
+          },
+          "sort_share": 0.0,
+          "bounds": {
+            "best_bound": "EXACT",
+            "bounds_ok": true,
+            "exact": 1,
+            "upper": 91,
+            "lower": 0,
+            "best_score": 1186
+          },
+          "legal": true,
+          "illegal": []
+        },
+        "stage2_baseline": {
+          "position": "midgame",
+          "variant": "stage2_baseline",
+          "side": "attacker",
+          "depth": 5,
+          "depth_reached": 5,
+          "score": 1186,
+          "best_move": [
+            3,
+            8,
+            3,
+            6
+          ],
+          "nodes": 568223,
+          "seconds": 6.5805,
+          "nodes_per_second": 86349,
+          "stop_reason": "max_depth",
+          "depth_stats": [
+            {
+              "depth": 1,
+              "seconds": 0.0007904999947641045,
+              "nodes": 92,
+              "best_move": [
+                3,
+                8,
+                3,
+                6
+              ],
+              "best_changed": true,
+              "score": 1150,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            },
+            {
+              "depth": 2,
+              "seconds": 0.009749099990585819,
+              "nodes": 221,
+              "best_move": [
+                3,
+                8,
+                3,
+                6
+              ],
+              "best_changed": false,
+              "score": 1128,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            },
+            {
+              "depth": 3,
+              "seconds": 0.07718290001503192,
+              "nodes": 8488,
+              "best_move": [
+                3,
+                8,
+                3,
+                6
+              ],
+              "best_changed": false,
+              "score": 1164,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            },
+            {
+              "depth": 4,
+              "seconds": 0.729052499984391,
+              "nodes": 17790,
+              "best_move": [
+                3,
+                8,
+                3,
+                6
+              ],
+              "best_changed": false,
+              "score": 1114,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            },
+            {
+              "depth": 5,
+              "seconds": 5.763517900020815,
+              "nodes": 541632,
+              "best_move": [
+                3,
+                8,
+                3,
+                6
+              ],
+              "best_changed": false,
+              "score": 1186,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            }
+          ],
+          "picker": {
+            "prepares": 0,
+            "sorts": 0,
+            "sort_seconds": 0.0,
+            "gain_queries": 0,
+            "gain_cache_hits": 0,
+            "pick_nodes": 0
+          },
+          "sort_share": 0.0,
+          "bounds": {
+            "best_bound": "EXACT",
+            "bounds_ok": true,
+            "exact": 1,
+            "upper": 91,
+            "lower": 0,
+            "best_score": 1186
+          },
+          "legal": true,
+          "illegal": []
+        },
+        "order": {
+          "position": "midgame",
+          "variant": "order",
+          "side": "attacker",
+          "depth": 5,
+          "depth_reached": 5,
+          "score": 1186,
+          "best_move": [
+            3,
+            8,
+            3,
+            6
+          ],
+          "nodes": 600919,
+          "seconds": 7.0689,
+          "nodes_per_second": 85008,
+          "stop_reason": "max_depth",
+          "depth_stats": [
+            {
+              "depth": 1,
+              "seconds": 0.0006833000225014985,
+              "nodes": 92,
+              "best_move": [
+                3,
+                8,
+                3,
+                6
+              ],
+              "best_changed": true,
+              "score": 1150,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            },
+            {
+              "depth": 2,
+              "seconds": 0.009917399991536513,
+              "nodes": 221,
+              "best_move": [
+                3,
+                8,
+                3,
+                6
+              ],
+              "best_changed": false,
+              "score": 1128,
+              "sorts": 87,
+              "picker_seconds": 7.49999308027327e-05
+            },
+            {
+              "depth": 3,
+              "seconds": 0.08627010000054725,
+              "nodes": 8511,
+              "best_move": [
+                3,
+                8,
+                3,
+                6
+              ],
+              "best_changed": false,
+              "score": 1164,
+              "sorts": 222,
+              "picker_seconds": 0.0011505001748446375
+            },
+            {
+              "depth": 4,
+              "seconds": 0.7719833999872208,
+              "nodes": 18964,
+              "best_move": [
+                3,
+                8,
+                3,
+                6
+              ],
+              "best_changed": false,
+              "score": 1114,
+              "sorts": 3457,
+              "picker_seconds": 0.004261799855157733
+            },
+            {
+              "depth": 5,
+              "seconds": 6.199857700004941,
+              "nodes": 573131,
+              "best_move": [
+                3,
+                8,
+                3,
+                6
+              ],
+              "best_changed": false,
+              "score": 1186,
+              "sorts": 17694,
+              "picker_seconds": 0.07843419854179956
+            }
+          ],
+          "picker": {
+            "prepares": 19158,
+            "sorts": 21460,
+            "sort_seconds": 0.08392149850260466,
+            "gain_queries": 840992,
+            "gain_cache_hits": 487151,
+            "pick_nodes": 22290
+          },
+          "sort_share": 0.0119,
+          "bounds": {
+            "best_bound": "EXACT",
+            "bounds_ok": true,
+            "exact": 1,
+            "upper": 91,
+            "lower": 0,
+            "best_score": 1186
+          },
+          "legal": true,
+          "illegal": []
+        },
+        "order_pvs": {
+          "position": "midgame",
+          "variant": "order_pvs",
+          "side": "attacker",
+          "depth": 5,
+          "depth_reached": 5,
+          "score": 1186,
+          "best_move": [
+            3,
+            8,
+            3,
+            6
+          ],
+          "nodes": 577316,
+          "seconds": 7.0503,
+          "nodes_per_second": 81885,
+          "stop_reason": "max_depth",
+          "depth_stats": [
+            {
+              "depth": 1,
+              "seconds": 0.0008174999966286123,
+              "nodes": 92,
+              "best_move": [
+                3,
+                8,
+                3,
+                6
+              ],
+              "best_changed": true,
+              "score": 1150,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            },
+            {
+              "depth": 2,
+              "seconds": 0.012288700003409758,
+              "nodes": 221,
+              "best_move": [
+                3,
+                8,
+                3,
+                6
+              ],
+              "best_changed": false,
+              "score": 1128,
+              "sorts": 87,
+              "picker_seconds": 8.61997832544148e-05
+            },
+            {
+              "depth": 3,
+              "seconds": 0.0987885000067763,
+              "nodes": 8715,
+              "best_move": [
+                3,
+                8,
+                3,
+                6
+              ],
+              "best_changed": false,
+              "score": 1164,
+              "sorts": 226,
+              "picker_seconds": 0.0013455998850986362
+            },
+            {
+              "depth": 4,
+              "seconds": 1.1137216999777593,
+              "nodes": 17139,
+              "best_move": [
+                3,
+                8,
+                3,
+                6
+              ],
+              "best_changed": false,
+              "score": 1114,
+              "sorts": 3236,
+              "picker_seconds": 0.0056033006112556905
+            },
+            {
+              "depth": 5,
+              "seconds": 5.824459900002694,
+              "nodes": 551149,
+              "best_move": [
+                3,
+                8,
+                3,
+                6
+              ],
+              "best_changed": false,
+              "score": 1186,
+              "sorts": 15978,
+              "picker_seconds": 0.07480969809694216
+            }
+          ],
+          "picker": {
+            "prepares": 17435,
+            "sorts": 19527,
+            "sort_seconds": 0.0818447983765509,
+            "gain_queries": 755678,
+            "gain_cache_hits": 429648,
+            "pick_nodes": 20568
+          },
+          "sort_share": 0.0116,
+          "bounds": {
+            "best_bound": "EXACT",
+            "bounds_ok": true,
+            "exact": 1,
+            "upper": 91,
+            "lower": 0,
+            "best_score": 1186
+          },
+          "legal": true,
+          "illegal": []
+        }
+      }
+    },
+    {
+      "name": "opening",
+      "side": "attacker",
+      "variants": {
+        "stage1": {
+          "position": "opening",
+          "variant": "stage1",
+          "side": "attacker",
+          "depth": 5,
+          "depth_reached": 5,
+          "score": 1038,
+          "best_move": [
+            8,
+            5,
+            7,
+            5
+          ],
+          "nodes": 17275,
+          "seconds": 0.4148,
+          "nodes_per_second": 41642,
+          "stop_reason": null,
+          "depth_stats": [],
+          "picker": null,
+          "sort_share": null,
+          "bounds": {
+            "best_bound": "EXACT",
+            "bounds_ok": true,
+            "exact": 1,
+            "upper": 79,
+            "lower": 0,
+            "best_score": 1038
+          },
+          "legal": true,
+          "illegal": []
+        },
+        "stage2_tt_off": {
+          "position": "opening",
+          "variant": "stage2_tt_off",
+          "side": "attacker",
+          "depth": 5,
+          "depth_reached": 5,
+          "score": 1038,
+          "best_move": [
+            8,
+            5,
+            7,
+            5
+          ],
+          "nodes": 859526,
+          "seconds": 9.8418,
+          "nodes_per_second": 87334,
+          "stop_reason": "max_depth",
+          "depth_stats": [
+            {
+              "depth": 1,
+              "seconds": 0.0005281999765429646,
+              "nodes": 80,
+              "best_move": [
+                8,
+                5,
+                6,
+                5
+              ],
+              "best_changed": true,
+              "score": 1038,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            },
+            {
+              "depth": 2,
+              "seconds": 0.008167300024069846,
+              "nodes": 265,
+              "best_move": [
+                8,
+                5,
+                7,
+                5
+              ],
+              "best_changed": true,
+              "score": 1002,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            },
+            {
+              "depth": 3,
+              "seconds": 0.07976950000738725,
+              "nodes": 7629,
+              "best_move": [
+                8,
+                5,
+                7,
+                5
+              ],
+              "best_changed": false,
+              "score": 1038,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            },
+            {
+              "depth": 4,
+              "seconds": 1.1055775999848265,
+              "nodes": 45660,
+              "best_move": [
+                8,
+                5,
+                7,
+                5
+              ],
+              "best_changed": false,
+              "score": 980,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            },
+            {
+              "depth": 5,
+              "seconds": 8.647619499999564,
+              "nodes": 805892,
+              "best_move": [
+                8,
+                5,
+                7,
+                5
+              ],
+              "best_changed": false,
+              "score": 1038,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            }
+          ],
+          "picker": {
+            "prepares": 0,
+            "sorts": 0,
+            "sort_seconds": 0.0,
+            "gain_queries": 0,
+            "gain_cache_hits": 0,
+            "pick_nodes": 0
+          },
+          "sort_share": 0.0,
+          "bounds": {
+            "best_bound": "EXACT",
+            "bounds_ok": true,
+            "exact": 1,
+            "upper": 79,
+            "lower": 0,
+            "best_score": 1038
+          },
+          "legal": true,
+          "illegal": []
+        },
+        "stage2_baseline": {
+          "position": "opening",
+          "variant": "stage2_baseline",
+          "side": "attacker",
+          "depth": 5,
+          "depth_reached": 5,
+          "score": 1038,
+          "best_move": [
+            8,
+            5,
+            7,
+            5
+          ],
+          "nodes": 1060083,
+          "seconds": 13.1591,
+          "nodes_per_second": 80559,
+          "stop_reason": "max_depth",
+          "depth_stats": [
+            {
+              "depth": 1,
+              "seconds": 0.0008137999975588173,
+              "nodes": 80,
+              "best_move": [
+                8,
+                5,
+                6,
+                5
+              ],
+              "best_changed": true,
+              "score": 1038,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            },
+            {
+              "depth": 2,
+              "seconds": 0.007486699993023649,
+              "nodes": 265,
+              "best_move": [
+                8,
+                5,
+                7,
+                5
+              ],
+              "best_changed": true,
+              "score": 1002,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            },
+            {
+              "depth": 3,
+              "seconds": 0.10723029999644496,
+              "nodes": 11624,
+              "best_move": [
+                8,
+                5,
+                7,
+                5
+              ],
+              "best_changed": false,
+              "score": 1038,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            },
+            {
+              "depth": 4,
+              "seconds": 1.6641515000083018,
+              "nodes": 56366,
+              "best_move": [
+                8,
+                5,
+                7,
+                5
+              ],
+              "best_changed": false,
+              "score": 980,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            },
+            {
+              "depth": 5,
+              "seconds": 11.379147499974351,
+              "nodes": 991748,
+              "best_move": [
+                8,
+                5,
+                7,
+                5
+              ],
+              "best_changed": false,
+              "score": 1038,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            }
+          ],
+          "picker": {
+            "prepares": 0,
+            "sorts": 0,
+            "sort_seconds": 0.0,
+            "gain_queries": 0,
+            "gain_cache_hits": 0,
+            "pick_nodes": 0
+          },
+          "sort_share": 0.0,
+          "bounds": {
+            "best_bound": "EXACT",
+            "bounds_ok": true,
+            "exact": 1,
+            "upper": 79,
+            "lower": 0,
+            "best_score": 1038
+          },
+          "legal": true,
+          "illegal": []
+        },
+        "order": {
+          "position": "opening",
+          "variant": "order",
+          "side": "attacker",
+          "depth": 5,
+          "depth_reached": 5,
+          "score": 1038,
+          "best_move": [
+            8,
+            5,
+            7,
+            5
+          ],
+          "nodes": 1003185,
+          "seconds": 15.3344,
+          "nodes_per_second": 65421,
+          "stop_reason": "max_depth",
+          "depth_stats": [
+            {
+              "depth": 1,
+              "seconds": 0.00046090001706033945,
+              "nodes": 80,
+              "best_move": [
+                8,
+                5,
+                6,
+                5
+              ],
+              "best_changed": true,
+              "score": 1038,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            },
+            {
+              "depth": 2,
+              "seconds": 0.007614300004206598,
+              "nodes": 265,
+              "best_move": [
+                8,
+                5,
+                7,
+                5
+              ],
+              "best_changed": true,
+              "score": 1002,
+              "sorts": 19,
+              "picker_seconds": 2.649991074576974e-05
+            },
+            {
+              "depth": 3,
+              "seconds": 0.10696929998812266,
+              "nodes": 11630,
+              "best_move": [
+                8,
+                5,
+                7,
+                5
+              ],
+              "best_changed": false,
+              "score": 1038,
+              "sorts": 338,
+              "picker_seconds": 0.0012338998494669795
+            },
+            {
+              "depth": 4,
+              "seconds": 1.7677182999905199,
+              "nodes": 56262,
+              "best_move": [
+                8,
+                5,
+                7,
+                5
+              ],
+              "best_changed": false,
+              "score": 980,
+              "sorts": 4763,
+              "picker_seconds": 0.008034999773371965
+            },
+            {
+              "depth": 5,
+              "seconds": 13.451495900022564,
+              "nodes": 934948,
+              "best_move": [
+                8,
+                5,
+                7,
+                5
+              ],
+              "best_changed": false,
+              "score": 1038,
+              "sorts": 29171,
+              "picker_seconds": 0.15116820044931956
+            }
+          ],
+          "picker": {
+            "prepares": 43287,
+            "sorts": 34291,
+            "sort_seconds": 0.16046359998290427,
+            "gain_queries": 1960196,
+            "gain_cache_hits": 950397,
+            "pick_nodes": 43599
+          },
+          "sort_share": 0.0105,
+          "bounds": {
+            "best_bound": "EXACT",
+            "bounds_ok": true,
+            "exact": 1,
+            "upper": 79,
+            "lower": 0,
+            "best_score": 1038
+          },
+          "legal": true,
+          "illegal": []
+        },
+        "order_pvs": {
+          "position": "opening",
+          "variant": "order_pvs",
+          "side": "attacker",
+          "depth": 5,
+          "depth_reached": 5,
+          "score": 1038,
+          "best_move": [
+            8,
+            5,
+            7,
+            5
+          ],
+          "nodes": 545570,
+          "seconds": 8.1201,
+          "nodes_per_second": 67188,
+          "stop_reason": "max_depth",
+          "depth_stats": [
+            {
+              "depth": 1,
+              "seconds": 0.0004936999757774174,
+              "nodes": 80,
+              "best_move": [
+                8,
+                5,
+                6,
+                5
+              ],
+              "best_changed": true,
+              "score": 1038,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            },
+            {
+              "depth": 2,
+              "seconds": 0.0079340000229422,
+              "nodes": 321,
+              "best_move": [
+                8,
+                5,
+                7,
+                5
+              ],
+              "best_changed": true,
+              "score": 1002,
+              "sorts": 20,
+              "picker_seconds": 2.9899965738877654e-05
+            },
+            {
+              "depth": 3,
+              "seconds": 0.0888140999886673,
+              "nodes": 6949,
+              "best_move": [
+                8,
+                5,
+                7,
+                5
+              ],
+              "best_changed": false,
+              "score": 1038,
+              "sorts": 279,
+              "picker_seconds": 0.0009499000443611294
+            },
+            {
+              "depth": 4,
+              "seconds": 1.0988648999773432,
+              "nodes": 41125,
+              "best_move": [
+                8,
+                5,
+                7,
+                5
+              ],
+              "best_changed": false,
+              "score": 980,
+              "sorts": 3442,
+              "picker_seconds": 0.006792200088966638
+            },
+            {
+              "depth": 5,
+              "seconds": 6.92383719998179,
+              "nodes": 497095,
+              "best_move": [
+                8,
+                5,
+                7,
+                5
+              ],
+              "best_changed": false,
+              "score": 1038,
+              "sorts": 19168,
+              "picker_seconds": 0.07495810359250754
+            }
+          ],
+          "picker": {
+            "prepares": 26806,
+            "sorts": 22909,
+            "sort_seconds": 0.08273010369157419,
+            "gain_queries": 1232811,
+            "gain_cache_hits": 603782,
+            "pick_nodes": 27068
+          },
+          "sort_share": 0.0102,
+          "bounds": {
+            "best_bound": "EXACT",
+            "bounds_ok": true,
+            "exact": 1,
+            "upper": 79,
+            "lower": 0,
+            "best_score": 1038
+          },
+          "legal": true,
+          "illegal": []
+        }
+      }
+    },
+    {
+      "name": "repetition",
+      "side": "attacker",
+      "variants": {
+        "stage1": {
+          "position": "repetition",
+          "variant": "stage1",
+          "side": "attacker",
+          "depth": 5,
+          "depth_reached": 5,
+          "score": 1052,
+          "best_move": [
+            7,
+            4,
+            6,
+            4
+          ],
+          "nodes": 11895,
+          "seconds": 0.3348,
+          "nodes_per_second": 35529,
+          "stop_reason": null,
+          "depth_stats": [],
+          "picker": null,
+          "sort_share": null,
+          "bounds": {
+            "best_bound": "EXACT",
+            "bounds_ok": true,
+            "exact": 1,
+            "upper": 82,
+            "lower": 0,
+            "best_score": 1052
+          },
+          "legal": true,
+          "illegal": []
+        },
+        "stage2_tt_off": {
+          "position": "repetition",
+          "variant": "stage2_tt_off",
+          "side": "attacker",
+          "depth": 5,
+          "depth_reached": 5,
+          "score": 1080,
+          "best_move": [
+            5,
+            8,
+            5,
+            6
+          ],
+          "nodes": 827383,
+          "seconds": 10.8354,
+          "nodes_per_second": 76359,
+          "stop_reason": "max_depth",
+          "depth_stats": [
+            {
+              "depth": 1,
+              "seconds": 0.0007031999994069338,
+              "nodes": 83,
+              "best_move": [
+                7,
+                4,
+                6,
+                4
+              ],
+              "best_changed": true,
+              "score": 1038,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            },
+            {
+              "depth": 2,
+              "seconds": 0.009083499986445531,
+              "nodes": 221,
+              "best_move": [
+                7,
+                4,
+                6,
+                4
+              ],
+              "best_changed": false,
+              "score": 1016,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            },
+            {
+              "depth": 3,
+              "seconds": 0.08961310001905076,
+              "nodes": 8132,
+              "best_move": [
+                5,
+                8,
+                5,
+                6
+              ],
+              "best_changed": true,
+              "score": 1052,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            },
+            {
+              "depth": 4,
+              "seconds": 0.9966467999911401,
+              "nodes": 29344,
+              "best_move": [
+                8,
+                5,
+                6,
+                5
+              ],
+              "best_changed": true,
+              "score": 970,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            },
+            {
+              "depth": 5,
+              "seconds": 9.739160999975866,
+              "nodes": 789603,
+              "best_move": [
+                5,
+                8,
+                5,
+                6
+              ],
+              "best_changed": true,
+              "score": 1080,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            }
+          ],
+          "picker": {
+            "prepares": 0,
+            "sorts": 0,
+            "sort_seconds": 0.0,
+            "gain_queries": 0,
+            "gain_cache_hits": 0,
+            "pick_nodes": 0
+          },
+          "sort_share": 0.0,
+          "bounds": {
+            "best_bound": "EXACT",
+            "bounds_ok": true,
+            "exact": 2,
+            "upper": 81,
+            "lower": 0,
+            "best_score": 1080
+          },
+          "legal": true,
+          "illegal": []
+        },
+        "stage2_baseline": {
+          "position": "repetition",
+          "variant": "stage2_baseline",
+          "side": "attacker",
+          "depth": 5,
+          "depth_reached": 5,
+          "score": 1080,
+          "best_move": [
+            5,
+            8,
+            5,
+            6
+          ],
+          "nodes": 1194562,
+          "seconds": 15.8381,
+          "nodes_per_second": 75424,
+          "stop_reason": "max_depth",
+          "depth_stats": [
+            {
+              "depth": 1,
+              "seconds": 0.0004769999941345304,
+              "nodes": 83,
+              "best_move": [
+                7,
+                4,
+                6,
+                4
+              ],
+              "best_changed": true,
+              "score": 1038,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            },
+            {
+              "depth": 2,
+              "seconds": 0.010501200013095513,
+              "nodes": 221,
+              "best_move": [
+                7,
+                4,
+                6,
+                4
+              ],
+              "best_changed": false,
+              "score": 1016,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            },
+            {
+              "depth": 3,
+              "seconds": 0.1570718000002671,
+              "nodes": 13817,
+              "best_move": [
+                5,
+                8,
+                5,
+                6
+              ],
+              "best_changed": true,
+              "score": 1052,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            },
+            {
+              "depth": 4,
+              "seconds": 1.5771835999912582,
+              "nodes": 43482,
+              "best_move": [
+                8,
+                5,
+                6,
+                5
+              ],
+              "best_changed": true,
+              "score": 970,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            },
+            {
+              "depth": 5,
+              "seconds": 14.092599800002063,
+              "nodes": 1136959,
+              "best_move": [
+                5,
+                8,
+                5,
+                6
+              ],
+              "best_changed": true,
+              "score": 1080,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            }
+          ],
+          "picker": {
+            "prepares": 0,
+            "sorts": 0,
+            "sort_seconds": 0.0,
+            "gain_queries": 0,
+            "gain_cache_hits": 0,
+            "pick_nodes": 0
+          },
+          "sort_share": 0.0,
+          "bounds": {
+            "best_bound": "EXACT",
+            "bounds_ok": true,
+            "exact": 2,
+            "upper": 81,
+            "lower": 0,
+            "best_score": 1080
+          },
+          "legal": true,
+          "illegal": []
+        },
+        "order": {
+          "position": "repetition",
+          "variant": "order",
+          "side": "attacker",
+          "depth": 5,
+          "depth_reached": 5,
+          "score": 1080,
+          "best_move": [
+            5,
+            8,
+            5,
+            6
+          ],
+          "nodes": 961461,
+          "seconds": 13.5714,
+          "nodes_per_second": 70844,
+          "stop_reason": "max_depth",
+          "depth_stats": [
+            {
+              "depth": 1,
+              "seconds": 0.0005273000278975815,
+              "nodes": 83,
+              "best_move": [
+                7,
+                4,
+                6,
+                4
+              ],
+              "best_changed": true,
+              "score": 1038,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            },
+            {
+              "depth": 2,
+              "seconds": 0.012320299982093275,
+              "nodes": 223,
+              "best_move": [
+                7,
+                4,
+                6,
+                4
+              ],
+              "best_changed": false,
+              "score": 1016,
+              "sorts": 14,
+              "picker_seconds": 4.84999327454716e-05
+            },
+            {
+              "depth": 3,
+              "seconds": 0.16404360000160523,
+              "nodes": 13100,
+              "best_move": [
+                5,
+                8,
+                5,
+                6
+              ],
+              "best_changed": true,
+              "score": 1052,
+              "sorts": 416,
+              "picker_seconds": 0.0018972999532707036
+            },
+            {
+              "depth": 4,
+              "seconds": 1.783430599985877,
+              "nodes": 43329,
+              "best_move": [
+                8,
+                5,
+                6,
+                5
+              ],
+              "best_changed": true,
+              "score": 970,
+              "sorts": 7218,
+              "picker_seconds": 0.009887799940770492
+            },
+            {
+              "depth": 5,
+              "seconds": 11.610968399996636,
+              "nodes": 904726,
+              "best_move": [
+                5,
+                8,
+                5,
+                6
+              ],
+              "best_changed": true,
+              "score": 1080,
+              "sorts": 35344,
+              "picker_seconds": 0.1389799004246015
+            }
+          ],
+          "picker": {
+            "prepares": 43002,
+            "sorts": 42992,
+            "sort_seconds": 0.15081350025138818,
+            "gain_queries": 1993015,
+            "gain_cache_hits": 1008755,
+            "pick_nodes": 45054
+          },
+          "sort_share": 0.0111,
+          "bounds": {
+            "best_bound": "EXACT",
+            "bounds_ok": true,
+            "exact": 2,
+            "upper": 81,
+            "lower": 0,
+            "best_score": 1080
+          },
+          "legal": true,
+          "illegal": []
+        },
+        "order_pvs": {
+          "position": "repetition",
+          "variant": "order_pvs",
+          "side": "attacker",
+          "depth": 5,
+          "depth_reached": 5,
+          "score": 1080,
+          "best_move": [
+            5,
+            8,
+            5,
+            6
+          ],
+          "nodes": 546590,
+          "seconds": 7.989,
+          "nodes_per_second": 68418,
+          "stop_reason": "max_depth",
+          "depth_stats": [
+            {
+              "depth": 1,
+              "seconds": 0.0005301000201143324,
+              "nodes": 83,
+              "best_move": [
+                7,
+                4,
+                6,
+                4
+              ],
+              "best_changed": true,
+              "score": 1038,
+              "sorts": 0,
+              "picker_seconds": 0.0
+            },
+            {
+              "depth": 2,
+              "seconds": 0.009379900002386421,
+              "nodes": 223,
+              "best_move": [
+                7,
+                4,
+                6,
+                4
+              ],
+              "best_changed": false,
+              "score": 1016,
+              "sorts": 14,
+              "picker_seconds": 3.0399998649954796e-05
+            },
+            {
+              "depth": 3,
+              "seconds": 0.11740560000180267,
+              "nodes": 7991,
+              "best_move": [
+                5,
+                8,
+                5,
+                6
+              ],
+              "best_changed": true,
+              "score": 1052,
+              "sorts": 361,
+              "picker_seconds": 0.0012919999135192484
+            },
+            {
+              "depth": 4,
+              "seconds": 0.9788746999984141,
+              "nodes": 30750,
+              "best_move": [
+                8,
+                5,
+                6,
+                5
+              ],
+              "best_changed": true,
+              "score": 970,
+              "sorts": 5211,
+              "picker_seconds": 0.0075777999591082335
+            },
+            {
+              "depth": 5,
+              "seconds": 6.882620500022313,
+              "nodes": 507543,
+              "best_move": [
+                5,
+                8,
+                5,
+                6
+              ],
+              "best_changed": true,
+              "score": 1080,
+              "sorts": 22296,
+              "picker_seconds": 0.0795653986860998
+            }
+          ],
+          "picker": {
+            "prepares": 26746,
+            "sorts": 27882,
+            "sort_seconds": 0.08846559855737723,
+            "gain_queries": 1258668,
+            "gain_cache_hits": 664616,
+            "pick_nodes": 27781
+          },
+          "sort_share": 0.0111,
+          "bounds": {
+            "best_bound": "EXACT",
+            "bounds_ok": true,
+            "exact": 2,
+            "upper": 81,
+            "lower": 0,
+            "best_score": 1080
+          },
+          "legal": true,
+          "illegal": []
+        }
+      }
+    }
+  ],
+  "ordering_cost": {
+    "depth": 3,
+    "positions": [
+      {
+        "position": "opening",
+        "variant": "stage2_baseline",
+        "depth": 3,
+        "nodes": 11969,
+        "wall_seconds": 0.2236,
+        "profile_total_tt": 0.2232,
+        "order_moves": {
+          "calls": 356,
+          "tottime": 0.0359,
+          "cumtime": 0.0743
+        },
+        "move_picker_generate": {
+          "calls": 0,
+          "tottime": 0,
+          "cumtime": 0
+        },
+        "gen_moves": {
+          "calls": 356,
+          "tottime": 0.0081,
+          "cumtime": 0.0104
+        },
+        "ordering_seconds": 0.0743,
+        "ordering_share": 0.33289,
+        "top": [
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:633(evaluate)",
+            "tottime": 0.0371,
+            "cumtime": 0.0371,
+            "calls": 11614
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:851(order_moves)",
+            "tottime": 0.0359,
+            "cumtime": 0.0743,
+            "calls": 356
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:1455(_negamax)",
+            "tottime": 0.0312,
+            "cumtime": 0.221,
+            "calls": 240
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:469(has_any_move)",
+            "tottime": 0.0279,
+            "cumtime": 0.0279,
+            "calls": 11614
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:827(_capture_potential)",
+            "tottime": 0.021,
+            "cumtime": 0.021,
+            "calls": 24423
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:558(make)",
+            "tottime": 0.0124,
+            "cumtime": 0.0264,
+            "calls": 11969
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:494(_apply_captures)",
+            "tottime": 0.0121,
+            "cumtime": 0.0121,
+            "calls": 11969
+          },
+          {
+            "function": "~:0(<built-in method builtins.abs>)",
+            "tottime": 0.0096,
+            "cumtime": 0.0096,
+            "calls": 97692
+          }
+        ]
+      },
+      {
+        "position": "opening",
+        "variant": "order",
+        "depth": 3,
+        "nodes": 11975,
+        "wall_seconds": 0.2637,
+        "profile_total_tt": 0.2637,
+        "order_moves": {
+          "calls": 1,
+          "tottime": 0.0001,
+          "cumtime": 0.0002
+        },
+        "move_picker_generate": {
+          "calls": 12091,
+          "tottime": 0.0313,
+          "cumtime": 0.1204
+        },
+        "gen_moves": {
+          "calls": 338,
+          "tottime": 0.0079,
+          "cumtime": 0.0102
+        },
+        "ordering_seconds": 0.1104,
+        "ordering_share": 0.41878,
+        "top": [
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:633(evaluate)",
+            "tottime": 0.038,
+            "cumtime": 0.038,
+            "calls": 11619
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:997(_contributions)",
+            "tottime": 0.0366,
+            "cumtime": 0.0492,
+            "calls": 23399
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:1455(_negamax)",
+            "tottime": 0.0348,
+            "cumtime": 0.2615,
+            "calls": 240
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:1099(_generate)",
+            "tottime": 0.0313,
+            "cumtime": 0.1204,
+            "calls": 12091
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:469(has_any_move)",
+            "tottime": 0.0269,
+            "cumtime": 0.0269,
+            "calls": 11619
+          },
+          {
+            "function": "~:0(<method 'append' of 'list' objects>)",
+            "tottime": 0.015,
+            "cumtime": 0.015,
+            "calls": 110926
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:1029(capture_gain)",
+            "tottime": 0.0149,
+            "cumtime": 0.0641,
+            "calls": 23399
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:558(make)",
+            "tottime": 0.0127,
+            "cumtime": 0.0269,
+            "calls": 11975
+          }
+        ]
+      },
+      {
+        "position": "midgame",
+        "variant": "stage2_baseline",
+        "depth": 3,
+        "nodes": 8801,
+        "wall_seconds": 0.1704,
+        "profile_total_tt": 0.1703,
+        "order_moves": {
+          "calls": 313,
+          "tottime": 0.0308,
+          "cumtime": 0.0643
+        },
+        "move_picker_generate": {
+          "calls": 0,
+          "tottime": 0,
+          "cumtime": 0
+        },
+        "gen_moves": {
+          "calls": 313,
+          "tottime": 0.0072,
+          "cumtime": 0.0093
+        },
+        "ordering_seconds": 0.0643,
+        "ordering_share": 0.37757,
+        "top": [
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:851(order_moves)",
+            "tottime": 0.0308,
+            "cumtime": 0.0643,
+            "calls": 313
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:633(evaluate)",
+            "tottime": 0.028,
+            "cumtime": 0.028,
+            "calls": 8482
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:1455(_negamax)",
+            "tottime": 0.0234,
+            "cumtime": 0.1679,
+            "calls": 276
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:827(_capture_potential)",
+            "tottime": 0.0187,
+            "cumtime": 0.0187,
+            "calls": 19821
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:469(has_any_move)",
+            "tottime": 0.0132,
+            "cumtime": 0.0132,
+            "calls": 8482
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:494(_apply_captures)",
+            "tottime": 0.0094,
+            "cumtime": 0.0095,
+            "calls": 8801
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:558(make)",
+            "tottime": 0.0093,
+            "cumtime": 0.0201,
+            "calls": 8801
+          },
+          {
+            "function": "~:0(<built-in method builtins.abs>)",
+            "tottime": 0.0082,
+            "cumtime": 0.0082,
+            "calls": 79284
+          }
+        ]
+      },
+      {
+        "position": "midgame",
+        "variant": "order",
+        "depth": 3,
+        "nodes": 8824,
+        "wall_seconds": 0.1893,
+        "profile_total_tt": 0.1893,
+        "order_moves": {
+          "calls": 1,
+          "tottime": 0.0002,
+          "cumtime": 0.0003
+        },
+        "move_picker_generate": {
+          "calls": 8860,
+          "tottime": 0.0229,
+          "cumtime": 0.0883
+        },
+        "gen_moves": {
+          "calls": 222,
+          "tottime": 0.0059,
+          "cumtime": 0.0076
+        },
+        "ordering_seconds": 0.081,
+        "ordering_share": 0.42795,
+        "top": [
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:633(evaluate)",
+            "tottime": 0.0279,
+            "cumtime": 0.0279,
+            "calls": 8505
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:997(_contributions)",
+            "tottime": 0.0265,
+            "cumtime": 0.0357,
+            "calls": 15775
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:1455(_negamax)",
+            "tottime": 0.026,
+            "cumtime": 0.1867,
+            "calls": 276
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:1099(_generate)",
+            "tottime": 0.0229,
+            "cumtime": 0.0883,
+            "calls": 8860
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:469(has_any_move)",
+            "tottime": 0.0132,
+            "cumtime": 0.0132,
+            "calls": 8505
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:1029(capture_gain)",
+            "tottime": 0.0114,
+            "cumtime": 0.0471,
+            "calls": 15775
+          },
+          {
+            "function": "~:0(<method 'append' of 'list' objects>)",
+            "tottime": 0.011,
+            "cumtime": 0.011,
+            "calls": 73876
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:494(_apply_captures)",
+            "tottime": 0.0096,
+            "cumtime": 0.0097,
+            "calls": 8824
+          }
+        ]
+      },
+      {
+        "position": "king_periphery",
+        "variant": "stage2_baseline",
+        "depth": 3,
+        "nodes": 2609,
+        "wall_seconds": 0.0615,
+        "profile_total_tt": 0.0614,
+        "order_moves": {
+          "calls": 209,
+          "tottime": 0.0125,
+          "cumtime": 0.0256
+        },
+        "move_picker_generate": {
+          "calls": 0,
+          "tottime": 0,
+          "cumtime": 0
+        },
+        "gen_moves": {
+          "calls": 209,
+          "tottime": 0.0031,
+          "cumtime": 0.0039
+        },
+        "ordering_seconds": 0.0256,
+        "ordering_share": 0.41694,
+        "top": [
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:851(order_moves)",
+            "tottime": 0.0125,
+            "cumtime": 0.0256,
+            "calls": 209
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:633(evaluate)",
+            "tottime": 0.0078,
+            "cumtime": 0.0084,
+            "calls": 2342
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:1455(_negamax)",
+            "tottime": 0.0077,
+            "cumtime": 0.06,
+            "calls": 168
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:827(_capture_potential)",
+            "tottime": 0.0075,
+            "cumtime": 0.0075,
+            "calls": 8020
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:469(has_any_move)",
+            "tottime": 0.0055,
+            "cumtime": 0.0055,
+            "calls": 2342
+          },
+          {
+            "function": "~:0(<built-in method builtins.abs>)",
+            "tottime": 0.0032,
+            "cumtime": 0.0032,
+            "calls": 31656
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:429(gen_moves)",
+            "tottime": 0.0031,
+            "cumtime": 0.0039,
+            "calls": 209
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:494(_apply_captures)",
+            "tottime": 0.0028,
+            "cumtime": 0.0029,
+            "calls": 2609
+          }
+        ]
+      },
+      {
+        "position": "king_periphery",
+        "variant": "order",
+        "depth": 3,
+        "nodes": 2603,
+        "wall_seconds": 0.0642,
+        "profile_total_tt": 0.0642,
+        "order_moves": {
+          "calls": 1,
+          "tottime": 0.0001,
+          "cumtime": 0.0002
+        },
+        "move_picker_generate": {
+          "calls": 2640,
+          "tottime": 0.0072,
+          "cumtime": 0.0283
+        },
+        "gen_moves": {
+          "calls": 155,
+          "tottime": 0.0024,
+          "cumtime": 0.003
+        },
+        "ordering_seconds": 0.0255,
+        "ordering_share": 0.39725,
+        "top": [
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:1455(_negamax)",
+            "tottime": 0.0088,
+            "cumtime": 0.063,
+            "calls": 168
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:997(_contributions)",
+            "tottime": 0.0087,
+            "cumtime": 0.0116,
+            "calls": 4764
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:633(evaluate)",
+            "tottime": 0.0086,
+            "cumtime": 0.0093,
+            "calls": 2339
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:1099(_generate)",
+            "tottime": 0.0072,
+            "cumtime": 0.0283,
+            "calls": 2640
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:469(has_any_move)",
+            "tottime": 0.0062,
+            "cumtime": 0.0062,
+            "calls": 2339
+          },
+          {
+            "function": "~:0(<method 'append' of 'list' objects>)",
+            "tottime": 0.0037,
+            "cumtime": 0.0037,
+            "calls": 28019
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:494(_apply_captures)",
+            "tottime": 0.0031,
+            "cumtime": 0.0031,
+            "calls": 2603
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:558(make)",
+            "tottime": 0.0031,
+            "cumtime": 0.0066,
+            "calls": 2603
+          }
+        ]
+      },
+      {
+        "position": "few_pieces",
+        "variant": "stage2_baseline",
+        "depth": 3,
+        "nodes": 616,
+        "wall_seconds": 0.0172,
+        "profile_total_tt": 0.0172,
+        "order_moves": {
+          "calls": 95,
+          "tottime": 0.0042,
+          "cumtime": 0.0084
+        },
+        "move_picker_generate": {
+          "calls": 0,
+          "tottime": 0,
+          "cumtime": 0
+        },
+        "gen_moves": {
+          "calls": 95,
+          "tottime": 0.0011,
+          "cumtime": 0.0014
+        },
+        "ordering_seconds": 0.0084,
+        "ordering_share": 0.48837,
+        "top": [
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:851(order_moves)",
+            "tottime": 0.0042,
+            "cumtime": 0.0084,
+            "calls": 95
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:827(_capture_potential)",
+            "tottime": 0.0025,
+            "cumtime": 0.0025,
+            "calls": 3021
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:1455(_negamax)",
+            "tottime": 0.0018,
+            "cumtime": 0.0168,
+            "calls": 54
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:633(evaluate)",
+            "tottime": 0.0018,
+            "cumtime": 0.002,
+            "calls": 480
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:429(gen_moves)",
+            "tottime": 0.0011,
+            "cumtime": 0.0014,
+            "calls": 95
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:469(has_any_move)",
+            "tottime": 0.001,
+            "cumtime": 0.001,
+            "calls": 480
+          },
+          {
+            "function": "~:0(<built-in method builtins.abs>)",
+            "tottime": 0.0009,
+            "cumtime": 0.0009,
+            "calls": 10260
+          },
+          {
+            "function": "~:0(<method 'append' of 'list' objects>)",
+            "tottime": 0.0008,
+            "cumtime": 0.0008,
+            "calls": 6720
+          }
+        ]
+      },
+      {
+        "position": "few_pieces",
+        "variant": "order",
+        "depth": 3,
+        "nodes": 616,
+        "wall_seconds": 0.0169,
+        "profile_total_tt": 0.0169,
+        "order_moves": {
+          "calls": 1,
+          "tottime": 0.0,
+          "cumtime": 0.0001
+        },
+        "move_picker_generate": {
+          "calls": 656,
+          "tottime": 0.0018,
+          "cumtime": 0.0077
+        },
+        "gen_moves": {
+          "calls": 78,
+          "tottime": 0.0012,
+          "cumtime": 0.0015
+        },
+        "ordering_seconds": 0.0064,
+        "ordering_share": 0.37582,
+        "top": [
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:1455(_negamax)",
+            "tottime": 0.0025,
+            "cumtime": 0.0163,
+            "calls": 54
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:997(_contributions)",
+            "tottime": 0.0021,
+            "cumtime": 0.0028,
+            "calls": 1198
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:633(evaluate)",
+            "tottime": 0.002,
+            "cumtime": 0.0022,
+            "calls": 480
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:1099(_generate)",
+            "tottime": 0.0018,
+            "cumtime": 0.0077,
+            "calls": 656
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:429(gen_moves)",
+            "tottime": 0.0012,
+            "cumtime": 0.0015,
+            "calls": 78
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:469(has_any_move)",
+            "tottime": 0.0012,
+            "cumtime": 0.0012,
+            "calls": 480
+          },
+          {
+            "function": "~:0(<method 'append' of 'list' objects>)",
+            "tottime": 0.001,
+            "cumtime": 0.001,
+            "calls": 7977
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:558(make)",
+            "tottime": 0.0008,
+            "cumtime": 0.0017,
+            "calls": 616
+          }
+        ]
+      },
+      {
+        "position": "repetition",
+        "variant": "stage2_baseline",
+        "depth": 3,
+        "nodes": 14121,
+        "wall_seconds": 0.2675,
+        "profile_total_tt": 0.2674,
+        "order_moves": {
+          "calls": 437,
+          "tottime": 0.044,
+          "cumtime": 0.0918
+        },
+        "move_picker_generate": {
+          "calls": 0,
+          "tottime": 0,
+          "cumtime": 0
+        },
+        "gen_moves": {
+          "calls": 437,
+          "tottime": 0.0095,
+          "cumtime": 0.0121
+        },
+        "ordering_seconds": 0.0918,
+        "ordering_share": 0.34331,
+        "top": [
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:633(evaluate)",
+            "tottime": 0.0445,
+            "cumtime": 0.0445,
+            "calls": 13678
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:851(order_moves)",
+            "tottime": 0.044,
+            "cumtime": 0.0918,
+            "calls": 437
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:1455(_negamax)",
+            "tottime": 0.0367,
+            "cumtime": 0.2654,
+            "calls": 249
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:469(has_any_move)",
+            "tottime": 0.0333,
+            "cumtime": 0.0333,
+            "calls": 13678
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:827(_capture_potential)",
+            "tottime": 0.0267,
+            "cumtime": 0.0267,
+            "calls": 32143
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:494(_apply_captures)",
+            "tottime": 0.0148,
+            "cumtime": 0.0149,
+            "calls": 14121
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:558(make)",
+            "tottime": 0.0144,
+            "cumtime": 0.0314,
+            "calls": 14121
+          },
+          {
+            "function": "~:0(<built-in method builtins.abs>)",
+            "tottime": 0.0116,
+            "cumtime": 0.0116,
+            "calls": 128572
+          }
+        ]
+      },
+      {
+        "position": "repetition",
+        "variant": "order",
+        "depth": 3,
+        "nodes": 13406,
+        "wall_seconds": 0.2828,
+        "profile_total_tt": 0.2828,
+        "order_moves": {
+          "calls": 1,
+          "tottime": 0.0001,
+          "cumtime": 0.0002
+        },
+        "move_picker_generate": {
+          "calls": 13583,
+          "tottime": 0.034,
+          "cumtime": 0.1326
+        },
+        "gen_moves": {
+          "calls": 412,
+          "tottime": 0.0089,
+          "cumtime": 0.0114
+        },
+        "ordering_seconds": 0.1214,
+        "ordering_share": 0.42942,
+        "top": [
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:997(_contributions)",
+            "tottime": 0.0407,
+            "cumtime": 0.0546,
+            "calls": 30035
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:633(evaluate)",
+            "tottime": 0.0398,
+            "cumtime": 0.0398,
+            "calls": 12974
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:1455(_negamax)",
+            "tottime": 0.0363,
+            "cumtime": 0.281,
+            "calls": 249
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:1099(_generate)",
+            "tottime": 0.034,
+            "cumtime": 0.1326,
+            "calls": 13583
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:469(has_any_move)",
+            "tottime": 0.0293,
+            "cumtime": 0.0293,
+            "calls": 12974
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:1029(capture_gain)",
+            "tottime": 0.0171,
+            "cumtime": 0.0718,
+            "calls": 30035
+          },
+          {
+            "function": "~:0(<method 'append' of 'list' objects>)",
+            "tottime": 0.0159,
+            "cumtime": 0.0159,
+            "calls": 135428
+          },
+          {
+            "function": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-order-time\\TeamXX.py:558(make)",
+            "tottime": 0.013,
+            "cumtime": 0.0279,
+            "calls": 13406
+          }
+        ]
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "failures": [],
+    "warnings": [
+      "midgame/order: 节点数 600919 多于旧排序的 568223",
+      "midgame/order_pvs: 节点数 577316 多于旧排序的 568223"
+    ],
+    "stage1_vs_oracle": {
+      "match": false,
+      "differences": [
+        "king_periphery: stage1 999995 != oracle 999997（旧 key^context 混合键跨 position/context 复用）",
+        "midgame: stage1 1178 != oracle 1186（旧 key^context 混合键跨 position/context 复用）",
+        "repetition: stage1 1052 != oracle 1080（旧 key^context 混合键跨 position/context 复用）"
+      ]
+    }
+  },
+  "variants": {
+    "stage1": {
+      "module": "bots\\versions\\zdh-v4-search\\TeamXX.py",
+      "move_picker": null,
+      "pvs": null,
+      "tt": null
+    },
+    "stage2_tt_off": {
+      "module": "bots\\versions\\zdh-v4-order-time\\TeamXX.py",
+      "move_picker": false,
+      "pvs": false,
+      "tt": false
+    },
+    "stage2_baseline": {
+      "module": "bots\\versions\\zdh-v4-order-time\\TeamXX.py",
+      "move_picker": false,
+      "pvs": false,
+      "tt": true
+    },
+    "order": {
+      "module": "bots\\versions\\zdh-v4-order-time\\TeamXX.py",
+      "move_picker": true,
+      "pvs": false,
+      "tt": true
+    },
+    "order_pvs": {
+      "module": "bots\\versions\\zdh-v4-order-time\\TeamXX.py",
+      "move_picker": true,
+      "pvs": true,
+      "tt": true
+    }
+  },
+  "notes": [
+    "固定深度比较：Stage 2 三个变体的根分数必须等于无 TT oracle。",
+    "oracle 关掉 TT 与 MovePicker，是纯 alpha-beta + 旧全量排序；排序不影响值。",
+    "ordering_s 已排除 gen_moves：旧路径取 order_moves cumulative，新路径取 _generate cumulative 减去其内部 gen_moves cumulative。",
+    "stage1 的差异是旧 key^context 混合键跨 position/context 复用的证据，单独列出。"
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "batch_id": "batch-v4-weight-confirm",
+  "planned_games": 80,
+  "recorded_games": 80,
+  "unreadable_games": 0,
+  "end_reasons": {
+    "king_captured": 53,
+    "repeated_position": 12,
+    "king_escaped": 15
+  },
+  "max_plies": 77,
+  "opening_set": {
+    "path": "D:\\homework\\计算智能\\jc4004\\data\\v4-weight-tuning\\opening-split.json",
+    "sha256": "85def463857d3d2c6ee898fd3503aa262786d05e77cdc74740662098c3d346d2",
+    "count": 40,
+    "frozen": true
+  },
+  "faults": {
+    "games": 80,
+    "clean": 80,
+    "timeout": 0,
+    "illegal_move": 0,
+    "exception": 0,
+    "worker_error": 0,
+    "fault_games": 0,
+    "fault_rate": 0.0
+  },
+  "same_sha": {
+    "aliases": [],
+    "warnings": []
+  },
+  "dedup": {
+    "unique_openings": 40,
+    "unique_prefix_6ply": 52,
+    "unique_full_games": 77,
+    "d4_unique_full_games": 77,
+    "games_without_moves": 0
+  },
+  "matchups": [
+    {
+      "version": "zdh-v4-search",
+      "opponent": "zdh-v4-tune-defender-58",
+      "score_rate": 0.525,
+      "paired_groups": 40,
+      "paired_interval_sample_count": 40,
+      "paired_score_interval_95": [
+        0.45625,
+        0.59375
+      ],
+      "roles": {
+        "attacker": {
+          "games": 40,
+          "win_draw_loss": [
+            28,
+            5,
+            7
+          ],
+          "points": 61.0,
+          "score_rate": 0.7625,
+          "score_rate_interval_95": {
+            "n": 40,
+            "mean": 0.7625,
+            "low": 0.6375,
+            "high": 0.875
+          },
+          "elapsed_mean_seconds": 4.422983602488967,
+          "elapsed_median_seconds": 3.4895084500167286,
+          "elapsed_p95_seconds": 8.25279469997622,
+          "elapsed_max_seconds": 13.25827859994024
+        },
+        "defender": {
+          "games": 40,
+          "win_draw_loss": [
+            8,
+            7,
+            25
+          ],
+          "points": 23.0,
+          "score_rate": 0.2875,
+          "score_rate_interval_95": {
+            "n": 40,
+            "mean": 0.2875,
+            "low": 0.1625,
+            "high": 0.4125
+          },
+          "elapsed_mean_seconds": 6.073939854990021,
+          "elapsed_median_seconds": 6.1798802499397425,
+          "elapsed_p95_seconds": 10.85204079997493,
+          "elapsed_max_seconds": 13.365449400036596
+        }
+      },
+      "opponent_roles": {
+        "attacker": {
+          "games": 40,
+          "win_draw_loss": [
+            25,
+            7,
+            8
+          ],
+          "points": 57.0,
+          "score_rate": 0.7125,
+          "score_rate_interval_95": {
+            "n": 40,
+            "mean": 0.7125,
+            "low": 0.5875,
+            "high": 0.8375
+          },
+          "elapsed_mean_seconds": 4.8607693249963635,
+          "elapsed_median_seconds": 4.8226008000347065,
+          "elapsed_p95_seconds": 8.809200400108239,
+          "elapsed_max_seconds": 10.637385299953166
+        },
+        "defender": {
+          "games": 40,
+          "win_draw_loss": [
+            7,
+            5,
+            28
+          ],
+          "points": 19.0,
+          "score_rate": 0.2375,
+          "score_rate_interval_95": {
+            "n": 40,
+            "mean": 0.2375,
+            "low": 0.125,
+            "high": 0.3625
+          },
+          "elapsed_mean_seconds": 5.326697422513098,
+          "elapsed_median_seconds": 4.547590499947546,
+          "elapsed_p95_seconds": 9.644708400010131,
+          "elapsed_max_seconds": 14.12060919997748
+        }
+      },
+      "faults": {
+        "games": 80,
+        "clean": 80,
+        "timeout": 0,
+        "illegal_move": 0,
+        "exception": 0,
+        "worker_error": 0,
+        "fault_games": 0,
+        "fault_rate": 0.0
+      },
+      "score_rate_clean": 0.525,
+      "clean_games": 80,
+      "openings": [
+        "fresh_op_02_egress_06",
+        "fresh_op_02_egress_09",
+        "fresh_op_02_press_01",
+        "fresh_op_02_press_04",
+        "fresh_op_04_egress_06",
+        "fresh_op_04_egress_09",
+        "fresh_op_04_press_01",
+        "fresh_op_04_press_04",
+        "fresh_op_06_egress_06",
+        "fresh_op_06_egress_09",
+        "fresh_op_06_press_01",
+        "fresh_op_06_press_04",
+        "fresh_op_08_egress_06",
+        "fresh_op_08_egress_09",
+        "fresh_op_08_press_01",
+        "fresh_op_08_press_04",
+        "op_02_egress_06",
+        "op_02_egress_09",
+        "op_02_flank_02",
+        "op_02_press_01",
+        "op_02_press_04",
+        "op_02_press_07",
+        "op_04_egress_09",
+        "op_04_flank_02",
+        "op_04_flank_05",
+        "op_04_press_01",
+        "op_04_press_04",
+        "op_04_press_07",
+        "op_04_press_10",
+        "op_06_flank_02",
+        "op_06_flank_05",
+        "op_06_flank_08",
+        "op_06_press_04",
+        "op_06_press_07",
+        "op_06_press_10",
+        "op_08_egress_03",
+        "op_08_flank_02",
+        "op_08_flank_05",
+        "op_08_flank_08",
+        "op_08_press_07"
+      ],
+      "identity": {
+        "zdh-v4-search": {
+          "sha256": [
+            "4a3c481bf423ae538c025ddaceb64cbde3cc2c3df1f229416c96d806985dd945"
+          ],
+          "bot_seeds": [
+            16022158,
+            27786579,
+            44042202,
+            73565120,
+            76145157,
+            88008892,
+            114840226,
+            231230545,
+            286462922,
+            355323299,
+            371369109,
+            386923324,
+            421539022,
+            606564626,
+            606905281,
+            676090648,
+            692070900,
+            726718406,
+            736840656,
+            779146868,
+            840459250,
+            850894080,
+            860105792,
+            897397229,
+            1089490971,
+            1179836507,
+            1227402761,
+            1425472399,
+            1533162204,
+            1638247535,
+            1654708433,
+            1706582593,
+            1728661455,
+            1900610835,
+            1985902329,
+            1993869285,
+            2068474986,
+            2084765868,
+            2085388533,
+            2095051680
+          ]
+        },
+        "zdh-v4-tune-defender-58": {
+          "sha256": [
+            "8df9dec2c05adc12762a5cb305d4789efa798fe08435f22793d26c2d4275a79d"
+          ],
+          "bot_seeds": [
+            68444460,
+            71153039,
+            82479952,
+            157576060,
+            207019999,
+            280361353,
+            346136565,
+            389079613,
+            531111826,
+            596066476,
+            681034928,
+            748561973,
+            756812504,
+            845257824,
+            873166691,
+            1015954039,
+            1102468471,
+            1132418270,
+            1185909062,
+            1214620558,
+            1327350020,
+            1381882643,
+            1456321678,
+            1469375851,
+            1516879089,
+            1568268672,
+            1573165286,
+            1579804360,
+            1583151308,
+            1583887835,
+            1679554790,
+            1726903151,
+            1785299956,
+            1785933179,
+            1802892014,
+            1845912846,
+            1920351424,
+            1952976391,
+            1971356297,
+            2125882928
+          ]
+        }
+      }
+    }
+  ]
+}

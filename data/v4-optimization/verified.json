@@ -1,0 +1,251 @@
+{
+  "screen": {
+    "rows": [
+      {
+        "version": "zdh-v4-opt-c2def",
+        "score": 0.5625,
+        "ci": [
+          0.4375,
+          0.6875
+        ],
+        "attacker": 0.75,
+        "defender": 0.375,
+        "pairs": 20,
+        "faults": 0,
+        "depth_delta": 0.0005729463351307196,
+        "p95_seconds": 8.635736500000348,
+        "max_seconds": 15.628396499931114
+      },
+      {
+        "version": "zdh-v4-opt-c2role",
+        "score": 0.5,
+        "ci": [
+          0.3625,
+          0.65
+        ],
+        "attacker": 0.725,
+        "defender": 0.275,
+        "pairs": 20,
+        "faults": 0,
+        "depth_delta": -0.01168728575660527,
+        "p95_seconds": 9.58840710009099,
+        "max_seconds": 15.15550049993908
+      },
+      {
+        "version": "zdh-v4-opt-exactsample",
+        "score": 0.5125,
+        "ci": [
+          0.4125,
+          0.6125
+        ],
+        "attacker": 0.8,
+        "defender": 0.225,
+        "pairs": 20,
+        "faults": 0,
+        "depth_delta": -0.13191654279561016,
+        "p95_seconds": 15.3028226000024,
+        "max_seconds": 46.9006091998599
+      },
+      {
+        "version": "zdh-v4-opt-fullorder",
+        "score": 0.5875,
+        "ci": [
+          0.4625,
+          0.7125
+        ],
+        "attacker": 0.875,
+        "defender": 0.3,
+        "pairs": 20,
+        "faults": 0,
+        "depth_delta": -0.11724367182113626,
+        "p95_seconds": 12.350078400078928,
+        "max_seconds": 26.41203570025391
+      },
+      {
+        "version": "zdh-v4-opt-nosample",
+        "score": 0.6,
+        "ci": [
+          0.475,
+          0.725
+        ],
+        "attacker": 0.775,
+        "defender": 0.425,
+        "pairs": 20,
+        "faults": 0,
+        "depth_delta": -0.0908126553834383,
+        "p95_seconds": 11.948196299985284,
+        "max_seconds": 31.692067999887513
+      },
+      {
+        "version": "zdh-v4-opt-pvs",
+        "score": 0.55,
+        "ci": [
+          0.4375,
+          0.6625
+        ],
+        "attacker": 0.825,
+        "defender": 0.275,
+        "pairs": 20,
+        "faults": 0,
+        "depth_delta": 0.05046605573806584,
+        "p95_seconds": 11.819182000064757,
+        "max_seconds": 24.778466900083004
+      },
+      {
+        "version": "zdh-v4-opt-stop",
+        "score": 0.525,
+        "ci": [
+          0.425,
+          0.625
+        ],
+        "attacker": 0.7,
+        "defender": 0.35,
+        "pairs": 20,
+        "faults": 0,
+        "depth_delta": -0.05576917984163554,
+        "p95_seconds": 12.325611400097841,
+        "max_seconds": 17.505818499950692
+      }
+    ],
+    "faults": {
+      "games": 280,
+      "clean": 280,
+      "timeout": 0,
+      "illegal_move": 0,
+      "exception": 0,
+      "worker_error": 0,
+      "fault_games": 0,
+      "fault_rate": 0.0
+    },
+    "odd_games_verified": 0,
+    "internal_errors": {},
+    "model_calls": {},
+    "model_p95_ms": null
+  },
+  "search_confirmation": {
+    "rows": [
+      {
+        "version": "zdh-v4-opt-nosample",
+        "score": 0.4807692307692308,
+        "ci": [
+          0.40384615384615385,
+          0.5512820512820513
+        ],
+        "attacker": 0.7307692307692307,
+        "defender": 0.23076923076923078,
+        "pairs": 39,
+        "faults": 0,
+        "depth_delta": 0.019176020054672005,
+        "p95_seconds": 9.886812600016128,
+        "max_seconds": 16.80688259980525
+      }
+    ],
+    "faults": {
+      "games": 78,
+      "clean": 78,
+      "timeout": 0,
+      "illegal_move": 0,
+      "exception": 0,
+      "worker_error": 0,
+      "fault_games": 0,
+      "fault_rate": 0.0
+    },
+    "odd_games_verified": 0,
+    "internal_errors": {},
+    "model_calls": {},
+    "model_p95_ms": null
+  },
+  "ml_confirmation": {
+    "rows": [
+      {
+        "version": "zdh-v4-opt-mlorder",
+        "score": 0.5125,
+        "ci": [
+          0.4375,
+          0.59375
+        ],
+        "attacker": 0.675,
+        "defender": 0.35,
+        "pairs": 40,
+        "faults": 0,
+        "depth_delta": 0.08771990720653466,
+        "p95_seconds": 9.675402500084601,
+        "max_seconds": 47.94896390012582
+      }
+    ],
+    "faults": {
+      "games": 80,
+      "clean": 80,
+      "timeout": 0,
+      "illegal_move": 0,
+      "exception": 0,
+      "worker_error": 0,
+      "fault_games": 0,
+      "fault_rate": 0.0
+    },
+    "odd_games_verified": 40,
+    "internal_errors": {},
+    "model_calls": {
+      "zdh-v4-opt-mlorder": 1063
+    },
+    "model_p95_ms": 0.866
+  },
+  "ml_training": {
+    "trained_by": "tools/ml/train_ordering.py",
+    "depth": 4,
+    "seed": 20261203,
+    "epochs": 15,
+    "lr": 0.05,
+    "samples_train": 3440,
+    "samples_val": 496,
+    "samples_test": 464,
+    "groups_train": 31,
+    "groups_val": 4,
+    "groups_test": 4,
+    "val_top1": 0.6129,
+    "test_top1": 0.3793,
+    "train_target_moved": 0.8233,
+    "d4": true,
+    "d4_checked": 4400,
+    "d4_rejected": 0,
+    "torch": "2.3.1",
+    "device": "cuda"
+  },
+  "ml_weights_sha256": "cec6b1f4c2fae09e016fa8dd399345146a902e659cbdfe7f42fb6aad818e3ba8",
+  "style": {
+    "games": 54,
+    "capped": 0,
+    "actual_examples": 8,
+    "examples_by_style": {
+      "balanced": 8
+    },
+    "split": {
+      "train": 287,
+      "val": 143,
+      "test": 138
+    }
+  },
+  "opening": {
+    "openings": 40,
+    "standard": 1,
+    "plies": {
+      "0": 1,
+      "3": 10,
+      "4": 9,
+      "5": 10,
+      "8": 10
+    },
+    "styles": {
+      "standard": 1,
+      "press": 15,
+      "flank": 12,
+      "egress": 12
+    },
+    "side_to_move": {
+      "attacker": 20,
+      "defender": 20
+    },
+    "d4_unique": 40,
+    "attempts": 45
+  }
+}

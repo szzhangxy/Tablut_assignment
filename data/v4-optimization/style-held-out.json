@@ -1,0 +1,1427 @@
+{
+  "evaluation": {
+    "seed": 228002,
+    "max_plies": 160,
+    "openings": [
+      "op_05_flank_02",
+      "op_04_press_07",
+      "op_08_press_07",
+      "op_05_press_04",
+      "op_04_egress_06",
+      "op_08_press_04",
+      "op_05_egress_03",
+      "op_05_press_07",
+      "op_08_press_01",
+      "op_08_flank_05",
+      "op_05_egress_06",
+      "op_05_press_10"
+    ],
+    "matrix": [
+      {
+        "attacker": "balanced",
+        "defender": "balanced",
+        "games": 12,
+        "attacker_wins": 5,
+        "defender_wins": 3,
+        "draws": 4,
+        "attacker_point_rate": 0.5833,
+        "openings": [
+          "op_05_flank_02",
+          "op_04_press_07",
+          "op_08_press_07",
+          "op_05_press_04",
+          "op_04_egress_06",
+          "op_08_press_04",
+          "op_05_egress_03",
+          "op_05_press_07",
+          "op_08_press_01",
+          "op_08_flank_05",
+          "op_05_egress_06",
+          "op_05_press_10"
+        ],
+        "games_detail": [
+          {
+            "opening_id": "op_05_flank_02",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 37
+          },
+          {
+            "opening_id": "op_04_press_07",
+            "result": "attacker_win",
+            "end_reason": "king_captured",
+            "plies": 19
+          },
+          {
+            "opening_id": "op_08_press_07",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 29
+          },
+          {
+            "opening_id": "op_05_press_04",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 41
+          },
+          {
+            "opening_id": "op_04_egress_06",
+            "result": "attacker_win",
+            "end_reason": "king_captured",
+            "plies": 19
+          },
+          {
+            "opening_id": "op_08_press_04",
+            "result": "defender_win",
+            "end_reason": "king_escaped",
+            "plies": 24
+          },
+          {
+            "opening_id": "op_05_egress_03",
+            "result": "attacker_win",
+            "end_reason": "king_captured",
+            "plies": 23
+          },
+          {
+            "opening_id": "op_05_press_07",
+            "result": "defender_win",
+            "end_reason": "king_escaped",
+            "plies": 40
+          },
+          {
+            "opening_id": "op_08_press_01",
+            "result": "attacker_win",
+            "end_reason": "king_captured",
+            "plies": 45
+          },
+          {
+            "opening_id": "op_08_flank_05",
+            "result": "attacker_win",
+            "end_reason": "king_captured",
+            "plies": 35
+          },
+          {
+            "opening_id": "op_05_egress_06",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 33
+          },
+          {
+            "opening_id": "op_05_press_10",
+            "result": "defender_win",
+            "end_reason": "king_escaped",
+            "plies": 32
+          }
+        ]
+      },
+      {
+        "attacker": "balanced",
+        "defender": "aggressive",
+        "games": 12,
+        "attacker_wins": 5,
+        "defender_wins": 6,
+        "draws": 1,
+        "attacker_point_rate": 0.4583,
+        "openings": [
+          "op_05_flank_02",
+          "op_04_press_07",
+          "op_08_press_07",
+          "op_05_press_04",
+          "op_04_egress_06",
+          "op_08_press_04",
+          "op_05_egress_03",
+          "op_05_press_07",
+          "op_08_press_01",
+          "op_08_flank_05",
+          "op_05_egress_06",
+          "op_05_press_10"
+        ],
+        "games_detail": [
+          {
+            "opening_id": "op_05_flank_02",
+            "result": "attacker_win",
+            "end_reason": "king_captured",
+            "plies": 35
+          },
+          {
+            "opening_id": "op_04_press_07",
+            "result": "attacker_win",
+            "end_reason": "king_captured",
+            "plies": 17
+          },
+          {
+            "opening_id": "op_08_press_07",
+            "result": "defender_win",
+            "end_reason": "king_escaped",
+            "plies": 18
+          },
+          {
+            "opening_id": "op_05_press_04",
+            "result": "defender_win",
+            "end_reason": "king_escaped",
+            "plies": 34
+          },
+          {
+            "opening_id": "op_04_egress_06",
+            "result": "defender_win",
+            "end_reason": "king_escaped",
+            "plies": 22
+          },
+          {
+            "opening_id": "op_08_press_04",
+            "result": "attacker_win",
+            "end_reason": "king_captured",
+            "plies": 37
+          },
+          {
+            "opening_id": "op_05_egress_03",
+            "result": "defender_win",
+            "end_reason": "king_escaped",
+            "plies": 22
+          },
+          {
+            "opening_id": "op_05_press_07",
+            "result": "attacker_win",
+            "end_reason": "king_captured",
+            "plies": 35
+          },
+          {
+            "opening_id": "op_08_press_01",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 25
+          },
+          {
+            "opening_id": "op_08_flank_05",
+            "result": "defender_win",
+            "end_reason": "king_escaped",
+            "plies": 32
+          },
+          {
+            "opening_id": "op_05_egress_06",
+            "result": "attacker_win",
+            "end_reason": "king_captured",
+            "plies": 33
+          },
+          {
+            "opening_id": "op_05_press_10",
+            "result": "defender_win",
+            "end_reason": "king_escaped",
+            "plies": 34
+          }
+        ]
+      },
+      {
+        "attacker": "balanced",
+        "defender": "conservative",
+        "games": 12,
+        "attacker_wins": 3,
+        "defender_wins": 0,
+        "draws": 9,
+        "attacker_point_rate": 0.625,
+        "openings": [
+          "op_05_flank_02",
+          "op_04_press_07",
+          "op_08_press_07",
+          "op_05_press_04",
+          "op_04_egress_06",
+          "op_08_press_04",
+          "op_05_egress_03",
+          "op_05_press_07",
+          "op_08_press_01",
+          "op_08_flank_05",
+          "op_05_egress_06",
+          "op_05_press_10"
+        ],
+        "games_detail": [
+          {
+            "opening_id": "op_05_flank_02",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 46
+          },
+          {
+            "opening_id": "op_04_press_07",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 41
+          },
+          {
+            "opening_id": "op_08_press_07",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 39
+          },
+          {
+            "opening_id": "op_05_press_04",
+            "result": "attacker_win",
+            "end_reason": "king_captured",
+            "plies": 19
+          },
+          {
+            "opening_id": "op_04_egress_06",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 37
+          },
+          {
+            "opening_id": "op_08_press_04",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 44
+          },
+          {
+            "opening_id": "op_05_egress_03",
+            "result": "attacker_win",
+            "end_reason": "king_captured",
+            "plies": 29
+          },
+          {
+            "opening_id": "op_05_press_07",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 43
+          },
+          {
+            "opening_id": "op_08_press_01",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 45
+          },
+          {
+            "opening_id": "op_08_flank_05",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 45
+          },
+          {
+            "opening_id": "op_05_egress_06",
+            "result": "attacker_win",
+            "end_reason": "king_captured",
+            "plies": 23
+          },
+          {
+            "opening_id": "op_05_press_10",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 47
+          }
+        ]
+      },
+      {
+        "attacker": "aggressive",
+        "defender": "balanced",
+        "games": 12,
+        "attacker_wins": 0,
+        "defender_wins": 0,
+        "draws": 12,
+        "attacker_point_rate": 0.5,
+        "openings": [
+          "op_05_flank_02",
+          "op_04_press_07",
+          "op_08_press_07",
+          "op_05_press_04",
+          "op_04_egress_06",
+          "op_08_press_04",
+          "op_05_egress_03",
+          "op_05_press_07",
+          "op_08_press_01",
+          "op_08_flank_05",
+          "op_05_egress_06",
+          "op_05_press_10"
+        ],
+        "games_detail": [
+          {
+            "opening_id": "op_05_flank_02",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 20
+          },
+          {
+            "opening_id": "op_04_press_07",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 30
+          },
+          {
+            "opening_id": "op_08_press_07",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 26
+          },
+          {
+            "opening_id": "op_05_press_04",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 26
+          },
+          {
+            "opening_id": "op_04_egress_06",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 24
+          },
+          {
+            "opening_id": "op_08_press_04",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 23
+          },
+          {
+            "opening_id": "op_05_egress_03",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 42
+          },
+          {
+            "opening_id": "op_05_press_07",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 18
+          },
+          {
+            "opening_id": "op_08_press_01",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 29
+          },
+          {
+            "opening_id": "op_08_flank_05",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 30
+          },
+          {
+            "opening_id": "op_05_egress_06",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 61
+          },
+          {
+            "opening_id": "op_05_press_10",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 21
+          }
+        ]
+      },
+      {
+        "attacker": "aggressive",
+        "defender": "aggressive",
+        "games": 12,
+        "attacker_wins": 0,
+        "defender_wins": 0,
+        "draws": 12,
+        "attacker_point_rate": 0.5,
+        "openings": [
+          "op_05_flank_02",
+          "op_04_press_07",
+          "op_08_press_07",
+          "op_05_press_04",
+          "op_04_egress_06",
+          "op_08_press_04",
+          "op_05_egress_03",
+          "op_05_press_07",
+          "op_08_press_01",
+          "op_08_flank_05",
+          "op_05_egress_06",
+          "op_05_press_10"
+        ],
+        "games_detail": [
+          {
+            "opening_id": "op_05_flank_02",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 16
+          },
+          {
+            "opening_id": "op_04_press_07",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 20
+          },
+          {
+            "opening_id": "op_08_press_07",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 28
+          },
+          {
+            "opening_id": "op_05_press_04",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 16
+          },
+          {
+            "opening_id": "op_04_egress_06",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 12
+          },
+          {
+            "opening_id": "op_08_press_04",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 25
+          },
+          {
+            "opening_id": "op_05_egress_03",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 23
+          },
+          {
+            "opening_id": "op_05_press_07",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 20
+          },
+          {
+            "opening_id": "op_08_press_01",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 23
+          },
+          {
+            "opening_id": "op_08_flank_05",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 30
+          },
+          {
+            "opening_id": "op_05_egress_06",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 18
+          },
+          {
+            "opening_id": "op_05_press_10",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 12
+          }
+        ]
+      },
+      {
+        "attacker": "aggressive",
+        "defender": "conservative",
+        "games": 12,
+        "attacker_wins": 0,
+        "defender_wins": 0,
+        "draws": 12,
+        "attacker_point_rate": 0.5,
+        "openings": [
+          "op_05_flank_02",
+          "op_04_press_07",
+          "op_08_press_07",
+          "op_05_press_04",
+          "op_04_egress_06",
+          "op_08_press_04",
+          "op_05_egress_03",
+          "op_05_press_07",
+          "op_08_press_01",
+          "op_08_flank_05",
+          "op_05_egress_06",
+          "op_05_press_10"
+        ],
+        "games_detail": [
+          {
+            "opening_id": "op_05_flank_02",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 23
+          },
+          {
+            "opening_id": "op_04_press_07",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 20
+          },
+          {
+            "opening_id": "op_08_press_07",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 15
+          },
+          {
+            "opening_id": "op_05_press_04",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 18
+          },
+          {
+            "opening_id": "op_04_egress_06",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 37
+          },
+          {
+            "opening_id": "op_08_press_04",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 18
+          },
+          {
+            "opening_id": "op_05_egress_03",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 24
+          },
+          {
+            "opening_id": "op_05_press_07",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 24
+          },
+          {
+            "opening_id": "op_08_press_01",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 27
+          },
+          {
+            "opening_id": "op_08_flank_05",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 29
+          },
+          {
+            "opening_id": "op_05_egress_06",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 22
+          },
+          {
+            "opening_id": "op_05_press_10",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 16
+          }
+        ]
+      },
+      {
+        "attacker": "conservative",
+        "defender": "balanced",
+        "games": 12,
+        "attacker_wins": 0,
+        "defender_wins": 4,
+        "draws": 8,
+        "attacker_point_rate": 0.3333,
+        "openings": [
+          "op_05_flank_02",
+          "op_04_press_07",
+          "op_08_press_07",
+          "op_05_press_04",
+          "op_04_egress_06",
+          "op_08_press_04",
+          "op_05_egress_03",
+          "op_05_press_07",
+          "op_08_press_01",
+          "op_08_flank_05",
+          "op_05_egress_06",
+          "op_05_press_10"
+        ],
+        "games_detail": [
+          {
+            "opening_id": "op_05_flank_02",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 40
+          },
+          {
+            "opening_id": "op_04_press_07",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 51
+          },
+          {
+            "opening_id": "op_08_press_07",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 34
+          },
+          {
+            "opening_id": "op_05_press_04",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 26
+          },
+          {
+            "opening_id": "op_04_egress_06",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 40
+          },
+          {
+            "opening_id": "op_08_press_04",
+            "result": "defender_win",
+            "end_reason": "king_escaped",
+            "plies": 82
+          },
+          {
+            "opening_id": "op_05_egress_03",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 25
+          },
+          {
+            "opening_id": "op_05_press_07",
+            "result": "defender_win",
+            "end_reason": "king_escaped",
+            "plies": 42
+          },
+          {
+            "opening_id": "op_08_press_01",
+            "result": "defender_win",
+            "end_reason": "king_escaped",
+            "plies": 60
+          },
+          {
+            "opening_id": "op_08_flank_05",
+            "result": "defender_win",
+            "end_reason": "king_escaped",
+            "plies": 42
+          },
+          {
+            "opening_id": "op_05_egress_06",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 39
+          },
+          {
+            "opening_id": "op_05_press_10",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 41
+          }
+        ]
+      },
+      {
+        "attacker": "conservative",
+        "defender": "aggressive",
+        "games": 12,
+        "attacker_wins": 0,
+        "defender_wins": 4,
+        "draws": 8,
+        "attacker_point_rate": 0.3333,
+        "openings": [
+          "op_05_flank_02",
+          "op_04_press_07",
+          "op_08_press_07",
+          "op_05_press_04",
+          "op_04_egress_06",
+          "op_08_press_04",
+          "op_05_egress_03",
+          "op_05_press_07",
+          "op_08_press_01",
+          "op_08_flank_05",
+          "op_05_egress_06",
+          "op_05_press_10"
+        ],
+        "games_detail": [
+          {
+            "opening_id": "op_05_flank_02",
+            "result": "defender_win",
+            "end_reason": "king_escaped",
+            "plies": 22
+          },
+          {
+            "opening_id": "op_04_press_07",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 22
+          },
+          {
+            "opening_id": "op_08_press_07",
+            "result": "defender_win",
+            "end_reason": "king_escaped",
+            "plies": 24
+          },
+          {
+            "opening_id": "op_05_press_04",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 14
+          },
+          {
+            "opening_id": "op_04_egress_06",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 20
+          },
+          {
+            "opening_id": "op_08_press_04",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 24
+          },
+          {
+            "opening_id": "op_05_egress_03",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 16
+          },
+          {
+            "opening_id": "op_05_press_07",
+            "result": "defender_win",
+            "end_reason": "king_escaped",
+            "plies": 14
+          },
+          {
+            "opening_id": "op_08_press_01",
+            "result": "defender_win",
+            "end_reason": "king_escaped",
+            "plies": 28
+          },
+          {
+            "opening_id": "op_08_flank_05",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 21
+          },
+          {
+            "opening_id": "op_05_egress_06",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 16
+          },
+          {
+            "opening_id": "op_05_press_10",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 15
+          }
+        ]
+      },
+      {
+        "attacker": "conservative",
+        "defender": "conservative",
+        "games": 12,
+        "attacker_wins": 0,
+        "defender_wins": 0,
+        "draws": 12,
+        "attacker_point_rate": 0.5,
+        "openings": [
+          "op_05_flank_02",
+          "op_04_press_07",
+          "op_08_press_07",
+          "op_05_press_04",
+          "op_04_egress_06",
+          "op_08_press_04",
+          "op_05_egress_03",
+          "op_05_press_07",
+          "op_08_press_01",
+          "op_08_flank_05",
+          "op_05_egress_06",
+          "op_05_press_10"
+        ],
+        "games_detail": [
+          {
+            "opening_id": "op_05_flank_02",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 50
+          },
+          {
+            "opening_id": "op_04_press_07",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 21
+          },
+          {
+            "opening_id": "op_08_press_07",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 30
+          },
+          {
+            "opening_id": "op_05_press_04",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 17
+          },
+          {
+            "opening_id": "op_04_egress_06",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 17
+          },
+          {
+            "opening_id": "op_08_press_04",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 22
+          },
+          {
+            "opening_id": "op_05_egress_03",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 20
+          },
+          {
+            "opening_id": "op_05_press_07",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 16
+          },
+          {
+            "opening_id": "op_08_press_01",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 53
+          },
+          {
+            "opening_id": "op_08_flank_05",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 35
+          },
+          {
+            "opening_id": "op_05_egress_06",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 63
+          },
+          {
+            "opening_id": "op_05_press_10",
+            "result": "draw",
+            "end_reason": "draw",
+            "plies": 24
+          }
+        ]
+      }
+    ],
+    "traced_moves": 2541,
+    "notes": [
+      "共享开局与种子；风格对手是确定性策略，重跑结果应完全一致。",
+      "矩阵只用于确认导出的对手能打完整合法对局；它不是风格验收指标。"
+    ]
+  },
+  "purposeful_moves_outside_generic_top_three": {
+    "balanced": 154,
+    "aggressive": 81,
+    "conservative": 82
+  },
+  "examples": {
+    "balanced": [
+      {
+        "source": "student_game",
+        "style": "balanced",
+        "side": "attacker",
+        "board": [
+          "...AA....",
+          "....A....",
+          ".........",
+          "A..DDAA..",
+          "AADDKD.AA",
+          "..D.D.A..",
+          ".....A...",
+          "....A....",
+          "...AA...."
+        ],
+        "move": [
+          5,
+          6,
+          5,
+          5
+        ],
+        "generic_rank": 3,
+        "generic_top": [
+          [
+            7,
+            4,
+            6,
+            4
+          ],
+          [
+            6,
+            5,
+            6,
+            4
+          ],
+          [
+            6,
+            5,
+            5,
+            5
+          ]
+        ],
+        "features": {
+          "win_now": 0.0,
+          "cap": 0.3333,
+          "approach": 0.0625,
+          "escape_gain": 0.0,
+          "shield": 0.25,
+          "enemy_adj": 0.25,
+          "rim": 0.0,
+          "near_castle": 0.0,
+          "king_move": 0.0,
+          "blocks_lane": 0.0,
+          "lane_open_delta": 0.0,
+          "edge_delta": -0.125
+        }
+      },
+      {
+        "source": "student_game",
+        "style": "balanced",
+        "side": "attacker",
+        "board": [
+          "...AA....",
+          ".D..A....",
+          ".........",
+          "A...DA..A",
+          "AADDKDDAA",
+          "A..AD...A",
+          "....D....",
+          "....A....",
+          "....AA..."
+        ],
+        "move": [
+          0,
+          3,
+          3,
+          3
+        ],
+        "generic_rank": 3,
+        "generic_top": [
+          [
+            8,
+            5,
+            5,
+            5
+          ],
+          [
+            5,
+            8,
+            5,
+            5
+          ],
+          [
+            3,
+            0,
+            3,
+            3
+          ]
+        ],
+        "features": {
+          "win_now": 0.0,
+          "cap": 0.6667,
+          "approach": 0.1875,
+          "escape_gain": 0.0,
+          "shield": 0.0,
+          "enemy_adj": 0.0,
+          "rim": 0.0,
+          "near_castle": 0.0,
+          "king_move": 0.0,
+          "blocks_lane": 0.0,
+          "lane_open_delta": 0.0,
+          "edge_delta": -0.375
+        }
+      },
+      {
+        "source": "student_game",
+        "style": "balanced",
+        "side": "defender",
+        "board": [
+          "....A....",
+          ".D..A....",
+          ".........",
+          "A..A.A..A",
+          "AAD.KDDAA",
+          "A..AD...A",
+          "....D....",
+          "....A....",
+          "....AA..."
+        ],
+        "move": [
+          4,
+          2,
+          4,
+          3
+        ],
+        "generic_rank": 6,
+        "generic_top": [
+          [
+            4,
+            2,
+            5,
+            2
+          ],
+          [
+            4,
+            4,
+            2,
+            4
+          ],
+          [
+            4,
+            4,
+            4,
+            3
+          ]
+        ],
+        "features": {
+          "win_now": 0.0,
+          "cap": 0.0,
+          "approach": 0.0625,
+          "escape_gain": 0.0,
+          "shield": 0.25,
+          "enemy_adj": 0.5,
+          "rim": 0.0,
+          "near_castle": 1.0,
+          "king_move": 0.0,
+          "blocks_lane": 1.0,
+          "lane_open_delta": 0.0,
+          "edge_delta": -0.125
+        }
+      }
+    ],
+    "aggressive": [
+      {
+        "source": "student_game",
+        "style": "aggressive",
+        "side": "defender",
+        "board": [
+          "....A....",
+          ".........",
+          ".........",
+          "AD.AAAA..",
+          "AA..XA.AA",
+          "..D.K.A..",
+          "....D....",
+          ".........",
+          "....A...."
+        ],
+        "move": [
+          5,
+          4,
+          5,
+          3
+        ],
+        "generic_rank": 4,
+        "generic_top": [
+          [
+            5,
+            2,
+            5,
+            1
+          ],
+          [
+            5,
+            2,
+            5,
+            3
+          ],
+          [
+            3,
+            1,
+            3,
+            2
+          ]
+        ],
+        "features": {
+          "win_now": 0.0,
+          "cap": 0.0,
+          "approach": 0.0,
+          "escape_gain": 0.0,
+          "shield": 0.25,
+          "enemy_adj": 0.0,
+          "rim": 0.0,
+          "near_castle": 0.0,
+          "king_move": 1.0,
+          "blocks_lane": 1.0,
+          "lane_open_delta": 0.25,
+          "edge_delta": 0.0
+        }
+      },
+      {
+        "source": "student_game",
+        "style": "aggressive",
+        "side": "defender",
+        "board": [
+          "....A....",
+          ".........",
+          ".........",
+          "AD.AAAA..",
+          "A...XA.AA",
+          "..D...A..",
+          ".A.KD....",
+          ".........",
+          "...A....."
+        ],
+        "move": [
+          6,
+          3,
+          4,
+          3
+        ],
+        "generic_rank": 28,
+        "generic_top": [
+          [
+            6,
+            3,
+            7,
+            3
+          ],
+          [
+            3,
+            1,
+            5,
+            1
+          ],
+          [
+            5,
+            2,
+            6,
+            2
+          ]
+        ],
+        "features": {
+          "win_now": 0.0,
+          "cap": 0.0,
+          "approach": 0.0,
+          "escape_gain": -0.125,
+          "shield": 0.0,
+          "enemy_adj": 0.25,
+          "rim": 0.0,
+          "near_castle": 1.0,
+          "king_move": 1.0,
+          "blocks_lane": 1.0,
+          "lane_open_delta": 0.0,
+          "edge_delta": -0.125
+        }
+      },
+      {
+        "source": "student_game",
+        "style": "aggressive",
+        "side": "defender",
+        "board": [
+          "....A....",
+          ".........",
+          ".........",
+          "AD.AAAA..",
+          "A..KXA.AA",
+          "..DA..A..",
+          ".A..D....",
+          ".........",
+          "........."
+        ],
+        "move": [
+          4,
+          3,
+          4,
+          2
+        ],
+        "generic_rank": 3,
+        "generic_top": [
+          [
+            6,
+            4,
+            6,
+            3
+          ],
+          [
+            6,
+            4,
+            5,
+            4
+          ],
+          [
+            4,
+            3,
+            4,
+            1
+          ]
+        ],
+        "features": {
+          "win_now": 0.0,
+          "cap": 0.0,
+          "approach": 0.0,
+          "escape_gain": 0.125,
+          "shield": 0.25,
+          "enemy_adj": 0.0,
+          "rim": 0.0,
+          "near_castle": 0.0,
+          "king_move": 1.0,
+          "blocks_lane": 1.0,
+          "lane_open_delta": 0.25,
+          "edge_delta": 0.125
+        }
+      }
+    ],
+    "conservative": [
+      {
+        "source": "student_game",
+        "style": "conservative",
+        "side": "defender",
+        "board": [
+          "....A.D..",
+          ".........",
+          "....D....",
+          "A.AA.A...",
+          "A..AKA..A",
+          "...AAA...",
+          "...A.A...",
+          ".........",
+          "....A...."
+        ],
+        "move": [
+          2,
+          4,
+          3,
+          4
+        ],
+        "generic_rank": 6,
+        "generic_top": [
+          [
+            0,
+            6,
+            4,
+            6
+          ],
+          [
+            4,
+            4,
+            3,
+            4
+          ],
+          [
+            0,
+            6,
+            5,
+            6
+          ]
+        ],
+        "features": {
+          "win_now": 0.0,
+          "cap": 0.0,
+          "approach": 0.0625,
+          "escape_gain": 0.0,
+          "shield": 0.25,
+          "enemy_adj": 0.5,
+          "rim": 0.0,
+          "near_castle": 1.0,
+          "king_move": 0.0,
+          "blocks_lane": 1.0,
+          "lane_open_delta": 0.0,
+          "edge_delta": -0.125
+        }
+      },
+      {
+        "source": "student_game",
+        "style": "conservative",
+        "side": "defender",
+        "board": [
+          "....A....",
+          ".D..A....",
+          ".........",
+          "A..A.A..A",
+          "AAD.KDDAA",
+          "A..AD...A",
+          "....D....",
+          "....A....",
+          "....AA..."
+        ],
+        "move": [
+          4,
+          2,
+          4,
+          3
+        ],
+        "generic_rank": 6,
+        "generic_top": [
+          [
+            4,
+            2,
+            5,
+            2
+          ],
+          [
+            4,
+            4,
+            2,
+            4
+          ],
+          [
+            4,
+            4,
+            4,
+            3
+          ]
+        ],
+        "features": {
+          "win_now": 0.0,
+          "cap": 0.0,
+          "approach": 0.0625,
+          "escape_gain": 0.0,
+          "shield": 0.25,
+          "enemy_adj": 0.5,
+          "rim": 0.0,
+          "near_castle": 1.0,
+          "king_move": 0.0,
+          "blocks_lane": 1.0,
+          "lane_open_delta": 0.0,
+          "edge_delta": -0.125
+        }
+      },
+      {
+        "source": "student_game",
+        "style": "conservative",
+        "side": "defender",
+        "board": [
+          "....A....",
+          ".D..A....",
+          ".........",
+          "A..A.A..A",
+          "AA.DK.DAA",
+          "A..A.A...",
+          "....D....",
+          "....A....",
+          "....AA..."
+        ],
+        "move": [
+          4,
+          6,
+          4,
+          5
+        ],
+        "generic_rank": 8,
+        "generic_top": [
+          [
+            6,
+            4,
+            6,
+            3
+          ],
+          [
+            4,
+            4,
+            2,
+            4
+          ],
+          [
+            4,
+            4,
+            5,
+            4
+          ]
+        ],
+        "features": {
+          "win_now": 0.0,
+          "cap": 0.0,
+          "approach": 0.0625,
+          "escape_gain": 0.0,
+          "shield": 0.25,
+          "enemy_adj": 0.5,
+          "rim": 0.0,
+          "near_castle": 1.0,
+          "king_move": 0.0,
+          "blocks_lane": 1.0,
+          "lane_open_delta": 0.0,
+          "edge_delta": -0.125
+        }
+      }
+    ]
+  },
+  "note": null
+}

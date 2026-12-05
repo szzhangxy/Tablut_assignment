@@ -1,5 +1,5 @@
 {
-  "current": "zdh-v3-context-search",
+  "current": "zdh-v5-release",
   "versions": [
     {
       "id": "v2-p0-budget",
@@ -50,17 +50,6 @@
       "status": "candidate"
     },
     {
-      "id": "zdh-v3-classic-search",
-      "name": "zdh · V3 经典搜索（历史评估版）",
-      "module": "TeamXX.py",
-      "path": "zdh-v3-classic-search/TeamXX.py",
-      "description": "已完成 40 局对 v1-telemetry 的阶段 1 评估，后续由 zdh-v3-context-search 替代。",
-      "sha256": "8248d6e94e98c91114de59de746c5cdc59a19788b622f53386ae9e221b58ad67",
-      "provenance": "zdh + DSH 阶段 1，参考 Kyndill 与 Gionnino9000",
-      "maintainer": "zdh",
-      "status": "evaluated"
-    },
-    {
       "id": "zdh-v3-context-search",
       "name": "zdh · V3 上下文安全搜索",
       "module": "TeamXX.py",
@@ -70,6 +59,116 @@
       "provenance": "zdh + DSH 阶段 1 修正版",
       "maintainer": "zdh",
       "status": "candidate"
+    },
+    {
+      "id": "zdh-v4-search",
+      "name": "zdh · V4 纯搜索",
+      "module": "TeamXX.py",
+      "path": "zdh-v4-search/TeamXX.py",
+      "description": "置换表分开核验局面和重复历史，使用分段走法排序、动态停搜和有界安全抽样。每方内部搜索池为 48 秒。",
+      "sha256": "4a3c481bf423ae538c025ddaceb64cbde3cc2c3df1f229416c96d806985dd945",
+      "provenance": "zdh + DSH，V4 纯搜索候选",
+      "maintainer": "zdh",
+      "status": "candidate"
+    },
+    {
+      "id": "zdh-v4-plyfix",
+      "name": "V4 单因素优化 · sampling.game_ply_parity",
+      "module": "TeamXX.py",
+      "path": "zdh-v4-plyfix/TeamXX.py",
+      "description": "只修 _game_ply 的奇偶偏移：奇数半回合前缀（守方先续赛）下抽样步号与实际手数一致",
+      "provenance": "由 experiments/build_v4_optimization.py 从冻结 zdh-v4-search 生成",
+      "maintainer": "zdh",
+      "status": "candidate",
+      "sha256": "e3f55285ec9f019de952830be99fd982c0b5820799d887a2aaf6fdb7426dc17a"
+    },
+    {
+      "id": "zdh-v4-search-aa",
+      "name": "V4 纯搜索 · A-vs-A 孪生别名",
+      "module": "TeamXX.py",
+      "path": "zdh-v4-search-aa/TeamXX.py",
+      "description": "与 zdh-v4-search 逐字节相同的别名，只为让 arena.py 能跑同一份源码的自我对弈噪声底（arena 要求攻守两个版本号不同）。不参与任何晋级判断。",
+      "provenance": "复制自冻结 zdh-v4-search，仅供 Phase 0 噪声底批次",
+      "maintainer": "zdh",
+      "status": "alias",
+      "sha256": "4a3c481bf423ae538c025ddaceb64cbde3cc2c3df1f229416c96d806985dd945"
+    },
+    {
+      "id": "zdh-v5-timev5",
+      "name": "V5 · 自适应时间分配器（含 plyfix）",
+      "module": "TeamXX.py",
+      "path": "zdh-v5-timev5/TeamXX.py",
+      "description": "V5 主改动：SAFETY_MARGIN 12→4、MAX_MOVE_BUDGET 2.5→6、MAX_POOL_SHARE 0.20→0.22、开局 6 手 1.5 s → 4 手 2.5 s；固定 80 手视界换成按实测局长分段平滑的剩余手数，并保留 TAIL_RESERVE 7 s 不参与分配（258 手压力回放实测 50.9 s、池底 6.8 s）。叠加 _game_ply 奇偶修复。",
+      "provenance": "由 experiments/build_v4_optimization.py --only timev5 从冻结 zdh-v4-search 生成",
+      "maintainer": "zdh",
+      "status": "candidate",
+      "sha256": "f8205d87648e314223d598b0259f7106bed18208e73b90a3f0491870c481743f"
+    },
+    {
+      "id": "zdh-v5-timepvs",
+      "name": "V5 · 自适应时间分配器 + PVS（含 plyfix）",
+      "module": "TeamXX.py",
+      "path": "zdh-v5-timepvs/TeamXX.py",
+      "description": "在 zdh-v5-timev5 之上开 USE_PVS：深度 5 下根分数与无 TT oracle 逐位一致（开局节点 −48.5%、拉锯 −54.3%），把剪枝红利换成完成深度。",
+      "provenance": "由 experiments/build_v4_optimization.py --only timev5pvs 从冻结 zdh-v4-search 生成",
+      "maintainer": "zdh",
+      "status": "candidate",
+      "sha256": "c2071743f67a54117a8029a193d20dc36191873ce70b036f0a11021df281a52a"
+    },
+    {
+      "id": "zdh-style-aggressive",
+      "name": "风格对手 · 激进（训练导出）",
+      "module": "TeamXX.py",
+      "path": "zdh-style-aggressive/TeamXX.py",
+      "description": "Phase 2 E3-B 的外部代理对手之一，由 tools/ml/v4_style_models.py 训练导出：12 个手工特征上的确定性线性选择，只做战术安全集内的排序，不搜索。原文件在 data/v4-optimization/style/agents/aggressive/TeamXX.py。",
+      "provenance": "复制自 data/v4-optimization/style/agents/aggressive（未改动）",
+      "maintainer": "zdh",
+      "status": "opponent",
+      "sha256": "0414fbe52dcd10c5ecfd635a2ffb319e18d90881c635962497cbf435b219b928"
+    },
+    {
+      "id": "zdh-style-balanced",
+      "name": "风格对手 · 均衡（训练导出）",
+      "module": "TeamXX.py",
+      "path": "zdh-style-balanced/TeamXX.py",
+      "description": "Phase 2 E3-B 的外部代理对手之一，来源与机制同 zdh-style-aggressive。原文件在 data/v4-optimization/style/agents/balanced/TeamXX.py。",
+      "provenance": "复制自 data/v4-optimization/style/agents/balanced（未改动）",
+      "maintainer": "zdh",
+      "status": "opponent",
+      "sha256": "de81c19f77c43e1241371895c580bac73e26e54f306bd77cf28f96b2729c6373"
+    },
+    {
+      "id": "zdh-style-conservative",
+      "name": "风格对手 · 保守（训练导出）",
+      "module": "TeamXX.py",
+      "path": "zdh-style-conservative/TeamXX.py",
+      "description": "Phase 2 E3-B 的外部代理对手之一，来源与机制同 zdh-style-aggressive。原文件在 data/v4-optimization/style/agents/conservative/TeamXX.py。",
+      "provenance": "复制自 data/v4-optimization/style/agents/conservative（未改动）",
+      "maintainer": "zdh",
+      "status": "opponent",
+      "sha256": "6c3959c234cd2c98b5a0314b9db0ba418fa9b7940e48dafe520b147324cf1678"
+    },
+    {
+      "id": "zdh-v5-release",
+      "name": "V5 · 正式提交件（自适应时间分配器 + PVS + plyfix）",
+      "module": "TeamXX.py",
+      "path": "zdh-v5-release/TeamXX.py",
+      "description": "Phase 2 晋级后的冻结发行版，与 zdh-v5-timepvs 逐字节相同，因此源码内 VERSION_ID 仍是 'zdh-v5-timepvs'：改动它会改变 SHA，使发行件与 E1/E2/E3 实测批次不再是同一份字节，故保留。E1 200 局 67.25%（CI 62.0–72.5%）、E2 120 局 57.50%、E3 对 v3 120 局 80.42%、对三类风格对手 78.75%–97.50%，全部 0 故障。提交件在 submission/v5/。",
+      "provenance": "复制自 zdh-v5-timepvs（Phase 4 冻结，未改一字节）",
+      "maintainer": "zdh",
+      "status": "release",
+      "sha256": "c2071743f67a54117a8029a193d20dc36191873ce70b036f0a11021df281a52a"
+    },
+    {
+      "id": "zdh-v5-role",
+      "name": "V5 · Phase 3 候选：时间 + PVS + 角色隔离权重",
+      "module": "TeamXX.py",
+      "path": "zdh-v5-role/TeamXX.py",
+      "description": "Phase 3 增量候选：在 zdh-v5-timepvs 之上按执棋方一次性固定静态权重（执守 KING_MOBILITY 50 / ADJ_DEFENDER 24，执攻 LANE_BLOCK_ATTACKER 40），Engine 初始化时定死、Negamax 内不切换。补丁直接复用 c2role 那一份，不复制文本。未参与本次发布。",
+      "provenance": "由 experiments/build_v4_optimization.py --only v5role 从冻结 zdh-v4-search 生成",
+      "maintainer": "zdh",
+      "status": "candidate",
+      "sha256": "49cb13b7ebb8f17fd4b8f70a6441565612bcebf3f0fcdd5995de7c2c6d6a821c"
     }
   ]
 }

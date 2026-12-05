@@ -1,0 +1,4944 @@
+{
+  "schema_version": 1,
+  "kind": "tablut-opening-book",
+  "frozen": true,
+  "generator": {
+    "script": "experiments/openings.py",
+    "referee": "required_files/Tablut.py",
+    "seed_base": 210000,
+    "count": 60,
+    "search_depth": 2,
+    "candidate_width": 14,
+    "temperatures": {
+      "press": 55.0,
+      "flank": 70.0,
+      "egress": 55.0
+    },
+    "styles": [
+      "press",
+      "flank",
+      "egress"
+    ],
+    "layers": [
+      {
+        "plies": 2,
+        "openings": 10
+      },
+      {
+        "plies": 4,
+        "openings": 10
+      },
+      {
+        "plies": 6,
+        "openings": 10
+      },
+      {
+        "plies": 3,
+        "openings": 10
+      },
+      {
+        "plies": 5,
+        "openings": 10
+      },
+      {
+        "plies": 7,
+        "openings": 10
+      }
+    ],
+    "filters": {
+      "terminal": "referee.check_if_game_over() must be False",
+      "immediate_win": "no one-move win for either side",
+      "material": {
+        "attackers_min": 14,
+        "defenders_min": 7
+      },
+      "positional": {
+        "excluded": false,
+        "abs_max": 180,
+        "note": "位置分不含子力，子力单独过滤"
+      },
+      "d4": "8 transforms; referee Zobrist of the canonical form, side to move included"
+    },
+    "notes": [
+      "开局长度为奇数时由守方先续赛，偶数时由攻方先续赛。",
+      "standard 另计，不计入 39 个分层开局。",
+      "本文件由生成器产出，不手工编辑。",
+      "本库不含 standard 开局：generator.include_standard 为 false。",
+      "生成时已按 --exclude-books 排除：experiments/openings.json；data/v4-optimization/held-out-mixed.json；data/rl-pilot/openings.json；data/rl-v4/openings.json；data/rl-v4-corrected/openings.json；data/rl-v4-resumed/openings.json；data/v4-coeff-rl/openings.json；data/v4-weight-tuning/opening-split.json；experiments/openings-release-60.json。"
+    ],
+    "include_standard": false,
+    "id_prefix": "mix60",
+    "exclude_books": [
+      {
+        "path": "experiments/openings.json",
+        "sha256": "0a45ea32f2f2991e27e718b73b9016aec8ef423aa311eb51d60a0d3e520c9628",
+        "openings": 40
+      },
+      {
+        "path": "data/v4-optimization/held-out-mixed.json",
+        "sha256": "12818ec26096f9f7b6fd6248700fa36690bf414c3f214556711b4946197baaff",
+        "openings": 40
+      },
+      {
+        "path": "data/rl-pilot/openings.json",
+        "sha256": "8e5b43e3d99d4f58a4f0dde892b20d537886be560da0808daf99f3c51665661e",
+        "openings": 38
+      },
+      {
+        "path": "data/rl-v4/openings.json",
+        "sha256": "8e5b43e3d99d4f58a4f0dde892b20d537886be560da0808daf99f3c51665661e",
+        "openings": 38
+      },
+      {
+        "path": "data/rl-v4-corrected/openings.json",
+        "sha256": "8e5b43e3d99d4f58a4f0dde892b20d537886be560da0808daf99f3c51665661e",
+        "openings": 38
+      },
+      {
+        "path": "data/rl-v4-resumed/openings.json",
+        "sha256": "8e5b43e3d99d4f58a4f0dde892b20d537886be560da0808daf99f3c51665661e",
+        "openings": 38
+      },
+      {
+        "path": "data/v4-coeff-rl/openings.json",
+        "sha256": "4ddb5feb421a49955f32c3f7afb8c8d8bee15e88de27559f58c95fbb025d5b99",
+        "openings": 36
+      },
+      {
+        "path": "data/v4-weight-tuning/opening-split.json",
+        "sha256": "85def463857d3d2c6ee898fd3503aa262786d05e77cdc74740662098c3d346d2",
+        "openings": 56
+      },
+      {
+        "path": "experiments/openings-release-60.json",
+        "sha256": "6766df6af142b0092a0e1b710658629ba680e1e4cf6c8521099b84be4f4bac80",
+        "openings": 60
+      }
+    ]
+  },
+  "summary": {
+    "openings": 60,
+    "standard": 0,
+    "plies": {
+      "2": 10,
+      "4": 10,
+      "6": 10,
+      "3": 10,
+      "5": 10,
+      "7": 10
+    },
+    "styles": {
+      "press": 24,
+      "flank": 18,
+      "egress": 18
+    },
+    "side_to_move": {
+      "attacker": 30,
+      "defender": 30
+    },
+    "d4_unique": 60,
+    "attempts": 86
+  },
+  "openings": [
+    {
+      "opening_id": "mix60_02_press_01",
+      "plies": 2,
+      "moves": [
+        [
+          [
+            0,
+            5
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            7
+          ]
+        ]
+      ],
+      "side_to_move": "attacker",
+      "d4_canonical_hash": "2c0b5965cf73410b",
+      "style": "press",
+      "layer": 2,
+      "opening_seed": 210001,
+      "final_board": [
+        "...AA....",
+        "....A....",
+        "....DA...",
+        "A......DA",
+        "AADDKDDAA",
+        "A...D...A",
+        "....D....",
+        "....A....",
+        "...AAA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 8
+      },
+      "positional_score": -46,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 8,
+        "positional_score": -46,
+        "d4_canonical_hash": "2c0b5965cf73410b"
+      }
+    },
+    {
+      "opening_id": "mix60_02_flank_02",
+      "plies": 2,
+      "moves": [
+        [
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      ],
+      "side_to_move": "attacker",
+      "d4_canonical_hash": "52e29f22b9014cd8",
+      "style": "flank",
+      "layer": 2,
+      "opening_seed": 210003,
+      "final_board": [
+        "...AAA...",
+        "....A....",
+        ".D.......",
+        "A...D...A",
+        "AADDKDDAA",
+        "..A.D...A",
+        "....D....",
+        "....A....",
+        "...AAA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 8
+      },
+      "positional_score": -50,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 8,
+        "positional_score": -50,
+        "d4_canonical_hash": "52e29f22b9014cd8"
+      }
+    },
+    {
+      "opening_id": "mix60_02_egress_03",
+      "plies": 2,
+      "moves": [
+        [
+          [
+            0,
+            3
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ]
+        ]
+      ],
+      "side_to_move": "attacker",
+      "d4_canonical_hash": "0479103536a34dca",
+      "style": "egress",
+      "layer": 2,
+      "opening_seed": 210005,
+      "final_board": [
+        "....AA...",
+        "....A....",
+        "....D....",
+        "A..A.D..A",
+        "AADDKDDAA",
+        "A...D...A",
+        "....D....",
+        "....A....",
+        "...AAA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 8
+      },
+      "positional_score": -52,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 8,
+        "positional_score": -52,
+        "d4_canonical_hash": "0479103536a34dca"
+      }
+    },
+    {
+      "opening_id": "mix60_02_press_04",
+      "plies": 2,
+      "moves": [
+        [
+          [
+            5,
+            8
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      ],
+      "side_to_move": "attacker",
+      "d4_canonical_hash": "03ada59f3b1f9e23",
+      "style": "press",
+      "layer": 2,
+      "opening_seed": 210007,
+      "final_board": [
+        "...AAA...",
+        "....A....",
+        ".D.......",
+        "A...D...A",
+        "AADDKDDAA",
+        "A...DA...",
+        "....D....",
+        "....A....",
+        "...AAA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 8
+      },
+      "positional_score": -56,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 8,
+        "positional_score": -56,
+        "d4_canonical_hash": "03ada59f3b1f9e23"
+      }
+    },
+    {
+      "opening_id": "mix60_02_flank_05",
+      "plies": 2,
+      "moves": [
+        [
+          [
+            5,
+            8
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      ],
+      "side_to_move": "attacker",
+      "d4_canonical_hash": "4af7b70b3602b4d8",
+      "style": "flank",
+      "layer": 2,
+      "opening_seed": 210013,
+      "final_board": [
+        "...AAA...",
+        "....A....",
+        "....D....",
+        "A..D....A",
+        "AADDKDDAA",
+        "A...D.A..",
+        "....D....",
+        "....A....",
+        "...AAA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 8
+      },
+      "positional_score": -46,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 8,
+        "positional_score": -46,
+        "d4_canonical_hash": "4af7b70b3602b4d8"
+      }
+    },
+    {
+      "opening_id": "mix60_02_egress_06",
+      "plies": 2,
+      "moves": [
+        [
+          [
+            8,
+            3
+          ],
+          [
+            5,
+            3
+          ]
+        ],
+        [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      ],
+      "side_to_move": "attacker",
+      "d4_canonical_hash": "22ad4ec2c19abb86",
+      "style": "egress",
+      "layer": 2,
+      "opening_seed": 210019,
+      "final_board": [
+        "...AAA...",
+        "....A....",
+        "....D....",
+        "A.D.....A",
+        "AADDKDDAA",
+        "A..AD...A",
+        "....D....",
+        "....A....",
+        "....AA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 8
+      },
+      "positional_score": -52,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 8,
+        "positional_score": -52,
+        "d4_canonical_hash": "22ad4ec2c19abb86"
+      }
+    },
+    {
+      "opening_id": "mix60_02_press_07",
+      "plies": 2,
+      "moves": [
+        [
+          [
+            3,
+            8
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            7
+          ]
+        ]
+      ],
+      "side_to_move": "attacker",
+      "d4_canonical_hash": "057e1320a22bd394",
+      "style": "press",
+      "layer": 2,
+      "opening_seed": 210022,
+      "final_board": [
+        "...AAA...",
+        "....A....",
+        ".......D.",
+        "A...DA...",
+        "AADDKDDAA",
+        "A...D...A",
+        "....D....",
+        "....A....",
+        "...AAA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 8
+      },
+      "positional_score": -56,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 8,
+        "positional_score": -56,
+        "d4_canonical_hash": "057e1320a22bd394"
+      }
+    },
+    {
+      "opening_id": "mix60_02_flank_08",
+      "plies": 2,
+      "moves": [
+        [
+          [
+            0,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            7
+          ]
+        ]
+      ],
+      "side_to_move": "attacker",
+      "d4_canonical_hash": "1a315b1b1ca4ea0b",
+      "style": "flank",
+      "layer": 2,
+      "opening_seed": 210023,
+      "final_board": [
+        "....AA...",
+        "....A....",
+        "...A...D.",
+        "A...D...A",
+        "AADDKDDAA",
+        "A...D...A",
+        "....D....",
+        "....A....",
+        "...AAA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 8
+      },
+      "positional_score": -50,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 8,
+        "positional_score": -50,
+        "d4_canonical_hash": "1a315b1b1ca4ea0b"
+      }
+    },
+    {
+      "opening_id": "mix60_02_egress_09",
+      "plies": 2,
+      "moves": [
+        [
+          [
+            3,
+            8
+          ],
+          [
+            3,
+            6
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      ],
+      "side_to_move": "attacker",
+      "d4_canonical_hash": "12c7bc788096eee9",
+      "style": "egress",
+      "layer": 2,
+      "opening_seed": 210028,
+      "final_board": [
+        "...AAA...",
+        "....A....",
+        "..D......",
+        "A...D.A..",
+        "AADDKDDAA",
+        "A...D...A",
+        "....D....",
+        "....A....",
+        "...AAA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 8
+      },
+      "positional_score": -50,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 8,
+        "positional_score": -50,
+        "d4_canonical_hash": "12c7bc788096eee9"
+      }
+    },
+    {
+      "opening_id": "mix60_02_press_10",
+      "plies": 2,
+      "moves": [
+        [
+          [
+            5,
+            8
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      ],
+      "side_to_move": "attacker",
+      "d4_canonical_hash": "10de4475cd10ba96",
+      "style": "press",
+      "layer": 2,
+      "opening_seed": 210030,
+      "final_board": [
+        "...AAA...",
+        "....A....",
+        "....D....",
+        "AD......A",
+        "AADDKDDAA",
+        "A...D.A..",
+        "....D....",
+        "....A....",
+        "...AAA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 8
+      },
+      "positional_score": -46,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 8,
+        "positional_score": -46,
+        "d4_canonical_hash": "10de4475cd10ba96"
+      }
+    },
+    {
+      "opening_id": "mix60_04_press_01",
+      "plies": 4,
+      "moves": [
+        [
+          [
+            3,
+            8
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            3
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      ],
+      "side_to_move": "attacker",
+      "d4_canonical_hash": "344c0f2a7918cb4b",
+      "style": "press",
+      "layer": 4,
+      "opening_seed": 210031,
+      "final_board": [
+        "....AA...",
+        "....A....",
+        "..D.D....",
+        "A..A.A...",
+        "AA.DKDDAA",
+        "A...D...A",
+        "....D....",
+        "....A....",
+        "...AAA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 7
+      },
+      "positional_score": -52,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 7,
+        "positional_score": -52,
+        "d4_canonical_hash": "344c0f2a7918cb4b"
+      }
+    },
+    {
+      "opening_id": "mix60_04_flank_02",
+      "plies": 4,
+      "moves": [
+        [
+          [
+            5,
+            8
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        [
+          [
+            8,
+            3
+          ],
+          [
+            5,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            8
+          ]
+        ]
+      ],
+      "side_to_move": "attacker",
+      "d4_canonical_hash": "27e16adc9075b998",
+      "style": "flank",
+      "layer": 4,
+      "opening_seed": 210032,
+      "final_board": [
+        "...AAA...",
+        "....A....",
+        "........D",
+        "A....D..A",
+        "AADDKDDAA",
+        "A..A.A...",
+        "....D....",
+        "....A....",
+        "....AA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 7
+      },
+      "positional_score": -48,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 7,
+        "positional_score": -48,
+        "d4_canonical_hash": "27e16adc9075b998"
+      }
+    },
+    {
+      "opening_id": "mix60_04_egress_03",
+      "plies": 4,
+      "moves": [
+        [
+          [
+            0,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            6
+          ]
+        ],
+        [
+          [
+            3,
+            8
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        [
+          [
+            2,
+            6
+          ],
+          [
+            2,
+            5
+          ]
+        ]
+      ],
+      "side_to_move": "attacker",
+      "d4_canonical_hash": "0f4ae13a77958028",
+      "style": "egress",
+      "layer": 4,
+      "opening_seed": 210033,
+      "final_board": [
+        "....AA...",
+        "....A....",
+        "...A.D...",
+        "A...D....",
+        "AADDKDDAA",
+        "A...D...A",
+        "....D....",
+        "....A....",
+        "...AAA..."
+      ],
+      "material": {
+        "attackers": 15,
+        "defenders": 8
+      },
+      "positional_score": -50,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 15,
+        "defenders": 8,
+        "positional_score": -50,
+        "d4_canonical_hash": "0f4ae13a77958028"
+      }
+    },
+    {
+      "opening_id": "mix60_04_press_04",
+      "plies": 4,
+      "moves": [
+        [
+          [
+            0,
+            3
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            7
+          ]
+        ],
+        [
+          [
+            5,
+            8
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        [
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            7
+          ]
+        ]
+      ],
+      "side_to_move": "attacker",
+      "d4_canonical_hash": "57c21923fc55408d",
+      "style": "press",
+      "layer": 4,
+      "opening_seed": 210034,
+      "final_board": [
+        "....AA...",
+        "....A....",
+        ".........",
+        "A..AD..DA",
+        "AADDKDDAA",
+        "A...D.A..",
+        "....D....",
+        "....A....",
+        "...AAA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 8
+      },
+      "positional_score": -50,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 8,
+        "positional_score": -50,
+        "d4_canonical_hash": "57c21923fc55408d"
+      }
+    },
+    {
+      "opening_id": "mix60_04_flank_05",
+      "plies": 4,
+      "moves": [
+        [
+          [
+            8,
+            3
+          ],
+          [
+            5,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            5
+          ],
+          [
+            2,
+            6
+          ]
+        ]
+      ],
+      "side_to_move": "attacker",
+      "d4_canonical_hash": "16239fe3637a8543",
+      "style": "flank",
+      "layer": 4,
+      "opening_seed": 210035,
+      "final_board": [
+        "...AAA...",
+        "....A....",
+        "......D..",
+        "..A.D...A",
+        "AADDKDDAA",
+        "A..AD...A",
+        "....D....",
+        "....A....",
+        "....AA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 8
+      },
+      "positional_score": -50,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 8,
+        "positional_score": -50,
+        "d4_canonical_hash": "16239fe3637a8543"
+      }
+    },
+    {
+      "opening_id": "mix60_04_egress_06",
+      "plies": 4,
+      "moves": [
+        [
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            8,
+            3
+          ],
+          [
+            5,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      ],
+      "side_to_move": "attacker",
+      "d4_canonical_hash": "0c34b8940a0f3221",
+      "style": "egress",
+      "layer": 4,
+      "opening_seed": 210036,
+      "final_board": [
+        "...AAA...",
+        "....A....",
+        ".........",
+        "A..DD...A",
+        "AADDKDDAA",
+        "..AAD...A",
+        "....D....",
+        "....A....",
+        "....AA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 8
+      },
+      "positional_score": -50,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 8,
+        "positional_score": -50,
+        "d4_canonical_hash": "0c34b8940a0f3221"
+      }
+    },
+    {
+      "opening_id": "mix60_04_press_07",
+      "plies": 4,
+      "moves": [
+        [
+          [
+            3,
+            8
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            8,
+            3
+          ],
+          [
+            5,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            8
+          ]
+        ]
+      ],
+      "side_to_move": "attacker",
+      "d4_canonical_hash": "0546aca144f70713",
+      "style": "press",
+      "layer": 4,
+      "opening_seed": 210037,
+      "final_board": [
+        "...AAA...",
+        "....A....",
+        "........D",
+        "A...DA...",
+        "AADDKDDAA",
+        "A..AD...A",
+        "....D....",
+        "....A....",
+        "....AA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 8
+      },
+      "positional_score": -56,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 8,
+        "positional_score": -56,
+        "d4_canonical_hash": "0546aca144f70713"
+      }
+    },
+    {
+      "opening_id": "mix60_04_flank_08",
+      "plies": 4,
+      "moves": [
+        [
+          [
+            0,
+            3
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        [
+          [
+            5,
+            8
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            6
+          ]
+        ]
+      ],
+      "side_to_move": "attacker",
+      "d4_canonical_hash": "37041a597cdcdbe3",
+      "style": "flank",
+      "layer": 4,
+      "opening_seed": 210038,
+      "final_board": [
+        "....AA...",
+        "....A....",
+        "......D..",
+        "A..A.D..A",
+        "AADDKDDAA",
+        "A...DA...",
+        "....D....",
+        "....A....",
+        "...AAA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 8
+      },
+      "positional_score": -52,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 8,
+        "positional_score": -52,
+        "d4_canonical_hash": "37041a597cdcdbe3"
+      }
+    },
+    {
+      "opening_id": "mix60_04_egress_09",
+      "plies": 4,
+      "moves": [
+        [
+          [
+            0,
+            5
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        [
+          [
+            5,
+            8
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        [
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      ],
+      "side_to_move": "attacker",
+      "d4_canonical_hash": "0567608921f3494c",
+      "style": "egress",
+      "layer": 4,
+      "opening_seed": 210039,
+      "final_board": [
+        "...AA....",
+        "....A....",
+        "....D....",
+        "AD..DA..A",
+        "AA.DK.DAA",
+        "A...DA...",
+        "....D....",
+        "....A....",
+        "...AAA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 7
+      },
+      "positional_score": -52,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 7,
+        "positional_score": -52,
+        "d4_canonical_hash": "0567608921f3494c"
+      }
+    },
+    {
+      "opening_id": "mix60_04_press_10",
+      "plies": 4,
+      "moves": [
+        [
+          [
+            3,
+            8
+          ],
+          [
+            3,
+            6
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            3,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      ],
+      "side_to_move": "attacker",
+      "d4_canonical_hash": "34e47941bd2825c2",
+      "style": "press",
+      "layer": 4,
+      "opening_seed": 210040,
+      "final_board": [
+        "..D.AA...",
+        "....A....",
+        "...AD....",
+        "A...D.A..",
+        "AA.DKDDAA",
+        "A...D...A",
+        "....D....",
+        "....A....",
+        "...AAA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 8
+      },
+      "positional_score": -44,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 8,
+        "positional_score": -44,
+        "d4_canonical_hash": "34e47941bd2825c2"
+      }
+    },
+    {
+      "opening_id": "mix60_06_press_01",
+      "plies": 6,
+      "moves": [
+        [
+          [
+            0,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            8
+          ]
+        ],
+        [
+          [
+            8,
+            3
+          ],
+          [
+            6,
+            3
+          ]
+        ],
+        [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            8,
+            5
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      ],
+      "side_to_move": "attacker",
+      "d4_canonical_hash": "465b40d6ecec8b72",
+      "style": "press",
+      "layer": 6,
+      "opening_seed": 210041,
+      "final_board": [
+        "....AA...",
+        "....A....",
+        "...A....D",
+        "A...D...A",
+        "AADDKDDAA",
+        "A...DA..A",
+        "...AD....",
+        "....A....",
+        "....A...."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 8
+      },
+      "positional_score": -44,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 8,
+        "positional_score": -44,
+        "d4_canonical_hash": "465b40d6ecec8b72"
+      }
+    },
+    {
+      "opening_id": "mix60_06_flank_02",
+      "plies": 6,
+      "moves": [
+        [
+          [
+            3,
+            8
+          ],
+          [
+            3,
+            6
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            7
+          ]
+        ],
+        [
+          [
+            5,
+            8
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        [
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            5
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      ],
+      "side_to_move": "attacker",
+      "d4_canonical_hash": "304e1076926a29cb",
+      "style": "flank",
+      "layer": 6,
+      "opening_seed": 210042,
+      "final_board": [
+        "...AA....",
+        "....A....",
+        ".....A.D.",
+        "A...D.A..",
+        "AADDKD.AA",
+        "A...D.A..",
+        "....D....",
+        "....A....",
+        "...AAA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 7
+      },
+      "positional_score": -38,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 7,
+        "positional_score": -38,
+        "d4_canonical_hash": "304e1076926a29cb"
+      }
+    },
+    {
+      "opening_id": "mix60_06_egress_03",
+      "plies": 6,
+      "moves": [
+        [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            6,
+            2
+          ]
+        ],
+        [
+          [
+            8,
+            3
+          ],
+          [
+            6,
+            3
+          ]
+        ],
+        [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            7
+          ]
+        ],
+        [
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      ],
+      "side_to_move": "attacker",
+      "d4_canonical_hash": "5b126b365c9a8c86",
+      "style": "egress",
+      "layer": 6,
+      "opening_seed": 210043,
+      "final_board": [
+        "...AAA...",
+        "....A....",
+        "..D......",
+        "..A....DA",
+        "AA.DKDDAA",
+        "...AD...A",
+        "..DAD....",
+        "....A....",
+        "....AA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 8
+      },
+      "positional_score": -40,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 8,
+        "positional_score": -40,
+        "d4_canonical_hash": "5b126b365c9a8c86"
+      }
+    },
+    {
+      "opening_id": "mix60_06_press_04",
+      "plies": 6,
+      "moves": [
+        [
+          [
+            8,
+            5
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        [
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            3
+          ]
+        ],
+        [
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            4
+          ]
+        ]
+      ],
+      "side_to_move": "attacker",
+      "d4_canonical_hash": "1010a26d20dd3ffe",
+      "style": "press",
+      "layer": 6,
+      "opening_seed": 210044,
+      "final_board": [
+        "....AA...",
+        "...AA....",
+        "....D....",
+        "A....D..A",
+        "AADDKDDAA",
+        "...A.A..A",
+        "....D....",
+        "....A....",
+        "...AA...."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 7
+      },
+      "positional_score": -48,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 7,
+        "positional_score": -48,
+        "d4_canonical_hash": "1010a26d20dd3ffe"
+      }
+    },
+    {
+      "opening_id": "mix60_06_flank_05",
+      "plies": 6,
+      "moves": [
+        [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            5
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        [
+          [
+            8,
+            3
+          ],
+          [
+            6,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            7
+          ]
+        ]
+      ],
+      "side_to_move": "attacker",
+      "d4_canonical_hash": "84651ce25821bb99",
+      "style": "flank",
+      "layer": 6,
+      "opening_seed": 210045,
+      "final_board": [
+        "...AA....",
+        "....A....",
+        ".......D.",
+        "..DA.A..A",
+        "AA.DKDDAA",
+        "A...D...A",
+        "...AD....",
+        "....A....",
+        "....AA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 7
+      },
+      "positional_score": -46,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 7,
+        "positional_score": -46,
+        "d4_canonical_hash": "84651ce25821bb99"
+      }
+    },
+    {
+      "opening_id": "mix60_06_egress_06",
+      "plies": 6,
+      "moves": [
+        [
+          [
+            5,
+            8
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      ],
+      "side_to_move": "attacker",
+      "d4_canonical_hash": "22e909ddba3bbe99",
+      "style": "egress",
+      "layer": 6,
+      "opening_seed": 210046,
+      "final_board": [
+        "..DAAA...",
+        "....A....",
+        ".........",
+        "...ADD..A",
+        "AA.DKDDAA",
+        "A...D.A..",
+        "....D....",
+        "....A....",
+        "...AAA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 8
+      },
+      "positional_score": -50,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 8,
+        "positional_score": -50,
+        "d4_canonical_hash": "22e909ddba3bbe99"
+      }
+    },
+    {
+      "opening_id": "mix60_06_press_07",
+      "plies": 6,
+      "moves": [
+        [
+          [
+            8,
+            5
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            5
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        [
+          [
+            5,
+            8
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        [
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            5
+          ]
+        ]
+      ],
+      "side_to_move": "attacker",
+      "d4_canonical_hash": "56ce6ec872cd35da",
+      "style": "press",
+      "layer": 6,
+      "opening_seed": 210047,
+      "final_board": [
+        "...AA....",
+        "....A....",
+        "...D.A...",
+        "A....D..A",
+        "AADDKDDAA",
+        "A...DAA..",
+        "....D....",
+        "....A....",
+        "...AA...."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 8
+      },
+      "positional_score": -40,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 8,
+        "positional_score": -40,
+        "d4_canonical_hash": "56ce6ec872cd35da"
+      }
+    },
+    {
+      "opening_id": "mix60_06_flank_08",
+      "plies": 6,
+      "moves": [
+        [
+          [
+            0,
+            5
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            5,
+            8
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      ],
+      "side_to_move": "attacker",
+      "d4_canonical_hash": "13ca700d850a2bac",
+      "style": "flank",
+      "layer": 6,
+      "opening_seed": 210048,
+      "final_board": [
+        "....A....",
+        "..D.A....",
+        "...A.....",
+        "A...DA..A",
+        "AADDKDDAA",
+        "A...D.A..",
+        "....D....",
+        "....A....",
+        "...AAA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 8
+      },
+      "positional_score": -44,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 8,
+        "positional_score": -44,
+        "d4_canonical_hash": "13ca700d850a2bac"
+      }
+    },
+    {
+      "opening_id": "mix60_06_egress_09",
+      "plies": 6,
+      "moves": [
+        [
+          [
+            0,
+            3
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            5,
+            8
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        [
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            5
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      ],
+      "side_to_move": "attacker",
+      "d4_canonical_hash": "06100cbe4ee5d3b4",
+      "style": "egress",
+      "layer": 6,
+      "opening_seed": 210049,
+      "final_board": [
+        "....AA...",
+        "....A....",
+        "...D.....",
+        "A..AD...A",
+        "AAD.KDDAA",
+        "...AD.A..",
+        "....D....",
+        "....A....",
+        "...AAA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 7
+      },
+      "positional_score": -46,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 7,
+        "positional_score": -46,
+        "d4_canonical_hash": "06100cbe4ee5d3b4"
+      }
+    },
+    {
+      "opening_id": "mix60_06_press_10",
+      "plies": 6,
+      "moves": [
+        [
+          [
+            0,
+            5
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            7
+          ]
+        ],
+        [
+          [
+            8,
+            3
+          ],
+          [
+            6,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            7
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            7
+          ]
+        ]
+      ],
+      "side_to_move": "attacker",
+      "d4_canonical_hash": "573a37963db668aa",
+      "style": "press",
+      "layer": 6,
+      "opening_seed": 210050,
+      "final_board": [
+        "...AA....",
+        "....A....",
+        ".......D.",
+        ".A..DA..A",
+        "AADDKDDAA",
+        "A...D...A",
+        "...AD....",
+        "....A....",
+        "....AA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 8
+      },
+      "positional_score": -50,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 8,
+        "positional_score": -50,
+        "d4_canonical_hash": "573a37963db668aa"
+      }
+    },
+    {
+      "opening_id": "mix60_03_press_01",
+      "plies": 3,
+      "moves": [
+        [
+          [
+            0,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            3
+          ]
+        ]
+      ],
+      "side_to_move": "defender",
+      "d4_canonical_hash": "15e317a9850d006d",
+      "style": "press",
+      "layer": 3,
+      "opening_seed": 210051,
+      "final_board": [
+        "....AA...",
+        "..D.A....",
+        "...AD....",
+        "A...D...A",
+        "AA.DKDDAA",
+        "...AD...A",
+        "....D....",
+        "....A....",
+        "...AAA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 8
+      },
+      "positional_score": -50,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 8,
+        "positional_score": -50,
+        "d4_canonical_hash": "15e317a9850d006d"
+      }
+    },
+    {
+      "opening_id": "mix60_03_flank_02",
+      "plies": 3,
+      "moves": [
+        [
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        [
+          [
+            5,
+            8
+          ],
+          [
+            5,
+            5
+          ]
+        ]
+      ],
+      "side_to_move": "defender",
+      "d4_canonical_hash": "1c45b14d29058865",
+      "style": "flank",
+      "layer": 3,
+      "opening_seed": 210052,
+      "final_board": [
+        "...AAA...",
+        "....A....",
+        ".....D...",
+        "A...D...A",
+        "AADDKDDAA",
+        "..A.DA...",
+        "....D....",
+        "....A....",
+        "...AAA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 8
+      },
+      "positional_score": -50,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 8,
+        "positional_score": -50,
+        "d4_canonical_hash": "1c45b14d29058865"
+      }
+    },
+    {
+      "opening_id": "mix60_03_egress_03",
+      "plies": 3,
+      "moves": [
+        [
+          [
+            0,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            5
+          ],
+          [
+            2,
+            5
+          ]
+        ]
+      ],
+      "side_to_move": "defender",
+      "d4_canonical_hash": "01b97c69affa57ba",
+      "style": "egress",
+      "layer": 3,
+      "opening_seed": 210053,
+      "final_board": [
+        "....A....",
+        "....A....",
+        "...A.A...",
+        "AD......A",
+        "AADDKDDAA",
+        "A...D...A",
+        "....D....",
+        "....A....",
+        "...AAA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 7
+      },
+      "positional_score": -40,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 7,
+        "positional_score": -40,
+        "d4_canonical_hash": "01b97c69affa57ba"
+      }
+    },
+    {
+      "opening_id": "mix60_03_press_04",
+      "plies": 3,
+      "moves": [
+        [
+          [
+            3,
+            8
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        [
+          [
+            8,
+            5
+          ],
+          [
+            5,
+            5
+          ]
+        ]
+      ],
+      "side_to_move": "defender",
+      "d4_canonical_hash": "1c625f6470fc6ad7",
+      "style": "press",
+      "layer": 3,
+      "opening_seed": 210054,
+      "final_board": [
+        "...AAA...",
+        "....A....",
+        "....D....",
+        "A.D..A...",
+        "AADDK.DAA",
+        "A...DA..A",
+        "....D....",
+        "....A....",
+        "...AA...."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 7
+      },
+      "positional_score": -48,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 7,
+        "positional_score": -48,
+        "d4_canonical_hash": "1c625f6470fc6ad7"
+      }
+    },
+    {
+      "opening_id": "mix60_03_flank_05",
+      "plies": 3,
+      "moves": [
+        [
+          [
+            5,
+            8
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            6
+          ]
+        ],
+        [
+          [
+            8,
+            3
+          ],
+          [
+            6,
+            3
+          ]
+        ]
+      ],
+      "side_to_move": "defender",
+      "d4_canonical_hash": "01119b0808e0526c",
+      "style": "flank",
+      "layer": 3,
+      "opening_seed": 210055,
+      "final_board": [
+        "...AAA...",
+        "....A....",
+        "....D....",
+        "A.....D.A",
+        "AADDKDDAA",
+        "A...D.A..",
+        "...AD....",
+        "....A....",
+        "....AA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 8
+      },
+      "positional_score": -40,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 8,
+        "positional_score": -40,
+        "d4_canonical_hash": "01119b0808e0526c"
+      }
+    },
+    {
+      "opening_id": "mix60_03_egress_06",
+      "plies": 3,
+      "moves": [
+        [
+          [
+            0,
+            5
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            7
+          ]
+        ],
+        [
+          [
+            8,
+            3
+          ],
+          [
+            6,
+            3
+          ]
+        ]
+      ],
+      "side_to_move": "defender",
+      "d4_canonical_hash": "01921c9943ff8347",
+      "style": "egress",
+      "layer": 3,
+      "opening_seed": 210056,
+      "final_board": [
+        "...AA....",
+        "....A....",
+        "....DA...",
+        "A......DA",
+        "AADDKDDAA",
+        "A...D...A",
+        "...AD....",
+        "....A....",
+        "....AA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 8
+      },
+      "positional_score": -40,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 8,
+        "positional_score": -40,
+        "d4_canonical_hash": "01921c9943ff8347"
+      }
+    },
+    {
+      "opening_id": "mix60_03_press_07",
+      "plies": 3,
+      "moves": [
+        [
+          [
+            0,
+            5
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      ],
+      "side_to_move": "defender",
+      "d4_canonical_hash": "496cbfd051692b79",
+      "style": "press",
+      "layer": 3,
+      "opening_seed": 210057,
+      "final_board": [
+        "....A....",
+        "....A....",
+        "..DA.....",
+        "A...DA..A",
+        "AADDKDDAA",
+        "A...D...A",
+        "....D....",
+        "....A....",
+        "...AAA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 8
+      },
+      "positional_score": -50,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 8,
+        "positional_score": -50,
+        "d4_canonical_hash": "496cbfd051692b79"
+      }
+    },
+    {
+      "opening_id": "mix60_03_flank_08",
+      "plies": 3,
+      "moves": [
+        [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            5
+          ],
+          [
+            2,
+            5
+          ]
+        ]
+      ],
+      "side_to_move": "defender",
+      "d4_canonical_hash": "2783c6264cb51106",
+      "style": "flank",
+      "layer": 3,
+      "opening_seed": 210059,
+      "final_board": [
+        "...AA....",
+        "....A....",
+        "....DA...",
+        "..AD....A",
+        "AADDKDDAA",
+        "A...D...A",
+        "....D....",
+        "....A....",
+        "...AAA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 8
+      },
+      "positional_score": -40,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 8,
+        "positional_score": -40,
+        "d4_canonical_hash": "2783c6264cb51106"
+      }
+    },
+    {
+      "opening_id": "mix60_03_egress_09",
+      "plies": 3,
+      "moves": [
+        [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            3,
+            8
+          ],
+          [
+            3,
+            5
+          ]
+        ]
+      ],
+      "side_to_move": "defender",
+      "d4_canonical_hash": "140db0bdb5e2a1a6",
+      "style": "egress",
+      "layer": 3,
+      "opening_seed": 210060,
+      "final_board": [
+        "...AAA...",
+        "....A....",
+        "...D.....",
+        "..A.DA...",
+        "AADDKDDAA",
+        "A...D...A",
+        "....D....",
+        "....A....",
+        "...AAA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 8
+      },
+      "positional_score": -50,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 8,
+        "positional_score": -50,
+        "d4_canonical_hash": "140db0bdb5e2a1a6"
+      }
+    },
+    {
+      "opening_id": "mix60_03_press_10",
+      "plies": 3,
+      "moves": [
+        [
+          [
+            5,
+            8
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            7
+          ]
+        ],
+        [
+          [
+            8,
+            3
+          ],
+          [
+            5,
+            3
+          ]
+        ]
+      ],
+      "side_to_move": "defender",
+      "d4_canonical_hash": "1af89c91523bcfcf",
+      "style": "press",
+      "layer": 3,
+      "opening_seed": 210061,
+      "final_board": [
+        "...AAA...",
+        "....A....",
+        ".......D.",
+        "A...D...A",
+        "AADDKDDAA",
+        "A..AD.A..",
+        "....D....",
+        "....A....",
+        "....AA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 8
+      },
+      "positional_score": -50,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 8,
+        "positional_score": -50,
+        "d4_canonical_hash": "1af89c91523bcfcf"
+      }
+    },
+    {
+      "opening_id": "mix60_05_press_01",
+      "plies": 5,
+      "moves": [
+        [
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            3,
+            8
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            5
+          ]
+        ]
+      ],
+      "side_to_move": "defender",
+      "d4_canonical_hash": "05a1963447f48c30",
+      "style": "press",
+      "layer": 5,
+      "opening_seed": 210062,
+      "final_board": [
+        "...AA....",
+        "....AA...",
+        "..D......",
+        "A...DA...",
+        "AADDKDDAA",
+        "...AD...A",
+        "....D....",
+        "....A....",
+        "...AAA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 8
+      },
+      "positional_score": -56,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 8,
+        "positional_score": -56,
+        "d4_canonical_hash": "05a1963447f48c30"
+      }
+    },
+    {
+      "opening_id": "mix60_05_flank_02",
+      "plies": 5,
+      "moves": [
+        [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            6,
+            2
+          ]
+        ],
+        [
+          [
+            5,
+            8
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            5
+          ]
+        ]
+      ],
+      "side_to_move": "defender",
+      "d4_canonical_hash": "545d4f96ac4ddfa3",
+      "style": "flank",
+      "layer": 5,
+      "opening_seed": 210063,
+      "final_board": [
+        "...AA....",
+        "....AA...",
+        "......D..",
+        "..A.D...A",
+        "AA.DKDDAA",
+        "A...DA...",
+        "..D.D....",
+        "....A....",
+        "...AAA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 8
+      },
+      "positional_score": -50,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 8,
+        "positional_score": -50,
+        "d4_canonical_hash": "545d4f96ac4ddfa3"
+      }
+    },
+    {
+      "opening_id": "mix60_05_egress_03",
+      "plies": 5,
+      "moves": [
+        [
+          [
+            3,
+            8
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        [
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            5
+          ],
+          [
+            1,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      ],
+      "side_to_move": "defender",
+      "d4_canonical_hash": "04c1f6489ae63d1b",
+      "style": "egress",
+      "layer": 5,
+      "opening_seed": 210064,
+      "final_board": [
+        "....AA...",
+        "....AD...",
+        "...A.....",
+        "A...D....",
+        "AADDKDDAA",
+        "...AD...A",
+        "....D....",
+        "....A....",
+        "...AAA..."
+      ],
+      "material": {
+        "attackers": 15,
+        "defenders": 8
+      },
+      "positional_score": -50,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 15,
+        "defenders": 8,
+        "positional_score": -50,
+        "d4_canonical_hash": "04c1f6489ae63d1b"
+      }
+    },
+    {
+      "opening_id": "mix60_05_press_04",
+      "plies": 5,
+      "moves": [
+        [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            8
+          ]
+        ],
+        [
+          [
+            8,
+            5
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        [
+          [
+            2,
+            8
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      ],
+      "side_to_move": "defender",
+      "d4_canonical_hash": "33a77f8fc76f87de",
+      "style": "press",
+      "layer": 5,
+      "opening_seed": 210066,
+      "final_board": [
+        "....AA...",
+        "....A....",
+        "...A.D...",
+        "...AD...A",
+        "AADDKDDAA",
+        "A...DA..A",
+        "....D....",
+        "....A....",
+        "...AA...."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 8
+      },
+      "positional_score": -50,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 8,
+        "positional_score": -50,
+        "d4_canonical_hash": "33a77f8fc76f87de"
+      }
+    },
+    {
+      "opening_id": "mix60_05_flank_05",
+      "plies": 5,
+      "moves": [
+        [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            7
+          ]
+        ],
+        [
+          [
+            3,
+            8
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        [
+          [
+            2,
+            7
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ]
+        ]
+      ],
+      "side_to_move": "defender",
+      "d4_canonical_hash": "55ebf2de168d00bd",
+      "style": "flank",
+      "layer": 5,
+      "opening_seed": 210067,
+      "final_board": [
+        "....AA...",
+        "...AA....",
+        ".....D...",
+        "...A.....",
+        "AADDKDDAA",
+        "A...D...A",
+        "....D....",
+        "....A....",
+        "...AAA..."
+      ],
+      "material": {
+        "attackers": 15,
+        "defenders": 7
+      },
+      "positional_score": -52,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 15,
+        "defenders": 7,
+        "positional_score": -52,
+        "d4_canonical_hash": "55ebf2de168d00bd"
+      }
+    },
+    {
+      "opening_id": "mix60_05_egress_06",
+      "plies": 5,
+      "moves": [
+        [
+          [
+            3,
+            8
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        [
+          [
+            8,
+            3
+          ],
+          [
+            5,
+            3
+          ]
+        ],
+        [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ]
+        ]
+      ],
+      "side_to_move": "defender",
+      "d4_canonical_hash": "031b040aa9a98b57",
+      "style": "egress",
+      "layer": 5,
+      "opening_seed": 210068,
+      "final_board": [
+        "....AA...",
+        "...AA....",
+        ".....D...",
+        "A..D.....",
+        "AADDKDDAA",
+        "A..AD...A",
+        "....D....",
+        "....A....",
+        "....AA..."
+      ],
+      "material": {
+        "attackers": 15,
+        "defenders": 8
+      },
+      "positional_score": -52,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 15,
+        "defenders": 8,
+        "positional_score": -52,
+        "d4_canonical_hash": "031b040aa9a98b57"
+      }
+    },
+    {
+      "opening_id": "mix60_05_press_07",
+      "plies": 5,
+      "moves": [
+        [
+          [
+            5,
+            8
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            7
+          ]
+        ],
+        [
+          [
+            3,
+            8
+          ],
+          [
+            3,
+            6
+          ]
+        ],
+        [
+          [
+            2,
+            7
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        [
+          [
+            8,
+            5
+          ],
+          [
+            6,
+            5
+          ]
+        ]
+      ],
+      "side_to_move": "defender",
+      "d4_canonical_hash": "03571ac36c4c5fad",
+      "style": "press",
+      "layer": 5,
+      "opening_seed": 210069,
+      "final_board": [
+        "...AAA...",
+        "....A....",
+        ".....D...",
+        "A...D.A..",
+        "AADDKDDAA",
+        "A...DA...",
+        "....DA...",
+        "....A....",
+        "...AA...."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 8
+      },
+      "positional_score": -44,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 8,
+        "positional_score": -44,
+        "d4_canonical_hash": "03571ac36c4c5fad"
+      }
+    },
+    {
+      "opening_id": "mix60_05_flank_08",
+      "plies": 5,
+      "moves": [
+        [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            7,
+            2
+          ]
+        ],
+        [
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            3
+          ]
+        ]
+      ],
+      "side_to_move": "defender",
+      "d4_canonical_hash": "0e25bfa42159e816",
+      "style": "flank",
+      "layer": 5,
+      "opening_seed": 210070,
+      "final_board": [
+        "....AA...",
+        "....A....",
+        "...AD....",
+        "...AD...A",
+        "AA..KDDAA",
+        "...AD...A",
+        "....D....",
+        "..D.A....",
+        "...AAA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 7
+      },
+      "positional_score": -46,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 7,
+        "positional_score": -46,
+        "d4_canonical_hash": "0e25bfa42159e816"
+      }
+    },
+    {
+      "opening_id": "mix60_05_egress_09",
+      "plies": 5,
+      "moves": [
+        [
+          [
+            0,
+            5
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            5,
+            8
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            8,
+            5
+          ],
+          [
+            6,
+            5
+          ]
+        ]
+      ],
+      "side_to_move": "defender",
+      "d4_canonical_hash": "4748fc836b50248b",
+      "style": "egress",
+      "layer": 5,
+      "opening_seed": 210071,
+      "final_board": [
+        "...AA....",
+        "....A....",
+        "....DA...",
+        "A...D...A",
+        "AADDKDDAA",
+        "A...D.A..",
+        "....DA...",
+        "....A....",
+        "...AA...."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 8
+      },
+      "positional_score": -38,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 8,
+        "positional_score": -38,
+        "d4_canonical_hash": "4748fc836b50248b"
+      }
+    },
+    {
+      "opening_id": "mix60_05_press_10",
+      "plies": 5,
+      "moves": [
+        [
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            8
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            5
+          ],
+          [
+            2,
+            5
+          ]
+        ]
+      ],
+      "side_to_move": "defender",
+      "d4_canonical_hash": "2ecc3bec15229ec0",
+      "style": "press",
+      "layer": 5,
+      "opening_seed": 210072,
+      "final_board": [
+        "...AA....",
+        "....A....",
+        "D....A...",
+        "A...DA...",
+        "AADDKDDAA",
+        "...AD...A",
+        "....D....",
+        "....A....",
+        "...AAA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 8
+      },
+      "positional_score": -50,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 8,
+        "positional_score": -50,
+        "d4_canonical_hash": "2ecc3bec15229ec0"
+      }
+    },
+    {
+      "opening_id": "mix60_07_press_01",
+      "plies": 7,
+      "moves": [
+        [
+          [
+            0,
+            5
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        [
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            5
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            8,
+            3
+          ],
+          [
+            5,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            3,
+            8
+          ],
+          [
+            3,
+            5
+          ]
+        ]
+      ],
+      "side_to_move": "defender",
+      "d4_canonical_hash": "2295d55b78aac26c",
+      "style": "press",
+      "layer": 7,
+      "opening_seed": 210073,
+      "final_board": [
+        "...AA....",
+        "....A....",
+        "...D.....",
+        "A...DA...",
+        "AADDKDDAA",
+        "..AAD...A",
+        "....D....",
+        "....A....",
+        "....AA..."
+      ],
+      "material": {
+        "attackers": 15,
+        "defenders": 8
+      },
+      "positional_score": -50,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 15,
+        "defenders": 8,
+        "positional_score": -50,
+        "d4_canonical_hash": "2295d55b78aac26c"
+      }
+    },
+    {
+      "opening_id": "mix60_07_flank_02",
+      "plies": 7,
+      "moves": [
+        [
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            5
+          ]
+        ],
+        [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            8
+          ],
+          [
+            3,
+            6
+          ]
+        ]
+      ],
+      "side_to_move": "defender",
+      "d4_canonical_hash": "0e4de8ebb956ddb9",
+      "style": "flank",
+      "layer": 7,
+      "opening_seed": 210074,
+      "final_board": [
+        "...AA....",
+        "....AA...",
+        "..D......",
+        "..A.D.A..",
+        "AA.DKDDAA",
+        "..A.D...A",
+        "....D....",
+        "....A....",
+        "...AAA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 7
+      },
+      "positional_score": -38,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 7,
+        "positional_score": -38,
+        "d4_canonical_hash": "0e4de8ebb956ddb9"
+      }
+    },
+    {
+      "opening_id": "mix60_07_egress_03",
+      "plies": 7,
+      "moves": [
+        [
+          [
+            3,
+            8
+          ],
+          [
+            3,
+            6
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            6
+          ]
+        ],
+        [
+          [
+            5,
+            8
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        [
+          [
+            2,
+            6
+          ],
+          [
+            2,
+            7
+          ]
+        ],
+        [
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            3
+          ]
+        ]
+      ],
+      "side_to_move": "defender",
+      "d4_canonical_hash": "0c0c9bdf13d4518f",
+      "style": "egress",
+      "layer": 7,
+      "opening_seed": 210075,
+      "final_board": [
+        "....AA...",
+        "...AA....",
+        ".......D.",
+        "A.D.D....",
+        "AA.DKDDAA",
+        "...AD.A..",
+        "....D....",
+        "....A....",
+        "...AAA..."
+      ],
+      "material": {
+        "attackers": 15,
+        "defenders": 8
+      },
+      "positional_score": -50,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 15,
+        "defenders": 8,
+        "positional_score": -50,
+        "d4_canonical_hash": "0c0c9bdf13d4518f"
+      }
+    },
+    {
+      "opening_id": "mix60_07_press_04",
+      "plies": 7,
+      "moves": [
+        [
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            3
+          ]
+        ],
+        [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        [
+          [
+            8,
+            3
+          ],
+          [
+            6,
+            3
+          ]
+        ],
+        [
+          [
+            4,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      ],
+      "side_to_move": "defender",
+      "d4_canonical_hash": "0153c7ea8d4be102",
+      "style": "press",
+      "layer": 7,
+      "opening_seed": 210076,
+      "final_board": [
+        "....AA...",
+        "..A......",
+        "...AD....",
+        "A.K..D..A",
+        "AADDXDDAA",
+        "...AD...A",
+        "...AD....",
+        "....A....",
+        "....AA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 8
+      },
+      "positional_score": -20,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 8,
+        "positional_score": -20,
+        "d4_canonical_hash": "0153c7ea8d4be102"
+      }
+    },
+    {
+      "opening_id": "mix60_07_flank_05",
+      "plies": 7,
+      "moves": [
+        [
+          [
+            5,
+            8
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            8,
+            3
+          ],
+          [
+            5,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            5
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ]
+        ]
+      ],
+      "side_to_move": "defender",
+      "d4_canonical_hash": "0f5dab1620d9fc31",
+      "style": "flank",
+      "layer": 7,
+      "opening_seed": 210078,
+      "final_board": [
+        "....A....",
+        "...AA....",
+        "D........",
+        "A...DA..A",
+        "AADDKDDAA",
+        "A..AD.A..",
+        "....D....",
+        "....A....",
+        "....AA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 8
+      },
+      "positional_score": -50,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 8,
+        "positional_score": -50,
+        "d4_canonical_hash": "0f5dab1620d9fc31"
+      }
+    },
+    {
+      "opening_id": "mix60_07_egress_06",
+      "plies": 7,
+      "moves": [
+        [
+          [
+            8,
+            3
+          ],
+          [
+            5,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            6
+          ]
+        ],
+        [
+          [
+            8,
+            5
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ]
+        ]
+      ],
+      "side_to_move": "defender",
+      "d4_canonical_hash": "024365e056641df1",
+      "style": "egress",
+      "layer": 7,
+      "opening_seed": 210079,
+      "final_board": [
+        "....AA...",
+        ".........",
+        "...AA.D..",
+        "A.D.....A",
+        "AADDKDDAA",
+        "A..A.A..A",
+        "....D....",
+        "....A....",
+        "....A...."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 7
+      },
+      "positional_score": -36,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 7,
+        "positional_score": -36,
+        "d4_canonical_hash": "024365e056641df1"
+      }
+    },
+    {
+      "opening_id": "mix60_07_press_07",
+      "plies": 7,
+      "moves": [
+        [
+          [
+            3,
+            8
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ]
+        ]
+      ],
+      "side_to_move": "defender",
+      "d4_canonical_hash": "1127dc1ad84ee034",
+      "style": "press",
+      "layer": 7,
+      "opening_seed": 210081,
+      "final_board": [
+        "....AA...",
+        "...AA....",
+        ".........",
+        ".AD.DA...",
+        "AADDKDDAA",
+        "..A.D...A",
+        "....D....",
+        "....A....",
+        "...AAA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 8
+      },
+      "positional_score": -50,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 8,
+        "positional_score": -50,
+        "d4_canonical_hash": "1127dc1ad84ee034"
+      }
+    },
+    {
+      "opening_id": "mix60_07_flank_08",
+      "plies": 7,
+      "moves": [
+        [
+          [
+            0,
+            5
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        [
+          [
+            8,
+            3
+          ],
+          [
+            6,
+            3
+          ]
+        ],
+        [
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            1
+          ]
+        ]
+      ],
+      "side_to_move": "defender",
+      "d4_canonical_hash": "22285364d6f1941b",
+      "style": "flank",
+      "layer": 7,
+      "opening_seed": 210082,
+      "final_board": [
+        "...AA....",
+        "....A....",
+        "...DD....",
+        ".....A..A",
+        "AADDKDDAA",
+        ".A..D...A",
+        "...AD....",
+        "....A....",
+        "....AA..."
+      ],
+      "material": {
+        "attackers": 15,
+        "defenders": 8
+      },
+      "positional_score": -46,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 15,
+        "defenders": 8,
+        "positional_score": -46,
+        "d4_canonical_hash": "22285364d6f1941b"
+      }
+    },
+    {
+      "opening_id": "mix60_07_egress_09",
+      "plies": 7,
+      "moves": [
+        [
+          [
+            0,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            8,
+            5
+          ],
+          [
+            6,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            5,
+            8
+          ],
+          [
+            5,
+            6
+          ]
+        ]
+      ],
+      "side_to_move": "defender",
+      "d4_canonical_hash": "2b4eb91f048e2ef8",
+      "style": "egress",
+      "layer": 7,
+      "opening_seed": 210083,
+      "final_board": [
+        "...DAA...",
+        "....A....",
+        "...AD....",
+        "..A.D...A",
+        "AA.DKDDAA",
+        "A...D.A..",
+        "....DA...",
+        "....A....",
+        "...AA...."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 8
+      },
+      "positional_score": -32,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 8,
+        "positional_score": -32,
+        "d4_canonical_hash": "2b4eb91f048e2ef8"
+      }
+    },
+    {
+      "opening_id": "mix60_07_press_10",
+      "plies": 7,
+      "moves": [
+        [
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            8,
+            3
+          ],
+          [
+            5,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            5
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        [
+          [
+            3,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            8
+          ],
+          [
+            3,
+            5
+          ]
+        ]
+      ],
+      "side_to_move": "defender",
+      "d4_canonical_hash": "5bf95a47dec5a8bb",
+      "style": "press",
+      "layer": 7,
+      "opening_seed": 210086,
+      "final_board": [
+        "..DAA....",
+        "....A....",
+        ".....A...",
+        "A...DA...",
+        "AADDKDDAA",
+        "..AAD...A",
+        "....D....",
+        "....A....",
+        "....AA..."
+      ],
+      "material": {
+        "attackers": 16,
+        "defenders": 8
+      },
+      "positional_score": -44,
+      "checks": {
+        "terminal": false,
+        "immediate_win": false,
+        "attackers": 16,
+        "defenders": 8,
+        "positional_score": -44,
+        "d4_canonical_hash": "5bf95a47dec5a8bb"
+      }
+    }
+  ]
+}

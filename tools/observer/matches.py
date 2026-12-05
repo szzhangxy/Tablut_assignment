@@ -1,6 +1,20 @@
-"""Run matches with the course engine and capture accepted moves."""
+"""Run matches with the course engine and capture accepted moves.
+
+Multi-opening support (docs/zdh-v4-plan.md §3.1):
+
+* ``RecordedTablut.apply_opening`` replays a stored opening through the
+  *unmodified* referee, so ``past_positions``/``rounds_played`` carry the
+  initial position and every intermediate repetition candidate;
+* ``play_game(..., opening=...)`` keeps the opening out of both bots' clocks,
+  records it as prefix moves with ``kind="opening"`` and still leaves
+  ``plies == len(moves)`` true, which is what ``experiments/analyze.py`` needs;
+* ``load_bot`` gives the bot its own seed (``set_seed`` first, then the legacy
+  ``module.random`` injection) and hands an optional ``load_opening_history``
+  hook the real prefix.
+"""
 
 import contextlib
+import copy
 import importlib.util
 import io
 import random
@@ -34,6 +48,13 @@ def legal_moves(board: list[list[str]], attacker: bool) -> list[list[int]]:
 
 
 def load_bot(version: dict, seed: int | None = None):
+    """Load a bot version and give it its own seed stream.
+
+    Seed priority (plan §3.1.3): ``player.set_seed(seed)`` wins.  Only bots
+    without that method keep the historical behaviour of replacing a module
+    level ``random`` *before* the player is built.  The global ``random`` and
+    the Zobrist generator are never touched.
+    """
     module_path = (VERSIONS_DIR / version["path"]).resolve()
     module_name = f"tablut_bot_{version['id'].replace('-', '_')}_{uuid.uuid4().hex}"
     spec = importlib.util.spec_from_file_location(module_name, module_path)
@@ -41,9 +62,57 @@ def load_bot(version: dict, seed: int | None = None):
         raise RuntimeError(f"Cannot load bot module: {module_path}")
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
-    if hasattr(module, "random"):
+    modern = seed is not None and hasattr(getattr(module, "Player", None), "set_seed")
+    if not modern and hasattr(module, "random"):
         module.random = random.Random(seed)
-    return module.Player()
+    player = module.Player()
+    if modern:
+        player.set_seed(seed)
+    return player
+
+
+def opening_moves(opening) -> list:
+    """Opening moves in the referee's ``[[sr, sc], [er, ec]]`` form."""
+    if not opening:
+        return []
+    moves = []
+    for move in opening.get("moves") or []:
+        if len(move) == 4 and all(type(value) is int for value in move):
+            moves.append([[move[0], move[1]], [move[2], move[3]]])
+        elif len(move) == 2 and all(len(point) == 2 for point in move):
+            moves.append([[move[0][0], move[0][1]], [move[1][0], move[1][1]]])
+        else:
+            raise ValueError(f"Invalid opening move: {move!r}")
+    return moves
+
+
+def opening_payload(opening) -> dict:
+    """Normalised opening metadata: id, plies, moves, side to move, hash, seed."""
+    moves = opening_moves(opening)
+    opening = opening or {}
+    return {
+        "opening_id": str(opening.get("opening_id") or "standard"),
+        "plies": len(moves),
+        "moves": moves,
+        "side_to_move": "attacker" if len(moves) % 2 == 0 else "defender",
+        "d4_canonical_hash": opening.get("d4_canonical_hash"),
+        "opening_seed": opening.get("opening_seed"),
+    }
+
+
+def attach_opening_history(bot, opening) -> bool:
+    """Call ``bot.load_opening_history`` when the bot offers it.
+
+    The bot derives its own keys: its Zobrist is not the referee's, so handing
+    it the move list (not our hashes) is the only correct way to keep both
+    repetition histories exact.  Bots without the hook keep working - they just
+    cannot score a repeat of a pre-opening position as a draw.
+    """
+    hook = getattr(bot, "load_opening_history", None)
+    if not callable(hook) or not opening or not opening.get("moves"):
+        return False
+    hook(dict(opening))
+    return True
 
 
 def valid_move_shape(move):
@@ -54,13 +123,16 @@ def valid_move_shape(move):
     )
 
 
-def build_proxy(version: dict, side: str, ordered_decisions: list[dict], seed: int):
+def build_proxy(version: dict, side: str, ordered_decisions: list[dict], seed: int,
+                opening: dict | None = None, ply_offset: int = 0):
     bot = load_bot(version, seed)
+    attach_opening_history(bot, opening)
 
     class Proxy:
         def __init__(self):
             self.elapsed = 0.0
             self.exception = None
+            self.seed = seed
 
         def _move(self, board):
             start = time.perf_counter()
@@ -80,7 +152,7 @@ def build_proxy(version: dict, side: str, ordered_decisions: list[dict], seed: i
             records = getattr(bot, "decisions", []) or []
             decision = dict(records[-1]) if len(records) > records_before and isinstance(records[-1], dict) else {}
             decision.update({
-                "ply": len(ordered_decisions) + 1,
+                "ply": ply_offset + len(ordered_decisions) + 1,
                 "side": side,
                 "board": snapshot,
                 "chosen_move": [move[0][0], move[0][1], move[1][0], move[1][1]],
@@ -96,26 +168,130 @@ def build_proxy(version: dict, side: str, ordered_decisions: list[dict], seed: i
 
 
 class RecordedTablut(Tablut):
+    """Course referee that records every accepted board.
+
+    ``apply_opening`` drives ``Tablut.make_move``/``check_if_game_over``
+    directly, so an opening leaves exactly the state a real game would have:
+    the referee hash list starts at the standard position, each half-move is
+    appended with the side to move that follows it, and ``rounds_played``
+    counts the opening plies.  Nothing here re-implements a rule.
+    """
+
     def __init__(self, after_move=None):
         super().__init__()
         self.boards = [["".join(row) for row in self.board]]
         self.after_move = after_move
+        self.opening_moves = []
+        self._replaying_opening = False
 
     def make_move(self, is_attacker, moves):
         accepted = super().make_move(is_attacker, moves)
         if accepted:
             self.boards.append(["".join(row) for row in self.board])
-            if self.after_move:
+            if self.after_move and not self._replaying_opening:
                 self.after_move(self.boards[-1])
         return accepted
 
+    def apply_opening(self, opening) -> int:
+        """Replay a stored opening; returns the number of plies applied."""
+        if self.opening_moves:
+            raise RuntimeError("An opening was already applied to this game")
+        moves = opening_moves(opening)
+        self.winner = None
+        self.past_positions = [self.compute_zobrist_hash(True)]
+        if not moves:
+            return 0
+        self._replaying_opening = True
+        try:
+            for index, move in enumerate(moves):
+                attacker = index % 2 == 0
+                if not Tablut.make_move(self, attacker, move):
+                    raise ValueError(f"Illegal opening move at ply {index + 1}: {move!r}")
+                self.boards.append(["".join(row) for row in self.board])
+                captured = io.StringIO()
+                with contextlib.redirect_stdout(captured):
+                    over = Tablut.check_if_game_over(self, not attacker)
+                if over:
+                    raise ValueError(
+                        f"Opening ends the game at ply {index + 1} (winner={self.winner!r})")
+                self.opening_moves.append((attacker, move))
+        finally:
+            self._replaying_opening = False
+        if self.after_move:
+            self.after_move(self.boards[-1])
+        return len(self.opening_moves)
 
-def play_game(attacker_id: str, defender_id: str, seed: int, batch_id: str, run_id: str, watch_live=False) -> dict:
+    def play(self, attacker_player, defender_player):
+        if not self.opening_moves:
+            return super().play(attacker_player, defender_player)
+        return play_recorded(self, attacker_player, defender_player)
+
+
+def play_recorded(game, attacker_player, defender_player):
+    """The referee's own loop with the opening already replayed.
+
+    ``Tablut.play`` seeds ``past_positions`` itself, so an opening cannot be
+    applied before calling it.  This loop mirrors ``Tablut.play`` line by line -
+    same order, same messages, same clock accounting, same precedence - and
+    ``tests/test_v4_openings.py`` diffs it against the referee on a full
+    scripted game, so a referee change cannot silently desynchronise this copy.
+    """
+    attacker = len(game.opening_moves) % 2 == 0
+    remaining = {True: TIME_BUDGET, False: TIME_BUDGET}
+    callbacks = {True: attacker_player.play_attacker, False: defender_player.play_defender}
+    labels = {True: "Attackers", False: "Defenders"}
+    rounds_played = 0
+    first_in_round = attacker
+    if not game.past_positions:
+        game.past_positions = [game.compute_zobrist_hash(attacker)]
+
+    while True:
+        if attacker == first_in_round:
+            rounds_played += 1
+        board = copy.deepcopy(game.board)
+        start_time = time.time()
+        try:
+            move = callbacks[attacker](board)
+        except Exception:
+            print(f"Exception caught for {labels[attacker]}!")
+            game.winner = 'D' if attacker else 'A'
+            break
+        remaining[attacker] -= time.time() - start_time
+        if remaining[attacker] < 0:
+            print(f"{labels[attacker]} exceeded time limit!")
+            game.winner = 'D' if attacker else 'A'
+            break
+        if not game.make_move(attacker, move):
+            print(f"Illegal move by {labels[attacker]}!")
+            game.winner = 'D' if attacker else 'A'
+            break
+        attacker = not attacker
+        if game.check_if_game_over(attacker):
+            break
+
+    if game.winner == 'A':
+        print("Game over, Attackers won!")
+    elif game.winner == 'D':
+        print("Game over, Defenders won!")
+    else:
+        print("Game over, it is draw, no winner!")
+    print("Rounds played: " + str(rounds_played))
+
+
+def play_game(attacker_id: str, defender_id: str, seed: int, batch_id: str, run_id: str,
+              watch_live=False, opening=None, attacker_seed=None, defender_seed=None) -> dict:
+    """Play one game; ``opening`` is optional and never counted as bot time."""
     attacker_version = resolve_version(attacker_id)
     defender_version = resolve_version(defender_id)
+    opening = opening_payload(opening)
+    opening_plies = opening["plies"]
     decisions = []
-    attacker = build_proxy(attacker_version, "attacker", decisions, seed ^ 0xA77AC)
-    defender = build_proxy(defender_version, "defender", decisions, seed ^ 0xD3F3D)
+    attacker = build_proxy(attacker_version, "attacker", decisions,
+                           seed ^ 0xA77AC if attacker_seed is None else attacker_seed,
+                           opening, ply_offset=opening_plies)
+    defender = build_proxy(defender_version, "defender", decisions,
+                           seed ^ 0xD3F3D if defender_seed is None else defender_seed,
+                           opening, ply_offset=opening_plies)
     def publish(board):
         step = decisions[-1] if decisions else None
         save_json(BATCHES_DIR / f"{batch_id}.live", {"board": board, "step": step})
@@ -123,6 +299,7 @@ def play_game(attacker_id: str, defender_id: str, seed: int, batch_id: str, run_
     game = RecordedTablut(publish if watch_live else None)
     if watch_live:
         publish(game.boards[0])
+    game.apply_opening(opening)
     captured = io.StringIO()
     started = time.perf_counter()
     exception = ""
@@ -139,8 +316,13 @@ def play_game(attacker_id: str, defender_id: str, seed: int, batch_id: str, run_
     exception = exception or attacker.exception or defender.exception
     if "Exception caught for" in output and not exception:
         exception = output
-    decisions = decisions[:len(game.boards) - 1]
-    moves = [
+    decisions = decisions[:len(game.boards) - 1 - opening_plies]
+    opening_steps = [
+        {"side": "attacker" if index % 2 == 0 else "defender", "kind": "opening",
+         "move": move, "elapsed_seconds": None}
+        for index, move in enumerate(opening["moves"])
+    ]
+    moves = opening_steps + [
         {"side": step["side"], "kind": "bot",
          "move": [step["chosen_move"][:2], step["chosen_move"][2:]], "elapsed_seconds": step["elapsed_seconds"]}
         for step in decisions
@@ -156,14 +338,26 @@ def play_game(attacker_id: str, defender_id: str, seed: int, batch_id: str, run_
         "source": "observer",
         "python_version": sys.version.split()[0],
         "seed": seed,
+        "bot_seeds": {"attacker": attacker.seed, "defender": defender.seed},
+        "seeds": {"opening_seed": opening["opening_seed"],
+                  "attacker_bot_seed": attacker.seed,
+                  "defender_bot_seed": defender.seed},
         "players": {"attacker": attacker_id, "defender": defender_id},
         "version_hashes": {"attacker": attacker_version["sha256"], "defender": defender_version["sha256"]},
         "result": result,
         "end_reason": "exception" if exception else "timeout" if timed_out else "illegal_move" if illegal else payload_reason,
+        "fault_category": "exception" if exception else "timeout" if timed_out else "illegal_move" if illegal else "clean",
         "attacker_elapsed_seconds": attacker.elapsed,
         "defender_elapsed_seconds": defender.elapsed,
         "elapsed_wall_seconds": wall_seconds,
-        "opening_id": "standard", "budget_seconds": TIME_BUDGET,
+        "opening_id": opening["opening_id"],
+        "opening_plies": opening_plies,
+        "opening": {"id": opening["opening_id"], "plies": opening_plies,
+                    "side_to_move": opening["side_to_move"],
+                    "opening_seed": opening["opening_seed"],
+                    "d4_canonical_hash": opening["d4_canonical_hash"]},
+        "budget_seconds": TIME_BUDGET,
+        "rounds_played": game.rounds_played,
         "plies": len(moves),
         "timeout": timed_out,
         "illegal_move": illegal,
@@ -233,6 +427,7 @@ def save_interactive_game(session: dict) -> None:
         "source": "human_game" if human_game else "interactive_match",
         "python_version": sys.version.split()[0],
         "opening_id": "standard",
+        "opening_plies": 0,
         "budget_seconds": TIME_BUDGET,
         "seed": session["seed"], "version_hashes": session["version_hashes"],
         "timeout": session.get("end_reason") == "timeout",

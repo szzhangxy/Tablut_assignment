@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "generator": "experiments/build_v4_optimization.py",
+  "base": {
+    "id": "zdh-v4-search",
+    "path": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-search\\TeamXX.py",
+    "sha256": "4a3c481bf423ae538c025ddaceb64cbde3cc2c3df1f229416c96d806985dd945"
+  },
+  "checked_only": false,
+  "candidates": [
+    {
+      "id": "zdh-v4-opt-pvs",
+      "factor": "ordering.pvs",
+      "note": "只开 PVS：根与内节点后续走法先零窗探测，失败再全窗复搜",
+      "path": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-opt-pvs\\TeamXX.py",
+      "sha256": "712a4c67bb950ef6610ea88c0fdec09a4252a7809f1a4fff1b994f4a14d294a6",
+      "bytes": 115862,
+      "patches": 1
+    },
+    {
+      "id": "zdh-v4-opt-fullorder",
+      "factor": "ordering.full_sort",
+      "note": "仅全量排序：关闭分阶段 MovePicker，每个节点把所有合法步一次性排序",
+      "path": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-opt-fullorder\\TeamXX.py",
+      "sha256": "42e0d6475f2521cb210cef2eebd0d93253768f292f38409ae7271b8256f0fa21",
+      "bytes": 115894,
+      "patches": 1
+    },
+    {
+      "id": "zdh-v4-opt-stop",
+      "factor": "time.next_depth_estimate",
+      "note": "动态停搜：下一层预计耗时按保守系数低估，更容易再搜一层；硬截止不变",
+      "path": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-opt-stop\\TeamXX.py",
+      "sha256": "ea0de8c320d0500236233ecac289fdd685d761071f324e84efc12c2e94643a4a",
+      "bytes": 115996,
+      "patches": 2
+    },
+    {
+      "id": "zdh-v4-opt-nosample",
+      "factor": "sampling.off",
+      "note": "关闭根节点抽样（同一时间预算；只留搜索自己的走法）",
+      "path": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-opt-nosample\\TeamXX.py",
+      "sha256": "9453a96a875d09b77403b6af8efe2df07c3471cc467f21e65f14668c101fd3df",
+      "bytes": 115929,
+      "patches": 1
+    },
+    {
+      "id": "zdh-v4-opt-exactsample",
+      "factor": "sampling.exact_ties",
+      "note": "仅真同分抽样：Δ=0，只有分差为 0 且窗口能证明精确的候选进池",
+      "path": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-opt-exactsample\\TeamXX.py",
+      "sha256": "36f4ffb0e6579ee3c08af49396021fbcfd8b81c3bc637a97f332403b2f533848",
+      "bytes": 115886,
+      "patches": 1
+    },
+    {
+      "id": "zdh-v4-opt-c2def",
+      "factor": "eval.defender_phase",
+      "note": "只开 C2 守方阶段评价（双逃路 + 城堡庇护），攻方阶段项保持关闭",
+      "path": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-opt-c2def\\TeamXX.py",
+      "sha256": "5f3de7ff87f4bbe4f23e6df203c7331a7325c9391e2ce6dbeeee69f5778b6598",
+      "bytes": 115930,
+      "patches": 1
+    },
+    {
+      "id": "zdh-v4-opt-c2role",
+      "factor": "eval.role_switched",
+      "note": "按执棋角色切现有静态项权重：执攻加强封路，执守加强机动/护卫（阶段项不开）",
+      "path": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-opt-c2role\\TeamXX.py",
+      "sha256": "b3dc71241e63917972d651fec2b2a21602ac257ab08487b0fac2b9d718484579",
+      "bytes": 117379,
+      "patches": 11
+    },
+    {
+      "id": "zdh-v4-opt-mlorder",
+      "factor": "ordering.supervised_root",
+      "note": "冻结 V4 + 既有 MoveOrderModel：只置换根节点顺序，缺权重回退，不改同分决策",
+      "path": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-opt-mlorder\\TeamXX.py",
+      "sha256": "b0c2cb099bbc8bc4e2c79eaaf61de26592bda77ed2ba00abe5e5d5ab61377359",
+      "bytes": 123453,
+      "patches": 11,
+      "ml_source": {
+        "path": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-ml\\TeamXX.py",
+        "sha256": "d1996ce810c3e263dc1672cd899be2e728d12a240aa75e69f3a45a5b4bd96e9f",
+        "module_sha256": "28b838cc76488e619e88cd37fcca0b19b56d67512a5ac1a32f9ec1803a63af22",
+        "methods_sha256": "f31ae6b00ae0c267669c3242316936718ce35db2f4124e2fdf3da43dac20b539"
+      }
+    }
+  ],
+  "safety_markers": [
+    "find_immediate_win(",
+    "first_safe_move(",
+    "is_instant_loss(",
+    "best_score >= MATE_BOUND or best_score <= -MATE_BOUND",
+    "hard_deadline = start + min(pool_left, alloc * self.hard_deadline_share)",
+    "if engine.undo:",
+    "self._history[side].add(engine.key(side))"
+  ],
+  "opening_gate": {
+    "search_candidates": "even opening plies only (baseline _game_ply parity)",
+    "odd_opening_special": "test odd-ply openings in a dedicated opening-only batch"
+  },
+  "manifest_entries": [
+    {
+      "id": "zdh-v4-opt-pvs",
+      "name": "V4 单因素优化 · ordering.pvs",
+      "module": "TeamXX.py",
+      "path": "zdh-v4-opt-pvs/TeamXX.py",
+      "description": "只开 PVS：根与内节点后续走法先零窗探测，失败再全窗复搜",
+      "provenance": "由 experiments/build_v4_optimization.py 从冻结 zdh-v4-search 生成",
+      "maintainer": "zdh",
+      "status": "candidate"
+    },
+    {
+      "id": "zdh-v4-opt-fullorder",
+      "name": "V4 单因素优化 · ordering.full_sort",
+      "module": "TeamXX.py",
+      "path": "zdh-v4-opt-fullorder/TeamXX.py",
+      "description": "仅全量排序：关闭分阶段 MovePicker，每个节点把所有合法步一次性排序",
+      "provenance": "由 experiments/build_v4_optimization.py 从冻结 zdh-v4-search 生成",
+      "maintainer": "zdh",
+      "status": "candidate"
+    },
+    {
+      "id": "zdh-v4-opt-stop",
+      "name": "V4 单因素优化 · time.next_depth_estimate",
+      "module": "TeamXX.py",
+      "path": "zdh-v4-opt-stop/TeamXX.py",
+      "description": "动态停搜：下一层预计耗时按保守系数低估，更容易再搜一层；硬截止不变",
+      "provenance": "由 experiments/build_v4_optimization.py 从冻结 zdh-v4-search 生成",
+      "maintainer": "zdh",
+      "status": "candidate"
+    },
+    {
+      "id": "zdh-v4-opt-nosample",
+      "name": "V4 单因素优化 · sampling.off",
+      "module": "TeamXX.py",
+      "path": "zdh-v4-opt-nosample/TeamXX.py",
+      "description": "关闭根节点抽样（同一时间预算；只留搜索自己的走法）",
+      "provenance": "由 experiments/build_v4_optimization.py 从冻结 zdh-v4-search 生成",
+      "maintainer": "zdh",
+      "status": "candidate"
+    },
+    {
+      "id": "zdh-v4-opt-exactsample",
+      "name": "V4 单因素优化 · sampling.exact_ties",
+      "module": "TeamXX.py",
+      "path": "zdh-v4-opt-exactsample/TeamXX.py",
+      "description": "仅真同分抽样：Δ=0，只有分差为 0 且窗口能证明精确的候选进池",
+      "provenance": "由 experiments/build_v4_optimization.py 从冻结 zdh-v4-search 生成",
+      "maintainer": "zdh",
+      "status": "candidate"
+    },
+    {
+      "id": "zdh-v4-opt-c2def",
+      "name": "V4 单因素优化 · eval.defender_phase",
+      "module": "TeamXX.py",
+      "path": "zdh-v4-opt-c2def/TeamXX.py",
+      "description": "只开 C2 守方阶段评价（双逃路 + 城堡庇护），攻方阶段项保持关闭",
+      "provenance": "由 experiments/build_v4_optimization.py 从冻结 zdh-v4-search 生成",
+      "maintainer": "zdh",
+      "status": "candidate"
+    },
+    {
+      "id": "zdh-v4-opt-c2role",
+      "name": "V4 单因素优化 · eval.role_switched",
+      "module": "TeamXX.py",
+      "path": "zdh-v4-opt-c2role/TeamXX.py",
+      "description": "按执棋角色切现有静态项权重：执攻加强封路，执守加强机动/护卫（阶段项不开）",
+      "provenance": "由 experiments/build_v4_optimization.py 从冻结 zdh-v4-search 生成",
+      "maintainer": "zdh",
+      "status": "candidate"
+    },
+    {
+      "id": "zdh-v4-opt-mlorder",
+      "name": "V4 单因素优化 · ordering.supervised_root",
+      "module": "TeamXX.py",
+      "path": "zdh-v4-opt-mlorder/TeamXX.py",
+      "description": "冻结 V4 + 既有 MoveOrderModel：只置换根节点顺序，缺权重回退，不改同分决策",
+      "provenance": "由 experiments/build_v4_optimization.py 从冻结 zdh-v4-search 生成",
+      "maintainer": "zdh",
+      "status": "candidate"
+    }
+  ],
+  "arena_example": "py -3.12 -B experiments/arena.py batch-v4-opt-pvs --versions zdh-v4-search zdh-v4-opt-pvs --opening-set experiments/openings.json --pairs 16 --workers 4",
+  "opening_book": {
+    "path": "experiments\\openings.json",
+    "even": [
+      "standard",
+      "op_02_press_01",
+      "op_02_flank_02",
+      "op_02_egress_03",
+      "op_02_press_04",
+      "op_02_flank_05",
+      "op_02_egress_06",
+      "op_02_press_07",
+      "op_02_flank_08",
+      "op_02_egress_09",
+      "op_02_press_10",
+      "op_04_press_01",
+      "op_04_flank_02",
+      "op_04_egress_03",
+      "op_04_press_04",
+      "op_04_flank_05",
+      "op_04_egress_06",
+      "op_04_press_07",
+      "op_04_flank_08",
+      "op_04_egress_09",
+      "op_04_press_10",
+      "op_06_press_01",
+      "op_06_flank_02",
+      "op_06_egress_03",
+      "op_06_press_04",
+      "op_06_flank_05",
+      "op_06_egress_06",
+      "op_06_press_07",
+      "op_06_flank_08",
+      "op_06_egress_09",
+      "op_06_press_10",
+      "op_08_press_01",
+      "op_08_flank_02",
+      "op_08_egress_03",
+      "op_08_press_04",
+      "op_08_flank_05",
+      "op_08_egress_06",
+      "op_08_press_07",
+      "op_08_flank_08",
+      "op_08_egress_09"
+    ],
+    "odd": [],
+    "even_count": 40,
+    "odd_count": 0
+  }
+}

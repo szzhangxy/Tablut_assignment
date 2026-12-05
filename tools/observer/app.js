@@ -25,7 +25,7 @@ let batch, pollTimer, batchRequest = 0, batchBusy = false;
 let device = null;
 let deviceState = 'loading';
 let buildMismatch = null;
-const BUILD = '2026-12-03-batch-scale';
+const BUILD = '2026-12-04-decision-scores';
 
 async function api(path, payload) {
     const options = payload === undefined ? {} : {
@@ -698,6 +698,61 @@ function showPly(index) {
     showDecision(decisionsByPly.get(ply));
 }
 
+const samplingReason = {
+    disabled: '已关闭',
+    shallow: '搜索深度不足',
+    no_score: '没有可用的搜索分数',
+    mate: '搜索已判定胜负',
+    late: '已过开局抽样范围',
+    pool: '整局剩余预算不足',
+    no_time: '本步剩余时间不足',
+    unbalanced: '局面超出抽样范围',
+    research_timeout: '复搜未在时限内完成',
+    research_raised_best: '复搜结果超出原搜索上界',
+    check_timeout: '战术检查未在时限内完成',
+    best_unsafe: '搜索首选未通过抽样安全筛选',
+    single_candidate: '通过筛选的候选只有一步',
+    sampling_exception: '抽样过程发生异常',
+};
+
+function decisionMoveKey(move) {
+    if (!Array.isArray(move)) return '';
+    const squares = move.flat();
+    return squares.length === 4 && squares.every(n => Number.isInteger(n) && n >= 0 && n < 9)
+        ? squares.join(',') : '';
+}
+
+function decisionMoveLabel(key) {
+    const squares = key.split(',');
+    return formatMove([squares.slice(0, 2), squares.slice(2)]);
+}
+
+function candidateScore(score, bound) {
+    if (!Number.isFinite(score)) return '分数未记录';
+    if (bound === 'EXACT') return '= ' + score + ' · 精确分';
+    if (bound === 'UPPER') return '≤ ' + score + ' · 上界';
+    if (bound === 'LOWER') return '≥ ' + score + ' · 下界';
+    return score + ' · 分数性质未记录';
+}
+
+function decisionCandidates(decision, sampling) {
+    const rows = new Map();
+    for (const [kind, items] of Object.entries({
+        search: decision.candidates,
+        research: sampling?.researched,
+        safety: sampling?.pool,
+        sample: sampling?.sample_pool,
+    })) {
+        for (const item of items || []) {
+            const key = decisionMoveKey(item.move);
+            if (!key) continue;
+            if (!rows.has(key)) rows.set(key, {});
+            rows.get(key)[kind] = item;
+        }
+    }
+    return rows;
+}
+
 function renderDecision(panel, decision, stepPly, emptyMessage) {
     panel.replaceChildren();
     if (!decision?.algorithm) {
@@ -705,21 +760,71 @@ function renderDecision(panel, decision, stepPly, emptyMessage) {
         return;
     }
     const mcts = decision.algorithm === 'MCTS';
+    const first = decision.candidates?.[0];
+    const bestKey = !mcts && first?.bound === 'EXACT' && Number.isFinite(decision.score) &&
+        first.score === decision.score ? decisionMoveKey(first.move) : '';
     const evidence = mcts ? (decision.simulations ?? '—') + ' 次模拟' :
         '完成深度 ' + (decision.completed_depth ?? '—') + ' · 节点 ' + (decision.nodes ?? '—') +
-        ' · 根分数 ' + (decision.score ?? '—');
+        (bestKey ? ' · 搜索首选分数 ' : ' · 根分数 ') + (decision.score ?? '—');
     panel.append(text('h3', '第 ' + stepPly + ' 步选步记录 · ' + decision.algorithm));
     panel.append(text('p', evidence + ' · 本步 ' + formatTime(decision.elapsed_seconds) +
         ' · 预算余额 ' + formatTime(decision.observer_remaining_seconds ?? decision.remaining_seconds), 'file-note'));
+    const chosenKey = decisionMoveKey(decision.chosen_move);
+    if (chosenKey) {
+        panel.append(text('p', '实际落子 ' + decisionMoveLabel(chosenKey), 'decision-actual'));
+    }
     if (decision.fallback_used) panel.append(text('p', '使用备用走法 ' + (decision.fallback_reason || ''), 'file-note'));
-    for (const candidate of decision.candidates || []) {
-        const chosen = candidate.move.join(',') === decision.chosen_move?.join(',');
-        const metric = mcts ? candidate.visits + ' 次访问 · 平均回报 ' +
-            (Number.isFinite(candidate.attacker_win_rate) ? candidate.attacker_win_rate.toFixed(3) : '—') :
-            '搜索返回分数 ' + (candidate.score ?? '—');
+
+    const sampling = mcts ? null : decision.root_sampling;
+    const applied = sampling?.applied === true;
+    const candidates = decisionCandidates(decision, sampling);
+    const totalWeight = applied ? [...candidates.values()].reduce((total, {sample}) =>
+        total + (Number.isFinite(sample?.weight) && sample.weight > 0 ? sample.weight : 0), 0) : 0;
+    if (sampling) {
+        const reason = Object.hasOwn(samplingReason, sampling.reason)
+            ? samplingReason[sampling.reason] : '原因未记录';
+        const detail = applied
+            ? '本步按权重抽样。百分比是根据记录的权重计算的落子概率。'
+            : '本步未抽样 · ' + reason;
+        panel.append(text('p', detail, 'file-note'));
+    }
+    if (candidates.size && !mcts) {
+        const searches = [...candidates.values()].flatMap(({search, research}) =>
+            [search, research].filter(Boolean));
+        if (searches.some(candidate => ['UPPER', 'LOWER'].includes(candidate.bound))) {
+            panel.append(text('p', '带 ≤ 或 ≥ 的数字只限定分数范围。相同的上界可能对应不同的实际分数。', 'hint'));
+        }
+        if (searches.some(candidate => Number.isFinite(candidate.score) &&
+            !['EXACT', 'UPPER', 'LOWER'].includes(candidate.bound))) {
+            panel.append(text('p', '旧记录缺少分数性质，无法判断相同数字是否代表同分。', 'hint'));
+        }
+    }
+    for (const [key, {search, research, safety, sample}] of candidates) {
+        const chosen = key === chosenKey;
+        const metrics = text('div', '', 'candidate-metrics');
+        if (mcts) {
+            metrics.append(text('small', (search.visits ?? '—') + ' 次访问 · 平均回报 ' +
+                (Number.isFinite(search.attacker_win_rate) ? search.attacker_win_rate.toFixed(3) : '—')));
+        } else {
+            if (search) metrics.append(text('small', '搜索 ' + candidateScore(search.score, search.bound),
+                search.bound === 'EXACT' ? 'candidate-exact' : ''));
+            if (research) metrics.append(text('small', '复搜 ' + candidateScore(research.value, research.bound),
+                research.bound === 'EXACT' ? 'candidate-exact' : ''));
+            if (totalWeight && Number.isFinite(sample?.weight) && sample.weight >= 0) {
+                const percent = 100 * sample.weight / totalWeight;
+                const label = percent > 0 && percent < 0.1 ? '<0.1%' : percent.toFixed(1) + '%';
+                metrics.append(text('small', '抽样概率 ' + label, 'candidate-probability'));
+            } else if (safety?.repeat) {
+                metrics.append(text('small', '会立即重复局面，未入抽样池'));
+            } else if (safety?.safe === false) {
+                metrics.append(text('small', '未通过抽样安全筛选'));
+            } else if (!search && !research && Number.isFinite(safety?.score)) {
+                metrics.append(text('small', '筛选分数 ' + safety.score));
+            }
+        }
         const row = text('div', '', chosen ? 'candidate chosen' : 'candidate');
-        row.append(text('span', formatMove([candidate.move.slice(0, 2), candidate.move.slice(2)]) + (chosen ? ' · 选中' : '')),
-            text('small', metric));
+        const label = [decisionMoveLabel(key), key === bestKey && '搜索首选', chosen && '实际落子'];
+        row.append(text('span', label.filter(Boolean).join(' · '), 'candidate-move'), metrics);
         panel.append(row);
     }
 }

@@ -1,0 +1,18 @@
+{
+  "ok": true,
+  "report": "data\\v4-optimization\\style\\style_report.json",
+  "samples": 568,
+  "models": {
+    "balanced|attacker": 0.7916666666666666,
+    "balanced|defender": 0.75,
+    "aggressive|attacker": 0.7894736842105263,
+    "aggressive|defender": 0.6956521739130435,
+    "conservative|attacker": 0.7083333333333334,
+    "conservative|defender": 0.9583333333333334
+  },
+  "evidence": {
+    "teacher": 8,
+    "student": 8
+  },
+  "matrix_games": 54
+}

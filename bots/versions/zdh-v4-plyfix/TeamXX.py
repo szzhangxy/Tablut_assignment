@@ -1,7 +1,7 @@
 # ================================================================
 # JC4004 Tablut bot - TeamXX
 #
-# Candidate version id: zdh-v3-classic-search  (VERSION_ID below).
+# Candidate version id: zdh-v4-search (VERSION_ID below).
 # Single file, standard library only, no service or data-file dependency.
 #
 # Stage 0 (frozen as v2-p0-budget) provides:
@@ -59,18 +59,101 @@
 #     move is a DRAW in this referee, and a single repetition is a draw, so
 #     "safe repetition" endgame technique is not available either.
 #
-# The bot is fully deterministic on purpose (no RNG at all), so that
-# game records are reproducible and the Zobrist table cannot be
-# perturbed by the match runner replacing a module level ``random``.
+# The search itself stays deterministic on purpose, so that game records are
+# reproducible.  The Zobrist table is built from a private xorshift stream, so
+# nothing the match runner does to a module level ``random`` can perturb it.
+#
+# Stage 1 of the V4 plan (docs/zdh-v4-plan.md §3.2, §7) adds *telemetry and
+# integration only*; the chosen move must stay identical to
+# zdh-v3-context-search on the same position, depth and budget:
+#
+#   1. every root candidate now carries ``bound`` = EXACT / UPPER / LOWER from
+#      the actual alpha-beta window it was searched with.  A candidate that
+#      failed low (value <= alpha) is an UPPER bound, never an EXACT score, so
+#      "three candidates tie at +68" can no longer be an artifact of pruning;
+#   2. each candidate also records the ``depth`` that produced it, and the
+#      candidate list is only ever taken from the last *completed* iteration, so
+#      telemetry and ``completed_depth`` describe the same search;
+#   3. optional ``set_seed`` / ``load_opening_history`` hooks let the arena give
+#      this bot its own seed stream and the real pre-game history.  Neither hook
+#      changes move selection in Stage 1: ``set_seed`` only installs the private
+#      RNG that later stages will sample from, and the opening history only
+#      completes the repetition set.
+#
+# Stage 2 (this file, zdh-v4-order-time) changes *how* the same tree is searched
+# and how long it is searched - not what is evaluated and not how the move is
+# chosen among equal scores:
+#
+#   1. ``MovePicker`` is a lazy, staged generator: TT move, then a move that
+#      decides the game now, then captures (largest gain first), then killers,
+#      and only then the sorted quiet moves.  A beta cutoff in an early stage
+#      means the later stages are never built, so the quiet list is often never
+#      sorted at all.  Every legal move is produced exactly once, and the move
+#      list is generated exactly once per node.
+#   2. The capture model behind the ordering is cached per *target square*.
+#      Contributions are computed against the pre-move board, and one correction
+#      is applied per move: if the origin square was the support square of a
+#      capture, that capture no longer exists afterwards (a vacated castle
+#      becomes 'X' and keeps supporting).  This keeps the ordering exact
+#      without recomputing the whole neighbourhood for every move.
+#   3. Time control is dynamic: after each completed depth the next depth is
+#      predicted from the last depth's time, the node growth and whether the
+#      best move just changed.  All comparisons use absolute deadlines computed
+#      once from the move's start; the hard deadline is capped by the remaining
+#      whole-game pool, and a timeout keeps the last completed depth.
+#      ``depth_stats``/``stop_reason`` report what happened without reading the
+#      clock per leaf.
+#   4. PVS is an independent, default-off switch: later moves are proved with a
+#      zero window and only a fail-high pays for the real window (root included).
+#      A root candidate is only labelled EXACT when the *wide* window was
+#      searched, never from the narrow probe.
+#   5. The transposition table now keys entries by the pair (position key,
+#      context digest) instead of their XOR.  The XOR is not injective: two nodes
+#      that visited the same *set* of positions but sit at different members of
+#      it (the two orders of one pair of moves) hash to the same value, so a
+#      stored score and move could be reused at a different position.  The mixed
+#      low bits stay the slot index; both full-width values are verified, and a
+#      hit whose move is not legal on the current board is dropped entirely
+#      (score and move) before anything is made.
+#
+# Stage 3 (this file, zdh-v4-phase) adds two *independently switchable* pieces on
+# top of that search; with all three switches off the play is Stage 2's:
+#
+#   1. Root sampling (plan §3.2).  Only in the opening / early middlegame, only
+#      with enough pool left, only at depth >= 3, only when the position is not
+#      decided and is level *after normalising the material base away*.  At most
+#      three root candidates that were labelled UPPER at the boundary are
+#      re-searched with the window (best - delta - 1, best + 1) - that window is
+#      what turns a true tie (value == best, previously UPPER) back into EXACT,
+#      because alpha now sits below the band.  Candidates that are truly EXACT,
+#      within delta of the best, tactically safe (1-ply exact, 2-ply bounded) and
+#      not an immediate repetition while leading go into a temperature softmax.
+#      A check that runs out of time keeps the reliable search move.
+#   2. Phase evaluation (plan §3.3.1), one attacker-perspective score with a
+#      continuous phase ratio.  Attacker terms fade from ring deployment to tight
+#      closing as the king gets constrained; defender terms add the double escape
+#      lane and the escorted / castle-shielded king.  Every new term is bounded
+#      work per evaluation (four lanes, four neighbours), and the old terms are
+#      computed unchanged when the switches are off.
+#   3. The balance / lead gates are expressed relative to the *material* part of
+#      this evaluation (PA_WEIGHT per attacker), because the raw score starts at
+#      ~+840 for the attacker: an absolute threshold would call every opening
+#      position "leading" or "unbalanced".
+#
+# ``random`` is imported under a private name on purpose: the legacy match
+# runner seeds bots by replacing a module attribute called ``random``, and that
+# injection must not reseed the stream this bot now owns.
 # ================================================================
 
+import math
+import random as _random
 import time
 
 perf_counter = time.perf_counter
 
 # Version tag only (no attribution inside the file); the observer manifest
 # carries the maintainer/provenance metadata for this candidate.
-VERSION_ID = 'zdh-v3-classic-search'
+VERSION_ID = 'zdh-v4-plyfix'
 
 # ---------------------------------------------------------------
 # Board constants
@@ -229,6 +312,28 @@ WIN_NOW_BONUS = 1 << 36
 CAPTURE_BONUS = 1 << 28
 KILLER_BONUS = 1 << 24
 
+# Stage 2: dynamic time control and PVS (plan §3.3.3).
+SOFT_DEADLINE_SHARE = 0.85       # soft stop: do not start a depth the clock cannot finish
+HARD_DEADLINE_SHARE = 1.35       # borrowed only when the best move just changed / score dropped
+BORROW_SCORE_DROP = 40           # "score dropped a lot", side-to-move units
+PVS_MIN_DEPTH = 2                # a zero-window re-search is pointless at depth 1
+
+# Stage 3: bounded root sampling (plan §3.2).  All values are in evaluation
+# points; one attacker is PA_WEIGHT = 100, so delta 12 is ~0.12 of a piece.
+SAMPLE_DELTA = 12                # only candidates within this band may be sampled
+SAMPLE_RESEARCH = 3              # K: at most this many UPPER candidates are re-searched
+SAMPLE_TEMPERATURE = 6.0         # softmax temperature over (score - best)
+SAMPLE_POOL_MAX = 4              # hard cap on the sampled pool
+SAMPLE_MIN_DEPTH = 3             # no sampling below a completed depth of 3
+SAMPLE_MAX_PLY = 12              # opening / early middlegame only (real ply)
+SAMPLE_MIN_POOL_SECONDS = 15.0   # gate on the whole-game remaining pool
+SAMPLE_TWO_PLY_WIDTH = 4         # opponent replies inspected by the 2-ply check
+SAMPLE_TWO_PLY_DROP = 250        # 2-ply "no disaster" allowance, evaluation points
+# Balance gates, normalised against the material part of this evaluation: the
+# raw score starts at PA_WEIGHT*16 - PD_WEIGHT*8 = 1040 for the attacker.
+BALANCE_POSITIONAL_LIMIT = 600   # |score - material| beyond this is "unbalanced"
+LEAD_POSITIONAL_LIMIT = 200      # |positional| beyond this counts as "leading"
+
 # ---------------------------------------------------------------
 # Evaluation weights - attacker perspective, tunable, not claimed verified.
 # The two roles use separate weight groups but every value is reported in
@@ -245,6 +350,15 @@ LANE_BLOCK_ATTACKER = 24         # attacker standing in a lane
 LANE_BLOCK_DEFENDER = 8          # defender blocking its own escape
 KING_MOBILITY = 34               # per legal king step
 NET_DEPLOY = 14                  # attacker on the Chebyshev-2 ring around the king
+
+# Stage 3 phase terms (only used when the corresponding evaluation switch is on).
+NET_CLOSE = 34                   # per adjacent attacker once the king is boxed in
+SUPPORTED_BLOCKER = 26           # lane blocker that a second attacker supports
+DOUBLE_LANE = 70                 # every short escape lane beyond the first
+KING_ESCORT = 18                 # defender next to the king and protected itself
+CASTLE_SHELTER = 45              # near-castle king needs four attackers, not two
+PHASE_PIECES_MAX = 22            # a_count + d_count at the standard start
+PHASE_PIECES_MIN = 4             # fully collapsed endgame anchor
 
 
 # ---------------------------------------------------------------
@@ -316,9 +430,10 @@ class Engine:
     counts and the king square are maintained incrementally.
     """
 
-    __slots__ = ('board', 'hash', 'a_count', 'd_count', 'k_count', 'king_sq', 'undo')
+    __slots__ = ('board', 'hash', 'a_count', 'd_count', 'k_count', 'king_sq',
+                 'undo', 'eval_attacker', 'eval_defender')
 
-    def __init__(self, codes=None):
+    def __init__(self, codes=None, eval_attacker=True, eval_defender=True):
         self.board = bytearray(N_SQUARES)
         self.undo = []
         self.hash = 0
@@ -326,6 +441,9 @@ class Engine:
         self.d_count = 0
         self.k_count = 0
         self.king_sq = -1
+        # Stage 3 evaluation switches; off means "Stage 2 score exactly".
+        self.eval_attacker = bool(eval_attacker)
+        self.eval_defender = bool(eval_defender)
         self._load(START_CODES if codes is None else codes)
 
     # -- construction -------------------------------------------------
@@ -575,6 +693,13 @@ class Engine:
         against *any* edge square, which is this referee's escape rule: a king
         standing on any edge already won, so a lane of length 1 is almost a
         lost position and the penalty rises steeply with shorter lanes.
+
+        Stage 3 adds a continuous phase ratio and two optional term groups.  With
+        both switches off every added statement is skipped and the value is
+        exactly the Stage 2 score.  The added work stays bounded: the four king
+        lanes are scanned once (as before) and only squares that already appeared
+        in that scan are inspected again (at most four lane blockers and four
+        king neighbours), so there is no second pass over the board.
         """
         board = self.board
         if self.k_count == 0:
@@ -585,10 +710,25 @@ class Engine:
 
         score = PA_WEIGHT * self.a_count - PD_WEIGHT * self.d_count
 
+        # Continuous phase: 100 with all 22 pieces on the board, 0 in a bare
+        # endgame.  Integer maths keeps the evaluation deterministic.
+        if self.eval_attacker or self.eval_defender:
+            pieces = self.a_count + self.d_count
+            phase = ((pieces - PHASE_PIECES_MIN) * 100
+                     // (PHASE_PIECES_MAX - PHASE_PIECES_MIN))
+            if phase > 100:
+                phase = 100
+            elif phase < 0:
+                phase = 0
+        else:
+            phase = 0
+
         king_moves = 0
         adjacent_attackers = 0
         adjacent_defenders = 0
         sides = [0, 0, 0, 0]
+        open_lanes = 0
+        open_steps = []
         for d in range(4):
             ray = RAYS[ks][d]
             if board[ray[0]] == EMPTY:
@@ -601,24 +741,41 @@ class Engine:
                     sides[d] = 1
                 elif code == DEFENDER:
                     adjacent_defenders += 1
+                    if self.eval_defender:
+                        # 王护卫：贴王守方自身有友军保护，吃掉它要付更大代价
+                        for nb in NEIGH[neighbour]:
+                            if nb >= 0 and board[nb] in (DEFENDER, KING):
+                                score -= KING_ESCORT
+                                break
             steps = 0
             blocker = EMPTY
+            blocker_sq = -1
             for sq in ray:
                 code = board[sq]
                 if code == EMPTY or code == CASTLE:
                     steps += 1
                 else:
                     blocker = code
+                    blocker_sq = sq
                     break
             if blocker:
                 if blocker == ATTACKER:
                     score += LANE_BLOCK_ATTACKER
+                    if self.eval_attacker:
+                        # 封路子支援：堵在射线上的攻方若有友军相邻，更难被赶走
+                        for nb in NEIGH[blocker_sq]:
+                            if nb >= 0 and board[nb] == ATTACKER:
+                                score += SUPPORTED_BLOCKER
+                                break
                 else:
                     score += LANE_BLOCK_DEFENDER
             elif steps:
+                open_lanes += 1
                 score -= LANE_OPEN[steps if steps <= 8 else 8]
                 if self.attacker_can_step(ray[-1]):
                     score += LANE_DENY
+                if self.eval_defender:
+                    open_steps.append(steps)
 
         score += ADJ_ATTACKER * adjacent_attackers
         score -= ADJ_DEFENDER * adjacent_defenders
@@ -629,7 +786,27 @@ class Engine:
         for sq in RING2[ks]:
             if board[sq] == ATTACKER:
                 net += 1
-        score += NET_DEPLOY * net
+        if self.eval_attacker:
+            # 围网 -> 收网：开局按外围布阵计分，王被压住后过渡到贴身围杀
+            score += NET_DEPLOY * net * phase // 100
+            if open_lanes <= 2 or EDGE_DIST[ks] <= 2:
+                score += NET_CLOSE * adjacent_attackers * (100 - phase) // 100
+        else:
+            score += NET_DEPLOY * net
+
+        if self.eval_defender:
+            # 双逃路：两条以上短逃路（<=3 步）时，单个攻方着法无法同时封堵
+            # 两条不同方向的射线，守方可以强行从其中一条出去。
+            short_lanes = 0
+            for steps in open_steps:
+                if steps <= 3:
+                    short_lanes += 1
+            if short_lanes >= 2:
+                score -= DOUBLE_LANE * (short_lanes - 1)
+            # 城堡庇护：贴城堡的王要四面围杀，不是两面（任意边线仍是逃路，
+            # 这里只奖励"在城堡圈内"这一个规则事实）。
+            if NEAR_CASTLE[ks]:
+                score -= CASTLE_SHELTER
         return score
 
 
@@ -667,6 +844,10 @@ def _context_digest(keys):
     repeats an already visited one returns before it can be pushed onto the
     path, so path members are pairwise distinct.  The residual error is the
     usual 64-bit hash collision, the same class of risk as Zobrist itself.
+
+    The digest does not identify which member of the set is the current node, so
+    it must never be folded into the stored key: the table keeps the position
+    key and this digest side by side (see ``TranspositionTable``).
     """
     digest = 0
     for key in keys:
@@ -675,15 +856,24 @@ def _context_digest(keys):
 
 
 class TranspositionTable:
-    """Fixed-slot transposition table with full-key and generation checks.
+    """Fixed-slot table keyed by the *pair* ``(position key, context digest)``.
 
     Slots never grow: the array is allocated once and reused, so the worst
     case is ``size`` entries no matter how long a game or a search runs.
 
+    The slot index is the mixed low bits of ``key ^ context``, but the entry
+    keeps both full-width integers and a probe requires both to match.  Storing
+    only the mixed value would not be injective: the context is itself an XOR of
+    position keys, so two nodes that visited the same *set* of positions but sit
+    at different members of it - the two orders of the same pair of moves, for
+    example - produce exactly the same ``key ^ context``.  That aliasing let a
+    stored move and score be reused at a different position, which is exactly the
+    illegal transposition move this stage hit.  Verifying both fields leaves only
+    a 64-bit collision on both at once, the same risk class as Zobrist itself.
+
     Validity rules:
 
-    * a probe only hits when the stored 64-bit key matches exactly, so a slot
-      collision is a miss, not a wrong score;
+    * a probe only hits when the stored position key and context both match;
     * a probe only hits inside the generation it was written in.  The player
       calls ``new_search()`` once per move, because the single-repetition rule
       makes a score depend on the game history, and that history grows with
@@ -720,25 +910,26 @@ class TranspositionTable:
         if self.generation >= (1 << 62):
             self.clear()
 
-    def probe(self, key):
-        """``(depth, flag, score, move)`` for this exact key in this generation."""
+    def probe(self, key, context):
+        """``(depth, flag, score, move)`` for this position *and* context."""
         self.probes += 1
-        entry = self.slots[key & self.mask]
-        if entry is None or entry[0] != key or entry[1] != self.generation:
+        entry = self.slots[(key ^ context) & self.mask]
+        if (entry is None or entry[0] != key or entry[1] != context
+                or entry[2] != self.generation):
             return None
         self.hits += 1
-        move_code = entry[5]
+        move_code = entry[6]
         move = None if move_code < 0 else (move_code // N_SQUARES, move_code % N_SQUARES)
-        return entry[2], entry[3], entry[4], move
+        return entry[3], entry[4], entry[5], move
 
-    def store(self, key, depth, flag, score, move):
-        slot = key & self.mask
+    def store(self, key, context, depth, flag, score, move):
+        slot = (key ^ context) & self.mask
         entry = self.slots[slot]
-        if (entry is not None and entry[0] != key
-                and entry[1] == self.generation and entry[2] > depth):
+        if (entry is not None and (entry[0] != key or entry[1] != context)
+                and entry[2] == self.generation and entry[3] > depth):
             return                              # keep the deeper entry of this search
         move_code = -1 if move is None else move[0] * N_SQUARES + move[1]
-        self.slots[slot] = (key, self.generation, depth, flag, score, move_code)
+        self.slots[slot] = (key, context, self.generation, depth, flag, score, move_code)
         self.stores += 1
 
 
@@ -809,6 +1000,296 @@ def order_moves(engine, moves, side, ply=0, tt_move=None, killers=(), history=No
         scored.append((pri, sr, t))
     scored.sort(reverse=True)
     return [(sr, t) for _pri, sr, t in scored]
+
+
+# ---------------------------------------------------------------
+# Transposition-move sanity check
+# ---------------------------------------------------------------
+
+def move_is_legal(engine, side, mv):
+    """O(ray length): is ``mv`` legal for ``side`` on ``engine``'s board?
+
+    The only move that reaches ``make`` without coming from ``gen_moves`` is the
+    one stored in the transposition table.  The table now keys entries by the
+    (position, context) pair, so a hit should already prove the move belongs
+    here; this check is the cheap tripwire for the residual digest-collision
+    case, and an entry that fails it is dropped entirely (its score is not used
+    either).  The rules are the referee's move rules, nothing else: own piece,
+    empty target, clear ray, and the vacated castle is passable but not landable.
+    """
+    start, target = mv
+    board = engine.board
+    if start == target:
+        return False
+    piece = board[start]
+    if piece == EMPTY or piece == CASTLE:
+        return False
+    if side:
+        if piece != ATTACKER:
+            return False
+    elif piece != DEFENDER and piece != KING:
+        return False
+    if board[target] != EMPTY:
+        return False
+    start_row, start_col = ROWS[start], COLS[start]
+    target_row, target_col = ROWS[target], COLS[target]
+    if start_row == target_row:
+        step = 1 if target_col > start_col else -1
+        for column in range(start_col + step, target_col, step):
+            cell = board[start_row * BOARD_SIZE + column]
+            if cell != EMPTY and cell != CASTLE:
+                return False
+        return True
+    if start_col == target_col:
+        step = 1 if target_row > start_row else -1
+        for row in range(start_row + step, target_row, step):
+            cell = board[row * BOARD_SIZE + start_col]
+            if cell != EMPTY and cell != CASTLE:
+                return False
+        return True
+    return False
+
+
+# ---------------------------------------------------------------
+# Lazy, staged move picker (plan §3.3.2)
+# ---------------------------------------------------------------
+#
+# Stages, cheapest first: TT move (O(1)), a move that decides the game now, the
+# captures (largest gain first), the two killers, and finally the sorted quiet
+# moves.  A beta cutoff in an early stage means the later stages are never
+# built, so the quiet list is often never sorted at all.  Every legal move is
+# produced exactly once and the move list is generated exactly once per node.
+
+
+class MovePicker:
+    """Yield legal moves in stages; every legal move is produced exactly once."""
+
+    __slots__ = ('engine', 'side', 'tt_move', 'killers', 'history', 'stats',
+                 '_seen', '_moves', '_legal', '_gains')
+
+    def __init__(self, engine, side, tt_move, killers, history, stats):
+        self.engine = engine
+        self.side = side
+        self.tt_move = tt_move
+        self.killers = killers
+        self.history = history
+        self.stats = stats
+        self._seen = bytearray(N_SQUARES * N_SQUARES)
+        self._moves = None
+        self._legal = None
+        self._gains = {}
+
+    # -- bookkeeping --------------------------------------------------
+
+    def _take(self, mv):
+        code = mv[0] * N_SQUARES + mv[1]
+        if self._seen[code]:
+            return False
+        self._seen[code] = 1
+        return True
+
+    def _prepare(self):
+        """Generate the legal move list exactly once per node."""
+        if self._moves is None:
+            self._moves = self.engine.gen_moves(self.side)
+            self._legal = set(self._moves)
+            self.stats['prepares'] += 1
+        return self._moves
+
+    # -- capture model (cached per target square) ----------------------
+    #
+    # A capture at target ``t`` is decided by the neighbour ``n = t + d`` and the
+    # support behind it ``n2 = t + 2d``.  Because the mover is the same side for
+    # every candidate in this node, the four per-direction contributions can be
+    # cached by target and reused by every origin that can reach it.
+    #
+    # One correction is required per move: the mover vacates its origin, so a
+    # contribution whose support square *is* that origin disappears; a vacated
+    # castle becomes 'X', which supports both colours, so it is kept.
+
+    def _contributions(self, target):
+        cached = self._gains.get(target)
+        if cached is not None:
+            self.stats['gain_cache_hits'] += 1
+            return cached
+        board = self.engine.board
+        attacker = self.side
+        out = []
+        for d in range(4):
+            n = NEIGH[target][d]
+            n2 = NEIGH2[target][d]
+            count = 0
+            if n >= 0 and n2 >= 0:
+                victim = board[n]
+                if attacker:
+                    if victim == DEFENDER:
+                        support = board[n2]
+                        if (support == ATTACKER or support == CASTLE
+                                or (support == KING and n2 == CENTER)):
+                            count = 1
+                    elif victim == KING:
+                        count = 3
+                elif victim == ATTACKER:
+                    support = board[n2]
+                    if support == DEFENDER or support == KING or support == CASTLE:
+                        count = 1
+            out.append(count)
+        self.stats['gain_queries'] += 1
+        result = tuple(out)
+        self._gains[target] = result
+        return result
+
+    def capture_gain(self, mv):
+        """Capture potential of this move (ordering only).
+
+        Identical to the Stage 1 ``_capture_potential`` model, except that the
+        target's contributions are cached and the vacated support square is
+        discounted.  Like Stage 1 it is an *ordering* estimate: the referee's
+        three-attacker castle rule is not re-checked, and capture legality is
+        never derived from this number.
+        """
+        start, target = mv
+        contributions = self._contributions(target)
+        total = 0
+        for d in range(4):
+            count = contributions[d]
+            if not count:
+                continue
+            if NEIGH2[target][d] == start and start != CENTER:
+                continue                    # the origin was the support; now empty
+            total += count
+        return total
+
+    # -- win test ------------------------------------------------------
+    #
+    # A move only wins now if it lands on one of the king's four neighbours
+    # (attacker) or walks the king onto an edge / drops the last-but-one attacker
+    # (defender).  Everything else is rejected with one comparison, so the win
+    # stage stays cheaper than the capture stage it precedes.
+
+    def _king_capture(self, mv):
+        """Exact: does landing on ``mv[1]`` capture the king this move?"""
+        start, target = mv
+        engine = self.engine
+        board = engine.board
+        king_sq = engine.king_sq
+        if king_sq < 0 or board[start] != ATTACKER:
+            return False
+        for d in range(4):
+            if NEIGH[target][d] != king_sq:
+                continue
+            if NEAR_CASTLE[king_sq]:
+                count = 0
+                for nd in NEIGH[king_sq]:
+                    if nd < 0:
+                        continue
+                    if nd == target:
+                        count += 1                  # the mover lands here
+                    elif nd == start:
+                        if start == CENTER:         # vacated castle -> 'X'
+                            count += 1
+                    elif board[nd] == ATTACKER or board[nd] == CASTLE:
+                        count += 1
+                return count >= 4
+            support = NEIGH2[target][d]
+            if support < 0 or support == start:
+                return False                        # support vacated by this move
+            return board[support] == ATTACKER
+        return False
+
+    # -- staged generation ---------------------------------------------
+
+    def __iter__(self):
+        return self._generate()
+
+    def _timed_sort(self, scored):
+        started = perf_counter()
+        scored.sort(key=lambda item: -item[0])
+        self.stats['sorts'] += 1
+        self.stats['sort_seconds'] += perf_counter() - started
+        return scored
+
+    def _generate(self):
+        if self.tt_move is not None and self._take(self.tt_move):
+            yield self.tt_move
+
+        moves = self._prepare()
+        if not moves:
+            return
+
+        board = self.engine.board
+        engine = self.engine
+        king_sq = engine.king_sq
+        if self.side and king_sq >= 0:
+            king_neighbours = frozenset(n for n in NEIGH[king_sq] if n >= 0)
+        else:
+            king_neighbours = frozenset()
+        last_attacker = engine.a_count == 2
+
+        for mv in moves:
+            if self._seen[mv[0] * N_SQUARES + mv[1]]:
+                continue
+            if self.side:
+                if mv[1] not in king_neighbours or not self._king_capture(mv):
+                    continue
+            else:
+                piece = board[mv[0]]
+                if piece == KING:
+                    if not EDGE[mv[1]]:
+                        continue
+                elif piece == DEFENDER:
+                    # dropping the attackers to one is a defender win
+                    if not last_attacker or not self.capture_gain(mv):
+                        continue
+                else:
+                    continue
+            if self._take(mv):
+                yield mv
+
+        captures = []
+        for mv in moves:
+            if self._seen[mv[0] * N_SQUARES + mv[1]]:
+                continue
+            gain = self.capture_gain(mv)
+            if gain:
+                captures.append((gain, mv))
+        if captures:
+            self._timed_sort(captures)
+        for _gain, mv in captures:
+            if self._take(mv):
+                yield mv
+
+        for killer in self.killers:
+            if killer is not None and killer in self._legal and self._take(killer):
+                yield killer
+
+        ks = engine.king_sq
+        krow = ROWS[ks] if ks >= 0 else -1
+        kcol = COLS[ks] if ks >= 0 else -1
+        history = self.history
+        quiet = []
+        for mv in moves:
+            if self._seen[mv[0] * N_SQUARES + mv[1]]:
+                continue
+            start, target = mv
+            pri = 0
+            if history is not None:
+                pri += history[start * N_SQUARES + target]
+            if ks >= 0:
+                if board[start] == KING:
+                    pri += 25 * (EDGE_DIST[ks] - EDGE_DIST[target])
+                    if EDGE_DIST[target] == 1:
+                        pri += 100
+                else:
+                    before = abs(ROWS[start] - krow) + abs(COLS[start] - kcol)
+                    after = abs(ROWS[target] - krow) + abs(COLS[target] - kcol)
+                    pri += 5 * (before - after)
+            quiet.append((pri, mv))
+        if quiet:
+            self._timed_sort(quiet)
+        for _pri, mv in quiet:
+            if self._take(mv):
+                yield mv
 
 
 # ---------------------------------------------------------------
@@ -1004,6 +1485,26 @@ def _is_opening_reply(codes):
 # Alpha-beta search
 # ---------------------------------------------------------------
 
+def _root_bound(value, alpha_before, beta):
+    """Classify a root candidate by the window it was actually searched with.
+
+    The root searches its first move with ``(-INF, INF)``.  Every later move is
+    searched with ``(-INF, -alpha)`` - or, with PVS, first with a zero window and
+    then with ``(-INF, -alpha)`` once the probe failed high, which is the child
+    window ``(alpha_before, beta)``.  A value that fails low is only an upper
+    bound on the true value: it must never be reported as an EXACT score, or
+    pruning artifacts look like real ties.  With a full-width root beta a
+    fail-high cannot occur, so ``LOWER`` is unreachable here, but it is still
+    produced by the same three-way rule so the label is a property of the window
+    rather than a special case.
+    """
+    if value <= alpha_before:
+        return 'UPPER'
+    if value >= beta:
+        return 'LOWER'
+    return 'EXACT'
+
+
 class SearchTimeout(Exception):
     pass
 
@@ -1017,13 +1518,14 @@ class AlphaBetaSearch:
 
     The referee ends the game on the first repeated position, so a value depends
     on the position *and* on the set of positions already visited (game history
-    plus the current path): any descendant may repeat one of them.  Transposition
-    keys therefore mix the position key with a digest of exactly that set, and a
-    value is only ever read back under the same context, which keeps cached
-    scores exact instead of context-free.
+    plus the current path): any descendant may repeat one of them.  A table entry
+    therefore carries the position key and the set digest as two separate
+    full-width values and both must match on a probe; folding them into one XOR
+    is not injective and would let a score or a move leak across contexts.
     """
 
-    def __init__(self, engine, deadline, tt=None):
+    def __init__(self, engine, deadline, tt=None, use_picker=True, use_pvs=False,
+                 use_tt=True):
         self.engine = engine
         self.deadline = deadline
         self.tt = tt if tt is not None else TranspositionTable()
@@ -1035,6 +1537,23 @@ class AlphaBetaSearch:
         # Killers are per search (a ply index), history is per search and side.
         self.killers = [[None, None] for _ in range(MAX_PLY)]
         self.history = ([0] * HISTORY_KEYS, [0] * HISTORY_KEYS)
+        # Stage 2 switches.  ``use_picker`` off restores the Stage 1 ordering so
+        # the two code paths can be compared on the same position and depth;
+        # ``use_tt`` off gives the fixed-depth oracle used by profile_v4.
+        self.use_picker = bool(use_picker)
+        self.use_pvs = bool(use_pvs)
+        self.use_tt = bool(use_tt)
+        # Absolute time points, computed once from the move's start.
+        self.soft_deadline = deadline
+        self.hard_deadline = deadline
+        self.root_side = None
+        self.depth_stats = []
+        self.stop_reason = 'max_depth'
+        self.partial_depth_nodes = 0
+        self.picker_stats = {
+            'prepares': 0, 'sorts': 0, 'sort_seconds': 0.0,
+            'gain_queries': 0, 'gain_cache_hits': 0, 'pick_nodes': 0,
+        }
 
     def _remember_cutoff(self, mv, side, depth, ply):
         if ply < MAX_PLY:
@@ -1082,45 +1601,73 @@ class AlphaBetaSearch:
             value = engine.evaluate()
             return value if side else -value
 
-        tt_key = key ^ self.context
         alpha_orig = alpha
         tt_move = None
-        entry = self.tt.probe(tt_key)
-        if entry is not None:
-            entry_depth, entry_flag, entry_score, entry_move = entry
-            tt_move = entry_move
-            if entry_depth >= depth:
-                score = _tt_probe_score(entry_score, ply)
-                if entry_flag == TT_EXACT:
-                    return score
-                if entry_flag == TT_LOWER:
-                    if score >= beta:
+        if self.use_tt:
+            entry = self.tt.probe(key, self.context)
+            if entry is not None and entry[3] is not None and not move_is_legal(
+                    engine, side, entry[3]):
+                # A digest collision slipped past the pair check: the entry does
+                # not belong to this position, so neither its move nor its score
+                # may be used.  This is the "validate the TT move before make"
+                # point; nothing else in the search plays a non-generated move.
+                entry = None
+            if entry is not None:
+                entry_depth, entry_flag, entry_score, entry_move = entry
+                tt_move = entry_move
+                if entry_depth >= depth:
+                    score = _tt_probe_score(entry_score, ply)
+                    if entry_flag == TT_EXACT:
                         return score
-                elif score <= alpha:
-                    return score
-
-        moves = engine.gen_moves(side)
-        if not moves:
-            return 0                            # referee: no legal move -> draw
+                    if entry_flag == TT_LOWER:
+                        if score >= beta:
+                            return score
+                    elif score <= alpha:
+                        return score
 
         hist = self.history[0 if side else 1]
         killers = self.killers[ply] if ply < MAX_PLY else (None, None)
-        moves = order_moves(engine, moves, side, ply, tt_move, killers, hist)
+        if self.use_picker:
+            # The picker generates the move list itself (exactly once), so no
+            # list is built here: a TT cutoff above never pays for generation.
+            self.picker_stats['pick_nodes'] += 1
+            moves_iter = MovePicker(engine, side, tt_move, killers, hist,
+                                    self.picker_stats)
+        else:
+            moves = engine.gen_moves(side)
+            if not moves:
+                return 0                        # referee: no legal move -> draw
+            moves_iter = order_moves(engine, moves, side, ply, tt_move, killers, hist)
 
         make = engine.make
         unmake = engine.unmake
         best = -INF
         best_move = None
+        searched = 0
+        pvs = self.use_pvs and depth >= PVS_MIN_DEPTH
         self.path.add(key)
         self.context ^= key                     # descendants see this position above
         try:
-            for mv in moves:
+            first = True
+            for mv in moves_iter:
                 make(mv)
                 captured = engine.undo[-1][3]       # exact, from the undo record
                 try:
-                    value = -self._negamax(depth - 1, -beta, -alpha, not side, ply + 1)
+                    if first or not pvs:
+                        value = -self._negamax(depth - 1, -beta, -alpha,
+                                               not side, ply + 1)
+                    else:
+                        # PVS: the zero window only proves "not better than
+                        # alpha"; a fail-high pays for the real window re-search.
+                        value = -self._negamax(depth - 1, -alpha - 1, -alpha,
+                                               not side, ply + 1)
+                        if alpha < value < beta:
+                            value = -self._negamax(depth - 1, -beta, -alpha,
+                                                   not side, ply + 1)
                 finally:
                     unmake()
+                first = False
+                searched += 1
                 if value > best:
                     best = value
                     best_move = mv
@@ -1135,26 +1682,89 @@ class AlphaBetaSearch:
             self.context ^= key
             self.path.discard(key)
 
+        if not searched:
+            return 0                            # referee: no legal move -> draw
+
         flag = TT_EXACT
         if best <= alpha_orig:
             flag = TT_UPPER
         elif best >= beta:
             flag = TT_LOWER
-        self.tt.store(tt_key, depth, flag, _tt_store_score(best, ply), best_move)
+        if self.use_tt:
+            self.tt.store(key, self.context, depth, flag,
+                          _tt_store_score(best, ply), best_move)
         return best
 
-    def run(self, side, history_keys, max_depth):
-        """Return ``(best_move, score, completed_depth, scored_root_moves)``."""
+    def _next_depth_deadline(self, now):
+        """Predict the next depth; ``None`` means "do not start it".
+
+        The prediction uses the last completed depth only: its wall time times
+        the observed node growth (clamped to the textbook 1.8..4.5 band), measured
+        against the soft deadline.  The hard deadline is borrowed only when the
+        last iteration changed the best move or the score dropped a lot, so a
+        shock (a lost piece, a forced mate) still gets searched.
+        """
+        if not self.depth_stats:
+            return self.soft_deadline
+        last = self.depth_stats[-1]
+        previous = self.depth_stats[-2] if len(self.depth_stats) > 1 else None
+        growth = 4.5
+        if previous is not None and previous['nodes'] > 0:
+            growth = last['nodes'] / float(previous['nodes'])
+            if growth < 1.8:
+                growth = 1.8
+            elif growth > 4.5:
+                growth = 4.5
+        estimate = last['seconds'] * growth
+        if now + estimate <= self.soft_deadline:
+            return self.soft_deadline
+        borrowed = bool(last['best_changed'])
+        if (not borrowed and previous is not None
+                and previous['score'] is not None and last['score'] is not None
+                and last['score'] < previous['score'] - BORROW_SCORE_DROP):
+            borrowed = True
+        if borrowed and now + estimate <= self.hard_deadline:
+            return self.hard_deadline
+        return None
+
+    def run(self, side, history_keys, max_depth, soft_deadline=None,
+            hard_deadline=None):
+        """Return ``(best_move, score, completed_depth, scored_root_moves)``.
+
+        ``scored_root_moves`` holds ``(value, move, bound, depth)`` and is only
+        ever replaced after an iteration completes, so the telemetry and
+        ``completed_depth`` always describe the same search.  See
+        ``_root_bound`` for the EXACT / UPPER / LOWER rule.
+
+        ``soft_deadline`` / ``hard_deadline`` are absolute time points: the
+        caller derives them once from the move's start.  A depth is only started
+        when it is predicted to fit before the soft deadline; the hard deadline
+        is borrowed only for an unstable best move, and a timeout keeps the last
+        completed depth.
+        """
         engine = self.engine
         history = set(history_keys)
         root_key = engine.key(side)
+        root_beta = INF
         self.aborted = False
+        self.stop_reason = 'max_depth'
+        self.depth_stats = []
+        self.partial_depth_nodes = 0
+        if soft_deadline is None:
+            soft_deadline = self.deadline
+        if hard_deadline is None or hard_deadline < soft_deadline:
+            hard_deadline = soft_deadline
+        self.soft_deadline = soft_deadline
+        self.hard_deadline = hard_deadline
+        self.root_side = side
 
         # The root's own context is the real game history; the root position is
         # only added on top once its children are searched.
         self.context = _context_digest(history)
-        root_entry = self.tt.probe(root_key ^ self.context)     # ordering hint only
-        root_move = root_entry[3] if root_entry is not None else None
+        root_move = None
+        if self.use_tt:
+            root_entry = self.tt.probe(root_key, self.context)   # ordering hint only
+            root_move = root_entry[3] if root_entry is not None else None
 
         self.path = set(history)
         self.path.add(root_key)
@@ -1166,29 +1776,57 @@ class AlphaBetaSearch:
         best_score = None
         depth_done = 0
         best_scored = []
+        previous_best = None
         make = engine.make
         unmake = engine.unmake
+        root_pvs = self.use_pvs
 
         for depth in range(1, max_depth + 1):
-            # Never start a new iteration with the clock already gone: what is
-            # kept is the last completed depth, and a partial iteration is
-            # discarded below.  This boundary check also makes the decision
-            # independent of where the in-node node counter would fire.
-            if perf_counter() >= self.deadline:
-                self.aborted = True
-                break
+            now = perf_counter()
+            if depth == 1:
+                # At least one layer is searched if any hard budget is left; the
+                # node counter below still aborts it cleanly if the clock dies.
+                if now >= hard_deadline:
+                    self.aborted = True
+                    self.stop_reason = 'hard_timeout'
+                    break
+                self.deadline = hard_deadline
+            else:
+                limit = self._next_depth_deadline(now)
+                if limit is None:
+                    self.stop_reason = 'soft_timeout'
+                    break
+                self.deadline = limit
+
+            iteration_started = now
+            iteration_nodes = self.nodes
+            sorts_before = self.picker_stats['sorts']
+            picker_seconds_before = self.picker_stats['sort_seconds']
             scored = []
             alpha = -INF
             local_best = None
             local_best_score = -INF
             try:
+                index = 0
                 for mv in moves:
+                    alpha_before = alpha
                     make(mv)
                     try:
-                        value = -self._negamax(depth - 1, -INF, -alpha, not side, 1)
+                        if root_pvs and index and depth >= PVS_MIN_DEPTH:
+                            value = -self._negamax(depth - 1, -alpha - 1, -alpha,
+                                                   not side, 1)
+                            if alpha < value < root_beta:
+                                # the narrow probe failed high: only this wider
+                                # search may claim an EXACT root candidate
+                                value = -self._negamax(depth - 1, -root_beta, -alpha,
+                                                       not side, 1)
+                        else:
+                            value = -self._negamax(depth - 1, -root_beta, -alpha,
+                                                   not side, 1)
                     finally:
                         unmake()
-                    scored.append((value, mv))
+                    index += 1
+                    scored.append((value, mv, _root_bound(value, alpha_before, root_beta), depth))
                     if value > local_best_score:
                         local_best_score = value
                         local_best = mv
@@ -1196,21 +1834,89 @@ class AlphaBetaSearch:
                         alpha = value
             except SearchTimeout:
                 self.aborted = True
+                self.partial_depth_nodes = self.nodes - iteration_nodes
+                self.stop_reason = ('hard_timeout' if self.deadline >= hard_deadline
+                                    else 'soft_timeout')
                 break
             best_score = local_best_score
             best_move = local_best
             depth_done = depth
             scored.sort(key=lambda item: -item[0])
             best_scored = scored
-            moves = [mv for _value, mv in scored]
+            moves = [mv for _value, mv, _bound, _depth in scored]
+            self.depth_stats.append({
+                'depth': depth,
+                'seconds': perf_counter() - iteration_started,
+                'nodes': self.nodes - iteration_nodes,
+                'best_move': _flat_move(*local_best) if local_best is not None else None,
+                'best_changed': local_best != previous_best,
+                'score': local_best_score,
+                'sorts': self.picker_stats['sorts'] - sorts_before,
+                'picker_seconds': (self.picker_stats['sort_seconds']
+                                   - picker_seconds_before),
+            })
+            previous_best = local_best
             if best_score >= MATE_BOUND or best_score <= -MATE_BOUND:
+                self.stop_reason = 'mate_found'
                 break
         return best_move, best_score, depth_done, best_scored
+
+
+    def research_root_move(self, move, depth, alpha, beta, deadline):
+        """One bounded re-search of a root move with an explicit window.
+
+        ``bound`` is decided by the window actually used, exactly like a root
+        candidate inside :meth:`run`.  A timeout propagates as ``SearchTimeout``:
+        the engine is left untouched (the move is unmade in ``finally`` and
+        ``_negamax`` restores its own path/context), and nothing is stored for a
+        node that did not finish, so the caller can keep the completed layer.
+        """
+        engine = self.engine
+        if self.root_side is None:
+            raise RuntimeError('research_root_move() requires a completed run()')
+        self.deadline = deadline
+        engine.make(move)
+        try:
+            value = -self._negamax(depth - 1, -beta, -alpha, not self.root_side, 1)
+        finally:
+            engine.unmake()
+        return value, _root_bound(value, alpha, beta)
 
 
 # ---------------------------------------------------------------
 # Player (public interface used by the course referee)
 # ---------------------------------------------------------------
+
+def _opening_move_list(opening):
+    """Normalise an opening payload into ``[(from_square, to_square), ...]``.
+
+    Accepts the arena's dict (``{"moves": ...}``) or a bare move list, and both
+    the referee's ``[[r, c], [r, c]]`` form and a flat ``[sr, sc, er, ec]``.
+    """
+    if opening is None:
+        return []
+    if isinstance(opening, dict):
+        raw = opening.get('moves')
+        if raw is None:
+            return []
+    else:
+        raw = opening
+    return [_square_move(move) for move in raw]
+
+
+def _square_move(move):
+    """One move as ``(from_square, to_square)``; raises ``ValueError`` otherwise."""
+    if not isinstance(move, (list, tuple)):
+        raise ValueError('invalid move: %r' % (move,))
+    if len(move) == 4 and all(type(value) is int for value in move):
+        return (move[0] * BOARD_SIZE + move[1], move[2] * BOARD_SIZE + move[3])
+    if len(move) == 2:
+        start, end = move
+        if len(start) != 2 or len(end) != 2:
+            raise ValueError('invalid move: %r' % (move,))
+        return (start[0] * BOARD_SIZE + start[1], end[0] * BOARD_SIZE + end[1])
+    raise ValueError('invalid move: %r' % (move,))
+
 
 class Player:
     """Tablut player for both roles.
@@ -1222,7 +1928,7 @@ class Player:
     """
 
     TOTAL_BUDGET = 60.0
-    SAFETY_MARGIN = 6.0
+    SAFETY_MARGIN = 12.0
     MAX_MOVE_BUDGET = 2.5
     MAX_DEPTH = 8
     EST_MOVES_PER_SIDE = 80.0       # planning horizon: supports 150+ ply games
@@ -1232,14 +1938,44 @@ class Player:
     MIN_SEARCH_BUDGET = 0.008
     SAFETY_EXTRA = 0.010         # slice reserved for the 1-ply safety filter
     TACTICAL_SLICE = 0.006       # bound for the immediate-win scan
+    DEFAULT_SEED = 0x5EED2026    # deterministic private stream, never the global one
+    USE_MOVE_PICKER = True       # Stage 2 staged ordering; off restores Stage 1
+    USE_PVS = False              # plain alpha-beta by default; PVS is an A/B switch
+    # Stage 3 switches.  All three off means the play is exactly Stage 2's.
+    USE_ROOT_SAMPLING = True
+    USE_ATTACKER_PHASE_EVAL = False
+    USE_DEFENDER_PHASE_EVAL = False
 
     def __init__(self, total_budget=None, safety_margin=None, max_move_budget=None,
-                 max_depth=None):
+                 max_depth=None, use_picker=None, use_pvs=None,
+                 use_root_sampling=None, use_attacker_eval=None,
+                 use_defender_eval=None):
         self.total_budget = float(self.TOTAL_BUDGET if total_budget is None else total_budget)
         self.safety_margin = float(self.SAFETY_MARGIN if safety_margin is None else safety_margin)
         self.max_move_budget = float(self.MAX_MOVE_BUDGET if max_move_budget is None
                                      else max_move_budget)
         self.max_depth = int(self.MAX_DEPTH if max_depth is None else max_depth)
+        self.use_picker = bool(self.USE_MOVE_PICKER if use_picker is None else use_picker)
+        self.use_pvs = bool(self.USE_PVS if use_pvs is None else use_pvs)
+        self.use_root_sampling = bool(
+            self.USE_ROOT_SAMPLING if use_root_sampling is None else use_root_sampling)
+        self.use_attacker_eval = bool(
+            self.USE_ATTACKER_PHASE_EVAL if use_attacker_eval is None else use_attacker_eval)
+        self.use_defender_eval = bool(
+            self.USE_DEFENDER_PHASE_EVAL if use_defender_eval is None else use_defender_eval)
+        self.sample_delta = int(SAMPLE_DELTA)
+        self.sample_research = int(SAMPLE_RESEARCH)
+        self.sample_temperature = float(SAMPLE_TEMPERATURE)
+        self.sample_pool_max = int(SAMPLE_POOL_MAX)
+        self.sample_min_depth = int(SAMPLE_MIN_DEPTH)
+        self.sample_max_ply = int(SAMPLE_MAX_PLY)
+        self.sample_min_pool_seconds = float(SAMPLE_MIN_POOL_SECONDS)
+        self.sample_two_ply_width = int(SAMPLE_TWO_PLY_WIDTH)
+        self.sample_two_ply_drop = int(SAMPLE_TWO_PLY_DROP)
+        self.balance_positional_limit = int(BALANCE_POSITIONAL_LIMIT)
+        self.lead_positional_limit = int(LEAD_POSITIONAL_LIMIT)
+        self.soft_deadline_share = float(SOFT_DEADLINE_SHARE)
+        self.hard_deadline_share = float(HARD_DEADLINE_SHARE)
         self.est_moves_per_side = float(self.EST_MOVES_PER_SIDE)
         self.max_pool_share = float(self.MAX_POOL_SHARE)
         self.opening_moves = int(self.OPENING_MOVES)
@@ -1252,6 +1988,9 @@ class Player:
         self._last_board = None
         self._tt = TranspositionTable()
         self._resets = 0
+        self._opening_plies = 0
+        self.seed = self.DEFAULT_SEED
+        self._rng = _random.Random(self.seed)
         self._start_new_game()
 
     # -- bookkeeping --------------------------------------------------
@@ -1268,6 +2007,7 @@ class Player:
         self._spent = {True: 0.0, False: 0.0}
         self._moves = {True: 0, False: 0}
         self._last_board = None
+        self._opening_plies = 0
         self._history = {True: {START_KEY_ATTACKER}, False: {START_KEY_ATTACKER}}
         self._tt.clear()
         self._resets += 1
@@ -1324,9 +2064,239 @@ class Player:
         pool = self.usable_budget - spent
         return pool if pool > 0.0 else 0.0
 
+    # -- Stage 3: bounded root sampling --------------------------------
+
+    def _game_ply(self, side):
+        """1-based ply of the move being chosen; the opening prefix counts.
+
+        The referee hands us only a board, so the ply is reconstructed: every
+        accepted move advances it by one, and an opening replayed by the arena
+        is added from ``load_opening_history``.  A self-play instance keeps one
+        counter per role, which keeps this exact for alternating play.
+        """
+        # V4-plyfix: the side that continues after the prefix is the side that did
+        # not move last.  Even prefixes end on a defender move (attacker first),
+        # odd prefixes end on an attacker move (defender first).
+        attacker_moves_first = (self._opening_plies % 2 == 0)
+        is_first_mover = (side == attacker_moves_first)
+        offset = 1 if is_first_mover else 2
+        return self._opening_plies + 2 * self._moves[side] + offset
+
+    def _repeats_now(self, engine, side, move):
+        """True if this move lands on a position the referee has already seen."""
+        engine.make(move)
+        try:
+            return engine.key(not side) in self._history[side]
+        finally:
+            engine.unmake()
+
+    def _safe_candidate(self, engine, side, move, deadline):
+        """1-ply exact + 2-ply bounded safety; ``None`` means "not finished"."""
+        verdict = is_instant_loss(engine, move, side, deadline, self._history[side])
+        if verdict is None:
+            return None
+        if verdict:
+            return False
+        return self._safe_two_ply(engine, side, move, deadline)
+
+    def _safe_two_ply(self, engine, side, move, deadline):
+        """Our move must not allow a reply that wins or swings the position.
+
+        The 1-ply check already proves the opponent cannot win on their reply.
+        This second ply inspects only the most forcing replies (bounded width):
+        after such a reply the static value must not collapse by more than
+        ``sample_two_ply_drop``.  It is a bounded "no disaster" filter, not a
+        proof, and it never changes move legality - only eligibility to be
+        sampled.
+        """
+        make = engine.make
+        unmake = engine.unmake
+        make(move)
+        try:
+            if engine.quick_result() is not None:
+                return True
+            board = engine.board
+            before = engine.evaluate()
+            if not side:
+                before = -before
+            replies = engine.gen_moves(not side)
+            if len(replies) > self.sample_two_ply_width:
+                replies.sort(key=lambda reply: -_capture_potential(
+                    board, reply[1], board[reply[0]]))
+                replies = replies[:self.sample_two_ply_width]
+            for reply in replies:
+                if perf_counter() >= deadline:
+                    return None
+                make(reply)
+                try:
+                    if engine.quick_result() is not None:
+                        continue            # decided by the 1-ply check already
+                    after = engine.evaluate()
+                    if not side:
+                        after = -after
+                    if after < before - self.sample_two_ply_drop:
+                        return False
+                finally:
+                    unmake()
+            if perf_counter() >= deadline:
+                return None
+            return True
+        finally:
+            unmake()
+
+    def _maybe_sample(self, engine, side, search, scored, depth_done, best_score,
+                      best_move, sample_deadline):
+        """Bounded root sampling; returns ``(move or None, telemetry)``.
+
+        ``None`` means "keep the search's move".  Every gate is reported with a
+        reason so the record shows why a position was or was not sampled.
+        """
+        info = {
+            'enabled': bool(self.use_root_sampling),
+            'applied': False, 'reason': None,
+            'game_ply': self._game_ply(side),
+            'depth': depth_done,
+            'pool_seconds': round(self._pool_remaining(side), 3),
+            'delta': self.sample_delta,
+            'positional': None, 'leading': False,
+            'researched': [], 'pool': [], 'checks_complete': False,
+            'sample_pool': [], 'chosen': None,
+        }
+        if not self.use_root_sampling:
+            info['reason'] = 'disabled'
+            return None, info
+        if depth_done < self.sample_min_depth:
+            info['reason'] = 'shallow'
+            return None, info
+        if best_score is None or best_move is None:
+            info['reason'] = 'no_score'
+            return None, info
+        if abs(best_score) >= MATE_BOUND:
+            info['reason'] = 'mate'
+            return None, info
+        if info['game_ply'] > self.sample_max_ply:
+            info['reason'] = 'late'
+            return None, info
+        if info['pool_seconds'] < self.sample_min_pool_seconds:
+            info['reason'] = 'pool'
+            return None, info
+        if perf_counter() >= sample_deadline:
+            info['reason'] = 'no_time'
+            return None, info
+
+        # Balance is judged on the *positional* part of the score: the raw score
+        # carries the material base, so an absolute threshold
+        # would call every opening position "leading" or "unbalanced".
+        material = PA_WEIGHT * engine.a_count - PD_WEIGHT * engine.d_count
+        positional = best_score - (material if side else -material)
+        info['positional'] = int(positional)
+        if abs(positional) > self.balance_positional_limit:
+            info['reason'] = 'unbalanced'
+            return None, info
+        leading = positional > self.lead_positional_limit
+        info['leading'] = bool(leading)
+
+        delta = self.sample_delta
+        best_value = scored[0][0]
+        # Only the same completed layer counts, and only candidates whose reported
+        # value is still inside the band (a UPPER report is an upper bound, so a
+        # smaller report can only be further outside).
+        band = []
+        for value, move, bound, candidate_depth in scored:
+            if candidate_depth != depth_done:
+                continue
+            if value < best_value - delta:
+                break
+            band.append((value, move, bound))
+
+        exact = {best_move: best_value}
+        researched = []
+        budget = self.sample_research
+        for value, move, bound in band:
+            if move == best_move:
+                continue
+            if bound == 'EXACT':
+                # Already an exact value at this depth (it raised alpha when it
+                # was searched), so it needs no re-search - only the band filter.
+                exact[move] = value
+                continue
+            if bound != 'UPPER':
+                continue
+            if budget <= 0 or perf_counter() >= sample_deadline:
+                continue        # no re-search left; exact candidates above still count
+            budget -= 1
+            # A UPPER candidate was searched with alpha == the running best, so a
+            # genuine tie is exactly the case that gets cut off.  This window puts
+            # alpha one point below the band, which turns such a tie into EXACT,
+            # and beta one point above the best, which keeps a fail-high visible.
+            alpha = best_value - delta - 1
+            beta = best_value + 1
+            try:
+                new_value, new_bound = search.research_root_move(
+                    move, depth_done, alpha, beta, sample_deadline)
+            except SearchTimeout:
+                info['researched'] = researched
+                info['reason'] = 'research_timeout'
+                return None, info
+            researched.append({'move': _flat_move(*move), 'window': [alpha, beta],
+                               'value': int(new_value), 'bound': new_bound})
+            if new_bound == 'EXACT' and best_value - new_value <= delta:
+                exact[move] = new_value
+            elif new_bound == 'LOWER':
+                # Defensive: a completed layer cannot be beaten by a candidate it
+                # already searched; do not sample and say so.
+                info['researched'] = researched
+                info['reason'] = 'research_raised_best'
+                return None, info
+        info['researched'] = researched
+
+        pool = []
+        checks_complete = True
+        for move, value in exact.items():
+            verdict = self._safe_candidate(engine, side, move, sample_deadline)
+            if verdict is None:
+                checks_complete = False
+                break
+            entry = {'move': _flat_move(*move), 'score': int(value),
+                     'safe': bool(verdict)}
+            if not verdict:
+                info['pool'].append(entry)
+                continue
+            if leading and self._repeats_now(engine, side, move):
+                entry['repeat'] = True
+                info['pool'].append(entry)
+                continue
+            info['pool'].append(entry)
+            pool.append((value, move))
+        info['checks_complete'] = checks_complete
+        if not checks_complete:
+            info['reason'] = 'check_timeout'
+            return None, info
+        if not any(move == best_move for _value, move in pool):
+            info['reason'] = 'best_unsafe'
+            return None, info
+        if len(pool) <= 1:
+            info['reason'] = 'single_candidate'
+            return None, info
+
+        pool.sort(key=lambda item: -item[0])
+        pool = pool[:self.sample_pool_max]
+        weights = [math.exp((value - best_value) / self.sample_temperature)
+                   for value, _move in pool]
+        chosen = self._rng.choices([move for _value, move in pool],
+                                   weights=weights, k=1)[0]
+        info['sample_pool'] = [
+            {'move': _flat_move(*move), 'score': int(value),
+             'weight': round(weight, 6)}
+            for (value, move), weight in zip(pool, weights)]
+        info['chosen'] = _flat_move(*chosen)
+        info['reason'] = 'sampled'
+        return chosen, info
+
     # -- move selection -----------------------------------------------
 
-    def _choose(self, engine, side, moves, legal, deadline, alloc, safety_deadline):
+    def _choose(self, engine, side, moves, legal, deadline, alloc, safety_deadline,
+                start):
         """Pick a move; never raises for ordinary search problems."""
         spec = {
             'algorithm': 'Alpha-Beta',
@@ -1360,7 +2330,8 @@ class Player:
             spec['completed_depth'] = 1
             spec['nodes'] = scanned
             spec['score'] = MATE - 1
-            spec['candidates'] = [{'move': _flat_move(*win), 'score': MATE - 1}]
+            spec['candidates'] = [{'move': _flat_move(*win), 'score': MATE - 1,
+                                   'bound': 'EXACT', 'depth': 1}]
             spec['tactical'] = 'immediate_win'
             spec['time_control']['pool_seconds'] = self._pool_remaining(side)
             return win, spec
@@ -1379,14 +2350,42 @@ class Player:
         #    deeper partial one.  The table is opened for this move only: the
         #    repetition history grew since the previous move, so older scores
         #    are not valid any more.
+        #
+        #    Time base: everything is an absolute time point derived once from
+        #    ``start``.  The soft deadline is where a *new* depth may begin; the
+        #    hard deadline is the most this move may ever use and is capped by
+        #    the whole-game pool that is still left.
         ordered = order_moves(engine, moves, side)
         self._tt.new_search()
-        search = AlphaBetaSearch(engine, deadline, self._tt)
-        best, score, depth_done, scored = search.run(side, self._history[side],
-                                                     self.max_depth)
+        soft_deadline = start + alloc * self.soft_deadline_share
+        pool_left = self._pool_remaining(side)
+        hard_deadline = start + min(pool_left, alloc * self.hard_deadline_share)
+        if hard_deadline < soft_deadline:
+            hard_deadline = soft_deadline
+        search = AlphaBetaSearch(engine, hard_deadline, self._tt,
+                                 use_picker=self.use_picker, use_pvs=self.use_pvs)
+        best, score, depth_done, scored = search.run(
+            side, self._history[side], self.max_depth, soft_deadline, hard_deadline)
         spec['completed_depth'] = depth_done
         spec['nodes'] = search.nodes
         spec['score'] = score
+        spec['stop_reason'] = search.stop_reason
+        spec['partial_depth_nodes'] = search.partial_depth_nodes
+        spec['depth_stats'] = [dict(entry) for entry in search.depth_stats]
+        spec['pvs'] = search.use_pvs
+        picker = search.picker_stats
+        seconds_per_node = (picker['sort_seconds'] / search.nodes
+                            if search.nodes else 0.0)
+        spec['move_picker'] = {
+            'enabled': search.use_picker,
+            'prepares': picker['prepares'],
+            'sorts': picker['sorts'],
+            'sort_seconds': round(picker['sort_seconds'], 6),
+            'gain_queries': picker['gain_queries'],
+            'gain_cache_hits': picker['gain_cache_hits'],
+            'pick_nodes': picker['pick_nodes'],
+            'sort_seconds_per_node': round(seconds_per_node, 9),
+        }
         spec['search'] = {
             'nodes': search.nodes,
             'cutoffs': search.cutoffs,
@@ -1394,12 +2393,44 @@ class Player:
             'tt_stores': self._tt.stores,
             'tt_hits': self._tt.hits,
             'tt_generation': self._tt.generation,
+            'tt_enabled': search.use_tt,
+            'picker': dict(spec['move_picker']),
+            'pvs': search.use_pvs,
         }
+        spec['time_control'].update({
+            'soft_deadline_seconds': round(soft_deadline - start, 6),
+            'hard_deadline_seconds': round(hard_deadline - start, 6),
+            'pool_seconds': round(self._pool_remaining(side), 6),
+        })
         candidates = []
-        for value, mv in scored[:5]:
+        for value, mv, bound, candidate_depth in scored[:5]:
             candidates.append({'move': _flat_move(*mv),
-                               'score': None if value is None else int(value)})
+                               'score': None if value is None else int(value),
+                               'bound': bound,
+                               'depth': candidate_depth})
         spec['candidates'] = candidates
+
+        # 3b. Stage 3 bounded sampling.  It only ever *replaces* the search's move
+        #     with another exactly-scored, tactically checked candidate, and it
+        #     shares the move's safety budget (``safety_deadline`` is capped by the
+        #     remaining whole-game pool).
+        spec['eval_flags'] = {'attacker': self.use_attacker_eval,
+                              'defender': self.use_defender_eval}
+        nodes_before_sampling = search.nodes
+        try:
+            sampled, sampling = self._maybe_sample(
+                engine, side, search, scored, depth_done, score, best,
+                safety_deadline)
+        except Exception as err:                # noqa: BLE001 - keep it visible
+            sampled = None
+            sampling = {'enabled': bool(self.use_root_sampling), 'applied': False,
+                        'reason': 'sampling_exception',
+                        'error': '%s: %s' % (type(err).__name__, err)}
+        sampling['nodes_used'] = search.nodes - nodes_before_sampling
+        spec['sampling'] = sampling
+        if sampled is not None and sampled in legal:
+            best = sampled
+            spec['sampling']['applied'] = True
 
         # 4. Safety net: never hand the opponent a one-move win when a
         #    quieter move exists.  The search already covers this from
@@ -1407,7 +2438,7 @@ class Player:
         #    the search's own ranking when there is one.  A filter that runs
         #    out of clock proves nothing and changes nothing.
         if depth_done < 2:
-            order_for_safety = [mv for _value, mv in scored] if scored else ordered
+            order_for_safety = [mv for _value, mv, _bound, _depth in scored] if scored else ordered
             safe = first_safe_move(engine, side, order_for_safety, safety_deadline,
                                    self._history[side])
             if safe is not None and safe != best:
@@ -1427,6 +2458,11 @@ class Player:
             spec['fallback_reason'] = spec['fallback_reason'] or 'search_returned_no_move'
         return best, spec
 
+    def _new_engine(self, codes):
+        """Engine carrying this player's evaluation switches (Stage 3 ablation)."""
+        return Engine(codes, eval_attacker=self.use_attacker_eval,
+                      eval_defender=self.use_defender_eval)
+
     def _play(self, board, side):
         start = perf_counter()
         try:
@@ -1443,7 +2479,7 @@ class Player:
             return public
 
         self._sync_game(codes, side)
-        engine = Engine(codes)
+        engine = self._new_engine(codes)
         # The incoming position is a real game position: it belongs in the
         # repetition history with our own side to move, immediately.
         self._history[side].add(engine.key(side))
@@ -1465,7 +2501,7 @@ class Player:
             safety_deadline = start + span
             try:
                 move, spec = self._choose(engine, side, moves, legal, deadline,
-                                          alloc, safety_deadline)
+                                          alloc, safety_deadline, start)
             except Exception as err:            # noqa: BLE001 - keep it visible
                 spec = {'fallback_used': True,
                         'fallback_reason': 'search_exception',
@@ -1473,7 +2509,7 @@ class Player:
                         'exception': '%s: %s' % (type(err).__name__, err)}
                 move = None
             if engine.undo:                      # the search leaked a make()
-                engine = Engine(codes)
+                engine = self._new_engine(codes)
                 self._history[side].add(engine.key(side))
             if move is None or move not in legal:
                 move = moves[0]
@@ -1515,6 +2551,13 @@ class Player:
             'tactical': spec.get('tactical'),
             'time_control': spec.get('time_control', {}),
             'search': spec.get('search'),
+            'stop_reason': spec.get('stop_reason'),
+            'depth_stats': spec.get('depth_stats', []),
+            'partial_depth_nodes': spec.get('partial_depth_nodes', 0),
+            'move_picker': spec.get('move_picker', {}),
+            'pvs': spec.get('pvs', False),
+            'root_sampling': spec.get('sampling'),
+            'eval_flags': spec.get('eval_flags'),
             'side': 'attacker' if side else 'defender',
             'board': rows,
             'chosen_move': chosen,
@@ -1535,6 +2578,57 @@ class Player:
 
     def play_defender(self, board):
         return self._play(board, False)
+
+    # -- optional hooks used by the local multi-opening arena ---------
+    #
+    # Neither hook is required by the course referee: ``Player()`` keeps the
+    # deterministic default, and the referee always starts from the standard
+    # position.  They only make local multi-opening evaluation honest.
+
+    def set_seed(self, seed):
+        """Install this bot's private RNG stream.
+
+        Stage 1 does not sample from it, so move selection is unchanged.  It
+        exists so the arena never has to reseed a module level ``random``, which
+        would tie this bot's stream to whatever the runner replaces.
+        """
+        if isinstance(seed, bool) or not isinstance(seed, int):
+            raise TypeError('seed must be an int')
+        self.seed = int(seed)
+        self._rng = _random.Random(self.seed)
+        return self
+
+    def load_opening_history(self, opening):
+        """Take over the repetition history of an opening played before us.
+
+        The arena replays an opening through the referee and then hands the bot
+        the post-opening board.  Without this hook the bot would only know
+        positions from its own first move on, and a return to a *pre-opening*
+        position would not score as the draw the referee would declare.
+
+        The keys are this bot's own Zobrist, not the referee's (they differ), so
+        the hook takes the move list and derives them here.  Returns the number
+        of positions added.
+        """
+        moves = _opening_move_list(opening)
+        engine = Engine()
+        keys = [engine.key(True)]                 # the standard starting position
+        for index, square_move in enumerate(moves):
+            attacker = index % 2 == 0
+            if square_move not in set(engine.gen_moves(attacker)):
+                raise ValueError('opening move %d is not legal: %r'
+                                 % (index + 1, (square_move,)))
+            engine.make(square_move)
+            keys.append(engine.key(not attacker))
+        # Both roles receive the same set: every key already carries the side to
+        # move, and every one of these positions really occurred in this game.
+        self._history = {True: set(keys), False: set(keys)}
+        # Treat the opening end as "our last board" so _sync_game reads the next
+        # received position as a continuation and cannot drop the history.
+        self._last_board = bytes(engine.board)
+        # Real ply for the sampling gate: the replayed prefix is part of the game.
+        self._opening_plies = len(moves)
+        return len(keys)
 
 
 # ---------------------------------------------------------------

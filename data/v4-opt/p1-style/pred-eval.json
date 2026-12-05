@@ -1,0 +1,5583 @@
+{
+  "schema_version": 1,
+  "tool": "tools/ml/eval_style_prediction.py",
+  "generated_at": "2026-12-04T19:16:42",
+  "ok": true,
+  "inputs": {
+    "held_out": {
+      "path": "D:\\homework\\计算智能\\jc4004\\data\\v4-optimization\\style-held-out.json",
+      "sha256": "406b9f6d88bdecbc8e263c5675edf270d94699079edeebc70cadc879368118f0"
+    },
+    "models": {
+      "balanced|attacker": {
+        "path": "D:\\homework\\计算智能\\jc4004\\data\\v4-optimization\\style\\models\\balanced-attacker.json",
+        "sha256": "b3bbe1074ae1b6c29e21e29d676e461b80387102f53f8e9dd9b2cfb819dc6d3f"
+      },
+      "balanced|defender": {
+        "path": "D:\\homework\\计算智能\\jc4004\\data\\v4-optimization\\style\\models\\balanced-defender.json",
+        "sha256": "815be678c31dc033ae4d408b5a5139360e4de679e5025545ec261cb42dfaf5bc"
+      },
+      "aggressive|attacker": {
+        "path": "D:\\homework\\计算智能\\jc4004\\data\\v4-optimization\\style\\models\\aggressive-attacker.json",
+        "sha256": "0b4161b6ac163692c8c28c9a2d37ed16ce1cb4d0f45139df058831157dc05349"
+      },
+      "aggressive|defender": {
+        "path": "D:\\homework\\计算智能\\jc4004\\data\\v4-optimization\\style\\models\\aggressive-defender.json",
+        "sha256": "85a9a0b996415a9535a66f7426af8676c376a86e0f2b55e2352fa0582073e213"
+      },
+      "conservative|attacker": {
+        "path": "D:\\homework\\计算智能\\jc4004\\data\\v4-optimization\\style\\models\\conservative-attacker.json",
+        "sha256": "2304b6e75b15505fbc29e69adc1a9ec2f07c6d9a0952ac81681ad71f69d8ba77"
+      },
+      "conservative|defender": {
+        "path": "D:\\homework\\计算智能\\jc4004\\data\\v4-optimization\\style\\models\\conservative-defender.json",
+        "sha256": "65fb1c276600c0eb7ac7daed9f24cc763529d957f32a1ae982dbe51646be04e1"
+      }
+    },
+    "openings": {
+      "path": "D:\\homework\\计算智能\\jc4004\\data\\v4-optimization\\held-out-mixed.json",
+      "sha256": "12818ec26096f9f7b6fd6248700fa36690bf414c3f214556711b4946197baaff"
+    },
+    "frozen": {
+      "path": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-search\\TeamXX.py",
+      "sha256": "4a3c481bf423ae538c025ddaceb64cbde3cc2c3df1f229416c96d806985dd945"
+    },
+    "held_out_seed": 228002,
+    "held_out_max_plies": 160
+  },
+  "replay": {
+    "expected_games": 108,
+    "replayed_games": 108,
+    "sampled": false,
+    "stride": 1,
+    "selected_indices": [],
+    "traced_moves": 2541,
+    "traced_moves_expected": 2541,
+    "by_cell": [
+      {
+        "attacker": "aggressive",
+        "defender": "aggressive",
+        "planned": 12,
+        "replayed": 12,
+        "mismatches": 0,
+        "outcomes": {
+          "draw": 12
+        }
+      },
+      {
+        "attacker": "aggressive",
+        "defender": "balanced",
+        "planned": 12,
+        "replayed": 12,
+        "mismatches": 0,
+        "outcomes": {
+          "draw": 12
+        }
+      },
+      {
+        "attacker": "aggressive",
+        "defender": "conservative",
+        "planned": 12,
+        "replayed": 12,
+        "mismatches": 0,
+        "outcomes": {
+          "draw": 12
+        }
+      },
+      {
+        "attacker": "balanced",
+        "defender": "aggressive",
+        "planned": 12,
+        "replayed": 12,
+        "mismatches": 0,
+        "outcomes": {
+          "attacker_win": 5,
+          "defender_win": 6,
+          "draw": 1
+        }
+      },
+      {
+        "attacker": "balanced",
+        "defender": "balanced",
+        "planned": 12,
+        "replayed": 12,
+        "mismatches": 0,
+        "outcomes": {
+          "draw": 4,
+          "attacker_win": 5,
+          "defender_win": 3
+        }
+      },
+      {
+        "attacker": "balanced",
+        "defender": "conservative",
+        "planned": 12,
+        "replayed": 12,
+        "mismatches": 0,
+        "outcomes": {
+          "draw": 9,
+          "attacker_win": 3
+        }
+      },
+      {
+        "attacker": "conservative",
+        "defender": "aggressive",
+        "planned": 12,
+        "replayed": 12,
+        "mismatches": 0,
+        "outcomes": {
+          "defender_win": 4,
+          "draw": 8
+        }
+      },
+      {
+        "attacker": "conservative",
+        "defender": "balanced",
+        "planned": 12,
+        "replayed": 12,
+        "mismatches": 0,
+        "outcomes": {
+          "draw": 8,
+          "defender_win": 4
+        }
+      },
+      {
+        "attacker": "conservative",
+        "defender": "conservative",
+        "planned": 12,
+        "replayed": 12,
+        "mismatches": 0,
+        "outcomes": {
+          "draw": 12
+        }
+      }
+    ],
+    "mismatches": [],
+    "anomalies": [],
+    "expected": {
+      "matrix_cells": 9,
+      "openings": 12
+    },
+    "traced_moves_match": true
+  },
+  "config": {
+    "min_obs": 4,
+    "confidence": 0.65,
+    "gamma": 0.85,
+    "min_legal_for_update": 8,
+    "offside_generic_rank_min": 4,
+    "top_ks": [
+      1,
+      3,
+      5
+    ],
+    "mutation": {
+      "switch_ply": 20,
+      "before": "conservative",
+      "after": "aggressive",
+      "six_step_threshold": 6
+    },
+    "search_comparison": {
+      "engine": "frozen Player (zdh-v4-search)",
+      "frozen_path": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-search\\TeamXX.py",
+      "frozen_sha256": "4a3c481bf423ae538c025ddaceb64cbde3cc2c3df1f229416c96d806985dd945",
+      "target_budget_seconds": 0.05,
+      "pool_seconds": 0.5,
+      "planned_moves_per_side": 4.0,
+      "alloc_seconds": 0.05,
+      "hard_deadline_share": 1.35,
+      "effective_hard_seconds": 0.0675,
+      "max_depth": 6,
+      "use_root_sampling": false,
+      "note": "单步分配 = pool / 4；硬截止再乘 hard_deadline_share。抽样点之间互不共享棋钟（每个决策点一个全新 Player）。"
+    }
+  },
+  "definitions": {
+    "decision": "trace 中的一手；choice = 该手至少 2 个合法着，forced 单独计数、不计入 Top-k/平均名次",
+    "rank": "1-based 名次；实际着不在该组排序里时记为 len+1",
+    "top_k": "名次 <= k",
+    "generic": "冻结 V4 的 order_moves（根节点搜索前的全量启发式排序）",
+    "inferred_style": "在线后验选出的风格模型排序；冷启动/低置信时**完全**用 generic",
+    "oracle_style": "真实风格模型排序（理想上界，仅离线参照）",
+    "fallback": "观测数 < min_obs 记 cold_start；最大后验 < confidence 记 low_confidence；两者都回退 generic",
+    "offside": "通用名次 >= 4 且 win_now/cap/escape_gain/blocks_lane 至少一个 > 0 且 loses_immediately() == False",
+    "dedupe": "主表按 (局面, 实际着) 在 8 个 D4 变换下的**联合最小元** + 行动方去重（只按棋盘取最小会在对称局面的稳定子群上失效）；同一键只取遍历顺序（矩阵 → 对局 → ply）里的第一条，名次用该条实际观测到的预测名次，不做代表元重算",
+    "dedupe_appendix": "per_move_* 是逐手不去重的同口径附表，只用于对照",
+    "prediction_boundary": "预测只读当前棋盘与该执棋方自己已发生的走法；实际着在预测完成后才更新该方后验；每局/每方独立"
+  },
+  "scope": {
+    "data": "style-held-out.json 只有 108 局摘要（结果/终局/plies），没有逐手；逐手 trace 由本工具用同一个 play_game 重放得到",
+    "trust": "只有 replay.mismatches 为空且 ok=True 时，prediction / offside / mutation 的数字才可引用；ok=False 说明重放已经偏离原摘要",
+    "labels": "偏锋标签由通用排序名次 + 四个战术特征 + 精确一步检查算出，不读对手风格标签；但依赖冻结 V4 源码作为通用排序",
+    "prediction": "inferred_style 只用该执棋方自己的历史；oracle_style 使用真实风格标签，只是离线上界",
+    "search_comparison": "有界抽样，不是全量；抽样数与总数都写在报告里",
+    "mutation": "合成对手直接用导出的 Player 类（先 conservative、后 aggressive），对局由课程裁判执行，因此轮换/终局/重复和棋都按裁判规则；分母只含突变后仍有走法的局"
+  },
+  "prediction": {
+    "denominator": {
+      "choice_decisions": 2538,
+      "unique_decisions": 2397,
+      "duplicate_decisions": 141,
+      "forced_decisions": 3,
+      "legal_decisions": 2541
+    },
+    "dedupe": {
+      "key": "D4 联合最小元(局面, 实际着) + 行动方",
+      "primary": "groups / by_style / by_side / offside 用去重后的首条观测",
+      "traversal_order": "matrix → games_detail → trace（固定顺序）",
+      "duplicates_removed": 141,
+      "appendix": "per_move_* 为逐手不去重版本"
+    },
+    "groups": {
+      "generic": {
+        "decisions": 2397,
+        "top1": 547,
+        "top3": 941,
+        "top5": 1167,
+        "top1_rate": 0.2282,
+        "top3_rate": 0.3926,
+        "top5_rate": 0.4869,
+        "mean_rank": 14.2403
+      },
+      "inferred_style": {
+        "decisions": 2397,
+        "top1": 1243,
+        "top3": 1688,
+        "top5": 1843,
+        "top1_rate": 0.5186,
+        "top3_rate": 0.7042,
+        "top5_rate": 0.7689,
+        "mean_rank": 6.6754
+      },
+      "oracle_style": {
+        "decisions": 2397,
+        "top1": 1626,
+        "top3": 2145,
+        "top5": 2263,
+        "top1_rate": 0.6783,
+        "top3_rate": 0.8949,
+        "top5_rate": 0.9441,
+        "mean_rank": 1.8899
+      }
+    },
+    "by_style": {
+      "balanced": {
+        "generic": {
+          "decisions": 969,
+          "top1": 331,
+          "top3": 585,
+          "top5": 721,
+          "top1_rate": 0.3416,
+          "top3_rate": 0.6037,
+          "top5_rate": 0.7441,
+          "mean_rank": 4.1207
+        },
+        "inferred_style": {
+          "decisions": 969,
+          "top1": 551,
+          "top3": 783,
+          "top5": 876,
+          "top1_rate": 0.5686,
+          "top3_rate": 0.808,
+          "top5_rate": 0.904,
+          "mean_rank": 2.451
+        },
+        "oracle_style": {
+          "decisions": 969,
+          "top1": 642,
+          "top3": 858,
+          "top5": 928,
+          "top1_rate": 0.6625,
+          "top3_rate": 0.8854,
+          "top5_rate": 0.9577,
+          "mean_rank": 1.8762
+        }
+      },
+      "aggressive": {
+        "generic": {
+          "decisions": 578,
+          "top1": 102,
+          "top3": 166,
+          "top5": 208,
+          "top1_rate": 0.1765,
+          "top3_rate": 0.2872,
+          "top5_rate": 0.3599,
+          "mean_rank": 16.5398
+        },
+        "inferred_style": {
+          "decisions": 578,
+          "top1": 194,
+          "top3": 284,
+          "top5": 327,
+          "top1_rate": 0.3356,
+          "top3_rate": 0.4913,
+          "top5_rate": 0.5657,
+          "mean_rank": 10.0865
+        },
+        "oracle_style": {
+          "decisions": 578,
+          "top1": 332,
+          "top3": 466,
+          "top5": 496,
+          "top1_rate": 0.5744,
+          "top3_rate": 0.8062,
+          "top5_rate": 0.8581,
+          "mean_rank": 2.5623
+        }
+      },
+      "conservative": {
+        "generic": {
+          "decisions": 850,
+          "top1": 114,
+          "top3": 190,
+          "top5": 238,
+          "top1_rate": 0.1341,
+          "top3_rate": 0.2235,
+          "top5_rate": 0.28,
+          "mean_rank": 24.2129
+        },
+        "inferred_style": {
+          "decisions": 850,
+          "top1": 498,
+          "top3": 621,
+          "top5": 640,
+          "top1_rate": 0.5859,
+          "top3_rate": 0.7306,
+          "top5_rate": 0.7529,
+          "mean_rank": 9.1718
+        },
+        "oracle_style": {
+          "decisions": 850,
+          "top1": 652,
+          "top3": 821,
+          "top5": 839,
+          "top1_rate": 0.7671,
+          "top3_rate": 0.9659,
+          "top5_rate": 0.9871,
+          "mean_rank": 1.4482
+        }
+      }
+    },
+    "by_side": {
+      "attacker": {
+        "generic": {
+          "decisions": 1195,
+          "top1": 303,
+          "top3": 475,
+          "top5": 547,
+          "top1_rate": 0.2536,
+          "top3_rate": 0.3975,
+          "top5_rate": 0.4577,
+          "mean_rank": 17.4167
+        },
+        "inferred_style": {
+          "decisions": 1195,
+          "top1": 667,
+          "top3": 860,
+          "top5": 914,
+          "top1_rate": 0.5582,
+          "top3_rate": 0.7197,
+          "top5_rate": 0.7649,
+          "mean_rank": 7.5565
+        },
+        "oracle_style": {
+          "decisions": 1195,
+          "top1": 827,
+          "top3": 1057,
+          "top5": 1111,
+          "top1_rate": 0.6921,
+          "top3_rate": 0.8845,
+          "top5_rate": 0.9297,
+          "mean_rank": 1.8368
+        }
+      },
+      "defender": {
+        "generic": {
+          "decisions": 1202,
+          "top1": 244,
+          "top3": 466,
+          "top5": 620,
+          "top1_rate": 0.203,
+          "top3_rate": 0.3877,
+          "top5_rate": 0.5158,
+          "mean_rank": 11.0824
+        },
+        "inferred_style": {
+          "decisions": 1202,
+          "top1": 576,
+          "top3": 828,
+          "top5": 929,
+          "top1_rate": 0.4792,
+          "top3_rate": 0.6889,
+          "top5_rate": 0.7729,
+          "mean_rank": 5.7995
+        },
+        "oracle_style": {
+          "decisions": 1202,
+          "top1": 799,
+          "top3": 1088,
+          "top5": 1152,
+          "top1_rate": 0.6647,
+          "top3_rate": 0.9052,
+          "top5_rate": 0.9584,
+          "mean_rank": 1.9426
+        }
+      }
+    },
+    "per_move_groups": {
+      "generic": {
+        "decisions": 2538,
+        "top1": 584,
+        "top3": 1008,
+        "top5": 1250,
+        "top1_rate": 0.2301,
+        "top3_rate": 0.3972,
+        "top5_rate": 0.4925,
+        "mean_rank": 14.3065
+      },
+      "inferred_style": {
+        "decisions": 2538,
+        "top1": 1280,
+        "top3": 1755,
+        "top5": 1926,
+        "top1_rate": 0.5043,
+        "top3_rate": 0.6915,
+        "top5_rate": 0.7589,
+        "mean_rank": 7.1619
+      },
+      "oracle_style": {
+        "decisions": 2538,
+        "top1": 1718,
+        "top3": 2270,
+        "top5": 2391,
+        "top1_rate": 0.6769,
+        "top3_rate": 0.8944,
+        "top5_rate": 0.9421,
+        "mean_rank": 1.8964
+      }
+    },
+    "per_move_by_style": {
+      "balanced": {
+        "generic": {
+          "decisions": 1007,
+          "top1": 341,
+          "top3": 613,
+          "top5": 757,
+          "top1_rate": 0.3386,
+          "top3_rate": 0.6087,
+          "top5_rate": 0.7517,
+          "mean_rank": 4.0645
+        },
+        "inferred_style": {
+          "decisions": 1007,
+          "top1": 561,
+          "top3": 811,
+          "top5": 912,
+          "top1_rate": 0.5571,
+          "top3_rate": 0.8054,
+          "top5_rate": 0.9057,
+          "mean_rank": 2.4578
+        },
+        "oracle_style": {
+          "decisions": 1007,
+          "top1": 664,
+          "top3": 893,
+          "top5": 966,
+          "top1_rate": 0.6594,
+          "top3_rate": 0.8868,
+          "top5_rate": 0.9593,
+          "mean_rank": 1.8689
+        }
+      },
+      "aggressive": {
+        "generic": {
+          "decisions": 635,
+          "top1": 126,
+          "top3": 201,
+          "top5": 243,
+          "top1_rate": 0.1984,
+          "top3_rate": 0.3165,
+          "top5_rate": 0.3827,
+          "mean_rank": 16.2835
+        },
+        "inferred_style": {
+          "decisions": 635,
+          "top1": 218,
+          "top3": 319,
+          "top5": 362,
+          "top1_rate": 0.3433,
+          "top3_rate": 0.5024,
+          "top5_rate": 0.5701,
+          "mean_rank": 10.4094
+        },
+        "oracle_style": {
+          "decisions": 635,
+          "top1": 368,
+          "top3": 510,
+          "top5": 540,
+          "top1_rate": 0.5795,
+          "top3_rate": 0.8031,
+          "top5_rate": 0.8504,
+          "mean_rank": 2.5764
+        }
+      },
+      "conservative": {
+        "generic": {
+          "decisions": 896,
+          "top1": 117,
+          "top3": 194,
+          "top5": 250,
+          "top1_rate": 0.1306,
+          "top3_rate": 0.2165,
+          "top5_rate": 0.279,
+          "mean_rank": 24.4163
+        },
+        "inferred_style": {
+          "decisions": 896,
+          "top1": 501,
+          "top3": 625,
+          "top5": 652,
+          "top1_rate": 0.5592,
+          "top3_rate": 0.6975,
+          "top5_rate": 0.7277,
+          "mean_rank": 10.1473
+        },
+        "oracle_style": {
+          "decisions": 896,
+          "top1": 686,
+          "top3": 867,
+          "top5": 885,
+          "top1_rate": 0.7656,
+          "top3_rate": 0.9676,
+          "top5_rate": 0.9877,
+          "mean_rank": 1.4453
+        }
+      }
+    },
+    "per_move_by_side": {
+      "attacker": {
+        "generic": {
+          "decisions": 1268,
+          "top1": 313,
+          "top3": 504,
+          "top5": 580,
+          "top1_rate": 0.2468,
+          "top3_rate": 0.3975,
+          "top5_rate": 0.4574,
+          "mean_rank": 17.653
+        },
+        "inferred_style": {
+          "decisions": 1268,
+          "top1": 677,
+          "top3": 889,
+          "top5": 947,
+          "top1_rate": 0.5339,
+          "top3_rate": 0.7011,
+          "top5_rate": 0.7468,
+          "mean_rank": 8.3604
+        },
+        "oracle_style": {
+          "decisions": 1268,
+          "top1": 866,
+          "top3": 1114,
+          "top5": 1171,
+          "top1_rate": 0.683,
+          "top3_rate": 0.8785,
+          "top5_rate": 0.9235,
+          "mean_rank": 1.8825
+        }
+      },
+      "defender": {
+        "generic": {
+          "decisions": 1270,
+          "top1": 271,
+          "top3": 504,
+          "top5": 670,
+          "top1_rate": 0.2134,
+          "top3_rate": 0.3969,
+          "top5_rate": 0.5276,
+          "mean_rank": 10.9654
+        },
+        "inferred_style": {
+          "decisions": 1270,
+          "top1": 603,
+          "top3": 866,
+          "top5": 979,
+          "top1_rate": 0.4748,
+          "top3_rate": 0.6819,
+          "top5_rate": 0.7709,
+          "mean_rank": 5.9654
+        },
+        "oracle_style": {
+          "decisions": 1270,
+          "top1": 852,
+          "top3": 1156,
+          "top5": 1220,
+          "top1_rate": 0.6709,
+          "top3_rate": 0.9102,
+          "top5_rate": 0.9606,
+          "mean_rank": 1.9102
+        }
+      }
+    },
+    "fallback": {
+      "cold_start": 862,
+      "low_confidence": 77,
+      "fallback_total": 939,
+      "fallback_rate": 0.37,
+      "confident": 1599,
+      "denominator": "choice_decisions（逐手；回退率描述在线运行，不按局面去重）"
+    },
+    "inferred_style_accuracy": {
+      "confident_decisions": 1599,
+      "correct": 1564,
+      "rate": 0.9781,
+      "active_style_counts": {
+        "balanced": 734,
+        "aggressive": 265,
+        "conservative": 600
+      },
+      "note": "只在置信充分（未回退）的决策上统计，回退样本不计入正确率"
+    },
+    "offside": {
+      "occurrences": 317,
+      "unique_cases": 297,
+      "duplicate_occurrences": 20,
+      "groups": {
+        "generic": {
+          "decisions": 297,
+          "top1": 0,
+          "top3": 0,
+          "top5": 117,
+          "top1_rate": 0.0,
+          "top3_rate": 0.0,
+          "top5_rate": 0.3939,
+          "mean_rank": 9.367
+        },
+        "inferred_style": {
+          "decisions": 297,
+          "top1": 107,
+          "top3": 183,
+          "top5": 239,
+          "top1_rate": 0.3603,
+          "top3_rate": 0.6162,
+          "top5_rate": 0.8047,
+          "mean_rank": 3.8552
+        },
+        "oracle_style": {
+          "decisions": 297,
+          "top1": 157,
+          "top3": 261,
+          "top5": 290,
+          "top1_rate": 0.5286,
+          "top3_rate": 0.8788,
+          "top5_rate": 0.9764,
+          "mean_rank": 1.8788
+        }
+      },
+      "note": "occurrences 是逐手命中的次数；unique_cases 是 D4 去重后的案例数；groups 只统计首条观测的名次，案例里保留原坐标便于复盘"
+    },
+    "search_comparison": {
+      "enabled": true,
+      "scope": "bounded_sample",
+      "sampled": 24,
+      "evaluated": 24,
+      "errors": 0,
+      "total_choice_decisions": 2538,
+      "stride": 105,
+      "skipped_no_candidates": 0,
+      "top3_hit": 6,
+      "top3_rate": 0.25,
+      "reported_hit": 7,
+      "reported_rate": 0.2917,
+      "completed_depth_mean": 2.3333,
+      "elapsed_seconds_mean": 0.0971,
+      "elapsed_seconds_max": 0.1697,
+      "config": {
+        "engine": "frozen Player (zdh-v4-search)",
+        "frozen_path": "D:\\homework\\计算智能\\jc4004\\bots\\versions\\zdh-v4-search\\TeamXX.py",
+        "frozen_sha256": "4a3c481bf423ae538c025ddaceb64cbde3cc2c3df1f229416c96d806985dd945",
+        "target_budget_seconds": 0.05,
+        "pool_seconds": 0.5,
+        "planned_moves_per_side": 4.0,
+        "alloc_seconds": 0.05,
+        "hard_deadline_share": 1.35,
+        "effective_hard_seconds": 0.0675,
+        "max_depth": 6,
+        "use_root_sampling": false,
+        "note": "单步分配 = pool / 4；硬截止再乘 hard_deadline_share。抽样点之间互不共享棋钟（每个决策点一个全新 Player）。"
+      },
+      "hit_definition": "top3 = 冻结 Player 最后一次完整迭代报出的根候选前三个（同一 completed_depth）；reported = 出现在它报出的全部候选里",
+      "candidate_source": "Player.decisions[-1]['candidates']：根节点对每个候选全窗/零窗搜索后的 (move, score, bound, depth)，bound ∈ {EXACT, UPPER, LOWER}；只取前 5 个",
+      "samples": [
+        {
+          "opening_id": "op_05_flank_02",
+          "cell": {
+            "attacker": "balanced",
+            "defender": "balanced"
+          },
+          "ply": 6,
+          "side": "defender",
+          "actual": [
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "top1": false,
+          "top3": false,
+          "reported": true,
+          "candidates": [
+            {
+              "move": [
+                6,
+                4,
+                6,
+                2
+              ],
+              "score": -930,
+              "bound": "EXACT",
+              "depth": 3
+            },
+            {
+              "move": [
+                3,
+                4,
+                3,
+                5
+              ],
+              "score": -938,
+              "bound": "UPPER",
+              "depth": 3
+            },
+            {
+              "move": [
+                3,
+                4,
+                3,
+                3
+              ],
+              "score": -938,
+              "bound": "UPPER",
+              "depth": 3
+            }
+          ],
+          "completed_depth": 3,
+          "nodes": 1602,
+          "elapsed_seconds": 0.0622,
+          "fallback_used": false,
+          "stop_reason": "soft_timeout",
+          "candidates_depth_ok": true,
+          "problem": null
+        },
+        {
+          "opening_id": "op_04_egress_06",
+          "cell": {
+            "attacker": "balanced",
+            "defender": "balanced"
+          },
+          "ply": 7,
+          "side": "attacker",
+          "actual": [
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "top1": false,
+          "top3": false,
+          "reported": false,
+          "candidates": [
+            {
+              "move": [
+                8,
+                5,
+                5,
+                5
+              ],
+              "score": 1042,
+              "bound": "EXACT",
+              "depth": 2
+            },
+            {
+              "move": [
+                5,
+                8,
+                5,
+                5
+              ],
+              "score": 1042,
+              "bound": "UPPER",
+              "depth": 2
+            },
+            {
+              "move": [
+                4,
+                1,
+                4,
+                2
+              ],
+              "score": 1008,
+              "bound": "UPPER",
+              "depth": 2
+            }
+          ],
+          "completed_depth": 2,
+          "nodes": 3328,
+          "elapsed_seconds": 0.1071,
+          "fallback_used": false,
+          "stop_reason": "soft_timeout",
+          "candidates_depth_ok": true,
+          "problem": null
+        },
+        {
+          "opening_id": "op_08_press_01",
+          "cell": {
+            "attacker": "balanced",
+            "defender": "balanced"
+          },
+          "ply": 32,
+          "side": "defender",
+          "actual": [
+            [
+              5,
+              2
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          "top1": false,
+          "top3": false,
+          "reported": false,
+          "candidates": [
+            {
+              "move": [
+                4,
+                3,
+                2,
+                3
+              ],
+              "score": -1064,
+              "bound": "EXACT",
+              "depth": 3
+            },
+            {
+              "move": [
+                4,
+                3,
+                1,
+                3
+              ],
+              "score": -1066,
+              "bound": "UPPER",
+              "depth": 3
+            },
+            {
+              "move": [
+                4,
+                3,
+                0,
+                3
+              ],
+              "score": -1066,
+              "bound": "UPPER",
+              "depth": 3
+            }
+          ],
+          "completed_depth": 3,
+          "nodes": 6528,
+          "elapsed_seconds": 0.1697,
+          "fallback_used": false,
+          "stop_reason": "hard_timeout",
+          "candidates_depth_ok": true,
+          "problem": null
+        },
+        {
+          "opening_id": "op_05_flank_02",
+          "cell": {
+            "attacker": "balanced",
+            "defender": "aggressive"
+          },
+          "ply": 15,
+          "side": "attacker",
+          "actual": [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "top1": false,
+          "top3": false,
+          "reported": false,
+          "candidates": [
+            {
+              "move": [
+                5,
+                6,
+                5,
+                4
+              ],
+              "score": 1134,
+              "bound": "EXACT",
+              "depth": 2
+            },
+            {
+              "move": [
+                4,
+                1,
+                5,
+                1
+              ],
+              "score": 1076,
+              "bound": "UPPER",
+              "depth": 2
+            },
+            {
+              "move": [
+                4,
+                0,
+                5,
+                0
+              ],
+              "score": 1076,
+              "bound": "UPPER",
+              "depth": 2
+            }
+          ],
+          "completed_depth": 2,
+          "nodes": 4096,
+          "elapsed_seconds": 0.1064,
+          "fallback_used": false,
+          "stop_reason": "soft_timeout",
+          "candidates_depth_ok": true,
+          "problem": null
+        },
+        {
+          "opening_id": "op_08_press_04",
+          "cell": {
+            "attacker": "balanced",
+            "defender": "aggressive"
+          },
+          "ply": 23,
+          "side": "attacker",
+          "actual": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "top1": true,
+          "top3": true,
+          "reported": true,
+          "candidates": [
+            {
+              "move": [
+                3,
+                0,
+                3,
+                4
+              ],
+              "score": 1434,
+              "bound": "EXACT",
+              "depth": 2
+            },
+            {
+              "move": [
+                3,
+                5,
+                3,
+                4
+              ],
+              "score": 1426,
+              "bound": "UPPER",
+              "depth": 2
+            },
+            {
+              "move": [
+                3,
+                0,
+                3,
+                3
+              ],
+              "score": 1424,
+              "bound": "UPPER",
+              "depth": 2
+            }
+          ],
+          "completed_depth": 2,
+          "nodes": 4800,
+          "elapsed_seconds": 0.1075,
+          "fallback_used": false,
+          "stop_reason": "soft_timeout",
+          "candidates_depth_ok": true,
+          "problem": null
+        },
+        {
+          "opening_id": "op_05_egress_06",
+          "cell": {
+            "attacker": "balanced",
+            "defender": "aggressive"
+          },
+          "ply": 8,
+          "side": "defender",
+          "actual": [
+            [
+              3,
+              7
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "top1": false,
+          "top3": false,
+          "reported": false,
+          "candidates": [
+            {
+              "move": [
+                5,
+                4,
+                5,
+                7
+              ],
+              "score": -906,
+              "bound": "EXACT",
+              "depth": 3
+            },
+            {
+              "move": [
+                4,
+                5,
+                3,
+                5
+              ],
+              "score": -908,
+              "bound": "UPPER",
+              "depth": 3
+            },
+            {
+              "move": [
+                4,
+                3,
+                5,
+                3
+              ],
+              "score": -910,
+              "bound": "UPPER",
+              "depth": 3
+            }
+          ],
+          "completed_depth": 3,
+          "nodes": 2261,
+          "elapsed_seconds": 0.0755,
+          "fallback_used": false,
+          "stop_reason": "soft_timeout",
+          "candidates_depth_ok": true,
+          "problem": null
+        },
+        {
+          "opening_id": "op_04_press_07",
+          "cell": {
+            "attacker": "balanced",
+            "defender": "conservative"
+          },
+          "ply": 14,
+          "side": "defender",
+          "actual": [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "top1": false,
+          "top3": false,
+          "reported": false,
+          "candidates": [
+            {
+              "move": [
+                1,
+                1,
+                1,
+                4
+              ],
+              "score": -1430,
+              "bound": "EXACT",
+              "depth": 3
+            },
+            {
+              "move": [
+                1,
+                1,
+                2,
+                1
+              ],
+              "score": -1430,
+              "bound": "UPPER",
+              "depth": 3
+            },
+            {
+              "move": [
+                1,
+                1,
+                1,
+                2
+              ],
+              "score": -1520,
+              "bound": "UPPER",
+              "depth": 3
+            }
+          ],
+          "completed_depth": 3,
+          "nodes": 4544,
+          "elapsed_seconds": 0.107,
+          "fallback_used": false,
+          "stop_reason": "soft_timeout",
+          "candidates_depth_ok": true,
+          "problem": null
+        },
+        {
+          "opening_id": "op_08_press_04",
+          "cell": {
+            "attacker": "balanced",
+            "defender": "conservative"
+          },
+          "ply": 9,
+          "side": "attacker",
+          "actual": [
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "top1": false,
+          "top3": false,
+          "reported": false,
+          "candidates": [
+            {
+              "move": [
+                3,
+                3,
+                3,
+                2
+              ],
+              "score": 1128,
+              "bound": "EXACT",
+              "depth": 2
+            },
+            {
+              "move": [
+                3,
+                3,
+                2,
+                3
+              ],
+              "score": 1128,
+              "bound": "UPPER",
+              "depth": 2
+            },
+            {
+              "move": [
+                2,
+                4,
+                2,
+                3
+              ],
+              "score": 1114,
+              "bound": "UPPER",
+              "depth": 2
+            }
+          ],
+          "completed_depth": 2,
+          "nodes": 4160,
+          "elapsed_seconds": 0.1074,
+          "fallback_used": false,
+          "stop_reason": "soft_timeout",
+          "candidates_depth_ok": true,
+          "problem": null
+        },
+        {
+          "opening_id": "op_08_press_01",
+          "cell": {
+            "attacker": "balanced",
+            "defender": "conservative"
+          },
+          "ply": 17,
+          "side": "attacker",
+          "actual": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "top1": false,
+          "top3": false,
+          "reported": false,
+          "candidates": [
+            {
+              "move": [
+                0,
+                4,
+                2,
+                4
+              ],
+              "score": 1158,
+              "bound": "EXACT",
+              "depth": 2
+            },
+            {
+              "move": [
+                5,
+                3,
+                5,
+                2
+              ],
+              "score": 1158,
+              "bound": "UPPER",
+              "depth": 2
+            },
+            {
+              "move": [
+                3,
+                3,
+                2,
+                3
+              ],
+              "score": 1158,
+              "bound": "UPPER",
+              "depth": 2
+            }
+          ],
+          "completed_depth": 2,
+          "nodes": 4928,
+          "elapsed_seconds": 0.1078,
+          "fallback_used": false,
+          "stop_reason": "soft_timeout",
+          "candidates_depth_ok": true,
+          "problem": null
+        },
+        {
+          "opening_id": "op_05_press_10",
+          "cell": {
+            "attacker": "balanced",
+            "defender": "conservative"
+          },
+          "ply": 27,
+          "side": "attacker",
+          "actual": [
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "top1": false,
+          "top3": false,
+          "reported": false,
+          "candidates": [
+            {
+              "move": [
+                7,
+                4,
+                6,
+                4
+              ],
+              "score": 1864,
+              "bound": "EXACT",
+              "depth": 2
+            },
+            {
+              "move": [
+                4,
+                8,
+                4,
+                7
+              ],
+              "score": 1864,
+              "bound": "UPPER",
+              "depth": 2
+            },
+            {
+              "move": [
+                1,
+                3,
+                2,
+                3
+              ],
+              "score": 1864,
+              "bound": "UPPER",
+              "depth": 2
+            }
+          ],
+          "completed_depth": 2,
+          "nodes": 6016,
+          "elapsed_seconds": 0.1076,
+          "fallback_used": false,
+          "stop_reason": "soft_timeout",
+          "candidates_depth_ok": true,
+          "problem": null
+        },
+        {
+          "opening_id": "op_04_egress_06",
+          "cell": {
+            "attacker": "aggressive",
+            "defender": "balanced"
+          },
+          "ply": 9,
+          "side": "attacker",
+          "actual": [
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "top1": false,
+          "top3": false,
+          "reported": false,
+          "candidates": [
+            {
+              "move": [
+                4,
+                1,
+                4,
+                2
+              ],
+              "score": 916,
+              "bound": "EXACT",
+              "depth": 2
+            },
+            {
+              "move": [
+                1,
+                4,
+                2,
+                4
+              ],
+              "score": 916,
+              "bound": "UPPER",
+              "depth": 2
+            },
+            {
+              "move": [
+                8,
+                3,
+                6,
+                3
+              ],
+              "score": 916,
+              "bound": "UPPER",
+              "depth": 2
+            }
+          ],
+          "completed_depth": 2,
+          "nodes": 3072,
+          "elapsed_seconds": 0.1081,
+          "fallback_used": false,
+          "stop_reason": "soft_timeout",
+          "candidates_depth_ok": true,
+          "problem": null
+        },
+        {
+          "opening_id": "op_08_flank_05",
+          "cell": {
+            "attacker": "aggressive",
+            "defender": "balanced"
+          },
+          "ply": 12,
+          "side": "defender",
+          "actual": [
+            [
+              4,
+              6
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "top1": false,
+          "top3": false,
+          "reported": false,
+          "candidates": [
+            {
+              "move": [
+                4,
+                3,
+                4,
+                2
+              ],
+              "score": -412,
+              "bound": "EXACT",
+              "depth": 3
+            },
+            {
+              "move": [
+                4,
+                3,
+                3,
+                3
+              ],
+              "score": -710,
+              "bound": "UPPER",
+              "depth": 3
+            },
+            {
+              "move": [
+                4,
+                3,
+                5,
+                3
+              ],
+              "score": -716,
+              "bound": "UPPER",
+              "depth": 3
+            }
+          ],
+          "completed_depth": 3,
+          "nodes": 3413,
+          "elapsed_seconds": 0.0979,
+          "fallback_used": false,
+          "stop_reason": "soft_timeout",
+          "candidates_depth_ok": true,
+          "problem": null
+        },
+        {
+          "opening_id": "op_04_press_07",
+          "cell": {
+            "attacker": "aggressive",
+            "defender": "aggressive"
+          },
+          "ply": 8,
+          "side": "defender",
+          "actual": [
+            [
+              4,
+              6
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "top1": true,
+          "top3": true,
+          "reported": true,
+          "candidates": [
+            {
+              "move": [
+                4,
+                6,
+                3,
+                6
+              ],
+              "score": -838,
+              "bound": "EXACT",
+              "depth": 2
+            },
+            {
+              "move": [
+                1,
+                1,
+                1,
+                3
+              ],
+              "score": -938,
+              "bound": "UPPER",
+              "depth": 2
+            },
+            {
+              "move": [
+                5,
+                4,
+                5,
+                5
+              ],
+              "score": -966,
+              "bound": "UPPER",
+              "depth": 2
+            }
+          ],
+          "completed_depth": 2,
+          "nodes": 3712,
+          "elapsed_seconds": 0.1075,
+          "fallback_used": false,
+          "stop_reason": "soft_timeout",
+          "candidates_depth_ok": true,
+          "problem": null
+        },
+        {
+          "opening_id": "op_08_press_01",
+          "cell": {
+            "attacker": "aggressive",
+            "defender": "aggressive"
+          },
+          "ply": 12,
+          "side": "defender",
+          "actual": [
+            [
+              4,
+              5
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "top1": true,
+          "top3": true,
+          "reported": true,
+          "candidates": [
+            {
+              "move": [
+                4,
+                5,
+                3,
+                5
+              ],
+              "score": -832,
+              "bound": "EXACT",
+              "depth": 3
+            },
+            {
+              "move": [
+                2,
+                4,
+                2,
+                5
+              ],
+              "score": -884,
+              "bound": "UPPER",
+              "depth": 3
+            },
+            {
+              "move": [
+                2,
+                4,
+                2,
+                3
+              ],
+              "score": -884,
+              "bound": "UPPER",
+              "depth": 3
+            }
+          ],
+          "completed_depth": 3,
+          "nodes": 2669,
+          "elapsed_seconds": 0.0888,
+          "fallback_used": false,
+          "stop_reason": "soft_timeout",
+          "candidates_depth_ok": true,
+          "problem": null
+        },
+        {
+          "opening_id": "op_05_press_04",
+          "cell": {
+            "attacker": "aggressive",
+            "defender": "conservative"
+          },
+          "ply": 16,
+          "side": "defender",
+          "actual": [
+            [
+              8,
+              6
+            ],
+            [
+              8,
+              7
+            ]
+          ],
+          "top1": false,
+          "top3": false,
+          "reported": false,
+          "candidates": [
+            {
+              "move": [
+                8,
+                8,
+                6,
+                8
+              ],
+              "score": 0,
+              "bound": "EXACT",
+              "depth": 3
+            },
+            {
+              "move": [
+                0,
+                2,
+                3,
+                2
+              ],
+              "score": -30,
+              "bound": "UPPER",
+              "depth": 3
+            },
+            {
+              "move": [
+                4,
+                3,
+                3,
+                3
+              ],
+              "score": -342,
+              "bound": "UPPER",
+              "depth": 3
+            }
+          ],
+          "completed_depth": 3,
+          "nodes": 2119,
+          "elapsed_seconds": 0.0511,
+          "fallback_used": false,
+          "stop_reason": "soft_timeout",
+          "candidates_depth_ok": true,
+          "problem": null
+        },
+        {
+          "opening_id": "op_08_flank_05",
+          "cell": {
+            "attacker": "aggressive",
+            "defender": "conservative"
+          },
+          "ply": 11,
+          "side": "attacker",
+          "actual": [
+            [
+              1,
+              4
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "top1": false,
+          "top3": false,
+          "reported": false,
+          "candidates": [
+            {
+              "move": [
+                8,
+                5,
+                6,
+                5
+              ],
+              "score": 1008,
+              "bound": "EXACT",
+              "depth": 2
+            },
+            {
+              "move": [
+                5,
+                0,
+                5,
+                2
+              ],
+              "score": 1002,
+              "bound": "UPPER",
+              "depth": 2
+            },
+            {
+              "move": [
+                6,
+                3,
+                6,
+                2
+              ],
+              "score": 1002,
+              "bound": "UPPER",
+              "depth": 2
+            }
+          ],
+          "completed_depth": 2,
+          "nodes": 4800,
+          "elapsed_seconds": 0.107,
+          "fallback_used": false,
+          "stop_reason": "soft_timeout",
+          "candidates_depth_ok": true,
+          "problem": null
+        },
+        {
+          "opening_id": "op_04_press_07",
+          "cell": {
+            "attacker": "conservative",
+            "defender": "balanced"
+          },
+          "ply": 28,
+          "side": "defender",
+          "actual": [
+            [
+              6,
+              3
+            ],
+            [
+              6,
+              4
+            ]
+          ],
+          "top1": false,
+          "top3": false,
+          "reported": false,
+          "candidates": [
+            {
+              "move": [
+                4,
+                5,
+                4,
+                7
+              ],
+              "score": -238,
+              "bound": "EXACT",
+              "depth": 3
+            },
+            {
+              "move": [
+                4,
+                3,
+                2,
+                3
+              ],
+              "score": -288,
+              "bound": "UPPER",
+              "depth": 3
+            },
+            {
+              "move": [
+                4,
+                3,
+                4,
+                2
+              ],
+              "score": -696,
+              "bound": "UPPER",
+              "depth": 3
+            }
+          ],
+          "completed_depth": 3,
+          "nodes": 2863,
+          "elapsed_seconds": 0.0941,
+          "fallback_used": false,
+          "stop_reason": "soft_timeout",
+          "candidates_depth_ok": true,
+          "problem": null
+        },
+        {
+          "opening_id": "op_04_egress_06",
+          "cell": {
+            "attacker": "conservative",
+            "defender": "balanced"
+          },
+          "ply": 39,
+          "side": "attacker",
+          "actual": [
+            [
+              7,
+              4
+            ],
+            [
+              7,
+              3
+            ]
+          ],
+          "top1": false,
+          "top3": false,
+          "reported": false,
+          "candidates": [
+            {
+              "move": [
+                4,
+                8,
+                4,
+                6
+              ],
+              "score": 1016,
+              "bound": "EXACT",
+              "depth": 2
+            },
+            {
+              "move": [
+                4,
+                1,
+                4,
+                2
+              ],
+              "score": 1016,
+              "bound": "UPPER",
+              "depth": 2
+            },
+            {
+              "move": [
+                1,
+                4,
+                2,
+                4
+              ],
+              "score": 1016,
+              "bound": "UPPER",
+              "depth": 2
+            }
+          ],
+          "completed_depth": 2,
+          "nodes": 4672,
+          "elapsed_seconds": 0.1076,
+          "fallback_used": false,
+          "stop_reason": "soft_timeout",
+          "candidates_depth_ok": true,
+          "problem": null
+        },
+        {
+          "opening_id": "op_05_press_07",
+          "cell": {
+            "attacker": "conservative",
+            "defender": "balanced"
+          },
+          "ply": 15,
+          "side": "attacker",
+          "actual": [
+            [
+              4,
+              7
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          "top1": false,
+          "top3": true,
+          "reported": true,
+          "candidates": [
+            {
+              "move": [
+                8,
+                5,
+                2,
+                5
+              ],
+              "score": 394,
+              "bound": "EXACT",
+              "depth": 2
+            },
+            {
+              "move": [
+                4,
+                7,
+                4,
+                5
+              ],
+              "score": 294,
+              "bound": "UPPER",
+              "depth": 2
+            },
+            {
+              "move": [
+                8,
+                5,
+                0,
+                5
+              ],
+              "score": -142,
+              "bound": "UPPER",
+              "depth": 2
+            }
+          ],
+          "completed_depth": 2,
+          "nodes": 3584,
+          "elapsed_seconds": 0.1083,
+          "fallback_used": false,
+          "stop_reason": "soft_timeout",
+          "candidates_depth_ok": true,
+          "problem": null
+        },
+        {
+          "opening_id": "op_08_flank_05",
+          "cell": {
+            "attacker": "conservative",
+            "defender": "balanced"
+          },
+          "ply": 34,
+          "side": "defender",
+          "actual": [
+            [
+              6,
+              3
+            ],
+            [
+              6,
+              4
+            ]
+          ],
+          "top1": false,
+          "top3": false,
+          "reported": false,
+          "candidates": [
+            {
+              "move": [
+                4,
+                3,
+                4,
+                1
+              ],
+              "score": -8,
+              "bound": "EXACT",
+              "depth": 3
+            },
+            {
+              "move": [
+                4,
+                3,
+                2,
+                3
+              ],
+              "score": -76,
+              "bound": "UPPER",
+              "depth": 3
+            },
+            {
+              "move": [
+                4,
+                3,
+                1,
+                3
+              ],
+              "score": -76,
+              "bound": "UPPER",
+              "depth": 3
+            }
+          ],
+          "completed_depth": 3,
+          "nodes": 2039,
+          "elapsed_seconds": 0.0799,
+          "fallback_used": false,
+          "stop_reason": "soft_timeout",
+          "candidates_depth_ok": true,
+          "problem": null
+        },
+        {
+          "opening_id": "op_04_press_07",
+          "cell": {
+            "attacker": "conservative",
+            "defender": "aggressive"
+          },
+          "ply": 14,
+          "side": "defender",
+          "actual": [
+            [
+              4,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "top1": false,
+          "top3": false,
+          "reported": false,
+          "candidates": [
+            {
+              "move": [
+                4,
+                5,
+                5,
+                5
+              ],
+              "score": -816,
+              "bound": "EXACT",
+              "depth": 2
+            },
+            {
+              "move": [
+                4,
+                3,
+                3,
+                3
+              ],
+              "score": -816,
+              "bound": "UPPER",
+              "depth": 2
+            },
+            {
+              "move": [
+                4,
+                5,
+                6,
+                5
+              ],
+              "score": -816,
+              "bound": "UPPER",
+              "depth": 2
+            }
+          ],
+          "completed_depth": 2,
+          "nodes": 3072,
+          "elapsed_seconds": 0.1067,
+          "fallback_used": false,
+          "stop_reason": "soft_timeout",
+          "candidates_depth_ok": true,
+          "problem": null
+        },
+        {
+          "opening_id": "op_08_press_01",
+          "cell": {
+            "attacker": "conservative",
+            "defender": "aggressive"
+          },
+          "ply": 28,
+          "side": "defender",
+          "actual": [
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "top1": true,
+          "top3": true,
+          "reported": true,
+          "candidates": [
+            {
+              "move": [
+                1,
+                3,
+                1,
+                0
+              ],
+              "score": 999999,
+              "bound": "EXACT",
+              "depth": 1
+            }
+          ],
+          "completed_depth": 1,
+          "nodes": 5,
+          "elapsed_seconds": 0.0002,
+          "fallback_used": false,
+          "stop_reason": null,
+          "candidates_depth_ok": true,
+          "problem": null
+        },
+        {
+          "opening_id": "op_08_press_07",
+          "cell": {
+            "attacker": "conservative",
+            "defender": "conservative"
+          },
+          "ply": 17,
+          "side": "attacker",
+          "actual": [
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "top1": false,
+          "top3": true,
+          "reported": true,
+          "candidates": [
+            {
+              "move": [
+                3,
+                8,
+                3,
+                4
+              ],
+              "score": 730,
+              "bound": "EXACT",
+              "depth": 2
+            },
+            {
+              "move": [
+                0,
+                4,
+                3,
+                4
+              ],
+              "score": 730,
+              "bound": "UPPER",
+              "depth": 2
+            },
+            {
+              "move": [
+                4,
+                7,
+                4,
+                6
+              ],
+              "score": 724,
+              "bound": "UPPER",
+              "depth": 2
+            }
+          ],
+          "completed_depth": 2,
+          "nodes": 2624,
+          "elapsed_seconds": 0.1073,
+          "fallback_used": false,
+          "stop_reason": "soft_timeout",
+          "candidates_depth_ok": true,
+          "problem": null
+        },
+        {
+          "opening_id": "op_08_press_01",
+          "cell": {
+            "attacker": "conservative",
+            "defender": "conservative"
+          },
+          "ply": 35,
+          "side": "attacker",
+          "actual": [
+            [
+              4,
+              1
+            ],
+            [
+              5,
+              1
+            ]
+          ],
+          "top1": false,
+          "top3": false,
+          "reported": false,
+          "candidates": [
+            {
+              "move": [
+                7,
+                7,
+                7,
+                0
+              ],
+              "score": 1042,
+              "bound": "EXACT",
+              "depth": 2
+            },
+            {
+              "move": [
+                3,
+                1,
+                0,
+                1
+              ],
+              "score": 1042,
+              "bound": "UPPER",
+              "depth": 2
+            },
+            {
+              "move": [
+                0,
+                4,
+                2,
+                4
+              ],
+              "score": 1008,
+              "bound": "UPPER",
+              "depth": 2
+            }
+          ],
+          "completed_depth": 2,
+          "nodes": 4736,
+          "elapsed_seconds": 0.1078,
+          "fallback_used": false,
+          "stop_reason": "soft_timeout",
+          "candidates_depth_ok": true,
+          "problem": null
+        }
+      ]
+    }
+  },
+  "mutation": {
+    "label": "T2.2",
+    "schedule": {
+      "before_ply": "第 20 手之前",
+      "before_style": "conservative",
+      "from_ply": 20,
+      "after_style": "aggressive",
+      "switch_rule": "按实际总 ply：ply + 1 < switch_ply 用 before",
+      "players": "两边都是真实导出的 Player 类（render_agent/load_agent）；合成方在 ply 20 处换实例，对手固定 balanced",
+      "referee": "required_files/Tablut.py（轮换、终局、重复和棋）"
+    },
+    "games": 24,
+    "roles": [
+      "attacker",
+      "defender"
+    ],
+    "summary": {
+      "games": 24,
+      "errors": 0,
+      "denominator": {
+        "games_with_post_switch_moves": 23,
+        "no_post_switch_moves": 1,
+        "note": "恢复指标的分母只含『突变后有走法』的局；突变前就结束或没有轮到该方的局单独计数，不混进分母。"
+      },
+      "recovered": 3,
+      "unrecovered": 20,
+      "recovered_rate": 0.1304,
+      "first_recovery_steps": {
+        "values": [
+          8,
+          8,
+          14
+        ],
+        "mean": 10.0,
+        "median": 8.0,
+        "max": 14,
+        "min": 8
+      },
+      "six_step_threshold": 6,
+      "recovered_within_threshold": 0,
+      "six_step_rate": 0.0,
+      "six_step_definition": "分子 = 突变后 <= 6 个自身走法内恢复的局数；分母 = 有突变后走法的局数（未恢复计为失败）",
+      "by_role": {
+        "attacker": {
+          "games": 12,
+          "denominator": 12,
+          "no_post_switch_moves": 0,
+          "recovered": 1,
+          "unrecovered": 11,
+          "first_recovery_steps_mean": 8.0,
+          "six_step_rate": 0.0
+        },
+        "defender": {
+          "games": 12,
+          "denominator": 11,
+          "no_post_switch_moves": 1,
+          "recovered": 2,
+          "unrecovered": 9,
+          "first_recovery_steps_mean": 11.0,
+          "six_step_rate": 0.0
+        }
+      }
+    },
+    "per_game": [
+      {
+        "opening_id": "op_05_flank_02",
+        "role": "attacker",
+        "plies": 29,
+        "end": "referee",
+        "result": "draw",
+        "post_switch_moves": 5,
+        "first_recovery_step": null,
+        "error": null
+      },
+      {
+        "opening_id": "op_05_flank_02",
+        "role": "defender",
+        "plies": 27,
+        "end": "referee",
+        "result": "attacker_win",
+        "post_switch_moves": 4,
+        "first_recovery_step": null,
+        "error": null
+      },
+      {
+        "opening_id": "op_04_press_07",
+        "role": "attacker",
+        "plies": 26,
+        "end": "referee",
+        "result": "draw",
+        "post_switch_moves": 3,
+        "first_recovery_step": null,
+        "error": null
+      },
+      {
+        "opening_id": "op_04_press_07",
+        "role": "defender",
+        "plies": 25,
+        "end": "referee",
+        "result": "draw",
+        "post_switch_moves": 3,
+        "first_recovery_step": null,
+        "error": null
+      },
+      {
+        "opening_id": "op_08_press_07",
+        "role": "attacker",
+        "plies": 33,
+        "end": "referee",
+        "result": "draw",
+        "post_switch_moves": 7,
+        "first_recovery_step": null,
+        "error": null
+      },
+      {
+        "opening_id": "op_08_press_07",
+        "role": "defender",
+        "plies": 31,
+        "end": "referee",
+        "result": "draw",
+        "post_switch_moves": 6,
+        "first_recovery_step": null,
+        "error": null
+      },
+      {
+        "opening_id": "op_05_press_04",
+        "role": "attacker",
+        "plies": 24,
+        "end": "referee",
+        "result": "draw",
+        "post_switch_moves": 2,
+        "first_recovery_step": null,
+        "error": null
+      },
+      {
+        "opening_id": "op_05_press_04",
+        "role": "defender",
+        "plies": 19,
+        "end": "referee",
+        "result": "attacker_win",
+        "post_switch_moves": 0,
+        "first_recovery_step": null,
+        "error": null
+      },
+      {
+        "opening_id": "op_04_egress_06",
+        "role": "attacker",
+        "plies": 26,
+        "end": "referee",
+        "result": "draw",
+        "post_switch_moves": 3,
+        "first_recovery_step": null,
+        "error": null
+      },
+      {
+        "opening_id": "op_04_egress_06",
+        "role": "defender",
+        "plies": 35,
+        "end": "referee",
+        "result": "attacker_win",
+        "post_switch_moves": 8,
+        "first_recovery_step": 8,
+        "error": null
+      },
+      {
+        "opening_id": "op_08_press_04",
+        "role": "attacker",
+        "plies": 36,
+        "end": "referee",
+        "result": "draw",
+        "post_switch_moves": 8,
+        "first_recovery_step": null,
+        "error": null
+      },
+      {
+        "opening_id": "op_08_press_04",
+        "role": "defender",
+        "plies": 28,
+        "end": "referee",
+        "result": "defender_win",
+        "post_switch_moves": 5,
+        "first_recovery_step": null,
+        "error": null
+      },
+      {
+        "opening_id": "op_05_egress_03",
+        "role": "attacker",
+        "plies": 39,
+        "end": "referee",
+        "result": "draw",
+        "post_switch_moves": 10,
+        "first_recovery_step": null,
+        "error": null
+      },
+      {
+        "opening_id": "op_05_egress_03",
+        "role": "defender",
+        "plies": 27,
+        "end": "referee",
+        "result": "attacker_win",
+        "post_switch_moves": 4,
+        "first_recovery_step": null,
+        "error": null
+      },
+      {
+        "opening_id": "op_05_press_07",
+        "role": "attacker",
+        "plies": 60,
+        "end": "referee",
+        "result": "defender_win",
+        "post_switch_moves": 20,
+        "first_recovery_step": 8,
+        "error": null
+      },
+      {
+        "opening_id": "op_05_press_07",
+        "role": "defender",
+        "plies": 50,
+        "end": "referee",
+        "result": "defender_win",
+        "post_switch_moves": 16,
+        "first_recovery_step": 14,
+        "error": null
+      },
+      {
+        "opening_id": "op_08_press_01",
+        "role": "attacker",
+        "plies": 34,
+        "end": "referee",
+        "result": "draw",
+        "post_switch_moves": 7,
+        "first_recovery_step": null,
+        "error": null
+      },
+      {
+        "opening_id": "op_08_press_01",
+        "role": "defender",
+        "plies": 24,
+        "end": "referee",
+        "result": "defender_win",
+        "post_switch_moves": 3,
+        "first_recovery_step": null,
+        "error": null
+      },
+      {
+        "opening_id": "op_08_flank_05",
+        "role": "attacker",
+        "plies": 32,
+        "end": "referee",
+        "result": "draw",
+        "post_switch_moves": 6,
+        "first_recovery_step": null,
+        "error": null
+      },
+      {
+        "opening_id": "op_08_flank_05",
+        "role": "defender",
+        "plies": 31,
+        "end": "referee",
+        "result": "attacker_win",
+        "post_switch_moves": 6,
+        "first_recovery_step": null,
+        "error": null
+      },
+      {
+        "opening_id": "op_05_egress_06",
+        "role": "attacker",
+        "plies": 32,
+        "end": "referee",
+        "result": "draw",
+        "post_switch_moves": 6,
+        "first_recovery_step": null,
+        "error": null
+      },
+      {
+        "opening_id": "op_05_egress_06",
+        "role": "defender",
+        "plies": 23,
+        "end": "referee",
+        "result": "attacker_win",
+        "post_switch_moves": 2,
+        "first_recovery_step": null,
+        "error": null
+      },
+      {
+        "opening_id": "op_05_press_10",
+        "role": "attacker",
+        "plies": 30,
+        "end": "referee",
+        "result": "draw",
+        "post_switch_moves": 5,
+        "first_recovery_step": null,
+        "error": null
+      },
+      {
+        "opening_id": "op_05_press_10",
+        "role": "defender",
+        "plies": 25,
+        "end": "referee",
+        "result": "draw",
+        "post_switch_moves": 3,
+        "first_recovery_step": null,
+        "error": null
+      }
+    ],
+    "samples": [
+      {
+        "opening_id": "op_05_flank_02",
+        "role": "attacker",
+        "plies": 29,
+        "end": "referee",
+        "result": "draw",
+        "post_switch_moves": 5,
+        "first_recovery_step": null,
+        "events": [
+          {
+            "move_number": 7,
+            "style": "conservative",
+            "active_style": null,
+            "fallback_reason": "cold_start",
+            "observations": 1,
+            "posterior": {
+              "balanced": 0.1953,
+              "aggressive": 0.1687,
+              "conservative": 0.6359
+            }
+          },
+          {
+            "move_number": 9,
+            "style": "conservative",
+            "active_style": null,
+            "fallback_reason": "cold_start",
+            "observations": 2,
+            "posterior": {
+              "balanced": 0.0439,
+              "aggressive": 0.1157,
+              "conservative": 0.8404
+            }
+          },
+          {
+            "move_number": 11,
+            "style": "conservative",
+            "active_style": null,
+            "fallback_reason": "cold_start",
+            "observations": 3,
+            "posterior": {
+              "balanced": 0.0096,
+              "aggressive": 0.029,
+              "conservative": 0.9615
+            }
+          },
+          {
+            "move_number": 13,
+            "style": "conservative",
+            "active_style": "conservative",
+            "fallback_reason": null,
+            "observations": 4,
+            "posterior": {
+              "balanced": 0.0064,
+              "aggressive": 0.0079,
+              "conservative": 0.9857
+            }
+          },
+          {
+            "move_number": 15,
+            "style": "conservative",
+            "active_style": "conservative",
+            "fallback_reason": null,
+            "observations": 5,
+            "posterior": {
+              "balanced": 0.0042,
+              "aggressive": 0.0034,
+              "conservative": 0.9924
+            }
+          },
+          {
+            "move_number": 17,
+            "style": "conservative",
+            "active_style": "conservative",
+            "fallback_reason": null,
+            "observations": 6,
+            "posterior": {
+              "balanced": 0.0014,
+              "aggressive": 0.0034,
+              "conservative": 0.9952
+            }
+          },
+          {
+            "move_number": 19,
+            "style": "conservative",
+            "active_style": "conservative",
+            "fallback_reason": null,
+            "observations": 7,
+            "posterior": {
+              "balanced": 0.0002,
+              "aggressive": 0.0007,
+              "conservative": 0.999
+            }
+          },
+          {
+            "move_number": 21,
+            "style": "aggressive",
+            "active_style": "conservative",
+            "fallback_reason": null,
+            "observations": 8,
+            "posterior": {
+              "balanced": 0.0006,
+              "aggressive": 0.0034,
+              "conservative": 0.996
+            }
+          },
+          {
+            "move_number": 23,
+            "style": "aggressive",
+            "active_style": "conservative",
+            "fallback_reason": null,
+            "observations": 9,
+            "posterior": {
+              "balanced": 0.0003,
+              "aggressive": 0.0035,
+              "conservative": 0.9962
+            }
+          },
+          {
+            "move_number": 25,
+            "style": "aggressive",
+            "active_style": "conservative",
+            "fallback_reason": null,
+            "observations": 10,
+            "posterior": {
+              "balanced": 0.0004,
+              "aggressive": 0.0077,
+              "conservative": 0.9918
+            }
+          },
+          {
+            "move_number": 27,
+            "style": "aggressive",
+            "active_style": "conservative",
+            "fallback_reason": null,
+            "observations": 11,
+            "posterior": {
+              "balanced": 0.0015,
+              "aggressive": 0.052,
+              "conservative": 0.9466
+            }
+          },
+          {
+            "move_number": 29,
+            "style": "aggressive",
+            "active_style": "conservative",
+            "fallback_reason": null,
+            "observations": 12,
+            "posterior": {
+              "balanced": 0.0031,
+              "aggressive": 0.1402,
+              "conservative": 0.8567
+            }
+          }
+        ]
+      },
+      {
+        "opening_id": "op_05_flank_02",
+        "role": "defender",
+        "plies": 27,
+        "end": "referee",
+        "result": "attacker_win",
+        "post_switch_moves": 4,
+        "first_recovery_step": null,
+        "events": [
+          {
+            "move_number": 6,
+            "style": "conservative",
+            "active_style": null,
+            "fallback_reason": "cold_start",
+            "observations": 1,
+            "posterior": {
+              "balanced": 0.2426,
+              "aggressive": 0.1461,
+              "conservative": 0.6113
+            }
+          },
+          {
+            "move_number": 8,
+            "style": "conservative",
+            "active_style": null,
+            "fallback_reason": "cold_start",
+            "observations": 2,
+            "posterior": {
+              "balanced": 0.0419,
+              "aggressive": 0.0046,
+              "conservative": 0.9536
+            }
+          },
+          {
+            "move_number": 10,
+            "style": "conservative",
+            "active_style": null,
+            "fallback_reason": "cold_start",
+            "observations": 3,
+            "posterior": {
+              "balanced": 0.0066,
+              "aggressive": 0.0002,
+              "conservative": 0.9932
+            }
+          },
+          {
+            "move_number": 12,
+            "style": "conservative",
+            "active_style": "conservative",
+            "fallback_reason": null,
+            "observations": 4,
+            "posterior": {
+              "balanced": 0.0028,
+              "aggressive": 0.0,
+              "conservative": 0.9972
+            }
+          },
+          {
+            "move_number": 14,
+            "style": "conservative",
+            "active_style": "conservative",
+            "fallback_reason": null,
+            "observations": 5,
+            "posterior": {
+              "balanced": 0.0021,
+              "aggressive": 0.0,
+              "conservative": 0.9979
+            }
+          },
+          {
+            "move_number": 16,
+            "style": "conservative",
+            "active_style": "conservative",
+            "fallback_reason": null,
+            "observations": 6,
+            "posterior": {
+              "balanced": 0.0013,
+              "aggressive": 0.0,
+              "conservative": 0.9987
+            }
+          },
+          {
+            "move_number": 18,
+            "style": "conservative",
+            "active_style": "conservative",
+            "fallback_reason": null,
+            "observations": 7,
+            "posterior": {
+              "balanced": 0.0007,
+              "aggressive": 0.0,
+              "conservative": 0.9993
+            }
+          },
+          {
+            "move_number": 20,
+            "style": "aggressive",
+            "active_style": "conservative",
+            "fallback_reason": null,
+            "observations": 8,
+            "posterior": {
+              "balanced": 0.0143,
+              "aggressive": 0.0,
+              "conservative": 0.9857
+            }
+          },
+          {
+            "move_number": 22,
+            "style": "aggressive",
+            "active_style": "conservative",
+            "fallback_reason": null,
+            "observations": 9,
+            "posterior": {
+              "balanced": 0.0706,
+              "aggressive": 0.0,
+              "conservative": 0.9294
+            }
+          },
+          {
+            "move_number": 24,
+            "style": "aggressive",
+            "active_style": "conservative",
+            "fallback_reason": null,
+            "observations": 10,
+            "posterior": {
+              "balanced": 0.2502,
+              "aggressive": 0.0002,
+              "conservative": 0.7496
+            }
+          },
+          {
+            "move_number": 26,
+            "style": "aggressive",
+            "active_style": null,
+            "fallback_reason": "low_confidence",
+            "observations": 11,
+            "posterior": {
+              "balanced": 0.3528,
+              "aggressive": 0.0187,
+              "conservative": 0.6285
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "examples": [
+    {
+      "opening_id": "op_05_flank_02",
+      "cell": {
+        "attacker": "balanced",
+        "defender": "balanced"
+      },
+      "ply": 11,
+      "side": "attacker",
+      "true_style": "balanced",
+      "board": [
+        "...AA....",
+        "....A....",
+        ".........",
+        "A..DDAA..",
+        "AADDKD.AA",
+        "..D.D.A..",
+        ".....A...",
+        "....A....",
+        "...AA...."
+      ],
+      "move": [
+        5,
+        6,
+        5,
+        5
+      ],
+      "prefix_moves": [
+        [
+          5,
+          8,
+          5,
+          6
+        ],
+        [
+          2,
+          4,
+          2,
+          1
+        ],
+        [
+          8,
+          5,
+          6,
+          5
+        ],
+        [
+          2,
+          1,
+          3,
+          1
+        ],
+        [
+          5,
+          0,
+          5,
+          2
+        ],
+        [
+          3,
+          1,
+          3,
+          3
+        ],
+        [
+          3,
+          8,
+          3,
+          6
+        ],
+        [
+          6,
+          4,
+          6,
+          2
+        ],
+        [
+          0,
+          5,
+          3,
+          5
+        ],
+        [
+          6,
+          2,
+          5,
+          2
+        ]
+      ],
+      "generic_rank": 4,
+      "inferred_rank": 4,
+      "oracle_rank": 2,
+      "inferred_source": "generic_fallback",
+      "features": {
+        "win_now": 0.0,
+        "cap": 0.3333,
+        "approach": 0.0625,
+        "escape_gain": 0.0,
+        "shield": 0.25,
+        "enemy_adj": 0.25,
+        "rim": 0.0,
+        "near_castle": 0.0,
+        "king_move": 0.0,
+        "blocks_lane": 0.0,
+        "lane_open_delta": 0.0,
+        "edge_delta": -0.125
+      },
+      "purpose": [
+        "cap"
+      ],
+      "safe": true,
+      "top_moves": {
+        "generic": [
+          [
+            7,
+            4,
+            6,
+            4
+          ],
+          [
+            6,
+            5,
+            6,
+            4
+          ],
+          [
+            6,
+            5,
+            5,
+            5
+          ]
+        ],
+        "inferred_style": [
+          [
+            7,
+            4,
+            6,
+            4
+          ],
+          [
+            6,
+            5,
+            6,
+            4
+          ],
+          [
+            6,
+            5,
+            5,
+            5
+          ]
+        ],
+        "oracle_style": [
+          [
+            6,
+            5,
+            5,
+            5
+          ],
+          [
+            5,
+            6,
+            5,
+            5
+          ],
+          [
+            8,
+            3,
+            6,
+            3
+          ]
+        ]
+      },
+      "dedupe_key": {
+        "canonical_board": [
+          "....A....",
+          "....A....",
+          "...A.A...",
+          "...AD.A..",
+          "AA.DKD.AA",
+          "A..DD...A",
+          "....DD...",
+          "....A....",
+          "...AA...."
+        ],
+        "canonical_move": [
+          2,
+          5,
+          3,
+          5
+        ]
+      },
+      "replay_ok": true,
+      "replay_problem": null
+    },
+    {
+      "opening_id": "op_05_flank_02",
+      "cell": {
+        "attacker": "balanced",
+        "defender": "aggressive"
+      },
+      "ply": 20,
+      "side": "defender",
+      "true_style": "aggressive",
+      "board": [
+        "....A....",
+        ".........",
+        ".........",
+        "AD.AAAA..",
+        "AA..XA.AA",
+        "..D.K.A..",
+        "....D....",
+        ".........",
+        "....A...."
+      ],
+      "move": [
+        5,
+        4,
+        5,
+        3
+      ],
+      "prefix_moves": [
+        [
+          5,
+          8,
+          5,
+          6
+        ],
+        [
+          2,
+          4,
+          2,
+          1
+        ],
+        [
+          8,
+          5,
+          6,
+          5
+        ],
+        [
+          2,
+          1,
+          3,
+          1
+        ],
+        [
+          5,
+          0,
+          5,
+          2
+        ],
+        [
+          6,
+          4,
+          6,
+          2
+        ],
+        [
+          3,
+          8,
+          3,
+          6
+        ],
+        [
+          6,
+          2,
+          6,
+          3
+        ],
+        [
+          0,
+          5,
+          3,
+          5
+        ],
+        [
+          4,
+          5,
+          4,
+          6
+        ],
+        [
+          6,
+          5,
+          4,
+          5
+        ],
+        [
+          5,
+          4,
+          5,
+          5
+        ],
+        [
+          7,
+          4,
+          5,
+          4
+        ],
+        [
+          6,
+          3,
+          6,
+          4
+        ],
+        [
+          0,
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          5,
+          4
+        ],
+        [
+          8,
+          3,
+          5,
+          3
+        ],
+        [
+          4,
+          2,
+          5,
+          2
+        ],
+        [
+          1,
+          4,
+          3,
+          4
+        ]
+      ],
+      "generic_rank": 5,
+      "inferred_rank": 5,
+      "oracle_rank": 2,
+      "inferred_source": "generic_fallback",
+      "features": {
+        "win_now": 0.0,
+        "cap": 0.0,
+        "approach": 0.0,
+        "escape_gain": 0.0,
+        "shield": 0.25,
+        "enemy_adj": 0.0,
+        "rim": 0.0,
+        "near_castle": 0.0,
+        "king_move": 1.0,
+        "blocks_lane": 1.0,
+        "lane_open_delta": 0.25,
+        "edge_delta": 0.0
+      },
+      "purpose": [
+        "blocks_lane"
+      ],
+      "safe": true,
+      "top_moves": {
+        "generic": [
+          [
+            5,
+            2,
+            5,
+            1
+          ],
+          [
+            5,
+            2,
+            5,
+            3
+          ],
+          [
+            3,
+            1,
+            3,
+            2
+          ]
+        ],
+        "inferred_style": [
+          [
+            5,
+            2,
+            5,
+            1
+          ],
+          [
+            5,
+            2,
+            5,
+            3
+          ],
+          [
+            3,
+            1,
+            3,
+            2
+          ]
+        ],
+        "oracle_style": [
+          [
+            5,
+            4,
+            5,
+            5
+          ],
+          [
+            5,
+            4,
+            5,
+            3
+          ],
+          [
+            5,
+            2,
+            5,
+            3
+          ]
+        ]
+      },
+      "dedupe_key": {
+        "canonical_board": [
+          "....A....",
+          ".........",
+          ".........",
+          "..AAAA.DA",
+          "AA.AX..AA",
+          "..A.K.D..",
+          "....D....",
+          ".........",
+          "....A...."
+        ],
+        "canonical_move": [
+          5,
+          4,
+          5,
+          5
+        ]
+      },
+      "replay_ok": true,
+      "replay_problem": null
+    },
+    {
+      "opening_id": "op_05_flank_02",
+      "cell": {
+        "attacker": "balanced",
+        "defender": "conservative"
+      },
+      "ply": 28,
+      "side": "defender",
+      "true_style": "conservative",
+      "board": [
+        "....A.D..",
+        ".........",
+        "....D....",
+        "A.AA.A...",
+        "A..AKA..A",
+        "...AAA...",
+        "...A.A...",
+        ".........",
+        "....A...."
+      ],
+      "move": [
+        2,
+        4,
+        3,
+        4
+      ],
+      "prefix_moves": [
+        [
+          5,
+          8,
+          5,
+          6
+        ],
+        [
+          2,
+          4,
+          2,
+          1
+        ],
+        [
+          8,
+          5,
+          6,
+          5
+        ],
+        [
+          2,
+          1,
+          3,
+          1
+        ],
+        [
+          5,
+          0,
+          5,
+          2
+        ],
+        [
+          3,
+          4,
+          3,
+          2
+        ],
+        [
+          3,
+          8,
+          3,
+          4
+        ],
+        [
+          4,
+          6,
+          0,
+          6
+        ],
+        [
+          8,
+          3,
+          6,
+          3
+        ],
+        [
+          3,
+          2,
+          0,
+          2
+        ],
+        [
+          3,
+          4,
+          3,
+          2
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          4,
+          3,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          3,
+          3,
+          3
+        ],
+        [
+          0,
+          2,
+          0,
+          3
+        ],
+        [
+          5,
+          2,
+          5,
+          3
+        ],
+        [
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          4,
+          1,
+          4,
+          3
+        ],
+        [
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          5,
+          6,
+          5,
+          5
+        ],
+        [
+          0,
+          6,
+          0,
+          8
+        ],
+        [
+          7,
+          4,
+          5,
+          4
+        ],
+        [
+          0,
+          8,
+          0,
+          6
+        ],
+        [
+          0,
+          5,
+          3,
+          5
+        ],
+        [
+          2,
+          0,
+          2,
+          4
+        ],
+        [
+          4,
+          7,
+          4,
+          5
+        ]
+      ],
+      "generic_rank": 7,
+      "inferred_rank": 1,
+      "oracle_rank": 1,
+      "inferred_source": "style:conservative",
+      "features": {
+        "win_now": 0.0,
+        "cap": 0.0,
+        "approach": 0.0625,
+        "escape_gain": 0.0,
+        "shield": 0.25,
+        "enemy_adj": 0.5,
+        "rim": 0.0,
+        "near_castle": 1.0,
+        "king_move": 0.0,
+        "blocks_lane": 1.0,
+        "lane_open_delta": 0.0,
+        "edge_delta": -0.125
+      },
+      "purpose": [
+        "blocks_lane"
+      ],
+      "safe": true,
+      "top_moves": {
+        "generic": [
+          [
+            0,
+            6,
+            4,
+            6
+          ],
+          [
+            4,
+            4,
+            3,
+            4
+          ],
+          [
+            0,
+            6,
+            5,
+            6
+          ]
+        ],
+        "inferred_style": [
+          [
+            2,
+            4,
+            3,
+            4
+          ],
+          [
+            4,
+            4,
+            3,
+            4
+          ],
+          [
+            2,
+            4,
+            2,
+            0
+          ]
+        ],
+        "oracle_style": [
+          [
+            2,
+            4,
+            3,
+            4
+          ],
+          [
+            4,
+            4,
+            3,
+            4
+          ],
+          [
+            2,
+            4,
+            2,
+            0
+          ]
+        ]
+      },
+      "dedupe_key": {
+        "canonical_board": [
+          "....A....",
+          ".........",
+          "........D",
+          "..AAAA...",
+          "A..AK.D.A",
+          "..AAAA...",
+          ".....A...",
+          ".........",
+          "....AA..."
+        ],
+        "canonical_move": [
+          4,
+          6,
+          4,
+          5
+        ]
+      },
+      "replay_ok": true,
+      "replay_problem": null
+    },
+    {
+      "opening_id": "op_04_press_07",
+      "cell": {
+        "attacker": "balanced",
+        "defender": "balanced"
+      },
+      "ply": 5,
+      "side": "attacker",
+      "true_style": "balanced",
+      "board": [
+        "...AA....",
+        ".D..A....",
+        ".........",
+        "A...DA..A",
+        "AADDKDDAA",
+        "A..AD...A",
+        "....D....",
+        "....A....",
+        "....AA..."
+      ],
+      "move": [
+        0,
+        3,
+        3,
+        3
+      ],
+      "prefix_moves": [
+        [
+          8,
+          3,
+          5,
+          3
+        ],
+        [
+          2,
+          4,
+          2,
+          1
+        ],
+        [
+          0,
+          5,
+          3,
+          5
+        ],
+        [
+          2,
+          1,
+          1,
+          1
+        ]
+      ],
+      "generic_rank": 4,
+      "inferred_rank": 4,
+      "oracle_rank": 4,
+      "inferred_source": "generic_fallback",
+      "features": {
+        "win_now": 0.0,
+        "cap": 0.6667,
+        "approach": 0.1875,
+        "escape_gain": 0.0,
+        "shield": 0.0,
+        "enemy_adj": 0.0,
+        "rim": 0.0,
+        "near_castle": 0.0,
+        "king_move": 0.0,
+        "blocks_lane": 0.0,
+        "lane_open_delta": 0.0,
+        "edge_delta": -0.375
+      },
+      "purpose": [
+        "cap"
+      ],
+      "safe": true,
+      "top_moves": {
+        "generic": [
+          [
+            8,
+            5,
+            5,
+            5
+          ],
+          [
+            5,
+            8,
+            5,
+            5
+          ],
+          [
+            3,
+            0,
+            3,
+            3
+          ]
+        ],
+        "inferred_style": [
+          [
+            8,
+            5,
+            5,
+            5
+          ],
+          [
+            5,
+            8,
+            5,
+            5
+          ],
+          [
+            3,
+            0,
+            3,
+            3
+          ]
+        ],
+        "oracle_style": [
+          [
+            8,
+            5,
+            5,
+            5
+          ],
+          [
+            5,
+            8,
+            5,
+            5
+          ],
+          [
+            3,
+            0,
+            3,
+            3
+          ]
+        ]
+      },
+      "dedupe_key": {
+        "canonical_board": [
+          "....AA...",
+          "....A....",
+          "....D....",
+          "A..AD...A",
+          "AADDKDDAA",
+          "A...DA..A",
+          ".........",
+          ".D..A....",
+          "...AA...."
+        ],
+        "canonical_move": [
+          8,
+          3,
+          5,
+          3
+        ]
+      },
+      "replay_ok": true,
+      "replay_problem": null
+    },
+    {
+      "opening_id": "op_05_flank_02",
+      "cell": {
+        "attacker": "balanced",
+        "defender": "aggressive"
+      },
+      "ply": 24,
+      "side": "defender",
+      "true_style": "aggressive",
+      "board": [
+        "....A....",
+        ".........",
+        ".........",
+        "AD.AAAA..",
+        "A...XA.AA",
+        "..D...A..",
+        ".A.KD....",
+        ".........",
+        "...A....."
+      ],
+      "move": [
+        6,
+        3,
+        4,
+        3
+      ],
+      "prefix_moves": [
+        [
+          5,
+          8,
+          5,
+          6
+        ],
+        [
+          2,
+          4,
+          2,
+          1
+        ],
+        [
+          8,
+          5,
+          6,
+          5
+        ],
+        [
+          2,
+          1,
+          3,
+          1
+        ],
+        [
+          5,
+          0,
+          5,
+          2
+        ],
+        [
+          6,
+          4,
+          6,
+          2
+        ],
+        [
+          3,
+          8,
+          3,
+          6
+        ],
+        [
+          6,
+          2,
+          6,
+          3
+        ],
+        [
+          0,
+          5,
+          3,
+          5
+        ],
+        [
+          4,
+          5,
+          4,
+          6
+        ],
+        [
+          6,
+          5,
+          4,
+          5
+        ],
+        [
+          5,
+          4,
+          5,
+          5
+        ],
+        [
+          7,
+          4,
+          5,
+          4
+        ],
+        [
+          6,
+          3,
+          6,
+          4
+        ],
+        [
+          0,
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          5,
+          4
+        ],
+        [
+          8,
+          3,
+          5,
+          3
+        ],
+        [
+          4,
+          2,
+          5,
+          2
+        ],
+        [
+          1,
+          4,
+          3,
+          4
+        ],
+        [
+          5,
+          4,
+          5,
+          3
+        ],
+        [
+          8,
+          4,
+          8,
+          3
+        ],
+        [
+          5,
+          3,
+          6,
+          3
+        ],
+        [
+          4,
+          1,
+          6,
+          1
+        ]
+      ],
+      "generic_rank": 29,
+      "inferred_rank": 3,
+      "oracle_rank": 3,
+      "inferred_source": "style:aggressive",
+      "features": {
+        "win_now": 0.0,
+        "cap": 0.0,
+        "approach": 0.0,
+        "escape_gain": -0.125,
+        "shield": 0.0,
+        "enemy_adj": 0.25,
+        "rim": 0.0,
+        "near_castle": 1.0,
+        "king_move": 1.0,
+        "blocks_lane": 1.0,
+        "lane_open_delta": 0.0,
+        "edge_delta": -0.125
+      },
+      "purpose": [
+        "blocks_lane"
+      ],
+      "safe": true,
+      "top_moves": {
+        "generic": [
+          [
+            6,
+            3,
+            7,
+            3
+          ],
+          [
+            3,
+            1,
+            5,
+            1
+          ],
+          [
+            5,
+            2,
+            6,
+            2
+          ]
+        ],
+        "inferred_style": [
+          [
+            6,
+            3,
+            7,
+            3
+          ],
+          [
+            6,
+            3,
+            6,
+            2
+          ],
+          [
+            6,
+            3,
+            4,
+            3
+          ]
+        ],
+        "oracle_style": [
+          [
+            6,
+            3,
+            7,
+            3
+          ],
+          [
+            6,
+            3,
+            6,
+            2
+          ],
+          [
+            6,
+            3,
+            4,
+            3
+          ]
+        ]
+      },
+      "dedupe_key": {
+        "canonical_board": [
+          ".....A...",
+          ".........",
+          "....DK.A.",
+          "..A...D..",
+          "AA.AX...A",
+          "..AAAA.DA",
+          ".........",
+          ".........",
+          "....A...."
+        ],
+        "canonical_move": [
+          2,
+          5,
+          4,
+          5
+        ]
+      },
+      "replay_ok": true,
+      "replay_problem": null
+    },
+    {
+      "opening_id": "op_08_press_07",
+      "cell": {
+        "attacker": "balanced",
+        "defender": "conservative"
+      },
+      "ply": 14,
+      "side": "defender",
+      "true_style": "conservative",
+      "board": [
+        "....A....",
+        "....A....",
+        "......D..",
+        "..DA.A..A",
+        "AA..KD.AA",
+        "..AADA...",
+        ".........",
+        "....A....",
+        "....AA..."
+      ],
+      "move": [
+        3,
+        2,
+        4,
+        2
+      ],
+      "prefix_moves": [
+        [
+          3,
+          0,
+          3,
+          3
+        ],
+        [
+          2,
+          4,
+          2,
+          7
+        ],
+        [
+          0,
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          2,
+          3,
+          2
+        ],
+        [
+          8,
+          3,
+          5,
+          3
+        ],
+        [
+          2,
+          7,
+          2,
+          5
+        ],
+        [
+          5,
+          0,
+          5,
+          2
+        ],
+        [
+          2,
+          5,
+          2,
+          6
+        ],
+        [
+          5,
+          8,
+          5,
+          5
+        ],
+        [
+          6,
+          4,
+          5,
+          4
+        ],
+        [
+          0,
+          5,
+          3,
+          5
+        ],
+        [
+          4,
+          6,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          3,
+          3
+        ]
+      ],
+      "generic_rank": 9,
+      "inferred_rank": 9,
+      "oracle_rank": 1,
+      "inferred_source": "generic_fallback",
+      "features": {
+        "win_now": 0.0,
+        "cap": 0.0,
+        "approach": 0.0625,
+        "escape_gain": 0.0,
+        "shield": 0.0,
+        "enemy_adj": 0.5,
+        "rim": 0.0,
+        "near_castle": 0.0,
+        "king_move": 0.0,
+        "blocks_lane": 1.0,
+        "lane_open_delta": 0.0,
+        "edge_delta": 0.0
+      },
+      "purpose": [
+        "blocks_lane"
+      ],
+      "safe": true,
+      "top_moves": {
+        "generic": [
+          [
+            4,
+            4,
+            3,
+            4
+          ],
+          [
+            2,
+            6,
+            5,
+            6
+          ],
+          [
+            2,
+            6,
+            2,
+            5
+          ]
+        ],
+        "inferred_style": [
+          [
+            4,
+            4,
+            3,
+            4
+          ],
+          [
+            2,
+            6,
+            5,
+            6
+          ],
+          [
+            2,
+            6,
+            2,
+            5
+          ]
+        ],
+        "oracle_style": [
+          [
+            3,
+            2,
+            4,
+            2
+          ],
+          [
+            3,
+            2,
+            3,
+            0
+          ],
+          [
+            2,
+            6,
+            8,
+            6
+          ]
+        ]
+      },
+      "dedupe_key": {
+        "canonical_board": [
+          "....A....",
+          "....A....",
+          "......D..",
+          "..DA.A..A",
+          "AA..KD.AA",
+          "..AADA...",
+          ".........",
+          "....A....",
+          "....AA..."
+        ],
+        "canonical_move": [
+          3,
+          2,
+          4,
+          2
+        ]
+      },
+      "replay_ok": true,
+      "replay_problem": null
+    },
+    {
+      "opening_id": "op_04_press_07",
+      "cell": {
+        "attacker": "balanced",
+        "defender": "balanced"
+      },
+      "ply": 6,
+      "side": "defender",
+      "true_style": "balanced",
+      "board": [
+        "....A....",
+        ".D..A....",
+        ".........",
+        "A..A.A..A",
+        "AAD.KDDAA",
+        "A..AD...A",
+        "....D....",
+        "....A....",
+        "....AA..."
+      ],
+      "move": [
+        4,
+        2,
+        4,
+        3
+      ],
+      "prefix_moves": [
+        [
+          8,
+          3,
+          5,
+          3
+        ],
+        [
+          2,
+          4,
+          2,
+          1
+        ],
+        [
+          0,
+          5,
+          3,
+          5
+        ],
+        [
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          3,
+          3,
+          3
+        ]
+      ],
+      "generic_rank": 7,
+      "inferred_rank": 7,
+      "oracle_rank": 1,
+      "inferred_source": "generic_fallback",
+      "features": {
+        "win_now": 0.0,
+        "cap": 0.0,
+        "approach": 0.0625,
+        "escape_gain": 0.0,
+        "shield": 0.25,
+        "enemy_adj": 0.5,
+        "rim": 0.0,
+        "near_castle": 1.0,
+        "king_move": 0.0,
+        "blocks_lane": 1.0,
+        "lane_open_delta": 0.0,
+        "edge_delta": -0.125
+      },
+      "purpose": [
+        "blocks_lane"
+      ],
+      "safe": true,
+      "top_moves": {
+        "generic": [
+          [
+            4,
+            2,
+            5,
+            2
+          ],
+          [
+            4,
+            4,
+            2,
+            4
+          ],
+          [
+            4,
+            4,
+            4,
+            3
+          ]
+        ],
+        "inferred_style": [
+          [
+            4,
+            2,
+            5,
+            2
+          ],
+          [
+            4,
+            4,
+            2,
+            4
+          ],
+          [
+            4,
+            4,
+            4,
+            3
+          ]
+        ],
+        "oracle_style": [
+          [
+            4,
+            2,
+            4,
+            3
+          ],
+          [
+            4,
+            4,
+            4,
+            3
+          ],
+          [
+            4,
+            4,
+            3,
+            4
+          ]
+        ]
+      },
+      "dedupe_key": {
+        "canonical_board": [
+          "....A....",
+          "....A..D.",
+          ".........",
+          "A..A.A..A",
+          "AADDK.DAA",
+          "A...DA..A",
+          "....D....",
+          "....A....",
+          "...AA...."
+        ],
+        "canonical_move": [
+          4,
+          6,
+          4,
+          5
+        ]
+      },
+      "replay_ok": true,
+      "replay_problem": null
+    },
+    {
+      "opening_id": "op_05_flank_02",
+      "cell": {
+        "attacker": "balanced",
+        "defender": "aggressive"
+      },
+      "ply": 26,
+      "side": "defender",
+      "true_style": "aggressive",
+      "board": [
+        "....A....",
+        ".........",
+        ".........",
+        "AD.AAAA..",
+        "A..KXA.AA",
+        "..DA..A..",
+        ".A..D....",
+        ".........",
+        "........."
+      ],
+      "move": [
+        4,
+        3,
+        4,
+        2
+      ],
+      "prefix_moves": [
+        [
+          5,
+          8,
+          5,
+          6
+        ],
+        [
+          2,
+          4,
+          2,
+          1
+        ],
+        [
+          8,
+          5,
+          6,
+          5
+        ],
+        [
+          2,
+          1,
+          3,
+          1
+        ],
+        [
+          5,
+          0,
+          5,
+          2
+        ],
+        [
+          6,
+          4,
+          6,
+          2
+        ],
+        [
+          3,
+          8,
+          3,
+          6
+        ],
+        [
+          6,
+          2,
+          6,
+          3
+        ],
+        [
+          0,
+          5,
+          3,
+          5
+        ],
+        [
+          4,
+          5,
+          4,
+          6
+        ],
+        [
+          6,
+          5,
+          4,
+          5
+        ],
+        [
+          5,
+          4,
+          5,
+          5
+        ],
+        [
+          7,
+          4,
+          5,
+          4
+        ],
+        [
+          6,
+          3,
+          6,
+          4
+        ],
+        [
+          0,
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          5,
+          4
+        ],
+        [
+          8,
+          3,
+          5,
+          3
+        ],
+        [
+          4,
+          2,
+          5,
+          2
+        ],
+        [
+          1,
+          4,
+          3,
+          4
+        ],
+        [
+          5,
+          4,
+          5,
+          3
+        ],
+        [
+          8,
+          4,
+          8,
+          3
+        ],
+        [
+          5,
+          3,
+          6,
+          3
+        ],
+        [
+          4,
+          1,
+          6,
+          1
+        ],
+        [
+          6,
+          3,
+          4,
+          3
+        ],
+        [
+          8,
+          3,
+          5,
+          3
+        ]
+      ],
+      "generic_rank": 4,
+      "inferred_rank": 1,
+      "oracle_rank": 1,
+      "inferred_source": "style:aggressive",
+      "features": {
+        "win_now": 0.0,
+        "cap": 0.0,
+        "approach": 0.0,
+        "escape_gain": 0.125,
+        "shield": 0.25,
+        "enemy_adj": 0.0,
+        "rim": 0.0,
+        "near_castle": 0.0,
+        "king_move": 1.0,
+        "blocks_lane": 1.0,
+        "lane_open_delta": 0.25,
+        "edge_delta": 0.125
+      },
+      "purpose": [
+        "escape_gain",
+        "blocks_lane"
+      ],
+      "safe": true,
+      "top_moves": {
+        "generic": [
+          [
+            6,
+            4,
+            6,
+            3
+          ],
+          [
+            6,
+            4,
+            5,
+            4
+          ],
+          [
+            4,
+            3,
+            4,
+            1
+          ]
+        ],
+        "inferred_style": [
+          [
+            4,
+            3,
+            4,
+            2
+          ],
+          [
+            4,
+            3,
+            4,
+            1
+          ],
+          [
+            3,
+            1,
+            4,
+            1
+          ]
+        ],
+        "oracle_style": [
+          [
+            4,
+            3,
+            4,
+            2
+          ],
+          [
+            4,
+            3,
+            4,
+            1
+          ],
+          [
+            3,
+            1,
+            4,
+            1
+          ]
+        ]
+      },
+      "dedupe_key": {
+        "canonical_board": [
+          ".........",
+          ".........",
+          "....D..A.",
+          "..A..AD..",
+          "AA.AXK..A",
+          "..AAAA.DA",
+          ".........",
+          ".........",
+          "....A...."
+        ],
+        "canonical_move": [
+          4,
+          5,
+          4,
+          6
+        ]
+      },
+      "replay_ok": true,
+      "replay_problem": null
+    },
+    {
+      "opening_id": "op_05_press_04",
+      "cell": {
+        "attacker": "balanced",
+        "defender": "conservative"
+      },
+      "ply": 14,
+      "side": "defender",
+      "true_style": "conservative",
+      "board": [
+        ".DD.A....",
+        ".........",
+        ".........",
+        ".A.AAA..A",
+        "AA..K..AA",
+        "..AA.A...",
+        "........D",
+        "....A....",
+        "....AAD.."
+      ],
+      "move": [
+        0,
+        2,
+        4,
+        2
+      ],
+      "prefix_moves": [
+        [
+          0,
+          5,
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          2,
+          2
+        ],
+        [
+          5,
+          0,
+          5,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          0,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          0,
+          2
+        ],
+        [
+          0,
+          3,
+          3,
+          3
+        ],
+        [
+          2,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          4,
+          3,
+          4
+        ],
+        [
+          4,
+          6,
+          8,
+          6
+        ],
+        [
+          8,
+          3,
+          5,
+          3
+        ],
+        [
+          6,
+          4,
+          6,
+          8
+        ],
+        [
+          5,
+          8,
+          5,
+          5
+        ]
+      ],
+      "generic_rank": 9,
+      "inferred_rank": 1,
+      "oracle_rank": 1,
+      "inferred_source": "style:conservative",
+      "features": {
+        "win_now": 0.0,
+        "cap": 0.0,
+        "approach": 0.25,
+        "escape_gain": 0.0,
+        "shield": 0.0,
+        "enemy_adj": 0.5,
+        "rim": 0.0,
+        "near_castle": 0.0,
+        "king_move": 0.0,
+        "blocks_lane": 1.0,
+        "lane_open_delta": 0.0,
+        "edge_delta": -0.25
+      },
+      "purpose": [
+        "blocks_lane"
+      ],
+      "safe": true,
+      "top_moves": {
+        "generic": [
+          [
+            4,
+            4,
+            6,
+            4
+          ],
+          [
+            4,
+            4,
+            4,
+            6
+          ],
+          [
+            4,
+            4,
+            4,
+            2
+          ]
+        ],
+        "inferred_style": [
+          [
+            0,
+            2,
+            4,
+            2
+          ],
+          [
+            8,
+            6,
+            4,
+            6
+          ],
+          [
+            6,
+            8,
+            6,
+            4
+          ]
+        ],
+        "oracle_style": [
+          [
+            0,
+            2,
+            4,
+            2
+          ],
+          [
+            8,
+            6,
+            4,
+            6
+          ],
+          [
+            6,
+            8,
+            6,
+            4
+          ]
+        ]
+      },
+      "dedupe_key": {
+        "canonical_board": [
+          "....A....",
+          "....AA..D",
+          "...A....D",
+          "...A.A...",
+          "AA..KA..A",
+          "A..A.A...",
+          "D........",
+          "....A....",
+          "..D.AA..."
+        ],
+        "canonical_move": [
+          2,
+          8,
+          2,
+          4
+        ]
+      },
+      "replay_ok": true,
+      "replay_problem": null
+    },
+    {
+      "opening_id": "op_04_press_07",
+      "cell": {
+        "attacker": "balanced",
+        "defender": "balanced"
+      },
+      "ply": 7,
+      "side": "attacker",
+      "true_style": "balanced",
+      "board": [
+        "....A....",
+        ".D..A....",
+        ".........",
+        "A..A.A..A",
+        "AA.DKDDAA",
+        "A..AD...A",
+        "....D....",
+        "....A....",
+        "....AA..."
+      ],
+      "move": [
+        5,
+        8,
+        5,
+        5
+      ],
+      "prefix_moves": [
+        [
+          8,
+          3,
+          5,
+          3
+        ],
+        [
+          2,
+          4,
+          2,
+          1
+        ],
+        [
+          0,
+          5,
+          3,
+          5
+        ],
+        [
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          2,
+          4,
+          3
+        ]
+      ],
+      "generic_rank": 5,
+      "inferred_rank": 5,
+      "oracle_rank": 2,
+      "inferred_source": "generic_fallback",
+      "features": {
+        "win_now": 0.0,
+        "cap": 0.6667,
+        "approach": 0.1875,
+        "escape_gain": 0.0,
+        "shield": 0.0,
+        "enemy_adj": 0.0,
+        "rim": 0.0,
+        "near_castle": 0.0,
+        "king_move": 0.0,
+        "blocks_lane": 0.0,
+        "lane_open_delta": 0.0,
+        "edge_delta": -0.375
+      },
+      "purpose": [
+        "cap"
+      ],
+      "safe": true,
+      "top_moves": {
+        "generic": [
+          [
+            1,
+            4,
+            3,
+            4
+          ],
+          [
+            3,
+            5,
+            3,
+            4
+          ],
+          [
+            3,
+            3,
+            3,
+            4
+          ]
+        ],
+        "inferred_style": [
+          [
+            1,
+            4,
+            3,
+            4
+          ],
+          [
+            3,
+            5,
+            3,
+            4
+          ],
+          [
+            3,
+            3,
+            3,
+            4
+          ]
+        ],
+        "oracle_style": [
+          [
+            8,
+            5,
+            5,
+            5
+          ],
+          [
+            5,
+            8,
+            5,
+            5
+          ],
+          [
+            1,
+            4,
+            3,
+            4
+          ]
+        ]
+      },
+      "dedupe_key": {
+        "canonical_board": [
+          "....A....",
+          "....A..D.",
+          ".........",
+          "A..A.A..A",
+          "AADDKD.AA",
+          "A...DA..A",
+          "....D....",
+          "....A....",
+          "...AA...."
+        ],
+        "canonical_move": [
+          5,
+          0,
+          5,
+          3
+        ]
+      },
+      "replay_ok": true,
+      "replay_problem": null
+    },
+    {
+      "opening_id": "op_05_flank_02",
+      "cell": {
+        "attacker": "balanced",
+        "defender": "aggressive"
+      },
+      "ply": 28,
+      "side": "defender",
+      "true_style": "aggressive",
+      "board": [
+        "....A....",
+        ".........",
+        ".........",
+        "A.A.AAA..",
+        "A.K.XA.AA",
+        "..DA..A..",
+        ".A..D....",
+        ".........",
+        "........."
+      ],
+      "move": [
+        4,
+        2,
+        4,
+        3
+      ],
+      "prefix_moves": [
+        [
+          5,
+          8,
+          5,
+          6
+        ],
+        [
+          2,
+          4,
+          2,
+          1
+        ],
+        [
+          8,
+          5,
+          6,
+          5
+        ],
+        [
+          2,
+          1,
+          3,
+          1
+        ],
+        [
+          5,
+          0,
+          5,
+          2
+        ],
+        [
+          6,
+          4,
+          6,
+          2
+        ],
+        [
+          3,
+          8,
+          3,
+          6
+        ],
+        [
+          6,
+          2,
+          6,
+          3
+        ],
+        [
+          0,
+          5,
+          3,
+          5
+        ],
+        [
+          4,
+          5,
+          4,
+          6
+        ],
+        [
+          6,
+          5,
+          4,
+          5
+        ],
+        [
+          5,
+          4,
+          5,
+          5
+        ],
+        [
+          7,
+          4,
+          5,
+          4
+        ],
+        [
+          6,
+          3,
+          6,
+          4
+        ],
+        [
+          0,
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          5,
+          4
+        ],
+        [
+          8,
+          3,
+          5,
+          3
+        ],
+        [
+          4,
+          2,
+          5,
+          2
+        ],
+        [
+          1,
+          4,
+          3,
+          4
+        ],
+        [
+          5,
+          4,
+          5,
+          3
+        ],
+        [
+          8,
+          4,
+          8,
+          3
+        ],
+        [
+          5,
+          3,
+          6,
+          3
+        ],
+        [
+          4,
+          1,
+          6,
+          1
+        ],
+        [
+          6,
+          3,
+          4,
+          3
+        ],
+        [
+          8,
+          3,
+          5,
+          3
+        ],
+        [
+          4,
+          3,
+          4,
+          2
+        ],
+        [
+          3,
+          3,
+          3,
+          2
+        ]
+      ],
+      "generic_rank": 16,
+      "inferred_rank": 2,
+      "oracle_rank": 2,
+      "inferred_source": "style:aggressive",
+      "features": {
+        "win_now": 0.0,
+        "cap": 0.0,
+        "approach": 0.0,
+        "escape_gain": -0.125,
+        "shield": 0.0,
+        "enemy_adj": 0.25,
+        "rim": 0.0,
+        "near_castle": 1.0,
+        "king_move": 1.0,
+        "blocks_lane": 1.0,
+        "lane_open_delta": 0.25,
+        "edge_delta": -0.125
+      },
+      "purpose": [
+        "blocks_lane"
+      ],
+      "safe": true,
+      "top_moves": {
+        "generic": [
+          [
+            6,
+            4,
+            5,
+            4
+          ],
+          [
+            4,
+            2,
+            4,
+            1
+          ],
+          [
+            6,
+            4,
+            6,
+            2
+          ]
+        ],
+        "inferred_style": [
+          [
+            4,
+            2,
+            4,
+            1
+          ],
+          [
+            4,
+            2,
+            4,
+            3
+          ],
+          [
+            6,
+            4,
+            5,
+            4
+          ]
+        ],
+        "oracle_style": [
+          [
+            4,
+            2,
+            4,
+            1
+          ],
+          [
+            4,
+            2,
+            4,
+            3
+          ],
+          [
+            6,
+            4,
+            5,
+            4
+          ]
+        ]
+      },
+      "dedupe_key": {
+        "canonical_board": [
+          ".........",
+          ".........",
+          "....D..A.",
+          "..A..AD..",
+          "AA.AX.K.A",
+          "..AAA.A.A",
+          ".........",
+          ".........",
+          "....A...."
+        ],
+        "canonical_move": [
+          4,
+          6,
+          4,
+          5
+        ]
+      },
+      "replay_ok": true,
+      "replay_problem": null
+    },
+    {
+      "opening_id": "op_05_press_04",
+      "cell": {
+        "attacker": "balanced",
+        "defender": "conservative"
+      },
+      "ply": 16,
+      "side": "defender",
+      "true_style": "conservative",
+      "board": [
+        ".D..A....",
+        ".........",
+        ".........",
+        ".A..AA..A",
+        "AA.AK..AA",
+        "..AA.A...",
+        "........D",
+        "....A....",
+        "....AAD.."
+      ],
+      "move": [
+        6,
+        8,
+        6,
+        4
+      ],
+      "prefix_moves": [
+        [
+          0,
+          5,
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          2,
+          2
+        ],
+        [
+          5,
+          0,
+          5,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          0,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          0,
+          2
+        ],
+        [
+          0,
+          3,
+          3,
+          3
+        ],
+        [
+          2,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          4,
+          3,
+          4
+        ],
+        [
+          4,
+          6,
+          8,
+          6
+        ],
+        [
+          8,
+          3,
+          5,
+          3
+        ],
+        [
+          6,
+          4,
+          6,
+          8
+        ],
+        [
+          5,
+          8,
+          5,
+          5
+        ],
+        [
+          0,
+          2,
+          4,
+          2
+        ],
+        [
+          3,
+          3,
+          4,
+          3
+        ]
+      ],
+      "generic_rank": 6,
+      "inferred_rank": 2,
+      "oracle_rank": 2,
+      "inferred_source": "style:conservative",
+      "features": {
+        "win_now": 0.0,
+        "cap": 0.0,
+        "approach": 0.25,
+        "escape_gain": 0.0,
+        "shield": 0.0,
+        "enemy_adj": 0.25,
+        "rim": 0.0,
+        "near_castle": 0.0,
+        "king_move": 0.0,
+        "blocks_lane": 1.0,
+        "lane_open_delta": 0.0,
+        "edge_delta": -0.25
+      },
+      "purpose": [
+        "blocks_lane"
+      ],
+      "safe": true,
+      "top_moves": {
+        "generic": [
+          [
+            4,
+            4,
+            6,
+            4
+          ],
+          [
+            4,
+            4,
+            4,
+            6
+          ],
+          [
+            4,
+            4,
+            5,
+            4
+          ]
+        ],
+        "inferred_style": [
+          [
+            8,
+            6,
+            4,
+            6
+          ],
+          [
+            6,
+            8,
+            6,
+            4
+          ],
+          [
+            6,
+            8,
+            5,
+            8
+          ]
+        ],
+        "oracle_style": [
+          [
+            8,
+            6,
+            4,
+            6
+          ],
+          [
+            6,
+            8,
+            6,
+            4
+          ],
+          [
+            6,
+            8,
+            5,
+            8
+          ]
+        ]
+      },
+      "dedupe_key": {
+        "canonical_board": [
+          "....A....",
+          "....AA..D",
+          "...A.....",
+          "...AA....",
+          "AA..KA..A",
+          "A..A.A...",
+          "D........",
+          "....A....",
+          "..D.AA..."
+        ],
+        "canonical_move": [
+          8,
+          2,
+          4,
+          2
+        ]
+      },
+      "replay_ok": true,
+      "replay_problem": null
+    }
+  ],
+  "examples_replay": {
+    "checked": 12,
+    "ok": 12,
+    "failed": []
+  },
+  "notes": [
+    "108 局逐局重放：结果/终局/plies 与摘要逐项比对，任何不一致都让 ok=False。",
+    "预测组只在 choice（合法着 >= 2）决策上统计；forced 单着另计。",
+    "主表按 D4 联合键去重，同一键取固定遍历顺序的第一条观测名次；per_move_* 是逐手不去重的附表。",
+    "完整搜索对比是有界抽样（见 sampled / total_choice_decisions），不是全量。",
+    "突变恢复的分母只含突变后仍有走法的局；未恢复计为 6 步率的分母失败。",
+    "oracle_style 只是离线上界参照，不能用于实盘决策。"
+  ],
+  "seconds": 30.171
+}

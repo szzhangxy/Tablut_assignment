@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "feature_names": [
+    "win_now",
+    "cap",
+    "approach",
+    "escape_gain",
+    "shield",
+    "enemy_adj",
+    "rim",
+    "near_castle",
+    "king_move",
+    "blocks_lane",
+    "lane_open_delta",
+    "edge_delta"
+  ],
+  "style": "aggressive",
+  "side": "defender",
+  "weights": [
+    0.0,
+    0.69636005,
+    0.53435185,
+    1.41976791,
+    -0.79300601,
+    0.18927974,
+    -3.25820681,
+    -0.00451164,
+    1.55301273,
+    1.16613537,
+    1.14395871,
+    -0.78301744
+  ],
+  "bias": 0.0,
+  "meta": {
+    "trained_by": "tools/ml/v4_style_models.py",
+    "seed": 20261204,
+    "epochs": 40,
+    "lr": 0.05,
+    "l2": 0.001,
+    "features": [
+      "win_now",
+      "cap",
+      "approach",
+      "escape_gain",
+      "shield",
+      "enemy_adj",
+      "rim",
+      "near_castle",
+      "king_move",
+      "blocks_lane",
+      "lane_open_delta",
+      "edge_delta"
+    ],
+    "style": "aggressive",
+    "side": "defender"
+  }
+}

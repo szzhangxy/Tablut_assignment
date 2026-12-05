@@ -1,0 +1,597 @@
+# JC4004 Tablut《zdh-v4 下一轮研发与实验总计划》（纯文本可复制版）
+
+基准日：2026-12-04（北京时间）
+课程截止：2026-12-14 23:00（北京时间，剩余约 10 天）
+正式提交锚点：submission/v4/TeamXX.py
+冻结版本：zdh-v4-search
+冻结源码 SHA-256：4a3c481bf423ae538c025ddaceb64cbde3cc2c3df1f229416c96d806985dd945
+约束：Python 3.12；官方每方累计 60 秒，冻结版内部池 48 秒；强化学习继续暂停；
+      监督训练与风格对手监督拟合继续；不得修改 required_files/Tablut.py 与冻结提交件；
+      所有新改动做成独立候选，完成发布验收才考虑晋级。
+
+标注约定：
+  [已核实] 本轮只读仓库确认的事实
+  [假设]   待验证的假设
+  [决策]   本轮负责人拍板的工程决策
+  [估算]   未实测的建议值或时间估计
+
+====================================================================
+第 1 节  执行摘要与优先级
+====================================================================
+
+1.1 跨任务核心发现
+
+[已核实] 发现 1：全量排序 zdh-v4-opt-fullorder 的优势机理尚未闭环。
+  data/v4-optimization/verified.json 记录：
+    初筛 40 局得分 0.5875，CI 0.4625-0.7125，执攻 0.875，执守 0.30，
+    depth_delta = -0.1172，p95 = 12.35s，max = 26.41s。
+  独立复核 78 局得分 0.5897，CI 0.5064-0.6795，执攻 84.62%，执守 33.33%，
+    单方最长 47.95s。
+  => 两轮方向一致，但平均完成深度反而低于冻结版，且执守明显偏弱。
+     必须补低并发（1-2 进程）+ 固定深度剖析 + 更大独立开局集，判断是真提升
+     还是"执攻偏科 + 高并发计时噪声"。
+
+[已核实] 发现 2：混合开局步号偏差已在源码定位。
+  bots/versions/zdh-v4-search/TeamXX.py L2069-2077：
+    def _game_ply(self, side):
+        return self._opening_plies + 2 * self._moves[side] + (1 if side else 2)
+  当 _opening_plies 为奇数（例如 3，守方先续赛）时：
+    守方第 1 手 -> 3 + 0 + 2 = 5（应为 4）
+    攻方第 1 手 -> 3 + 0 + 1 = 4（应为 5）
+  两个角色的 ply 互换，导致 SAMPLE_MAX_PLY = 12 的抽样窗口错位。
+
+[已核实] 发现 3：监督排序泛化鸿沟明显。
+  verified.json 的 ml_training：
+    samples_train 3440 / val 496 / test 464
+    groups_train 31 / val 4 / test 4
+    val_top1 = 0.6129 -> test_top1 = 0.3793
+    train_target_moved = 0.8233
+  ml_confirmation：80 局得分 0.5125，CI 0.4375-0.59375，
+    depth_delta = +0.0877，model_p95_ms = 0.866。
+  => 仅 31 个训练开局组、14 个线性特征、深度 4 浅层标签。
+     先诊断标签与特征，不盲目重训。
+
+1.2 任务优先级与调度决策
+
+[决策] 总体 P0 -> P1 -> P2 -> P3 合理，但做两处调整：
+  (a) 把"奇偶步号修复 + 独立开局库扩展"提前为跨任务前置项 T0；
+  (b) 把 P2 的固定深度剖析（experiments/profile_v4.py）与 P0 并行，
+      以便尽快解释 fullorder 为何降深度却升胜率。
+
+任务清单与状态：
+  T0  前置  奇偶步号修复与独立开局库扩展       待实现
+  T1  P0    全量排序发布验收与机理归因         已实现待验证
+  T2  P1    风格应手预测、突变测试与搜索内接入  部分已实现
+  T3  P2    排序/计时/抽样双层消融             已实现待诊断
+  T4  P3a   攻守单特征与角色切换权重           待拆解实验
+  T5  P3b   监督排序诊断与按需重训             已实现待诊断
+  RL  暂停   自对弈强化学习                     暂停
+
+[决策] 第一批启动（Day 1-2）：T0 + T1 + T2.1/T2.2。
+  T0 与 T1 共享开局库但不共享写文件，可并行；
+  T2 只写 tools/ml/ 与 build 脚本，无冲突。
+
+====================================================================
+第 2 节  阶段路线图
+====================================================================
+
+2.1 三档交付方案
+
+保底线（提交前最小方案）：
+  保持当前已冻结的 submission/v4/TeamXX.py，仅补充文档与回归证据。
+
+目标线（推荐完整版）：
+  T0 + T1（若通过则晋级 fullorder）+ T2（风格闭环与实盘增益验证）
+  + T3（抽样/PVS 明确取舍）+ T4（单特征角色权重筛选）。
+
+可延期探索项（提交后）：
+  深层监督排序（Depth 6+ 非线性或 CNN 模型）、自对弈 RL 闭环。
+
+2.2 里程碑与时间表（北京时间）
+
+M1  T0 + T1 初段
+    窗口 12-04 晚 ~ 12-06 晚
+    最晚启动 12-05 12:00
+    [估算] 人工 4-6h；CPU 6-9h（workers=1-2）；日历 2 天
+    依据：verified.json 中 80 局高并发约 15 分钟，降为 workers=2 跑 200 局
+          约 4-6 小时。
+
+M2  T2 风格闭环
+    窗口 12-05 ~ 12-08 晚
+    最晚启动 12-06 18:00
+    [估算] 人工 6-8h；CPU 4-6h；日历 3 天
+    依据：v4_style_models.py 纯标准库，108 局交叉赛 < 1 小时。
+
+M3  T3 搜索决断
+    窗口 12-07 ~ 12-10 晚
+    最晚启动 12-08 12:00
+    [估算] 人工 3-4h；CPU 5-8h；日历 3 天
+    依据：复用 build_v4_optimization.py 锚点，主要消耗 arena.py 机器时。
+
+M4  T4 + T5
+    窗口 12-09 ~ 12-12 中午
+    最晚启动 12-10 12:00
+    [估算] 人工 4-5h；CPU 3-5h + GPU < 0.5h；日历 2.5 天
+    依据：PyTorch 3.9 + RTX 4060 训练 4400 条为分钟级，
+          瓶颈在深度 5-6 标签采集的 CPU 时间。
+
+M5  最终验收与冻结
+    窗口 12-12 下午 ~ 12-13 晚
+    最晚启动 12-12 18:00
+    [估算] 人工 3h；CPU 3-4h；日历 1.5 天
+    缓冲：12-14 全天（> 24h）用于异常重跑、文档收口与提交。
+
+====================================================================
+第 3 节  技术方案与任务清单
+====================================================================
+
+3.0 跨任务并行与防干扰机制
+
+[决策] 代码隔离
+  所有新候选由 experiments/build_v4_optimization.py 生成到独立目录
+  bots/versions/zdh-v4-opt-<name>/TeamXX.py。
+  严禁直接改动 bots/versions/zdh-v4-search/TeamXX.py 与 submission/v4/TeamXX.py。
+
+[决策] 共享文件写入规范
+  bots/versions/manifest.json 仅由主控在候选生成校验通过后统一追加。
+  arena.py 批次输出使用不同 --batch-id 前缀：
+    batch-p0-* / batch-p1-* / batch-p2-* / batch-p3-*
+  结果写入各自 data/v4-opt/<group>/ 子目录。
+
+[决策] 计时纪律
+  严禁两个高并发 arena.py 同时运行，防止 CPU 争抢污染墙钟计时。
+  公允计时复核只用 --workers 1 或 2。
+
+--------------------------------------------------------------------
+任务 T0  开局库隔离扩展与 _game_ply 奇偶修复
+--------------------------------------------------------------------
+
+目标与假设
+  [已核实] 混合开局奇数前缀下 _game_ply 偏移 1 ply。
+  [假设] 修复后混合开局验收与偶数开局验收结论一致。
+  构建互相 D4 隔离的两份 60 局开局库：
+    experiments/openings-release-60.json  全偶数半回合
+    experiments/openings-mixed-60.json    攻先续 30 + 守先续 30
+
+依赖：无（跨任务前置）
+
+可复用文件与修改接口
+  experiments/openings.py
+    扩展 generate_openings 支持 --exclude-books（传入既有两库，
+    确保 D4 规范哈希零重叠），并允许 --plies 指定层。
+  experiments/build_v4_optimization.py
+    新增 _game_ply 修复补丁，生成 zdh-v4-plyfix 与
+    zdh-v4-opt-fullorder-plyfix 两个派生候选（不覆写冻结版）。
+
+最小实现（修复后的 _game_ply）
+    def _game_ply(self, side):
+        # opening_plies 为偶数时攻方先续赛；为奇数时守方先续赛
+        opening_ends_on_attacker = (self._opening_plies % 2 == 0)
+        is_first_mover = (side == opening_ends_on_attacker)
+        offset = 1 if is_first_mover else 2
+        return self._opening_plies + 2 * self._moves[side] + offset
+
+验收测试
+  py -3.12 -B experiments/openings.py verify experiments/openings-release-60.json
+  py -3.12 -B experiments/openings.py verify experiments/openings-mixed-60.json
+  新增单元测试：plies ∈ {3,4,5,8} 时 RecordedTablut 实际手数与
+  _game_ply 逐手完全相等。
+
+风险与回退
+  若修复引入新分支 bug，P0 验收可先在全偶数开局完成（原公式无偏差）。
+
+--------------------------------------------------------------------
+任务 T1  P0 全量排序发布验收与机理归因
+--------------------------------------------------------------------
+
+目标与假设
+  [假设 H1a] fullorder 在 workers=1..2、更大独立开局集上仍保持 >= 55%
+             得分率，执守 > 40%，max < 50 秒。
+  [假设 H1b] fullorder 降深度却提胜率，原因是 MovePicker 的阶段剪枝在部分
+             局面跳过了对复杂战术着的高优先级排布；全量排序虽多花排序时间，
+             却改善了根/浅层剪枝质量或时间分配。
+
+依赖：T0（至少偶数独立开局库就绪）
+
+可复用文件与修改接口
+  experiments/profile_v4.py
+    新增 fullorder 变体（USE_MOVE_PICKER=False），5 类代表局面跑深度 5，
+    输出 nodes / ordering_time_ratio / cutoffs / tt_hits。
+  experiments/arena.py
+    --workers 2 跑 200 局低并发发布验收。
+
+验收测试
+  1) profile_v4.py --depth 5 的根分数必须与 stage2_tt_off oracle 逐位一致。
+  2) 200 局低并发验收达到第 5 节晋级门槛。
+
+产出
+  data/v4-opt/p0-fullorder/release-confirm-summary.json
+  data/v4-opt/p0-fullorder/profile-d5.json
+
+风险与回退
+  若低并发下执守仍 < 38% 或 max >= 52 秒，立即终止晋级，保留冻结版。
+
+--------------------------------------------------------------------
+任务 T2  P1 风格应手预测与搜索内对策闭环
+--------------------------------------------------------------------
+
+目标与假设
+  [假设 H2a] 从对手过往可见走法做在线推断，能以高于通用排序的准确率
+             预测实际落子，尤其是通用排序前 3 之外的偏锋战术着。
+  [假设 H2b] 在完整 48 秒预算搜索中，用推断风格调整搜索树内对手层应手排序，
+             可在不破坏 Alpha-Beta 正确性的前提下提升对非均衡风格的得分率，
+             并在风格突变或识别错误时安全回退。
+
+依赖
+  复用 tools/ml/v4_style_models.py 与
+  data/v4-optimization/style/models/*.json。
+
+核心定义
+  [决策] "通用预测低估的偏锋着"必须同时满足三条：
+    (1) 在冻结 V4 通用排序 order_moves 中排名 > 3；
+    (2) 具备明确战术特征：cap > 0 或 blocks_lane > 0
+        或 escape_gain > 0 或 win_now > 0；
+    (3) 通过 1-ply 精确安全检查（is_instant_loss == False）。
+
+[决策] 防未来信息泄漏
+  预测器在 ply = t 只能读 0..t-1 的已发生走法与当前 board。
+  严禁读取 version_id、风格标签或后续走法。
+  样本按 (d4_canonical_board, side_to_move, actual_move) 去重统计，
+  避免同局重复局面刷高命中率。
+
+三组核心对照
+  generic        冻结通用排序 order_moves
+  inferred_style 在线推断风格后重排对手应手；
+                 冷启动前 4 步或置信度不足时回退 generic
+  oracle_style   预先给定真实风格权重；仅作理想识别上界参照，不用于实盘
+
+在线推断与回退伪代码
+
+    def update_style_posterior(prior, board_codes, opp_side, legal_moves,
+                               actual_move, style_models, gamma=0.85):
+        if len(legal_moves) < 8:
+            return prior            # 强制/窄局面不更新，防噪声
+        scores = {}
+        for style in ("balanced", "aggressive", "conservative"):
+            w = style_models[style][opp_side]
+            logits = [dot(w, extract_12_features(board_codes, mv))
+                      for mv in legal_moves]
+            max_l = max(logits)
+            exp_sum = sum(math.exp(l - max_l) for l in logits)
+            idx = legal_moves.index(actual_move)
+            scores[style] = math.exp(logits[idx] - max_l) / exp_sum
+        raw = {s: (prior[s] ** gamma) * max(scores[s], 1e-6) for s in prior}
+        total = sum(raw.values())
+        return {s: raw[s] / total for s in raw}
+
+    def get_active_style(posterior, n_obs, threshold=0.65, min_obs=4):
+        best_s = max(posterior, key=posterior.get)
+        if n_obs >= min_obs and posterior[best_s] >= threshold:
+            return best_s
+        return "balanced"       # 置信度不足时回退通用均衡排序
+
+[决策] 搜索内接入边界
+  只改变搜索树中对手回合节点的 MovePicker 静着/排序先验（ply >= 1）。
+  不改变任何剪枝条件，不跳过任何合法着，不修改 evaluate()。
+
+子任务
+  T2.1 离线应手预测评测：新增 tools/ml/eval_style_prediction.py，
+       在 data/v4-optimization/style-held-out.json 的 108 局上评估
+       Top-1/3/5 命中率、实际落子平均排名、偏锋着命中率，
+       并输出"完整搜索在相同预算下是否也搜到这些偏锋着"的诊断报告。
+  T2.2 风格突变模拟：第 20 手前 conservative、之后切换 aggressive 的合成对手，
+       测量 inferred_style 恢复正确风格所需对手步数（目标 <= 6）。
+  T2.3 搜索内集成与交叉对局：构建 zdh-v4-opt-stylepred，
+       对阵 3 类风格对手（攻守交叉），评估相对冻结 V4 的净得分率与单步耗时增量。
+
+产出
+  tools/ml/eval_style_prediction.py
+  真实棋谱案例集（含 ply、备选路线与战术意图，供 app.js 面板复盘）
+  交叉对局摘要
+
+--------------------------------------------------------------------
+任务 T3  P2 排序、计时与抽样双层消融
+--------------------------------------------------------------------
+
+目标与假设
+  先用 profile_v4.py（固定深度 5）隔离节点数、排序耗时占比、PVS 复搜开销；
+  再用 arena.py（48 秒墙钟）测完成深度、未完成层浪费率、长尾用时与棋力。
+
+[假设] 组合交互：fullorder 改善了根和浅层着序，PVS 在高质量着序下
+       零窗失败率更低。因此仅当 T1 通过或 PVS 单独不劣于基线时，
+       才测 fullorder + PVS 组合。
+
+[已核实] stop 候选（放宽下一层耗时预测）初筛 0.525，
+         depth_delta = -0.0558，平均完成深度反而少约 0.06 层。
+         需先剖析"省下的时间是否流向高价值残局回合"，未查清前不与 PVS 捆绑。
+
+抽样对照
+  现有 zdh-v4-search（复搜 + 有界近似同分抽样）
+  zdh-v4-opt-nosample    复核 0.4808，CI 0.4038-0.5513
+  zdh-v4-opt-exactsample 初筛 0.5125，待独立 78 局复核
+
+对比维度
+  复搜触发率、候选池均值、实际换掉首选率、
+  D4 去重完整棋谱数、2-ply 安全拦截率。
+
+[决策] UPPER / LOWER 绝不参与抽样权重计算，只能用于排序。
+
+可复用文件
+  experiments/profile_v4.py
+  experiments/build_v4_optimization.py（已有 pvs / stop / nosample / exactsample 锚点）
+
+--------------------------------------------------------------------
+任务 T4  P3a 攻守单特征与角色切换权重
+--------------------------------------------------------------------
+
+背景
+  [已核实] c2def 独立复核 0.4423，CI 0.3462-0.5321，淘汰。
+  [已核实] c2role 初筛 0.5000，CI 0.3625-0.65，待复核。
+  [已核实] 权重初筛（16 开局 32 局/候选）：KING_MOBILITY 34->50 得 0.50，
+           执守升、执攻降；LANE_BLOCK_ATTACKER 24->40 得 0.5469；
+           PD_WEIGHT 70->58 初筛 0.5781 但 80 局留出复核仅 0.4750。
+
+目标与假设
+  放弃复杂阶段评价，聚焦两个极简单变量、按执棋角色隔离的假设：
+    T4-def-mob  仅 side == False 时 KING_MOBILITY 34 -> 50
+    T4-atk-lane 仅 side == True  时 LANE_BLOCK_ATTACKER 24 -> 40
+
+[决策] 权重在每次搜索的 Engine 初始化时一次性固定，
+       根到叶保持同一组权重，Negamax 正常转换分数视角。
+
+安全护栏
+  不得削弱 find_immediate_win、is_instant_loss 与 MATE_BOUND 判定。
+  单方最大用时不得超过 48.0 秒。
+
+--------------------------------------------------------------------
+任务 T5  P3b 监督排序诊断与按需重训
+--------------------------------------------------------------------
+
+[决策] 先诊断，后重训。
+
+诊断项
+  1) 为什么 val_top1 = 0.6129 掉到 test_top1 = 0.3793。
+     检查 4 个测试组是否含极端开局，14 特征对深度 4 标签是否已到拟合极限，
+     以及被模型提前的候选在深度 6 搜索中是否真正减少了节点数。
+  2) 检查 label_v4_search.py 产出的 550 条深度 4 标签与真实对局中
+     "根/浅层高分支局面"的分布差异（子力数、王距边距离）。
+
+重训触发条件
+  仅当诊断证明"标签深度提升至 Depth 5-6 或补充特征
+  （逃路阻挡度、支持度）能把留出集 test_top1 提到 >= 52%",
+  且 T0-T3 留出足够 CPU 时间，才用
+  label_v4_search.py --depth 5 采集 1500+ 原始样本重训。
+  否则保持现行纯搜索排序，保留无权重回退机制。
+
+====================================================================
+第 4 节  可复现的实验矩阵
+====================================================================
+
+4.1 开局集与防泄漏规范
+
+开局分层
+  B_screen         experiments/openings.json（40 个偶数开局）
+                   或 data/v4-optimization/held-out-mixed.json（含奇数）
+  B_confirm_even   experiments/openings-release-60.json（60 独立偶数开局）
+  B_confirm_mixed  experiments/openings-mixed-60.json（攻守先续各 30）
+  B_confirm_even 与 B_confirm_mixed 均须与历史所有训练/初筛库 D4 零重合。
+
+ML 防泄漏检查
+  训练前必须执行：
+    (1) opening.d4_canonical_hash 交集校验；
+    (2) board_zobrist_hash 跨集重复局面扫描（含 8 个 D4 变换）；
+  确保训练集局面与测试开局及其前 6-ply 局面交集为 0。
+
+统计口径
+  主指标：换边配对得分率 (胜 + 0.5 * 和) / 已完成局数。
+  区间：按独立开局聚类做 Bootstrap 95% 区间；
+        同一开局多轮先求均值再重采样。
+  同时报告独立开局数 K 与重复总场次 N。
+  严格分列：官方成绩（含裁判判负）/ 无故障子集 / 执行器故障；
+            资源截断（未完成局）单列，不计入胜率分母。
+  每份汇总固化：双方源码 SHA-256、权重 SHA-256（如有）、
+                开局库 SHA-256、seed 序列。
+
+4.2 核心实验矩阵（纯文本）
+
+EXP-P0-1
+  基线 zdh-v4-search
+  候选 zdh-v4-opt-fullorder
+  唯一变化 关闭 MovePicker（全量排序）
+  开局 B_confirm_even，60 独立偶数开局
+  样本 120 局，可扩展至 200 局，workers=2
+  预算 48 秒池
+  指标 总分、执攻/执守、P95/Max 用时、完成深度
+  结果 data/v4-opt/p0-fullorder/confirm-even-summary.json
+
+EXP-P0-2
+  基线 zdh-v4-plyfix
+  候选 zdh-v4-opt-fullorder-plyfix
+  唯一变化 混合库下的全量排序（双方均修 _game_ply）
+  开局 B_confirm_mixed，60 独立混合开局
+  样本 120 局，workers=2
+  预算 48 秒池
+  指标 同上，另分列攻先续 / 守先续子集
+  结果 data/v4-opt/p0-fullorder/confirm-mixed-summary.json
+
+EXP-P1-1
+  基线 order_moves 通用排序
+  候选 inferred_style / oracle_style
+  唯一变化 离线应手预测
+  开局 data/v4-optimization/style-held-out.json，12 独立开局 108 局
+  样本 离线回放 + 搜索前 3 对比
+  指标 Top-1/3/5 命中率、实际落子排名、偏锋着命中率
+  结果 data/v4-opt/p1-style/pred-eval.json
+
+EXP-P1-2
+  基线 冻结 zdh-v4-search
+  候选 zdh-v4-opt-stylepred
+  唯一变化 搜索内对手层接入在线风格推断
+  开局 对阵 3 类导出风格对手 x 15 独立开局
+  样本 90 局（每风格 30 局），workers=4
+  预算 48 秒池
+  指标 净得分率、误分类/突变局得分、耗时增量
+  结果 data/v4-opt/p1-style/crossplay-summary.json
+
+EXP-P2-1
+  基线 stage2_baseline
+  候选 fullorder / pvs / fullorder+pvs
+  唯一变化 固定深度 5 搜索效率
+  局面 5 类代表局面（开局、中盘对攻、王逃逸、残局、重复拉锯）
+  样本 固定深度 5 剖析
+  指标 节点数、排序时间占比、TT 命中率、Oracle 一致性
+  结果 data/v4-opt/p2-search/profile-d5.json
+
+EXP-P2-2
+  基线 zdh-v4-search
+  候选 exactsample / pvs / fullorder+pvs
+  唯一变化 抽样或 PVS 单/双因素
+  开局 B_confirm_even 抽样 40 独立开局
+  样本 80 局/候选，workers=4
+  预算 48 秒池
+  指标 得分率、复搜率、D4 去重棋谱数
+  结果 data/v4-opt/p2-search/ablation-summary.json
+
+EXP-P3-1
+  基线 zdh-v4-search
+  候选 T4-def-mob / T4-atk-lane
+  唯一变化 仅执守 KING_MOBILITY=50 / 仅执攻 LANE_BLOCK=40
+  开局 B_screen，40 开局
+  样本 80 局/候选，workers=4
+  预算 48 秒池
+  指标 对应角色得分率、总得分率
+  结果 data/v4-opt/p3-weights/role-single-summary.json
+
+EXP-P3-2
+  基线 zdh-v4-opt-mlorder
+  候选 诊断报告（及可选 Depth 5 模型）
+  唯一变化 标签质量与特征诊断
+  开局 留出开局组
+  样本 离线诊断 + 80 局（若重训）
+  指标 test_top1、节点节省率、推理 P95
+  结果 data/v4-opt/p3-ml/diagnosis.json
+
+====================================================================
+第 5 节  预先定义的决策规则（禁止事后修改门槛）
+====================================================================
+
+5.1 分级决策规则
+
+冒烟（20 局 / 10 对换边）
+  通过：0 超时、0 非法步、0 内部异常、0 执行器故障；单方 Max < 45 秒。
+  证据不足：出现 1 例非代码类执行器故障（重跑确认）。
+  失败：任意非法步/异常，或单方 >= 54 秒 -> 立即停止并定位修复。
+
+初筛（80 局 / 40 对）
+  通过：得分率 >= 53.5%，且未触及任何安全/耗时红线。
+  证据不足：得分率 50.0%-53.5%，或 95% CI 跨度 > 16% ->
+            进入独立复核但降优先级。
+  失败：得分率 < 50.0%，或任一单方 Max >= 49.0 秒 -> 淘汰。
+
+独立复核（120 局 / 60 独立开局）
+  通过：得分率 >= 54.5%，95% CI 下界 > 50.0%；
+        执攻/执守均不低于基线 -5%；0 故障。
+  证据不足：得分率 >= 53.0% 但 CI 下界在 48.0%-50.0% ->
+            允许追加样本至最多 200 局（100 独立开局）。
+  失败：得分率 < 53.0%，或追加至 200 局后 CI 下界仍 <= 50.0%，
+        或出现执守偏科崩盘（< 35% 且显著低于基线）-> 淘汰。
+
+最终发布晋级（workers=1..2）
+  通过须同时满足四条：
+    (1) 200 局独立验收得分率 >= 54.0% 且 CI 下界 > 50.0%；
+    (2) 0 超时、0 非法步、0 内部异常；
+    (3) P95 <= 35 秒，Max <= 48.5 秒；
+    (4) 195+ 项单元测试与纯 Tablut.py 独立冒烟全过。
+  不允许"证据不足"晋级。
+
+5.2 多候选择优与风格收益门槛
+
+[决策] 多候选择优
+  若 fullorder / T4 单特征 / PVS 中有多个通过初筛，
+  先在独立 B_confirm_even 上各自与冻结 V4 打 120 局。
+  若出现 2 个以上胜出者，让胜出者之间在另一组未见开局
+  （或扩展至 200 局）做直接配对赛，防止挑赢家过拟合。
+
+[决策] 风格预测（P1）专属门槛
+  识别指标：偏锋战术着 Top-3 命中率相对通用排序提升 >= +15 个百分点；
+            风格突变后 <= 6 个对手步内恢复正确风格。
+  实盘收益：对阵 3 类风格对手混合池得分率净提升 >= +2.5%；
+            对 balanced 对手不低于 -1.0%；
+            单步额外耗时 <= 0.5 毫秒。
+  未同时满足则保持默认关闭，仅作为独立分析产出。
+
+5.3 沿用冻结版的决策表
+
+情形                                                 动作
+fullorder 低并发复核执守仍 < 35% 或 Max > 49 秒      拒绝晋级，沿用冻结 V4
+2026-12-13 18:00 仍有候选未完成 200 局复核或回归     停止实验，直接打包冻结 V4
+任一新候选在最终验收出现 1 例超时/非法步/内部异常    一票否决，立即回退冻结 V4
+最终候选的 submission/v4/TeamXX.py 与
+bots/versions/ 对应版本 SHA-256 不一致               视为打包失败，重新冻结
+
+====================================================================
+第 6 节  执行与交接附录
+====================================================================
+
+6.1 命令模板与命名规范
+
+批次命名
+  batch-<阶段>-<目标>-<开局集>-<YYYYMMDD>
+  例：batch-p0-fullorder-even60-20261205
+
+命令模板
+
+  # 1. 回归测试（已核验）
+  py -3.12 -B -m unittest discover -s tests -p "test_v4_optimization.py" -v
+
+  # 2. 固定深度剖析（已核验；需先给 profile_v4.py 接入 fullorder 变体）
+  py -3.12 -B experiments/profile_v4.py --depth 5 --format table
+
+  # 3. 生成独立 60 偶数开局库（--exclude-books 为待核验新参数）
+  py -3.12 -B experiments/openings.py generate --count 60 --plies 2 4 6 8 ^
+      --seed-base 200000 ^
+      --exclude-books experiments/openings.json data/v4-optimization/held-out-mixed.json ^
+      --output experiments/openings-release-60.json
+
+  # 4. 低并发 P0 发布验收（已核验）
+  py -3.12 -B experiments/arena.py batch-p0-fullorder-even60 ^
+      --versions zdh-v4-opt-fullorder zdh-v4-search ^
+      --opening-set experiments/openings-release-60.json ^
+      --pairs 60 --workers 2 --seed 52000
+
+  # 5. 风格模型离线评估（待实现 eval_style_prediction.py）
+  py -3.12 -B tools/ml/eval_style_prediction.py ^
+      --held-out data/v4-optimization/style-held-out.json ^
+      --models data/v4-optimization/style/models ^
+      --out data/v4-opt/p1-style/pred-eval.json
+
+  # 6. 开局库校验（已核验）
+  py -3.12 -B experiments/openings.py verify experiments/openings-release-60.json
+
+  # 7. 官方裁判独立冒烟（隔离目录，TeamXX.py 复制为 Team00.py）
+  py -3.12 required_files/Tablut.py
+
+日志必含字段
+  batch_id, opening_set.sha256, version_hashes, bot_seeds,
+  opening_id, opening_plies, faults(clean/timeout/illegal_move/exception/worker_error),
+  score_rate_clean, paired_score_interval_95,
+  roles.attacker.score_rate, roles.defender.score_rate,
+  elapsed_p95_seconds, elapsed_max_seconds, d4_unique_full_games
+
+中断恢复
+  若 arena.py 中途崩溃，检查 data/batches/<batch-id>.json 的 status，
+  通过 observer 恢复流或 --summary 核对已完成局数后补跑未完成对局，
+  禁止覆盖已有 runs/*.json。
+
+6.2 最终交付清单（打包验收）
+
+  (1) submission/v4/TeamXX.py
+      单个纯标准库文件，无外部权重，无 requirements.txt 之外的依赖
+  (2) submission/v4/SHA256SUMS.txt
+      源码与 bots/versions/ 对应版本逐位一致
+  (3) 隔离目录冒烟
+      TeamXX.py 复制为 Team00.py 后直接运行 py -3.12 required_files/Tablut.py，
+      正常完赛且 0 异常
+  (4) 全量单元测试通过日志（tests/test_*.py）
+  (5) 最终 200 局低并发验收摘要
+  (6) 所有批次棋谱回放校验 0 故障记录

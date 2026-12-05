@@ -1,0 +1,7860 @@
+{
+  "tool": "timer",
+  "targets": [
+    {
+      "target": "batch-s1-smoke",
+      "path": "D:\\homework\\计算智能\\jc4004\\data\\batches\\batch-s1-smoke.json",
+      "kind": "batch"
+    }
+  ],
+  "input_run_paths": [
+    "D:\\homework\\计算智能\\jc4004\\data\\runs\\batch-s1-smoke-00001.json",
+    "D:\\homework\\计算智能\\jc4004\\data\\runs\\batch-s1-smoke-00002.json",
+    "D:\\homework\\计算智能\\jc4004\\data\\runs\\batch-s1-smoke-00003.json",
+    "D:\\homework\\计算智能\\jc4004\\data\\runs\\batch-s1-smoke-00004.json",
+    "D:\\homework\\计算智能\\jc4004\\data\\runs\\batch-s1-smoke-00005.json",
+    "D:\\homework\\计算智能\\jc4004\\data\\runs\\batch-s1-smoke-00006.json",
+    "D:\\homework\\计算智能\\jc4004\\data\\runs\\batch-s1-smoke-00007.json",
+    "D:\\homework\\计算智能\\jc4004\\data\\runs\\batch-s1-smoke-00008.json",
+    "D:\\homework\\计算智能\\jc4004\\data\\runs\\batch-s1-smoke-00009.json",
+    "D:\\homework\\计算智能\\jc4004\\data\\runs\\batch-s1-smoke-00010.json",
+    "D:\\homework\\计算智能\\jc4004\\data\\runs\\batch-s1-smoke-00011.json",
+    "D:\\homework\\计算智能\\jc4004\\data\\runs\\batch-s1-smoke-00012.json",
+    "D:\\homework\\计算智能\\jc4004\\data\\runs\\batch-s1-smoke-00013.json",
+    "D:\\homework\\计算智能\\jc4004\\data\\runs\\batch-s1-smoke-00014.json",
+    "D:\\homework\\计算智能\\jc4004\\data\\runs\\batch-s1-smoke-00015.json",
+    "D:\\homework\\计算智能\\jc4004\\data\\runs\\batch-s1-smoke-00016.json",
+    "D:\\homework\\计算智能\\jc4004\\data\\runs\\batch-s1-smoke-00017.json",
+    "D:\\homework\\计算智能\\jc4004\\data\\runs\\batch-s1-smoke-00018.json",
+    "D:\\homework\\计算智能\\jc4004\\data\\runs\\batch-s1-smoke-00019.json",
+    "D:\\homework\\计算智能\\jc4004\\data\\runs\\batch-s1-smoke-00020.json"
+  ],
+  "runs": [
+    {
+      "run_id": "batch-s1-smoke-00001",
+      "path": "D:\\homework\\计算智能\\jc4004\\data\\runs\\batch-s1-smoke-00001.json",
+      "batch_id": "batch-s1-smoke",
+      "seed": 42000,
+      "opening_id": "standard",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "players": {
+        "attacker": "zdh-v4-search",
+        "defender": "zdh-v3-context-search"
+      },
+      "budget_seconds": 60.0,
+      "budget_source": "run",
+      "elapsed": {
+        "attacker": 9.079678399983095,
+        "defender": 8.860822799993912
+      },
+      "elapsed_sources": {
+        "attacker": "side_total",
+        "defender": "side_total"
+      },
+      "steps": {
+        "attacker": [
+          {
+            "ply": 1,
+            "elapsed": 0.6756488000100944,
+            "origin": "moves"
+          },
+          {
+            "ply": 3,
+            "elapsed": 0.6773474999936298,
+            "origin": "moves"
+          },
+          {
+            "ply": 5,
+            "elapsed": 0.6794708000088576,
+            "origin": "moves"
+          },
+          {
+            "ply": 7,
+            "elapsed": 0.6758517999842297,
+            "origin": "moves"
+          },
+          {
+            "ply": 9,
+            "elapsed": 0.6751211999799125,
+            "origin": "moves"
+          },
+          {
+            "ply": 11,
+            "elapsed": 0.6772455999744125,
+            "origin": "moves"
+          },
+          {
+            "ply": 13,
+            "elapsed": 0.6774293999769725,
+            "origin": "moves"
+          },
+          {
+            "ply": 15,
+            "elapsed": 0.6769297000137158,
+            "origin": "moves"
+          },
+          {
+            "ply": 17,
+            "elapsed": 0.6767039000114892,
+            "origin": "moves"
+          },
+          {
+            "ply": 19,
+            "elapsed": 0.6776633000117727,
+            "origin": "moves"
+          },
+          {
+            "ply": 21,
+            "elapsed": 0.6760633999947459,
+            "origin": "moves"
+          },
+          {
+            "ply": 23,
+            "elapsed": 0.6758981000166386,
+            "origin": "moves"
+          },
+          {
+            "ply": 25,
+            "elapsed": 0.6755363999982364,
+            "origin": "moves"
+          },
+          {
+            "ply": 27,
+            "elapsed": 0.24930130000575446,
+            "origin": "moves"
+          },
+          {
+            "ply": 29,
+            "elapsed": 0.03310359999886714,
+            "origin": "moves"
+          },
+          {
+            "ply": 31,
+            "elapsed": 0.00036360000376589596,
+            "origin": "moves"
+          }
+        ],
+        "defender": [
+          {
+            "ply": 2,
+            "elapsed": 0.6767403999983799,
+            "origin": "moves"
+          },
+          {
+            "ply": 4,
+            "elapsed": 0.6785186000051908,
+            "origin": "moves"
+          },
+          {
+            "ply": 6,
+            "elapsed": 0.6777101999905426,
+            "origin": "moves"
+          },
+          {
+            "ply": 8,
+            "elapsed": 0.6764487999898847,
+            "origin": "moves"
+          },
+          {
+            "ply": 10,
+            "elapsed": 0.6785607000056189,
+            "origin": "moves"
+          },
+          {
+            "ply": 12,
+            "elapsed": 0.6782842999964487,
+            "origin": "moves"
+          },
+          {
+            "ply": 14,
+            "elapsed": 0.6753526999964379,
+            "origin": "moves"
+          },
+          {
+            "ply": 16,
+            "elapsed": 0.6773442000267096,
+            "origin": "moves"
+          },
+          {
+            "ply": 18,
+            "elapsed": 0.6765103999932762,
+            "origin": "moves"
+          },
+          {
+            "ply": 20,
+            "elapsed": 0.6764541000011377,
+            "origin": "moves"
+          },
+          {
+            "ply": 22,
+            "elapsed": 0.6779603000031784,
+            "origin": "moves"
+          },
+          {
+            "ply": 24,
+            "elapsed": 0.6755859999975655,
+            "origin": "moves"
+          },
+          {
+            "ply": 26,
+            "elapsed": 0.6757378999900538,
+            "origin": "moves"
+          },
+          {
+            "ply": 28,
+            "elapsed": 0.05447299999650568,
+            "origin": "moves"
+          },
+          {
+            "ply": 30,
+            "elapsed": 0.00514120000298135,
+            "origin": "moves"
+          }
+        ]
+      },
+      "missing_steps": {
+        "attacker": 0,
+        "defender": 0
+      },
+      "side_move_counts": {
+        "attacker": 16,
+        "defender": 15
+      },
+      "telemetry": {
+        "attacker": {
+          "completed_depth": {
+            "n": 16,
+            "mean": 4.375,
+            "median": 4.5,
+            "p50": 4.5,
+            "p95": 6.0,
+            "p99": 6.0,
+            "max": 6.0,
+            "min": 1.0
+          },
+          "depth_values": [
+            4.0,
+            5.0,
+            4.0,
+            4.0,
+            4.0,
+            4.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            4.0,
+            6.0,
+            6.0,
+            5.0,
+            3.0,
+            1.0
+          ],
+          "nodes_total": 158757.0,
+          "elapsed_seconds": 9.079678399983095,
+          "decisions_with_nodes": 16,
+          "nodes_per_second": 17484.870389274536,
+          "missing_elapsed": 0
+        },
+        "defender": {
+          "completed_depth": {
+            "n": 15,
+            "mean": 4.666666666666667,
+            "median": 5.0,
+            "p50": 5.0,
+            "p95": 6.300000000000001,
+            "p99": 6.859999999999999,
+            "max": 7.0,
+            "min": 2.0
+          },
+          "depth_values": [
+            4.0,
+            5.0,
+            4.0,
+            4.0,
+            4.0,
+            4.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            6.0,
+            7.0,
+            6.0,
+            4.0,
+            2.0
+          ],
+          "nodes_total": 141448.0,
+          "elapsed_seconds": 8.860822799993912,
+          "decisions_with_nodes": 15,
+          "nodes_per_second": 15963.303091908936,
+          "missing_elapsed": 0
+        }
+      },
+      "timeout": false,
+      "illegal_move": false,
+      "exception": false,
+      "warnings": []
+    },
+    {
+      "run_id": "batch-s1-smoke-00002",
+      "path": "D:\\homework\\计算智能\\jc4004\\data\\runs\\batch-s1-smoke-00002.json",
+      "batch_id": "batch-s1-smoke",
+      "seed": 42000,
+      "opening_id": "standard",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "players": {
+        "attacker": "zdh-v3-context-search",
+        "defender": "zdh-v4-search"
+      },
+      "budget_seconds": 60.0,
+      "budget_source": "run",
+      "elapsed": {
+        "attacker": 9.093301799934125,
+        "defender": 8.878817000048002
+      },
+      "elapsed_sources": {
+        "attacker": "side_total",
+        "defender": "side_total"
+      },
+      "steps": {
+        "attacker": [
+          {
+            "ply": 1,
+            "elapsed": 0.6756439000018872,
+            "origin": "moves"
+          },
+          {
+            "ply": 3,
+            "elapsed": 0.6787959999928717,
+            "origin": "moves"
+          },
+          {
+            "ply": 5,
+            "elapsed": 0.6818310999951791,
+            "origin": "moves"
+          },
+          {
+            "ply": 7,
+            "elapsed": 0.675734199990984,
+            "origin": "moves"
+          },
+          {
+            "ply": 9,
+            "elapsed": 0.6760833000007551,
+            "origin": "moves"
+          },
+          {
+            "ply": 11,
+            "elapsed": 0.6798380999825895,
+            "origin": "moves"
+          },
+          {
+            "ply": 13,
+            "elapsed": 0.680428399995435,
+            "origin": "moves"
+          },
+          {
+            "ply": 15,
+            "elapsed": 0.6749936999985948,
+            "origin": "moves"
+          },
+          {
+            "ply": 17,
+            "elapsed": 0.6794335000158753,
+            "origin": "moves"
+          },
+          {
+            "ply": 19,
+            "elapsed": 0.6772319999872707,
+            "origin": "moves"
+          },
+          {
+            "ply": 21,
+            "elapsed": 0.6755703999951947,
+            "origin": "moves"
+          },
+          {
+            "ply": 23,
+            "elapsed": 0.6751573999936227,
+            "origin": "moves"
+          },
+          {
+            "ply": 25,
+            "elapsed": 0.6762827000056859,
+            "origin": "moves"
+          },
+          {
+            "ply": 27,
+            "elapsed": 0.2529818000039086,
+            "origin": "moves"
+          },
+          {
+            "ply": 29,
+            "elapsed": 0.03288529999554157,
+            "origin": "moves"
+          },
+          {
+            "ply": 31,
+            "elapsed": 0.0004099999787285924,
+            "origin": "moves"
+          }
+        ],
+        "defender": [
+          {
+            "ply": 2,
+            "elapsed": 0.6780139000038616,
+            "origin": "moves"
+          },
+          {
+            "ply": 4,
+            "elapsed": 0.6759260999970138,
+            "origin": "moves"
+          },
+          {
+            "ply": 6,
+            "elapsed": 0.6772686000040267,
+            "origin": "moves"
+          },
+          {
+            "ply": 8,
+            "elapsed": 0.6809841000067536,
+            "origin": "moves"
+          },
+          {
+            "ply": 10,
+            "elapsed": 0.6775444999802858,
+            "origin": "moves"
+          },
+          {
+            "ply": 12,
+            "elapsed": 0.6768029000086244,
+            "origin": "moves"
+          },
+          {
+            "ply": 14,
+            "elapsed": 0.678009800001746,
+            "origin": "moves"
+          },
+          {
+            "ply": 16,
+            "elapsed": 0.6752327000140212,
+            "origin": "moves"
+          },
+          {
+            "ply": 18,
+            "elapsed": 0.6810174999991432,
+            "origin": "moves"
+          },
+          {
+            "ply": 20,
+            "elapsed": 0.6802510000125039,
+            "origin": "moves"
+          },
+          {
+            "ply": 22,
+            "elapsed": 0.6796585000120103,
+            "origin": "moves"
+          },
+          {
+            "ply": 24,
+            "elapsed": 0.6802747999900021,
+            "origin": "moves"
+          },
+          {
+            "ply": 26,
+            "elapsed": 0.676497600012226,
+            "origin": "moves"
+          },
+          {
+            "ply": 28,
+            "elapsed": 0.05609810000169091,
+            "origin": "moves"
+          },
+          {
+            "ply": 30,
+            "elapsed": 0.005236900004092604,
+            "origin": "moves"
+          }
+        ]
+      },
+      "missing_steps": {
+        "attacker": 0,
+        "defender": 0
+      },
+      "side_move_counts": {
+        "attacker": 16,
+        "defender": 15
+      },
+      "telemetry": {
+        "attacker": {
+          "completed_depth": {
+            "n": 16,
+            "mean": 4.375,
+            "median": 4.5,
+            "p50": 4.5,
+            "p95": 6.0,
+            "p99": 6.0,
+            "max": 6.0,
+            "min": 1.0
+          },
+          "depth_values": [
+            4.0,
+            5.0,
+            4.0,
+            4.0,
+            4.0,
+            4.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            4.0,
+            6.0,
+            6.0,
+            5.0,
+            3.0,
+            1.0
+          ],
+          "nodes_total": 159717.0,
+          "elapsed_seconds": 9.093301799934125,
+          "decisions_with_nodes": 16,
+          "nodes_per_second": 17564.247125412363,
+          "missing_elapsed": 0
+        },
+        "defender": {
+          "completed_depth": {
+            "n": 15,
+            "mean": 4.666666666666667,
+            "median": 5.0,
+            "p50": 5.0,
+            "p95": 6.300000000000001,
+            "p99": 6.859999999999999,
+            "max": 7.0,
+            "min": 2.0
+          },
+          "depth_values": [
+            4.0,
+            5.0,
+            4.0,
+            4.0,
+            4.0,
+            4.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            6.0,
+            7.0,
+            6.0,
+            4.0,
+            2.0
+          ],
+          "nodes_total": 142728.0,
+          "elapsed_seconds": 8.878817000048002,
+          "decisions_with_nodes": 15,
+          "nodes_per_second": 16075.11451122693,
+          "missing_elapsed": 0
+        }
+      },
+      "timeout": false,
+      "illegal_move": false,
+      "exception": false,
+      "warnings": []
+    },
+    {
+      "run_id": "batch-s1-smoke-00003",
+      "path": "D:\\homework\\计算智能\\jc4004\\data\\runs\\batch-s1-smoke-00003.json",
+      "batch_id": "batch-s1-smoke",
+      "seed": 42001,
+      "opening_id": "op_02_press_04",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "players": {
+        "attacker": "zdh-v4-search",
+        "defender": "zdh-v3-context-search"
+      },
+      "budget_seconds": 60.0,
+      "budget_source": "run",
+      "elapsed": {
+        "attacker": 15.261607499909587,
+        "defender": 14.330298399960157
+      },
+      "elapsed_sources": {
+        "attacker": "side_total",
+        "defender": "side_total"
+      },
+      "steps": {
+        "attacker": [
+          {
+            "ply": 3,
+            "elapsed": 0.6790711999929044,
+            "origin": "moves"
+          },
+          {
+            "ply": 5,
+            "elapsed": 0.6794112999923527,
+            "origin": "moves"
+          },
+          {
+            "ply": 7,
+            "elapsed": 0.6773076999816112,
+            "origin": "moves"
+          },
+          {
+            "ply": 9,
+            "elapsed": 0.6799720999842975,
+            "origin": "moves"
+          },
+          {
+            "ply": 11,
+            "elapsed": 0.6781360000022687,
+            "origin": "moves"
+          },
+          {
+            "ply": 13,
+            "elapsed": 0.6760857999906875,
+            "origin": "moves"
+          },
+          {
+            "ply": 15,
+            "elapsed": 0.6758047000039369,
+            "origin": "moves"
+          },
+          {
+            "ply": 17,
+            "elapsed": 0.6767838000087067,
+            "origin": "moves"
+          },
+          {
+            "ply": 19,
+            "elapsed": 0.6809841000067536,
+            "origin": "moves"
+          },
+          {
+            "ply": 21,
+            "elapsed": 0.6759706999873742,
+            "origin": "moves"
+          },
+          {
+            "ply": 23,
+            "elapsed": 0.6751918999943882,
+            "origin": "moves"
+          },
+          {
+            "ply": 25,
+            "elapsed": 0.6758055000100285,
+            "origin": "moves"
+          },
+          {
+            "ply": 27,
+            "elapsed": 0.6720933000033256,
+            "origin": "moves"
+          },
+          {
+            "ply": 29,
+            "elapsed": 0.6751068000157829,
+            "origin": "moves"
+          },
+          {
+            "ply": 31,
+            "elapsed": 0.6749449000053573,
+            "origin": "moves"
+          },
+          {
+            "ply": 33,
+            "elapsed": 0.676034800009802,
+            "origin": "moves"
+          },
+          {
+            "ply": 35,
+            "elapsed": 0.6781315999978688,
+            "origin": "moves"
+          },
+          {
+            "ply": 37,
+            "elapsed": 0.49344249998102896,
+            "origin": "moves"
+          },
+          {
+            "ply": 39,
+            "elapsed": 0.49310789999435656,
+            "origin": "moves"
+          },
+          {
+            "ply": 41,
+            "elapsed": 0.6456141000089701,
+            "origin": "moves"
+          },
+          {
+            "ply": 43,
+            "elapsed": 0.6140475999854971,
+            "origin": "moves"
+          },
+          {
+            "ply": 45,
+            "elapsed": 0.6839172999898437,
+            "origin": "moves"
+          },
+          {
+            "ply": 47,
+            "elapsed": 0.6669882999849506,
+            "origin": "moves"
+          },
+          {
+            "ply": 49,
+            "elapsed": 0.12739819998387247,
+            "origin": "moves"
+          },
+          {
+            "ply": 51,
+            "elapsed": 0.02992699999595061,
+            "origin": "moves"
+          },
+          {
+            "ply": 53,
+            "elapsed": 0.00032839999767020345,
+            "origin": "moves"
+          }
+        ],
+        "defender": [
+          {
+            "ply": 4,
+            "elapsed": 0.6760969999886584,
+            "origin": "moves"
+          },
+          {
+            "ply": 6,
+            "elapsed": 0.6831380999938119,
+            "origin": "moves"
+          },
+          {
+            "ply": 8,
+            "elapsed": 0.6818692999950144,
+            "origin": "moves"
+          },
+          {
+            "ply": 10,
+            "elapsed": 0.6771825999894645,
+            "origin": "moves"
+          },
+          {
+            "ply": 12,
+            "elapsed": 0.6776608999934979,
+            "origin": "moves"
+          },
+          {
+            "ply": 14,
+            "elapsed": 0.678810399986105,
+            "origin": "moves"
+          },
+          {
+            "ply": 16,
+            "elapsed": 0.6785613000101876,
+            "origin": "moves"
+          },
+          {
+            "ply": 18,
+            "elapsed": 0.6811441000027116,
+            "origin": "moves"
+          },
+          {
+            "ply": 20,
+            "elapsed": 0.6797592999937478,
+            "origin": "moves"
+          },
+          {
+            "ply": 22,
+            "elapsed": 0.6767765000113286,
+            "origin": "moves"
+          },
+          {
+            "ply": 24,
+            "elapsed": 0.675003000011202,
+            "origin": "moves"
+          },
+          {
+            "ply": 26,
+            "elapsed": 0.5013863999920432,
+            "origin": "moves"
+          },
+          {
+            "ply": 28,
+            "elapsed": 0.6776704000076279,
+            "origin": "moves"
+          },
+          {
+            "ply": 30,
+            "elapsed": 0.483097699994687,
+            "origin": "moves"
+          },
+          {
+            "ply": 32,
+            "elapsed": 0.6849929000018165,
+            "origin": "moves"
+          },
+          {
+            "ply": 34,
+            "elapsed": 0.4230227000080049,
+            "origin": "moves"
+          },
+          {
+            "ply": 36,
+            "elapsed": 0.684574100014288,
+            "origin": "moves"
+          },
+          {
+            "ply": 38,
+            "elapsed": 0.4946089999866672,
+            "origin": "moves"
+          },
+          {
+            "ply": 40,
+            "elapsed": 0.598332699999446,
+            "origin": "moves"
+          },
+          {
+            "ply": 42,
+            "elapsed": 0.4884676999936346,
+            "origin": "moves"
+          },
+          {
+            "ply": 44,
+            "elapsed": 0.6889719000027981,
+            "origin": "moves"
+          },
+          {
+            "ply": 46,
+            "elapsed": 0.6126723000197671,
+            "origin": "moves"
+          },
+          {
+            "ply": 48,
+            "elapsed": 0.4736133999831509,
+            "origin": "moves"
+          },
+          {
+            "ply": 50,
+            "elapsed": 0.04740959999617189,
+            "origin": "moves"
+          },
+          {
+            "ply": 52,
+            "elapsed": 0.005475099984323606,
+            "origin": "moves"
+          }
+        ]
+      },
+      "missing_steps": {
+        "attacker": 0,
+        "defender": 0
+      },
+      "side_move_counts": {
+        "attacker": 27,
+        "defender": 26
+      },
+      "telemetry": {
+        "attacker": {
+          "completed_depth": {
+            "n": 26,
+            "mean": 5.6923076923076925,
+            "median": 5.5,
+            "p50": 5.5,
+            "p95": 8.0,
+            "p99": 8.0,
+            "max": 8.0,
+            "min": 1.0
+          },
+          "depth_values": [
+            5.0,
+            5.0,
+            4.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            6.0,
+            6.0,
+            8.0,
+            6.0,
+            7.0,
+            7.0,
+            6.0,
+            8.0,
+            7.0,
+            7.0,
+            8.0,
+            6.0,
+            8.0,
+            5.0,
+            3.0,
+            1.0
+          ],
+          "nodes_total": 316165.0,
+          "elapsed_seconds": 15.261607499909587,
+          "decisions_with_nodes": 26,
+          "nodes_per_second": 20716.362938954695,
+          "missing_elapsed": 0
+        },
+        "defender": {
+          "completed_depth": {
+            "n": 25,
+            "mean": 6.16,
+            "median": 6.0,
+            "p50": 6.0,
+            "p95": 8.0,
+            "p99": 8.0,
+            "max": 8.0,
+            "min": 2.0
+          },
+          "depth_values": [
+            5.0,
+            5.0,
+            5.0,
+            4.0,
+            4.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            6.0,
+            6.0,
+            8.0,
+            7.0,
+            8.0,
+            7.0,
+            8.0,
+            7.0,
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            4.0,
+            2.0
+          ],
+          "nodes_total": 281483.0,
+          "elapsed_seconds": 14.330298399960157,
+          "decisions_with_nodes": 25,
+          "nodes_per_second": 19642.507932757537,
+          "missing_elapsed": 0
+        }
+      },
+      "timeout": false,
+      "illegal_move": false,
+      "exception": false,
+      "warnings": []
+    },
+    {
+      "run_id": "batch-s1-smoke-00004",
+      "path": "D:\\homework\\计算智能\\jc4004\\data\\runs\\batch-s1-smoke-00004.json",
+      "batch_id": "batch-s1-smoke",
+      "seed": 42001,
+      "opening_id": "op_02_press_04",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "players": {
+        "attacker": "zdh-v3-context-search",
+        "defender": "zdh-v4-search"
+      },
+      "budget_seconds": 60.0,
+      "budget_source": "run",
+      "elapsed": {
+        "attacker": 15.231833099969663,
+        "defender": 14.308768499991857
+      },
+      "elapsed_sources": {
+        "attacker": "side_total",
+        "defender": "side_total"
+      },
+      "steps": {
+        "attacker": [
+          {
+            "ply": 3,
+            "elapsed": 0.6782273999997415,
+            "origin": "moves"
+          },
+          {
+            "ply": 5,
+            "elapsed": 0.6761103000026196,
+            "origin": "moves"
+          },
+          {
+            "ply": 7,
+            "elapsed": 0.6751931000035256,
+            "origin": "moves"
+          },
+          {
+            "ply": 9,
+            "elapsed": 0.6758244000084233,
+            "origin": "moves"
+          },
+          {
+            "ply": 11,
+            "elapsed": 0.6804052999941632,
+            "origin": "moves"
+          },
+          {
+            "ply": 13,
+            "elapsed": 0.6763424999953713,
+            "origin": "moves"
+          },
+          {
+            "ply": 15,
+            "elapsed": 0.6785697999875993,
+            "origin": "moves"
+          },
+          {
+            "ply": 17,
+            "elapsed": 0.6767192000115756,
+            "origin": "moves"
+          },
+          {
+            "ply": 19,
+            "elapsed": 0.676890300004743,
+            "origin": "moves"
+          },
+          {
+            "ply": 21,
+            "elapsed": 0.6764308999991044,
+            "origin": "moves"
+          },
+          {
+            "ply": 23,
+            "elapsed": 0.6754245999909472,
+            "origin": "moves"
+          },
+          {
+            "ply": 25,
+            "elapsed": 0.675703999993857,
+            "origin": "moves"
+          },
+          {
+            "ply": 27,
+            "elapsed": 0.665421099984087,
+            "origin": "moves"
+          },
+          {
+            "ply": 29,
+            "elapsed": 0.6764928000047803,
+            "origin": "moves"
+          },
+          {
+            "ply": 31,
+            "elapsed": 0.6752356999786571,
+            "origin": "moves"
+          },
+          {
+            "ply": 33,
+            "elapsed": 0.6753614999761339,
+            "origin": "moves"
+          },
+          {
+            "ply": 35,
+            "elapsed": 0.6764210000110324,
+            "origin": "moves"
+          },
+          {
+            "ply": 37,
+            "elapsed": 0.4914193000004161,
+            "origin": "moves"
+          },
+          {
+            "ply": 39,
+            "elapsed": 0.490362999989884,
+            "origin": "moves"
+          },
+          {
+            "ply": 41,
+            "elapsed": 0.6424374000052921,
+            "origin": "moves"
+          },
+          {
+            "ply": 43,
+            "elapsed": 0.6095796000154223,
+            "origin": "moves"
+          },
+          {
+            "ply": 45,
+            "elapsed": 0.6848322000005282,
+            "origin": "moves"
+          },
+          {
+            "ply": 47,
+            "elapsed": 0.6651239000202622,
+            "origin": "moves"
+          },
+          {
+            "ply": 49,
+            "elapsed": 0.12601909998920746,
+            "origin": "moves"
+          },
+          {
+            "ply": 51,
+            "elapsed": 0.030803100002231076,
+            "origin": "moves"
+          },
+          {
+            "ply": 53,
+            "elapsed": 0.00048160000005736947,
+            "origin": "moves"
+          }
+        ],
+        "defender": [
+          {
+            "ply": 4,
+            "elapsed": 0.6766366999945603,
+            "origin": "moves"
+          },
+          {
+            "ply": 6,
+            "elapsed": 0.6813809000013862,
+            "origin": "moves"
+          },
+          {
+            "ply": 8,
+            "elapsed": 0.6876542000100017,
+            "origin": "moves"
+          },
+          {
+            "ply": 10,
+            "elapsed": 0.6783671000157483,
+            "origin": "moves"
+          },
+          {
+            "ply": 12,
+            "elapsed": 0.6772944999975152,
+            "origin": "moves"
+          },
+          {
+            "ply": 14,
+            "elapsed": 0.6818577999947593,
+            "origin": "moves"
+          },
+          {
+            "ply": 16,
+            "elapsed": 0.6760506999853533,
+            "origin": "moves"
+          },
+          {
+            "ply": 18,
+            "elapsed": 0.6765179999929387,
+            "origin": "moves"
+          },
+          {
+            "ply": 20,
+            "elapsed": 0.6838063999894075,
+            "origin": "moves"
+          },
+          {
+            "ply": 22,
+            "elapsed": 0.6768790000060108,
+            "origin": "moves"
+          },
+          {
+            "ply": 24,
+            "elapsed": 0.6753855999850202,
+            "origin": "moves"
+          },
+          {
+            "ply": 26,
+            "elapsed": 0.4999126000038814,
+            "origin": "moves"
+          },
+          {
+            "ply": 28,
+            "elapsed": 0.6780611999856774,
+            "origin": "moves"
+          },
+          {
+            "ply": 30,
+            "elapsed": 0.4764119000174105,
+            "origin": "moves"
+          },
+          {
+            "ply": 32,
+            "elapsed": 0.6874078999971971,
+            "origin": "moves"
+          },
+          {
+            "ply": 34,
+            "elapsed": 0.41917649999959394,
+            "origin": "moves"
+          },
+          {
+            "ply": 36,
+            "elapsed": 0.6842145000118762,
+            "origin": "moves"
+          },
+          {
+            "ply": 38,
+            "elapsed": 0.49166189998504706,
+            "origin": "moves"
+          },
+          {
+            "ply": 40,
+            "elapsed": 0.5956988999969326,
+            "origin": "moves"
+          },
+          {
+            "ply": 42,
+            "elapsed": 0.48638800001936033,
+            "origin": "moves"
+          },
+          {
+            "ply": 44,
+            "elapsed": 0.6785908000019845,
+            "origin": "moves"
+          },
+          {
+            "ply": 46,
+            "elapsed": 0.6100556000019424,
+            "origin": "moves"
+          },
+          {
+            "ply": 48,
+            "elapsed": 0.4758287000004202,
+            "origin": "moves"
+          },
+          {
+            "ply": 50,
+            "elapsed": 0.046995899989269674,
+            "origin": "moves"
+          },
+          {
+            "ply": 52,
+            "elapsed": 0.006533200008561835,
+            "origin": "moves"
+          }
+        ]
+      },
+      "missing_steps": {
+        "attacker": 0,
+        "defender": 0
+      },
+      "side_move_counts": {
+        "attacker": 27,
+        "defender": 26
+      },
+      "telemetry": {
+        "attacker": {
+          "completed_depth": {
+            "n": 26,
+            "mean": 5.6923076923076925,
+            "median": 5.5,
+            "p50": 5.5,
+            "p95": 8.0,
+            "p99": 8.0,
+            "max": 8.0,
+            "min": 1.0
+          },
+          "depth_values": [
+            5.0,
+            5.0,
+            4.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            6.0,
+            6.0,
+            8.0,
+            6.0,
+            7.0,
+            7.0,
+            6.0,
+            8.0,
+            7.0,
+            7.0,
+            8.0,
+            6.0,
+            8.0,
+            5.0,
+            3.0,
+            1.0
+          ],
+          "nodes_total": 316037.0,
+          "elapsed_seconds": 15.231833099969663,
+          "decisions_with_nodes": 26,
+          "nodes_per_second": 20748.454760880322,
+          "missing_elapsed": 0
+        },
+        "defender": {
+          "completed_depth": {
+            "n": 25,
+            "mean": 6.2,
+            "median": 6.0,
+            "p50": 6.0,
+            "p95": 8.0,
+            "p99": 8.0,
+            "max": 8.0,
+            "min": 2.0
+          },
+          "depth_values": [
+            5.0,
+            5.0,
+            5.0,
+            4.0,
+            4.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            6.0,
+            6.0,
+            8.0,
+            7.0,
+            8.0,
+            8.0,
+            8.0,
+            7.0,
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            4.0,
+            2.0
+          ],
+          "nodes_total": 280682.0,
+          "elapsed_seconds": 14.308768499991857,
+          "decisions_with_nodes": 25,
+          "nodes_per_second": 19616.08366227742,
+          "missing_elapsed": 0
+        }
+      },
+      "timeout": false,
+      "illegal_move": false,
+      "exception": false,
+      "warnings": []
+    },
+    {
+      "run_id": "batch-s1-smoke-00005",
+      "path": "D:\\homework\\计算智能\\jc4004\\data\\runs\\batch-s1-smoke-00005.json",
+      "batch_id": "batch-s1-smoke",
+      "seed": 42002,
+      "opening_id": "op_02_egress_09",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "players": {
+        "attacker": "zdh-v4-search",
+        "defender": "zdh-v3-context-search"
+      },
+      "budget_seconds": 60.0,
+      "budget_source": "run",
+      "elapsed": {
+        "attacker": 19.676371699926676,
+        "defender": 19.602910699904896
+      },
+      "elapsed_sources": {
+        "attacker": "side_total",
+        "defender": "side_total"
+      },
+      "steps": {
+        "attacker": [
+          {
+            "ply": 3,
+            "elapsed": 0.6759986999968532,
+            "origin": "moves"
+          },
+          {
+            "ply": 5,
+            "elapsed": 0.6782278000027873,
+            "origin": "moves"
+          },
+          {
+            "ply": 7,
+            "elapsed": 0.6757694999978412,
+            "origin": "moves"
+          },
+          {
+            "ply": 9,
+            "elapsed": 0.6751852000015788,
+            "origin": "moves"
+          },
+          {
+            "ply": 11,
+            "elapsed": 0.6757289000088349,
+            "origin": "moves"
+          },
+          {
+            "ply": 13,
+            "elapsed": 0.6785469000169542,
+            "origin": "moves"
+          },
+          {
+            "ply": 15,
+            "elapsed": 0.6764214999857359,
+            "origin": "moves"
+          },
+          {
+            "ply": 17,
+            "elapsed": 0.6778698000125587,
+            "origin": "moves"
+          },
+          {
+            "ply": 19,
+            "elapsed": 0.6755705999967176,
+            "origin": "moves"
+          },
+          {
+            "ply": 21,
+            "elapsed": 0.6753682999988087,
+            "origin": "moves"
+          },
+          {
+            "ply": 23,
+            "elapsed": 0.6757271999958903,
+            "origin": "moves"
+          },
+          {
+            "ply": 25,
+            "elapsed": 0.6772044999815989,
+            "origin": "moves"
+          },
+          {
+            "ply": 27,
+            "elapsed": 0.6857931999838911,
+            "origin": "moves"
+          },
+          {
+            "ply": 29,
+            "elapsed": 0.6780160999915097,
+            "origin": "moves"
+          },
+          {
+            "ply": 31,
+            "elapsed": 0.678737899987027,
+            "origin": "moves"
+          },
+          {
+            "ply": 33,
+            "elapsed": 0.6829427999909967,
+            "origin": "moves"
+          },
+          {
+            "ply": 35,
+            "elapsed": 0.6818904000101611,
+            "origin": "moves"
+          },
+          {
+            "ply": 37,
+            "elapsed": 0.6748081000114325,
+            "origin": "moves"
+          },
+          {
+            "ply": 39,
+            "elapsed": 0.6754730999819003,
+            "origin": "moves"
+          },
+          {
+            "ply": 41,
+            "elapsed": 0.6771829999925103,
+            "origin": "moves"
+          },
+          {
+            "ply": 43,
+            "elapsed": 0.6763399000046775,
+            "origin": "moves"
+          },
+          {
+            "ply": 45,
+            "elapsed": 0.6749538999865763,
+            "origin": "moves"
+          },
+          {
+            "ply": 47,
+            "elapsed": 0.6746846000023652,
+            "origin": "moves"
+          },
+          {
+            "ply": 49,
+            "elapsed": 0.6800318000023253,
+            "origin": "moves"
+          },
+          {
+            "ply": 51,
+            "elapsed": 0.6754359999904409,
+            "origin": "moves"
+          },
+          {
+            "ply": 53,
+            "elapsed": 0.6749757999787107,
+            "origin": "moves"
+          },
+          {
+            "ply": 55,
+            "elapsed": 0.6749464000167791,
+            "origin": "moves"
+          },
+          {
+            "ply": 57,
+            "elapsed": 0.6788438000075985,
+            "origin": "moves"
+          },
+          {
+            "ply": 59,
+            "elapsed": 0.6755959000147413,
+            "origin": "moves"
+          },
+          {
+            "ply": 61,
+            "elapsed": 0.03770419998909347,
+            "origin": "moves"
+          },
+          {
+            "ply": 63,
+            "elapsed": 0.0003958999877795577,
+            "origin": "moves"
+          }
+        ],
+        "defender": [
+          {
+            "ply": 4,
+            "elapsed": 0.6753463999775704,
+            "origin": "moves"
+          },
+          {
+            "ply": 6,
+            "elapsed": 0.6757478000072297,
+            "origin": "moves"
+          },
+          {
+            "ply": 8,
+            "elapsed": 0.6765905999927782,
+            "origin": "moves"
+          },
+          {
+            "ply": 10,
+            "elapsed": 0.6765186999982689,
+            "origin": "moves"
+          },
+          {
+            "ply": 12,
+            "elapsed": 0.6764032999926712,
+            "origin": "moves"
+          },
+          {
+            "ply": 14,
+            "elapsed": 0.679837800009409,
+            "origin": "moves"
+          },
+          {
+            "ply": 16,
+            "elapsed": 0.6815534999768715,
+            "origin": "moves"
+          },
+          {
+            "ply": 18,
+            "elapsed": 0.6805674999777693,
+            "origin": "moves"
+          },
+          {
+            "ply": 20,
+            "elapsed": 0.6838778000092134,
+            "origin": "moves"
+          },
+          {
+            "ply": 22,
+            "elapsed": 0.6789079000009224,
+            "origin": "moves"
+          },
+          {
+            "ply": 24,
+            "elapsed": 0.6798579999885987,
+            "origin": "moves"
+          },
+          {
+            "ply": 26,
+            "elapsed": 0.6769675000105053,
+            "origin": "moves"
+          },
+          {
+            "ply": 28,
+            "elapsed": 0.6752835000224877,
+            "origin": "moves"
+          },
+          {
+            "ply": 30,
+            "elapsed": 0.6766478000208735,
+            "origin": "moves"
+          },
+          {
+            "ply": 32,
+            "elapsed": 0.6768458999868017,
+            "origin": "moves"
+          },
+          {
+            "ply": 34,
+            "elapsed": 0.6791225999768358,
+            "origin": "moves"
+          },
+          {
+            "ply": 36,
+            "elapsed": 0.6783444999891799,
+            "origin": "moves"
+          },
+          {
+            "ply": 38,
+            "elapsed": 0.6811138000048231,
+            "origin": "moves"
+          },
+          {
+            "ply": 40,
+            "elapsed": 0.6765348999761045,
+            "origin": "moves"
+          },
+          {
+            "ply": 42,
+            "elapsed": 0.6744713000080083,
+            "origin": "moves"
+          },
+          {
+            "ply": 44,
+            "elapsed": 0.6755743999965489,
+            "origin": "moves"
+          },
+          {
+            "ply": 46,
+            "elapsed": 0.6789097999862861,
+            "origin": "moves"
+          },
+          {
+            "ply": 48,
+            "elapsed": 0.674504499998875,
+            "origin": "moves"
+          },
+          {
+            "ply": 50,
+            "elapsed": 0.6744160999951418,
+            "origin": "moves"
+          },
+          {
+            "ply": 52,
+            "elapsed": 0.6742537000100128,
+            "origin": "moves"
+          },
+          {
+            "ply": 54,
+            "elapsed": 0.6257294999959413,
+            "origin": "moves"
+          },
+          {
+            "ply": 56,
+            "elapsed": 0.676825500006089,
+            "origin": "moves"
+          },
+          {
+            "ply": 58,
+            "elapsed": 0.6793999999936204,
+            "origin": "moves"
+          },
+          {
+            "ply": 60,
+            "elapsed": 0.6751279000018258,
+            "origin": "moves"
+          },
+          {
+            "ply": 62,
+            "elapsed": 0.007628199993632734,
+            "origin": "moves"
+          }
+        ]
+      },
+      "missing_steps": {
+        "attacker": 0,
+        "defender": 0
+      },
+      "side_move_counts": {
+        "attacker": 32,
+        "defender": 31
+      },
+      "telemetry": {
+        "attacker": {
+          "completed_depth": {
+            "n": 31,
+            "mean": 5.580645161290323,
+            "median": 6.0,
+            "p50": 6.0,
+            "p95": 7.0,
+            "p99": 7.0,
+            "max": 7.0,
+            "min": 1.0
+          },
+          "depth_values": [
+            5.0,
+            5.0,
+            4.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            6.0,
+            6.0,
+            6.0,
+            6.0,
+            6.0,
+            6.0,
+            6.0,
+            7.0,
+            6.0,
+            6.0,
+            6.0,
+            6.0,
+            6.0,
+            6.0,
+            6.0,
+            7.0,
+            6.0,
+            6.0,
+            6.0,
+            7.0,
+            6.0,
+            6.0,
+            3.0,
+            1.0
+          ],
+          "nodes_total": 347327.0,
+          "elapsed_seconds": 19.676371699926676,
+          "decisions_with_nodes": 31,
+          "nodes_per_second": 17651.98408003719,
+          "missing_elapsed": 0
+        },
+        "defender": {
+          "completed_depth": {
+            "n": 30,
+            "mean": 5.533333333333333,
+            "median": 6.0,
+            "p50": 6.0,
+            "p95": 7.0,
+            "p99": 7.710000000000001,
+            "max": 8.0,
+            "min": 2.0
+          },
+          "depth_values": [
+            5.0,
+            5.0,
+            4.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            6.0,
+            5.0,
+            6.0,
+            6.0,
+            6.0,
+            6.0,
+            6.0,
+            6.0,
+            5.0,
+            5.0,
+            6.0,
+            6.0,
+            6.0,
+            6.0,
+            7.0,
+            6.0,
+            8.0,
+            7.0,
+            6.0,
+            5.0,
+            2.0
+          ],
+          "nodes_total": 309120.0,
+          "elapsed_seconds": 19.602910699904896,
+          "decisions_with_nodes": 30,
+          "nodes_per_second": 15769.086781663485,
+          "missing_elapsed": 0
+        }
+      },
+      "timeout": false,
+      "illegal_move": false,
+      "exception": false,
+      "warnings": []
+    },
+    {
+      "run_id": "batch-s1-smoke-00006",
+      "path": "D:\\homework\\计算智能\\jc4004\\data\\runs\\batch-s1-smoke-00006.json",
+      "batch_id": "batch-s1-smoke",
+      "seed": 42002,
+      "opening_id": "op_02_egress_09",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "players": {
+        "attacker": "zdh-v3-context-search",
+        "defender": "zdh-v4-search"
+      },
+      "budget_seconds": 60.0,
+      "budget_source": "run",
+      "elapsed": {
+        "attacker": 19.689323000056902,
+        "defender": 19.61287599997013
+      },
+      "elapsed_sources": {
+        "attacker": "side_total",
+        "defender": "side_total"
+      },
+      "steps": {
+        "attacker": [
+          {
+            "ply": 3,
+            "elapsed": 0.6753893000131939,
+            "origin": "moves"
+          },
+          {
+            "ply": 5,
+            "elapsed": 0.676934799994342,
+            "origin": "moves"
+          },
+          {
+            "ply": 7,
+            "elapsed": 0.6761665999947581,
+            "origin": "moves"
+          },
+          {
+            "ply": 9,
+            "elapsed": 0.6760236000118311,
+            "origin": "moves"
+          },
+          {
+            "ply": 11,
+            "elapsed": 0.6772173000208568,
+            "origin": "moves"
+          },
+          {
+            "ply": 13,
+            "elapsed": 0.6798029000055976,
+            "origin": "moves"
+          },
+          {
+            "ply": 15,
+            "elapsed": 0.680110599991167,
+            "origin": "moves"
+          },
+          {
+            "ply": 17,
+            "elapsed": 0.6779077000101097,
+            "origin": "moves"
+          },
+          {
+            "ply": 19,
+            "elapsed": 0.6777963000058662,
+            "origin": "moves"
+          },
+          {
+            "ply": 21,
+            "elapsed": 0.6765924000064842,
+            "origin": "moves"
+          },
+          {
+            "ply": 23,
+            "elapsed": 0.6837118999974336,
+            "origin": "moves"
+          },
+          {
+            "ply": 25,
+            "elapsed": 0.6772160000109579,
+            "origin": "moves"
+          },
+          {
+            "ply": 27,
+            "elapsed": 0.6818459999922197,
+            "origin": "moves"
+          },
+          {
+            "ply": 29,
+            "elapsed": 0.6793606999854092,
+            "origin": "moves"
+          },
+          {
+            "ply": 31,
+            "elapsed": 0.6773551000223961,
+            "origin": "moves"
+          },
+          {
+            "ply": 33,
+            "elapsed": 0.6832021000154782,
+            "origin": "moves"
+          },
+          {
+            "ply": 35,
+            "elapsed": 0.6754210999934003,
+            "origin": "moves"
+          },
+          {
+            "ply": 37,
+            "elapsed": 0.6747230000037234,
+            "origin": "moves"
+          },
+          {
+            "ply": 39,
+            "elapsed": 0.6753305000020191,
+            "origin": "moves"
+          },
+          {
+            "ply": 41,
+            "elapsed": 0.6768282999983057,
+            "origin": "moves"
+          },
+          {
+            "ply": 43,
+            "elapsed": 0.6832569999969564,
+            "origin": "moves"
+          },
+          {
+            "ply": 45,
+            "elapsed": 0.6763450999860652,
+            "origin": "moves"
+          },
+          {
+            "ply": 47,
+            "elapsed": 0.6784650000045076,
+            "origin": "moves"
+          },
+          {
+            "ply": 49,
+            "elapsed": 0.6747902999923099,
+            "origin": "moves"
+          },
+          {
+            "ply": 51,
+            "elapsed": 0.6752925000037067,
+            "origin": "moves"
+          },
+          {
+            "ply": 53,
+            "elapsed": 0.6756366000045091,
+            "origin": "moves"
+          },
+          {
+            "ply": 55,
+            "elapsed": 0.6746837999962736,
+            "origin": "moves"
+          },
+          {
+            "ply": 57,
+            "elapsed": 0.6758280000067316,
+            "origin": "moves"
+          },
+          {
+            "ply": 59,
+            "elapsed": 0.6789110999961849,
+            "origin": "moves"
+          },
+          {
+            "ply": 61,
+            "elapsed": 0.036742900003446266,
+            "origin": "moves"
+          },
+          {
+            "ply": 63,
+            "elapsed": 0.0004344999906606972,
+            "origin": "moves"
+          }
+        ],
+        "defender": [
+          {
+            "ply": 4,
+            "elapsed": 0.6803607000038028,
+            "origin": "moves"
+          },
+          {
+            "ply": 6,
+            "elapsed": 0.6777998000034131,
+            "origin": "moves"
+          },
+          {
+            "ply": 8,
+            "elapsed": 0.6770067000179552,
+            "origin": "moves"
+          },
+          {
+            "ply": 10,
+            "elapsed": 0.678360000019893,
+            "origin": "moves"
+          },
+          {
+            "ply": 12,
+            "elapsed": 0.6750748999766074,
+            "origin": "moves"
+          },
+          {
+            "ply": 14,
+            "elapsed": 0.6754281999892555,
+            "origin": "moves"
+          },
+          {
+            "ply": 16,
+            "elapsed": 0.6843902999826241,
+            "origin": "moves"
+          },
+          {
+            "ply": 18,
+            "elapsed": 0.6770252999849617,
+            "origin": "moves"
+          },
+          {
+            "ply": 20,
+            "elapsed": 0.6792381000122987,
+            "origin": "moves"
+          },
+          {
+            "ply": 22,
+            "elapsed": 0.6778869999980088,
+            "origin": "moves"
+          },
+          {
+            "ply": 24,
+            "elapsed": 0.6763228999916464,
+            "origin": "moves"
+          },
+          {
+            "ply": 26,
+            "elapsed": 0.6764299000205938,
+            "origin": "moves"
+          },
+          {
+            "ply": 28,
+            "elapsed": 0.676628500019433,
+            "origin": "moves"
+          },
+          {
+            "ply": 30,
+            "elapsed": 0.6752244000090286,
+            "origin": "moves"
+          },
+          {
+            "ply": 32,
+            "elapsed": 0.6791318999894429,
+            "origin": "moves"
+          },
+          {
+            "ply": 34,
+            "elapsed": 0.6771806000033394,
+            "origin": "moves"
+          },
+          {
+            "ply": 36,
+            "elapsed": 0.6766090999881271,
+            "origin": "moves"
+          },
+          {
+            "ply": 38,
+            "elapsed": 0.6751453999895602,
+            "origin": "moves"
+          },
+          {
+            "ply": 40,
+            "elapsed": 0.6809578999818768,
+            "origin": "moves"
+          },
+          {
+            "ply": 42,
+            "elapsed": 0.6798512999957893,
+            "origin": "moves"
+          },
+          {
+            "ply": 44,
+            "elapsed": 0.6794934999779798,
+            "origin": "moves"
+          },
+          {
+            "ply": 46,
+            "elapsed": 0.6759549000125844,
+            "origin": "moves"
+          },
+          {
+            "ply": 48,
+            "elapsed": 0.6768516000011005,
+            "origin": "moves"
+          },
+          {
+            "ply": 50,
+            "elapsed": 0.6754446999984793,
+            "origin": "moves"
+          },
+          {
+            "ply": 52,
+            "elapsed": 0.677258299983805,
+            "origin": "moves"
+          },
+          {
+            "ply": 54,
+            "elapsed": 0.6347282000060659,
+            "origin": "moves"
+          },
+          {
+            "ply": 56,
+            "elapsed": 0.6762255000066943,
+            "origin": "moves"
+          },
+          {
+            "ply": 58,
+            "elapsed": 0.6781946000119206,
+            "origin": "moves"
+          },
+          {
+            "ply": 60,
+            "elapsed": 0.6757725999923423,
+            "origin": "moves"
+          },
+          {
+            "ply": 62,
+            "elapsed": 0.006899200001498684,
+            "origin": "moves"
+          }
+        ]
+      },
+      "missing_steps": {
+        "attacker": 0,
+        "defender": 0
+      },
+      "side_move_counts": {
+        "attacker": 32,
+        "defender": 31
+      },
+      "telemetry": {
+        "attacker": {
+          "completed_depth": {
+            "n": 31,
+            "mean": 5.548387096774194,
+            "median": 6.0,
+            "p50": 6.0,
+            "p95": 7.0,
+            "p99": 7.0,
+            "max": 7.0,
+            "min": 1.0
+          },
+          "depth_values": [
+            4.0,
+            5.0,
+            4.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            6.0,
+            6.0,
+            6.0,
+            6.0,
+            6.0,
+            6.0,
+            6.0,
+            7.0,
+            6.0,
+            6.0,
+            6.0,
+            6.0,
+            6.0,
+            6.0,
+            6.0,
+            7.0,
+            6.0,
+            6.0,
+            6.0,
+            7.0,
+            6.0,
+            6.0,
+            3.0,
+            1.0
+          ],
+          "nodes_total": 348287.0,
+          "elapsed_seconds": 19.689323000056902,
+          "decisions_with_nodes": 31,
+          "nodes_per_second": 17689.130296607633,
+          "missing_elapsed": 0
+        },
+        "defender": {
+          "completed_depth": {
+            "n": 30,
+            "mean": 5.6,
+            "median": 6.0,
+            "p50": 6.0,
+            "p95": 7.0,
+            "p99": 7.710000000000001,
+            "max": 8.0,
+            "min": 2.0
+          },
+          "depth_values": [
+            5.0,
+            5.0,
+            4.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            6.0,
+            6.0,
+            5.0,
+            7.0,
+            6.0,
+            6.0,
+            6.0,
+            6.0,
+            6.0,
+            5.0,
+            5.0,
+            6.0,
+            6.0,
+            6.0,
+            6.0,
+            7.0,
+            6.0,
+            8.0,
+            7.0,
+            6.0,
+            5.0,
+            2.0
+          ],
+          "nodes_total": 309412.0,
+          "elapsed_seconds": 19.61287599997013,
+          "decisions_with_nodes": 30,
+          "nodes_per_second": 15775.962689024866,
+          "missing_elapsed": 0
+        }
+      },
+      "timeout": false,
+      "illegal_move": false,
+      "exception": false,
+      "warnings": []
+    },
+    {
+      "run_id": "batch-s1-smoke-00007",
+      "path": "D:\\homework\\计算智能\\jc4004\\data\\runs\\batch-s1-smoke-00007.json",
+      "batch_id": "batch-s1-smoke",
+      "seed": 42003,
+      "opening_id": "op_04_egress_03",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "players": {
+        "attacker": "zdh-v4-search",
+        "defender": "zdh-v3-context-search"
+      },
+      "budget_seconds": 60.0,
+      "budget_source": "run",
+      "elapsed": {
+        "attacker": 13.14733320006053,
+        "defender": 12.603158800047822
+      },
+      "elapsed_sources": {
+        "attacker": "side_total",
+        "defender": "side_total"
+      },
+      "steps": {
+        "attacker": [
+          {
+            "ply": 5,
+            "elapsed": 0.6796914000005927,
+            "origin": "moves"
+          },
+          {
+            "ply": 7,
+            "elapsed": 0.6755359999951907,
+            "origin": "moves"
+          },
+          {
+            "ply": 9,
+            "elapsed": 0.6770464000001084,
+            "origin": "moves"
+          },
+          {
+            "ply": 11,
+            "elapsed": 0.6829611999855842,
+            "origin": "moves"
+          },
+          {
+            "ply": 13,
+            "elapsed": 0.6755439999978989,
+            "origin": "moves"
+          },
+          {
+            "ply": 15,
+            "elapsed": 0.6788011000026017,
+            "origin": "moves"
+          },
+          {
+            "ply": 17,
+            "elapsed": 0.6767994000110775,
+            "origin": "moves"
+          },
+          {
+            "ply": 19,
+            "elapsed": 0.6777506000071298,
+            "origin": "moves"
+          },
+          {
+            "ply": 21,
+            "elapsed": 0.6785904999997001,
+            "origin": "moves"
+          },
+          {
+            "ply": 23,
+            "elapsed": 0.6758891999779735,
+            "origin": "moves"
+          },
+          {
+            "ply": 25,
+            "elapsed": 0.6820834000245668,
+            "origin": "moves"
+          },
+          {
+            "ply": 27,
+            "elapsed": 0.6782898000092246,
+            "origin": "moves"
+          },
+          {
+            "ply": 29,
+            "elapsed": 0.6768029000086244,
+            "origin": "moves"
+          },
+          {
+            "ply": 31,
+            "elapsed": 0.6753792999952566,
+            "origin": "moves"
+          },
+          {
+            "ply": 33,
+            "elapsed": 0.6749164000211749,
+            "origin": "moves"
+          },
+          {
+            "ply": 35,
+            "elapsed": 0.6786973999987822,
+            "origin": "moves"
+          },
+          {
+            "ply": 37,
+            "elapsed": 0.67465660002199,
+            "origin": "moves"
+          },
+          {
+            "ply": 39,
+            "elapsed": 0.6776867999869864,
+            "origin": "moves"
+          },
+          {
+            "ply": 41,
+            "elapsed": 0.6786329000024125,
+            "origin": "moves"
+          },
+          {
+            "ply": 43,
+            "elapsed": 0.2260318000044208,
+            "origin": "moves"
+          },
+          {
+            "ply": 45,
+            "elapsed": 0.04503649999969639,
+            "origin": "moves"
+          },
+          {
+            "ply": 47,
+            "elapsed": 0.0005096000095363706,
+            "origin": "moves"
+          }
+        ],
+        "defender": [
+          {
+            "ply": 6,
+            "elapsed": 0.679757600009907,
+            "origin": "moves"
+          },
+          {
+            "ply": 8,
+            "elapsed": 0.6804373000049964,
+            "origin": "moves"
+          },
+          {
+            "ply": 10,
+            "elapsed": 0.6778157000080682,
+            "origin": "moves"
+          },
+          {
+            "ply": 12,
+            "elapsed": 0.6767004000139423,
+            "origin": "moves"
+          },
+          {
+            "ply": 14,
+            "elapsed": 0.6764391000033356,
+            "origin": "moves"
+          },
+          {
+            "ply": 16,
+            "elapsed": 0.6764872000203468,
+            "origin": "moves"
+          },
+          {
+            "ply": 18,
+            "elapsed": 0.6817542999924626,
+            "origin": "moves"
+          },
+          {
+            "ply": 20,
+            "elapsed": 0.6779493000067305,
+            "origin": "moves"
+          },
+          {
+            "ply": 22,
+            "elapsed": 0.6758297999913339,
+            "origin": "moves"
+          },
+          {
+            "ply": 24,
+            "elapsed": 0.6767250999982934,
+            "origin": "moves"
+          },
+          {
+            "ply": 26,
+            "elapsed": 0.6763893000024837,
+            "origin": "moves"
+          },
+          {
+            "ply": 28,
+            "elapsed": 0.6803452000021935,
+            "origin": "moves"
+          },
+          {
+            "ply": 30,
+            "elapsed": 0.6817390999931376,
+            "origin": "moves"
+          },
+          {
+            "ply": 32,
+            "elapsed": 0.6828519999980927,
+            "origin": "moves"
+          },
+          {
+            "ply": 34,
+            "elapsed": 0.674760800000513,
+            "origin": "moves"
+          },
+          {
+            "ply": 36,
+            "elapsed": 0.6801554000121541,
+            "origin": "moves"
+          },
+          {
+            "ply": 38,
+            "elapsed": 0.6777171999856364,
+            "origin": "moves"
+          },
+          {
+            "ply": 40,
+            "elapsed": 0.6830476999748498,
+            "origin": "moves"
+          },
+          {
+            "ply": 42,
+            "elapsed": 0.298277500027325,
+            "origin": "moves"
+          },
+          {
+            "ply": 44,
+            "elapsed": 0.07495940002263524,
+            "origin": "moves"
+          },
+          {
+            "ply": 46,
+            "elapsed": 0.013019399979384616,
+            "origin": "moves"
+          }
+        ]
+      },
+      "missing_steps": {
+        "attacker": 0,
+        "defender": 0
+      },
+      "side_move_counts": {
+        "attacker": 24,
+        "defender": 23
+      },
+      "telemetry": {
+        "attacker": {
+          "completed_depth": {
+            "n": 22,
+            "mean": 5.045454545454546,
+            "median": 5.0,
+            "p50": 5.0,
+            "p95": 6.0,
+            "p99": 6.789999999999999,
+            "max": 7.0,
+            "min": 1.0
+          },
+          "depth_values": [
+            5.0,
+            6.0,
+            5.0,
+            6.0,
+            5.0,
+            5.0,
+            6.0,
+            5.0,
+            5.0,
+            5.0,
+            6.0,
+            6.0,
+            5.0,
+            6.0,
+            5.0,
+            4.0,
+            5.0,
+            5.0,
+            7.0,
+            5.0,
+            3.0,
+            1.0
+          ],
+          "nodes_total": 225671.0,
+          "elapsed_seconds": 13.14733320006053,
+          "decisions_with_nodes": 22,
+          "nodes_per_second": 17164.773765599934,
+          "missing_elapsed": 0
+        },
+        "defender": {
+          "completed_depth": {
+            "n": 21,
+            "mean": 5.0,
+            "median": 5.0,
+            "p50": 5.0,
+            "p95": 6.0,
+            "p99": 6.0,
+            "max": 6.0,
+            "min": 2.0
+          },
+          "depth_values": [
+            5.0,
+            5.0,
+            5.0,
+            6.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            6.0,
+            6.0,
+            6.0,
+            5.0,
+            5.0,
+            5.0,
+            4.0,
+            5.0,
+            5.0,
+            5.0,
+            6.0,
+            4.0,
+            2.0
+          ],
+          "nodes_total": 198911.0,
+          "elapsed_seconds": 12.603158800047822,
+          "decisions_with_nodes": 21,
+          "nodes_per_second": 15782.63062108249,
+          "missing_elapsed": 0
+        }
+      },
+      "timeout": false,
+      "illegal_move": false,
+      "exception": false,
+      "warnings": []
+    },
+    {
+      "run_id": "batch-s1-smoke-00008",
+      "path": "D:\\homework\\计算智能\\jc4004\\data\\runs\\batch-s1-smoke-00008.json",
+      "batch_id": "batch-s1-smoke",
+      "seed": 42003,
+      "opening_id": "op_04_egress_03",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "players": {
+        "attacker": "zdh-v3-context-search",
+        "defender": "zdh-v4-search"
+      },
+      "budget_seconds": 60.0,
+      "budget_source": "run",
+      "elapsed": {
+        "attacker": 13.136604600033024,
+        "defender": 12.612964300089516
+      },
+      "elapsed_sources": {
+        "attacker": "side_total",
+        "defender": "side_total"
+      },
+      "steps": {
+        "attacker": [
+          {
+            "ply": 5,
+            "elapsed": 0.6776035999937449,
+            "origin": "moves"
+          },
+          {
+            "ply": 7,
+            "elapsed": 0.6774207999987993,
+            "origin": "moves"
+          },
+          {
+            "ply": 9,
+            "elapsed": 0.6768727999879047,
+            "origin": "moves"
+          },
+          {
+            "ply": 11,
+            "elapsed": 0.6760306000069249,
+            "origin": "moves"
+          },
+          {
+            "ply": 13,
+            "elapsed": 0.6786567999806721,
+            "origin": "moves"
+          },
+          {
+            "ply": 15,
+            "elapsed": 0.676417600014247,
+            "origin": "moves"
+          },
+          {
+            "ply": 17,
+            "elapsed": 0.6755648000107612,
+            "origin": "moves"
+          },
+          {
+            "ply": 19,
+            "elapsed": 0.6785891999898013,
+            "origin": "moves"
+          },
+          {
+            "ply": 21,
+            "elapsed": 0.6772484000248369,
+            "origin": "moves"
+          },
+          {
+            "ply": 23,
+            "elapsed": 0.6755005000159144,
+            "origin": "moves"
+          },
+          {
+            "ply": 25,
+            "elapsed": 0.6801365000137594,
+            "origin": "moves"
+          },
+          {
+            "ply": 27,
+            "elapsed": 0.6767033000069205,
+            "origin": "moves"
+          },
+          {
+            "ply": 29,
+            "elapsed": 0.6757960999966599,
+            "origin": "moves"
+          },
+          {
+            "ply": 31,
+            "elapsed": 0.674919500015676,
+            "origin": "moves"
+          },
+          {
+            "ply": 33,
+            "elapsed": 0.6792295000050217,
+            "origin": "moves"
+          },
+          {
+            "ply": 35,
+            "elapsed": 0.6771036999998614,
+            "origin": "moves"
+          },
+          {
+            "ply": 37,
+            "elapsed": 0.6775440000055823,
+            "origin": "moves"
+          },
+          {
+            "ply": 39,
+            "elapsed": 0.6775029999844264,
+            "origin": "moves"
+          },
+          {
+            "ply": 41,
+            "elapsed": 0.6755661999923177,
+            "origin": "moves"
+          },
+          {
+            "ply": 43,
+            "elapsed": 0.22659729997394606,
+            "origin": "moves"
+          },
+          {
+            "ply": 45,
+            "elapsed": 0.04509120000875555,
+            "origin": "moves"
+          },
+          {
+            "ply": 47,
+            "elapsed": 0.0005092000064905733,
+            "origin": "moves"
+          }
+        ],
+        "defender": [
+          {
+            "ply": 6,
+            "elapsed": 0.6782477000087965,
+            "origin": "moves"
+          },
+          {
+            "ply": 8,
+            "elapsed": 0.6854117000184488,
+            "origin": "moves"
+          },
+          {
+            "ply": 10,
+            "elapsed": 0.6849683999898843,
+            "origin": "moves"
+          },
+          {
+            "ply": 12,
+            "elapsed": 0.6787406000075862,
+            "origin": "moves"
+          },
+          {
+            "ply": 14,
+            "elapsed": 0.6835530000098515,
+            "origin": "moves"
+          },
+          {
+            "ply": 16,
+            "elapsed": 0.6768658999935724,
+            "origin": "moves"
+          },
+          {
+            "ply": 18,
+            "elapsed": 0.6792933999968227,
+            "origin": "moves"
+          },
+          {
+            "ply": 20,
+            "elapsed": 0.6870648000040092,
+            "origin": "moves"
+          },
+          {
+            "ply": 22,
+            "elapsed": 0.675433399999747,
+            "origin": "moves"
+          },
+          {
+            "ply": 24,
+            "elapsed": 0.6761282000225037,
+            "origin": "moves"
+          },
+          {
+            "ply": 26,
+            "elapsed": 0.675140300008934,
+            "origin": "moves"
+          },
+          {
+            "ply": 28,
+            "elapsed": 0.6751636000117287,
+            "origin": "moves"
+          },
+          {
+            "ply": 30,
+            "elapsed": 0.685239200014621,
+            "origin": "moves"
+          },
+          {
+            "ply": 32,
+            "elapsed": 0.6751764999935403,
+            "origin": "moves"
+          },
+          {
+            "ply": 34,
+            "elapsed": 0.6755919999850448,
+            "origin": "moves"
+          },
+          {
+            "ply": 36,
+            "elapsed": 0.6784632000199053,
+            "origin": "moves"
+          },
+          {
+            "ply": 38,
+            "elapsed": 0.6770837999938522,
+            "origin": "moves"
+          },
+          {
+            "ply": 40,
+            "elapsed": 0.6776941000134684,
+            "origin": "moves"
+          },
+          {
+            "ply": 42,
+            "elapsed": 0.300349199998891,
+            "origin": "moves"
+          },
+          {
+            "ply": 44,
+            "elapsed": 0.07528479999746196,
+            "origin": "moves"
+          },
+          {
+            "ply": 46,
+            "elapsed": 0.012070500000845641,
+            "origin": "moves"
+          }
+        ]
+      },
+      "missing_steps": {
+        "attacker": 0,
+        "defender": 0
+      },
+      "side_move_counts": {
+        "attacker": 24,
+        "defender": 23
+      },
+      "telemetry": {
+        "attacker": {
+          "completed_depth": {
+            "n": 22,
+            "mean": 5.045454545454546,
+            "median": 5.0,
+            "p50": 5.0,
+            "p95": 6.0,
+            "p99": 6.789999999999999,
+            "max": 7.0,
+            "min": 1.0
+          },
+          "depth_values": [
+            5.0,
+            6.0,
+            5.0,
+            6.0,
+            5.0,
+            5.0,
+            6.0,
+            5.0,
+            5.0,
+            5.0,
+            6.0,
+            6.0,
+            5.0,
+            6.0,
+            5.0,
+            4.0,
+            5.0,
+            5.0,
+            7.0,
+            5.0,
+            3.0,
+            1.0
+          ],
+          "nodes_total": 228551.0,
+          "elapsed_seconds": 13.136604600033024,
+          "decisions_with_nodes": 22,
+          "nodes_per_second": 17398.02688431571,
+          "missing_elapsed": 0
+        },
+        "defender": {
+          "completed_depth": {
+            "n": 21,
+            "mean": 5.0,
+            "median": 5.0,
+            "p50": 5.0,
+            "p95": 6.0,
+            "p99": 6.0,
+            "max": 6.0,
+            "min": 2.0
+          },
+          "depth_values": [
+            5.0,
+            5.0,
+            5.0,
+            6.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            6.0,
+            6.0,
+            6.0,
+            5.0,
+            5.0,
+            5.0,
+            4.0,
+            5.0,
+            5.0,
+            5.0,
+            6.0,
+            4.0,
+            2.0
+          ],
+          "nodes_total": 199960.0,
+          "elapsed_seconds": 12.612964300089516,
+          "decisions_with_nodes": 21,
+          "nodes_per_second": 15853.529372043085,
+          "missing_elapsed": 0
+        }
+      },
+      "timeout": false,
+      "illegal_move": false,
+      "exception": false,
+      "warnings": []
+    },
+    {
+      "run_id": "batch-s1-smoke-00009",
+      "path": "D:\\homework\\计算智能\\jc4004\\data\\runs\\batch-s1-smoke-00009.json",
+      "batch_id": "batch-s1-smoke",
+      "seed": 42004,
+      "opening_id": "op_04_press_07",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "players": {
+        "attacker": "zdh-v4-search",
+        "defender": "zdh-v3-context-search"
+      },
+      "budget_seconds": 60.0,
+      "budget_source": "run",
+      "elapsed": {
+        "attacker": 18.426462799834553,
+        "defender": 17.799298999947496
+      },
+      "elapsed_sources": {
+        "attacker": "side_total",
+        "defender": "side_total"
+      },
+      "steps": {
+        "attacker": [
+          {
+            "ply": 5,
+            "elapsed": 0.6754008999851067,
+            "origin": "moves"
+          },
+          {
+            "ply": 7,
+            "elapsed": 0.6760495999769773,
+            "origin": "moves"
+          },
+          {
+            "ply": 9,
+            "elapsed": 0.6757523999840487,
+            "origin": "moves"
+          },
+          {
+            "ply": 11,
+            "elapsed": 0.6797035000054166,
+            "origin": "moves"
+          },
+          {
+            "ply": 13,
+            "elapsed": 0.6790684000006877,
+            "origin": "moves"
+          },
+          {
+            "ply": 15,
+            "elapsed": 0.6754375000018626,
+            "origin": "moves"
+          },
+          {
+            "ply": 17,
+            "elapsed": 0.6761264000087976,
+            "origin": "moves"
+          },
+          {
+            "ply": 19,
+            "elapsed": 0.6758439000113867,
+            "origin": "moves"
+          },
+          {
+            "ply": 21,
+            "elapsed": 0.67586710001342,
+            "origin": "moves"
+          },
+          {
+            "ply": 23,
+            "elapsed": 0.6818525999842677,
+            "origin": "moves"
+          },
+          {
+            "ply": 25,
+            "elapsed": 0.6810533999814652,
+            "origin": "moves"
+          },
+          {
+            "ply": 27,
+            "elapsed": 0.6754481999960262,
+            "origin": "moves"
+          },
+          {
+            "ply": 29,
+            "elapsed": 0.678645099978894,
+            "origin": "moves"
+          },
+          {
+            "ply": 31,
+            "elapsed": 0.6784316999837756,
+            "origin": "moves"
+          },
+          {
+            "ply": 33,
+            "elapsed": 0.6785516999952961,
+            "origin": "moves"
+          },
+          {
+            "ply": 35,
+            "elapsed": 0.6780006999906618,
+            "origin": "moves"
+          },
+          {
+            "ply": 37,
+            "elapsed": 0.6808770000061486,
+            "origin": "moves"
+          },
+          {
+            "ply": 39,
+            "elapsed": 0.6768592000007629,
+            "origin": "moves"
+          },
+          {
+            "ply": 41,
+            "elapsed": 0.6777122000057716,
+            "origin": "moves"
+          },
+          {
+            "ply": 43,
+            "elapsed": 0.680301899992628,
+            "origin": "moves"
+          },
+          {
+            "ply": 45,
+            "elapsed": 0.6743235999892931,
+            "origin": "moves"
+          },
+          {
+            "ply": 47,
+            "elapsed": 0.6761873999785166,
+            "origin": "moves"
+          },
+          {
+            "ply": 49,
+            "elapsed": 0.6752210000122432,
+            "origin": "moves"
+          },
+          {
+            "ply": 51,
+            "elapsed": 0.6753010999818798,
+            "origin": "moves"
+          },
+          {
+            "ply": 53,
+            "elapsed": 0.6765110999986064,
+            "origin": "moves"
+          },
+          {
+            "ply": 55,
+            "elapsed": 0.6752083000028506,
+            "origin": "moves"
+          },
+          {
+            "ply": 57,
+            "elapsed": 0.679873699991731,
+            "origin": "moves"
+          },
+          {
+            "ply": 59,
+            "elapsed": 0.1363775999925565,
+            "origin": "moves"
+          },
+          {
+            "ply": 61,
+            "elapsed": 0.0004755999834742397,
+            "origin": "moves"
+          }
+        ],
+        "defender": [
+          {
+            "ply": 6,
+            "elapsed": 0.6759924000070896,
+            "origin": "moves"
+          },
+          {
+            "ply": 8,
+            "elapsed": 0.678548600000795,
+            "origin": "moves"
+          },
+          {
+            "ply": 10,
+            "elapsed": 0.6755789000017103,
+            "origin": "moves"
+          },
+          {
+            "ply": 12,
+            "elapsed": 0.6841439999989234,
+            "origin": "moves"
+          },
+          {
+            "ply": 14,
+            "elapsed": 0.6762709000031464,
+            "origin": "moves"
+          },
+          {
+            "ply": 16,
+            "elapsed": 0.6754844000097364,
+            "origin": "moves"
+          },
+          {
+            "ply": 18,
+            "elapsed": 0.6779257000016514,
+            "origin": "moves"
+          },
+          {
+            "ply": 20,
+            "elapsed": 0.6825315000023693,
+            "origin": "moves"
+          },
+          {
+            "ply": 22,
+            "elapsed": 0.6840044999844395,
+            "origin": "moves"
+          },
+          {
+            "ply": 24,
+            "elapsed": 0.677171699993778,
+            "origin": "moves"
+          },
+          {
+            "ply": 26,
+            "elapsed": 0.6769301999884192,
+            "origin": "moves"
+          },
+          {
+            "ply": 28,
+            "elapsed": 0.6789862999867182,
+            "origin": "moves"
+          },
+          {
+            "ply": 30,
+            "elapsed": 0.6830364000052214,
+            "origin": "moves"
+          },
+          {
+            "ply": 32,
+            "elapsed": 0.6785684000060428,
+            "origin": "moves"
+          },
+          {
+            "ply": 34,
+            "elapsed": 0.6747701999847777,
+            "origin": "moves"
+          },
+          {
+            "ply": 36,
+            "elapsed": 0.6789926000055857,
+            "origin": "moves"
+          },
+          {
+            "ply": 38,
+            "elapsed": 0.6752816000080202,
+            "origin": "moves"
+          },
+          {
+            "ply": 40,
+            "elapsed": 0.6875929999805521,
+            "origin": "moves"
+          },
+          {
+            "ply": 42,
+            "elapsed": 0.6744961999938823,
+            "origin": "moves"
+          },
+          {
+            "ply": 44,
+            "elapsed": 0.674545499990927,
+            "origin": "moves"
+          },
+          {
+            "ply": 46,
+            "elapsed": 0.6772046999831218,
+            "origin": "moves"
+          },
+          {
+            "ply": 48,
+            "elapsed": 0.6751416000188328,
+            "origin": "moves"
+          },
+          {
+            "ply": 50,
+            "elapsed": 0.6766966999857686,
+            "origin": "moves"
+          },
+          {
+            "ply": 52,
+            "elapsed": 0.6747093999874778,
+            "origin": "moves"
+          },
+          {
+            "ply": 54,
+            "elapsed": 0.6752197000023443,
+            "origin": "moves"
+          },
+          {
+            "ply": 56,
+            "elapsed": 0.6744594000047073,
+            "origin": "moves"
+          },
+          {
+            "ply": 58,
+            "elapsed": 0.16192710000905208,
+            "origin": "moves"
+          },
+          {
+            "ply": 60,
+            "elapsed": 0.013087400002405047,
+            "origin": "moves"
+          }
+        ]
+      },
+      "missing_steps": {
+        "attacker": 0,
+        "defender": 0
+      },
+      "side_move_counts": {
+        "attacker": 31,
+        "defender": 30
+      },
+      "telemetry": {
+        "attacker": {
+          "completed_depth": {
+            "n": 29,
+            "mean": 4.931034482758621,
+            "median": 5.0,
+            "p50": 5.0,
+            "p95": 6.0,
+            "p99": 6.0,
+            "max": 6.0,
+            "min": 1.0
+          },
+          "depth_values": [
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            6.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            6.0,
+            5.0,
+            5.0,
+            6.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            4.0,
+            1.0
+          ],
+          "nodes_total": 333318.0,
+          "elapsed_seconds": 18.426462799834553,
+          "decisions_with_nodes": 29,
+          "nodes_per_second": 18089.0930408517,
+          "missing_elapsed": 0
+        },
+        "defender": {
+          "completed_depth": {
+            "n": 28,
+            "mean": 5.214285714285714,
+            "median": 5.0,
+            "p50": 5.0,
+            "p95": 6.0,
+            "p99": 6.0,
+            "max": 6.0,
+            "min": 2.0
+          },
+          "depth_values": [
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            6.0,
+            5.0,
+            6.0,
+            5.0,
+            6.0,
+            6.0,
+            5.0,
+            6.0,
+            6.0,
+            5.0,
+            5.0,
+            6.0,
+            6.0,
+            6.0,
+            5.0,
+            5.0,
+            2.0
+          ],
+          "nodes_total": 283189.0,
+          "elapsed_seconds": 17.799298999947496,
+          "decisions_with_nodes": 28,
+          "nodes_per_second": 15910.120954810374,
+          "missing_elapsed": 0
+        }
+      },
+      "timeout": false,
+      "illegal_move": false,
+      "exception": false,
+      "warnings": []
+    },
+    {
+      "run_id": "batch-s1-smoke-00010",
+      "path": "D:\\homework\\计算智能\\jc4004\\data\\runs\\batch-s1-smoke-00010.json",
+      "batch_id": "batch-s1-smoke",
+      "seed": 42004,
+      "opening_id": "op_04_press_07",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "players": {
+        "attacker": "zdh-v3-context-search",
+        "defender": "zdh-v4-search"
+      },
+      "budget_seconds": 60.0,
+      "budget_source": "run",
+      "elapsed": {
+        "attacker": 18.427052099985303,
+        "defender": 17.818300500017358
+      },
+      "elapsed_sources": {
+        "attacker": "side_total",
+        "defender": "side_total"
+      },
+      "steps": {
+        "attacker": [
+          {
+            "ply": 5,
+            "elapsed": 0.6767874000070151,
+            "origin": "moves"
+          },
+          {
+            "ply": 7,
+            "elapsed": 0.6757878999924287,
+            "origin": "moves"
+          },
+          {
+            "ply": 9,
+            "elapsed": 0.6760151000053156,
+            "origin": "moves"
+          },
+          {
+            "ply": 11,
+            "elapsed": 0.6783338999957778,
+            "origin": "moves"
+          },
+          {
+            "ply": 13,
+            "elapsed": 0.6798631999990903,
+            "origin": "moves"
+          },
+          {
+            "ply": 15,
+            "elapsed": 0.6779858999943826,
+            "origin": "moves"
+          },
+          {
+            "ply": 17,
+            "elapsed": 0.6781033999868669,
+            "origin": "moves"
+          },
+          {
+            "ply": 19,
+            "elapsed": 0.6799562999804039,
+            "origin": "moves"
+          },
+          {
+            "ply": 21,
+            "elapsed": 0.6779556999972556,
+            "origin": "moves"
+          },
+          {
+            "ply": 23,
+            "elapsed": 0.682269200013252,
+            "origin": "moves"
+          },
+          {
+            "ply": 25,
+            "elapsed": 0.6771379999991041,
+            "origin": "moves"
+          },
+          {
+            "ply": 27,
+            "elapsed": 0.6795773000048939,
+            "origin": "moves"
+          },
+          {
+            "ply": 29,
+            "elapsed": 0.6757706000062171,
+            "origin": "moves"
+          },
+          {
+            "ply": 31,
+            "elapsed": 0.6775372999836691,
+            "origin": "moves"
+          },
+          {
+            "ply": 33,
+            "elapsed": 0.6764280000061262,
+            "origin": "moves"
+          },
+          {
+            "ply": 35,
+            "elapsed": 0.6782194999977946,
+            "origin": "moves"
+          },
+          {
+            "ply": 37,
+            "elapsed": 0.6767893000214826,
+            "origin": "moves"
+          },
+          {
+            "ply": 39,
+            "elapsed": 0.6771099000179674,
+            "origin": "moves"
+          },
+          {
+            "ply": 41,
+            "elapsed": 0.6775973000039812,
+            "origin": "moves"
+          },
+          {
+            "ply": 43,
+            "elapsed": 0.6751552999776322,
+            "origin": "moves"
+          },
+          {
+            "ply": 45,
+            "elapsed": 0.6769856000028085,
+            "origin": "moves"
+          },
+          {
+            "ply": 47,
+            "elapsed": 0.6758440999838058,
+            "origin": "moves"
+          },
+          {
+            "ply": 49,
+            "elapsed": 0.6797364000231028,
+            "origin": "moves"
+          },
+          {
+            "ply": 51,
+            "elapsed": 0.6769619999977294,
+            "origin": "moves"
+          },
+          {
+            "ply": 53,
+            "elapsed": 0.6756809999933466,
+            "origin": "moves"
+          },
+          {
+            "ply": 55,
+            "elapsed": 0.6755793000047561,
+            "origin": "moves"
+          },
+          {
+            "ply": 57,
+            "elapsed": 0.6771417999989353,
+            "origin": "moves"
+          },
+          {
+            "ply": 59,
+            "elapsed": 0.13431449999916367,
+            "origin": "moves"
+          },
+          {
+            "ply": 61,
+            "elapsed": 0.0004268999909982085,
+            "origin": "moves"
+          }
+        ],
+        "defender": [
+          {
+            "ply": 6,
+            "elapsed": 0.6789246999833267,
+            "origin": "moves"
+          },
+          {
+            "ply": 8,
+            "elapsed": 0.6764285000099335,
+            "origin": "moves"
+          },
+          {
+            "ply": 10,
+            "elapsed": 0.6772671999933664,
+            "origin": "moves"
+          },
+          {
+            "ply": 12,
+            "elapsed": 0.6881340999971144,
+            "origin": "moves"
+          },
+          {
+            "ply": 14,
+            "elapsed": 0.6809805000084452,
+            "origin": "moves"
+          },
+          {
+            "ply": 16,
+            "elapsed": 0.6758816000074148,
+            "origin": "moves"
+          },
+          {
+            "ply": 18,
+            "elapsed": 0.6761331000016071,
+            "origin": "moves"
+          },
+          {
+            "ply": 20,
+            "elapsed": 0.6840240000165068,
+            "origin": "moves"
+          },
+          {
+            "ply": 22,
+            "elapsed": 0.6859261999779847,
+            "origin": "moves"
+          },
+          {
+            "ply": 24,
+            "elapsed": 0.678391500026919,
+            "origin": "moves"
+          },
+          {
+            "ply": 26,
+            "elapsed": 0.6771809999772813,
+            "origin": "moves"
+          },
+          {
+            "ply": 28,
+            "elapsed": 0.677565499994671,
+            "origin": "moves"
+          },
+          {
+            "ply": 30,
+            "elapsed": 0.6788239000015892,
+            "origin": "moves"
+          },
+          {
+            "ply": 32,
+            "elapsed": 0.6754916000063531,
+            "origin": "moves"
+          },
+          {
+            "ply": 34,
+            "elapsed": 0.6854604000109248,
+            "origin": "moves"
+          },
+          {
+            "ply": 36,
+            "elapsed": 0.6752142000186723,
+            "origin": "moves"
+          },
+          {
+            "ply": 38,
+            "elapsed": 0.677934200008167,
+            "origin": "moves"
+          },
+          {
+            "ply": 40,
+            "elapsed": 0.6766748999943957,
+            "origin": "moves"
+          },
+          {
+            "ply": 42,
+            "elapsed": 0.6768233999900986,
+            "origin": "moves"
+          },
+          {
+            "ply": 44,
+            "elapsed": 0.678265199996531,
+            "origin": "moves"
+          },
+          {
+            "ply": 46,
+            "elapsed": 0.681569699983811,
+            "origin": "moves"
+          },
+          {
+            "ply": 48,
+            "elapsed": 0.6743968000228051,
+            "origin": "moves"
+          },
+          {
+            "ply": 50,
+            "elapsed": 0.6742494000063743,
+            "origin": "moves"
+          },
+          {
+            "ply": 52,
+            "elapsed": 0.6858805999800097,
+            "origin": "moves"
+          },
+          {
+            "ply": 54,
+            "elapsed": 0.6749462999869138,
+            "origin": "moves"
+          },
+          {
+            "ply": 56,
+            "elapsed": 0.6748693000117783,
+            "origin": "moves"
+          },
+          {
+            "ply": 58,
+            "elapsed": 0.157928600005107,
+            "origin": "moves"
+          },
+          {
+            "ply": 60,
+            "elapsed": 0.012934099999256432,
+            "origin": "moves"
+          }
+        ]
+      },
+      "missing_steps": {
+        "attacker": 0,
+        "defender": 0
+      },
+      "side_move_counts": {
+        "attacker": 31,
+        "defender": 30
+      },
+      "telemetry": {
+        "attacker": {
+          "completed_depth": {
+            "n": 29,
+            "mean": 4.9655172413793105,
+            "median": 5.0,
+            "p50": 5.0,
+            "p95": 6.0,
+            "p99": 6.0,
+            "max": 6.0,
+            "min": 1.0
+          },
+          "depth_values": [
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            6.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            6.0,
+            5.0,
+            6.0,
+            5.0,
+            5.0,
+            6.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            4.0,
+            1.0
+          ],
+          "nodes_total": 337579.0,
+          "elapsed_seconds": 18.427052099985303,
+          "decisions_with_nodes": 29,
+          "nodes_per_second": 18319.750667024447,
+          "missing_elapsed": 0
+        },
+        "defender": {
+          "completed_depth": {
+            "n": 28,
+            "mean": 5.214285714285714,
+            "median": 5.0,
+            "p50": 5.0,
+            "p95": 6.0,
+            "p99": 6.0,
+            "max": 6.0,
+            "min": 2.0
+          },
+          "depth_values": [
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            6.0,
+            5.0,
+            6.0,
+            5.0,
+            6.0,
+            6.0,
+            5.0,
+            6.0,
+            6.0,
+            5.0,
+            5.0,
+            6.0,
+            6.0,
+            6.0,
+            5.0,
+            5.0,
+            2.0
+          ],
+          "nodes_total": 286069.0,
+          "elapsed_seconds": 17.818300500017358,
+          "decisions_with_nodes": 28,
+          "nodes_per_second": 16054.78592078528,
+          "missing_elapsed": 0
+        }
+      },
+      "timeout": false,
+      "illegal_move": false,
+      "exception": false,
+      "warnings": []
+    },
+    {
+      "run_id": "batch-s1-smoke-00011",
+      "path": "D:\\homework\\计算智能\\jc4004\\data\\runs\\batch-s1-smoke-00011.json",
+      "batch_id": "batch-s1-smoke",
+      "seed": 42005,
+      "opening_id": "op_06_flank_02",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "players": {
+        "attacker": "zdh-v4-search",
+        "defender": "zdh-v3-context-search"
+      },
+      "budget_seconds": 60.0,
+      "budget_source": "run",
+      "elapsed": {
+        "attacker": 8.782876500015846,
+        "defender": 8.166719299944816
+      },
+      "elapsed_sources": {
+        "attacker": "side_total",
+        "defender": "side_total"
+      },
+      "steps": {
+        "attacker": [
+          {
+            "ply": 7,
+            "elapsed": 0.675438700011,
+            "origin": "moves"
+          },
+          {
+            "ply": 9,
+            "elapsed": 0.6772987000003923,
+            "origin": "moves"
+          },
+          {
+            "ply": 11,
+            "elapsed": 0.677739400009159,
+            "origin": "moves"
+          },
+          {
+            "ply": 13,
+            "elapsed": 0.6773218000016641,
+            "origin": "moves"
+          },
+          {
+            "ply": 15,
+            "elapsed": 0.6755477999977302,
+            "origin": "moves"
+          },
+          {
+            "ply": 17,
+            "elapsed": 0.6778447999968193,
+            "origin": "moves"
+          },
+          {
+            "ply": 19,
+            "elapsed": 0.6770037999958731,
+            "origin": "moves"
+          },
+          {
+            "ply": 21,
+            "elapsed": 0.6765539000043646,
+            "origin": "moves"
+          },
+          {
+            "ply": 23,
+            "elapsed": 0.687142299982952,
+            "origin": "moves"
+          },
+          {
+            "ply": 25,
+            "elapsed": 0.678075700008776,
+            "origin": "moves"
+          },
+          {
+            "ply": 27,
+            "elapsed": 0.6755444000009447,
+            "origin": "moves"
+          },
+          {
+            "ply": 29,
+            "elapsed": 0.4449370999936946,
+            "origin": "moves"
+          },
+          {
+            "ply": 31,
+            "elapsed": 0.4366059000021778,
+            "origin": "moves"
+          },
+          {
+            "ply": 33,
+            "elapsed": 0.3753349999897182,
+            "origin": "moves"
+          },
+          {
+            "ply": 35,
+            "elapsed": 0.05781820000265725,
+            "origin": "moves"
+          },
+          {
+            "ply": 37,
+            "elapsed": 0.012669000017922372,
+            "origin": "moves"
+          }
+        ],
+        "defender": [
+          {
+            "ply": 8,
+            "elapsed": 0.6794478000083473,
+            "origin": "moves"
+          },
+          {
+            "ply": 10,
+            "elapsed": 0.6830202999990433,
+            "origin": "moves"
+          },
+          {
+            "ply": 12,
+            "elapsed": 0.6791701999900397,
+            "origin": "moves"
+          },
+          {
+            "ply": 14,
+            "elapsed": 0.6805205999989994,
+            "origin": "moves"
+          },
+          {
+            "ply": 16,
+            "elapsed": 0.6850175999861676,
+            "origin": "moves"
+          },
+          {
+            "ply": 18,
+            "elapsed": 0.68101149998256,
+            "origin": "moves"
+          },
+          {
+            "ply": 20,
+            "elapsed": 0.6775905999820679,
+            "origin": "moves"
+          },
+          {
+            "ply": 22,
+            "elapsed": 0.6750807999924291,
+            "origin": "moves"
+          },
+          {
+            "ply": 24,
+            "elapsed": 0.675383800000418,
+            "origin": "moves"
+          },
+          {
+            "ply": 26,
+            "elapsed": 0.6787903000076767,
+            "origin": "moves"
+          },
+          {
+            "ply": 28,
+            "elapsed": 0.5161163999873679,
+            "origin": "moves"
+          },
+          {
+            "ply": 30,
+            "elapsed": 0.41051710001192987,
+            "origin": "moves"
+          },
+          {
+            "ply": 32,
+            "elapsed": 0.303444799996214,
+            "origin": "moves"
+          },
+          {
+            "ply": 34,
+            "elapsed": 0.11804980001761578,
+            "origin": "moves"
+          },
+          {
+            "ply": 36,
+            "elapsed": 0.023283999995328486,
+            "origin": "moves"
+          },
+          {
+            "ply": 38,
+            "elapsed": 0.0002736999886110425,
+            "origin": "moves"
+          }
+        ]
+      },
+      "missing_steps": {
+        "attacker": 0,
+        "defender": 0
+      },
+      "side_move_counts": {
+        "attacker": 19,
+        "defender": 19
+      },
+      "telemetry": {
+        "attacker": {
+          "completed_depth": {
+            "n": 16,
+            "mean": 5.6875,
+            "median": 6.0,
+            "p50": 6.0,
+            "p95": 8.0,
+            "p99": 8.0,
+            "max": 8.0,
+            "min": 2.0
+          },
+          "depth_values": [
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            6.0,
+            5.0,
+            6.0,
+            6.0,
+            6.0,
+            6.0,
+            6.0,
+            8.0,
+            8.0,
+            8.0,
+            4.0,
+            2.0
+          ],
+          "nodes_total": 173639.0,
+          "elapsed_seconds": 8.782876500015846,
+          "decisions_with_nodes": 16,
+          "nodes_per_second": 19770.17438417661,
+          "missing_elapsed": 0
+        },
+        "defender": {
+          "completed_depth": {
+            "n": 16,
+            "mean": 5.5625,
+            "median": 5.0,
+            "p50": 5.0,
+            "p95": 8.0,
+            "p99": 8.0,
+            "max": 8.0,
+            "min": 1.0
+          },
+          "depth_values": [
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            6.0,
+            6.0,
+            7.0,
+            7.0,
+            8.0,
+            8.0,
+            8.0,
+            5.0,
+            3.0,
+            1.0
+          ],
+          "nodes_total": 138534.0,
+          "elapsed_seconds": 8.166719299944816,
+          "decisions_with_nodes": 16,
+          "nodes_per_second": 16963.237612554665,
+          "missing_elapsed": 0
+        }
+      },
+      "timeout": false,
+      "illegal_move": false,
+      "exception": false,
+      "warnings": []
+    },
+    {
+      "run_id": "batch-s1-smoke-00012",
+      "path": "D:\\homework\\计算智能\\jc4004\\data\\runs\\batch-s1-smoke-00012.json",
+      "batch_id": "batch-s1-smoke",
+      "seed": 42005,
+      "opening_id": "op_06_flank_02",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "players": {
+        "attacker": "zdh-v3-context-search",
+        "defender": "zdh-v4-search"
+      },
+      "budget_seconds": 60.0,
+      "budget_source": "run",
+      "elapsed": {
+        "attacker": 8.787583299941616,
+        "defender": 8.165446400060318
+      },
+      "elapsed_sources": {
+        "attacker": "side_total",
+        "defender": "side_total"
+      },
+      "steps": {
+        "attacker": [
+          {
+            "ply": 7,
+            "elapsed": 0.6754488000005949,
+            "origin": "moves"
+          },
+          {
+            "ply": 9,
+            "elapsed": 0.6793116999906488,
+            "origin": "moves"
+          },
+          {
+            "ply": 11,
+            "elapsed": 0.6772401999915019,
+            "origin": "moves"
+          },
+          {
+            "ply": 13,
+            "elapsed": 0.6792910999793094,
+            "origin": "moves"
+          },
+          {
+            "ply": 15,
+            "elapsed": 0.6856364000122994,
+            "origin": "moves"
+          },
+          {
+            "ply": 17,
+            "elapsed": 0.6781835999863688,
+            "origin": "moves"
+          },
+          {
+            "ply": 19,
+            "elapsed": 0.6749353000195697,
+            "origin": "moves"
+          },
+          {
+            "ply": 21,
+            "elapsed": 0.6778145999996923,
+            "origin": "moves"
+          },
+          {
+            "ply": 23,
+            "elapsed": 0.6833381000033114,
+            "origin": "moves"
+          },
+          {
+            "ply": 25,
+            "elapsed": 0.6761844999855384,
+            "origin": "moves"
+          },
+          {
+            "ply": 27,
+            "elapsed": 0.674774899991462,
+            "origin": "moves"
+          },
+          {
+            "ply": 29,
+            "elapsed": 0.4423397999780718,
+            "origin": "moves"
+          },
+          {
+            "ply": 31,
+            "elapsed": 0.43624999999883585,
+            "origin": "moves"
+          },
+          {
+            "ply": 33,
+            "elapsed": 0.376673299993854,
+            "origin": "moves"
+          },
+          {
+            "ply": 35,
+            "elapsed": 0.057529900019289926,
+            "origin": "moves"
+          },
+          {
+            "ply": 37,
+            "elapsed": 0.012631099991267547,
+            "origin": "moves"
+          }
+        ],
+        "defender": [
+          {
+            "ply": 8,
+            "elapsed": 0.6752726999984588,
+            "origin": "moves"
+          },
+          {
+            "ply": 10,
+            "elapsed": 0.6844468000053894,
+            "origin": "moves"
+          },
+          {
+            "ply": 12,
+            "elapsed": 0.67545959999552,
+            "origin": "moves"
+          },
+          {
+            "ply": 14,
+            "elapsed": 0.6852979999966919,
+            "origin": "moves"
+          },
+          {
+            "ply": 16,
+            "elapsed": 0.6878899000003003,
+            "origin": "moves"
+          },
+          {
+            "ply": 18,
+            "elapsed": 0.6857182000239845,
+            "origin": "moves"
+          },
+          {
+            "ply": 20,
+            "elapsed": 0.675892200000817,
+            "origin": "moves"
+          },
+          {
+            "ply": 22,
+            "elapsed": 0.67763340001693,
+            "origin": "moves"
+          },
+          {
+            "ply": 24,
+            "elapsed": 0.6760868000274058,
+            "origin": "moves"
+          },
+          {
+            "ply": 26,
+            "elapsed": 0.675233100017067,
+            "origin": "moves"
+          },
+          {
+            "ply": 28,
+            "elapsed": 0.5098230000003241,
+            "origin": "moves"
+          },
+          {
+            "ply": 30,
+            "elapsed": 0.407175800006371,
+            "origin": "moves"
+          },
+          {
+            "ply": 32,
+            "elapsed": 0.3082972999836784,
+            "origin": "moves"
+          },
+          {
+            "ply": 34,
+            "elapsed": 0.11709449999034405,
+            "origin": "moves"
+          },
+          {
+            "ply": 36,
+            "elapsed": 0.023831900005461648,
+            "origin": "moves"
+          },
+          {
+            "ply": 38,
+            "elapsed": 0.00029319999157451093,
+            "origin": "moves"
+          }
+        ]
+      },
+      "missing_steps": {
+        "attacker": 0,
+        "defender": 0
+      },
+      "side_move_counts": {
+        "attacker": 19,
+        "defender": 19
+      },
+      "telemetry": {
+        "attacker": {
+          "completed_depth": {
+            "n": 16,
+            "mean": 5.6875,
+            "median": 6.0,
+            "p50": 6.0,
+            "p95": 8.0,
+            "p99": 8.0,
+            "max": 8.0,
+            "min": 2.0
+          },
+          "depth_values": [
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            6.0,
+            5.0,
+            6.0,
+            6.0,
+            6.0,
+            6.0,
+            6.0,
+            8.0,
+            8.0,
+            8.0,
+            4.0,
+            2.0
+          ],
+          "nodes_total": 173575.0,
+          "elapsed_seconds": 8.787583299941616,
+          "decisions_with_nodes": 16,
+          "nodes_per_second": 19752.30209210685,
+          "missing_elapsed": 0
+        },
+        "defender": {
+          "completed_depth": {
+            "n": 16,
+            "mean": 5.5625,
+            "median": 5.0,
+            "p50": 5.0,
+            "p95": 8.0,
+            "p99": 8.0,
+            "max": 8.0,
+            "min": 1.0
+          },
+          "depth_values": [
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            6.0,
+            6.0,
+            7.0,
+            7.0,
+            8.0,
+            8.0,
+            8.0,
+            5.0,
+            3.0,
+            1.0
+          ],
+          "nodes_total": 137702.0,
+          "elapsed_seconds": 8.165446400060318,
+          "decisions_with_nodes": 16,
+          "nodes_per_second": 16863.98921178183,
+          "missing_elapsed": 0
+        }
+      },
+      "timeout": false,
+      "illegal_move": false,
+      "exception": false,
+      "warnings": []
+    },
+    {
+      "run_id": "batch-s1-smoke-00013",
+      "path": "D:\\homework\\计算智能\\jc4004\\data\\runs\\batch-s1-smoke-00013.json",
+      "batch_id": "batch-s1-smoke",
+      "seed": 42006,
+      "opening_id": "op_06_egress_06",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "players": {
+        "attacker": "zdh-v4-search",
+        "defender": "zdh-v3-context-search"
+      },
+      "budget_seconds": 60.0,
+      "budget_source": "run",
+      "elapsed": {
+        "attacker": 17.35035150006297,
+        "defender": 16.899077899957774
+      },
+      "elapsed_sources": {
+        "attacker": "side_total",
+        "defender": "side_total"
+      },
+      "steps": {
+        "attacker": [
+          {
+            "ply": 7,
+            "elapsed": 0.6768250000022817,
+            "origin": "moves"
+          },
+          {
+            "ply": 9,
+            "elapsed": 0.6755703999951947,
+            "origin": "moves"
+          },
+          {
+            "ply": 11,
+            "elapsed": 0.6757750999822747,
+            "origin": "moves"
+          },
+          {
+            "ply": 13,
+            "elapsed": 0.6770762999949511,
+            "origin": "moves"
+          },
+          {
+            "ply": 15,
+            "elapsed": 0.6780107000085991,
+            "origin": "moves"
+          },
+          {
+            "ply": 17,
+            "elapsed": 0.6792562000046019,
+            "origin": "moves"
+          },
+          {
+            "ply": 19,
+            "elapsed": 0.6750809000222944,
+            "origin": "moves"
+          },
+          {
+            "ply": 21,
+            "elapsed": 0.676957499992568,
+            "origin": "moves"
+          },
+          {
+            "ply": 23,
+            "elapsed": 0.6770528000197373,
+            "origin": "moves"
+          },
+          {
+            "ply": 25,
+            "elapsed": 0.6766049000143539,
+            "origin": "moves"
+          },
+          {
+            "ply": 27,
+            "elapsed": 0.6750377000134904,
+            "origin": "moves"
+          },
+          {
+            "ply": 29,
+            "elapsed": 0.6754401000216603,
+            "origin": "moves"
+          },
+          {
+            "ply": 31,
+            "elapsed": 0.6787302000157069,
+            "origin": "moves"
+          },
+          {
+            "ply": 33,
+            "elapsed": 0.676238399988506,
+            "origin": "moves"
+          },
+          {
+            "ply": 35,
+            "elapsed": 0.6829950999817811,
+            "origin": "moves"
+          },
+          {
+            "ply": 37,
+            "elapsed": 0.6796380000014324,
+            "origin": "moves"
+          },
+          {
+            "ply": 39,
+            "elapsed": 0.6757022000092547,
+            "origin": "moves"
+          },
+          {
+            "ply": 41,
+            "elapsed": 0.6808779000130016,
+            "origin": "moves"
+          },
+          {
+            "ply": 43,
+            "elapsed": 0.6782749999838416,
+            "origin": "moves"
+          },
+          {
+            "ply": 45,
+            "elapsed": 0.6759816000121646,
+            "origin": "moves"
+          },
+          {
+            "ply": 47,
+            "elapsed": 0.6780796999810264,
+            "origin": "moves"
+          },
+          {
+            "ply": 49,
+            "elapsed": 0.67546470000525,
+            "origin": "moves"
+          },
+          {
+            "ply": 51,
+            "elapsed": 0.6781190000183415,
+            "origin": "moves"
+          },
+          {
+            "ply": 53,
+            "elapsed": 0.6766562999982852,
+            "origin": "moves"
+          },
+          {
+            "ply": 55,
+            "elapsed": 0.4585372000001371,
+            "origin": "moves"
+          },
+          {
+            "ply": 57,
+            "elapsed": 0.5324804999982007,
+            "origin": "moves"
+          },
+          {
+            "ply": 59,
+            "elapsed": 0.08662089999415912,
+            "origin": "moves"
+          },
+          {
+            "ply": 61,
+            "elapsed": 0.017267199989873916,
+            "origin": "moves"
+          }
+        ],
+        "defender": [
+          {
+            "ply": 8,
+            "elapsed": 0.6756706000014674,
+            "origin": "moves"
+          },
+          {
+            "ply": 10,
+            "elapsed": 0.6757388999976683,
+            "origin": "moves"
+          },
+          {
+            "ply": 12,
+            "elapsed": 0.6772199000115506,
+            "origin": "moves"
+          },
+          {
+            "ply": 14,
+            "elapsed": 0.6795164000068326,
+            "origin": "moves"
+          },
+          {
+            "ply": 16,
+            "elapsed": 0.6768768999900203,
+            "origin": "moves"
+          },
+          {
+            "ply": 18,
+            "elapsed": 0.6778750999947079,
+            "origin": "moves"
+          },
+          {
+            "ply": 20,
+            "elapsed": 0.6790766000049189,
+            "origin": "moves"
+          },
+          {
+            "ply": 22,
+            "elapsed": 0.6758287000120617,
+            "origin": "moves"
+          },
+          {
+            "ply": 24,
+            "elapsed": 0.6767199999885634,
+            "origin": "moves"
+          },
+          {
+            "ply": 26,
+            "elapsed": 0.6790217999950983,
+            "origin": "moves"
+          },
+          {
+            "ply": 28,
+            "elapsed": 0.6784045999811497,
+            "origin": "moves"
+          },
+          {
+            "ply": 30,
+            "elapsed": 0.6749608000100125,
+            "origin": "moves"
+          },
+          {
+            "ply": 32,
+            "elapsed": 0.6870048999844585,
+            "origin": "moves"
+          },
+          {
+            "ply": 34,
+            "elapsed": 0.6814780999848153,
+            "origin": "moves"
+          },
+          {
+            "ply": 36,
+            "elapsed": 0.6748529000033159,
+            "origin": "moves"
+          },
+          {
+            "ply": 38,
+            "elapsed": 0.6748774999869056,
+            "origin": "moves"
+          },
+          {
+            "ply": 40,
+            "elapsed": 0.680357399978675,
+            "origin": "moves"
+          },
+          {
+            "ply": 42,
+            "elapsed": 0.6753506999812089,
+            "origin": "moves"
+          },
+          {
+            "ply": 44,
+            "elapsed": 0.6749348000157624,
+            "origin": "moves"
+          },
+          {
+            "ply": 46,
+            "elapsed": 0.6764736999757588,
+            "origin": "moves"
+          },
+          {
+            "ply": 48,
+            "elapsed": 0.6759075000009034,
+            "origin": "moves"
+          },
+          {
+            "ply": 50,
+            "elapsed": 0.6775412000133656,
+            "origin": "moves"
+          },
+          {
+            "ply": 52,
+            "elapsed": 0.5819272000226192,
+            "origin": "moves"
+          },
+          {
+            "ply": 54,
+            "elapsed": 0.6767246999952476,
+            "origin": "moves"
+          },
+          {
+            "ply": 56,
+            "elapsed": 0.5473138999950606,
+            "origin": "moves"
+          },
+          {
+            "ply": 58,
+            "elapsed": 0.14993260000483133,
+            "origin": "moves"
+          },
+          {
+            "ply": 60,
+            "elapsed": 0.037145900016184896,
+            "origin": "moves"
+          },
+          {
+            "ply": 62,
+            "elapsed": 0.0003446000046096742,
+            "origin": "moves"
+          }
+        ]
+      },
+      "missing_steps": {
+        "attacker": 0,
+        "defender": 0
+      },
+      "side_move_counts": {
+        "attacker": 31,
+        "defender": 31
+      },
+      "telemetry": {
+        "attacker": {
+          "completed_depth": {
+            "n": 28,
+            "mean": 5.892857142857143,
+            "median": 6.0,
+            "p50": 6.0,
+            "p95": 7.649999999999999,
+            "p99": 8.0,
+            "max": 8.0,
+            "min": 2.0
+          },
+          "depth_values": [
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            7.0,
+            5.0,
+            7.0,
+            6.0,
+            5.0,
+            6.0,
+            6.0,
+            6.0,
+            7.0,
+            6.0,
+            6.0,
+            6.0,
+            6.0,
+            6.0,
+            6.0,
+            7.0,
+            6.0,
+            7.0,
+            7.0,
+            8.0,
+            8.0,
+            4.0,
+            2.0
+          ],
+          "nodes_total": 308695.0,
+          "elapsed_seconds": 17.35035150006297,
+          "decisions_with_nodes": 28,
+          "nodes_per_second": 17791.858568333882,
+          "missing_elapsed": 0
+        },
+        "defender": {
+          "completed_depth": {
+            "n": 28,
+            "mean": 6.0,
+            "median": 6.0,
+            "p50": 6.0,
+            "p95": 7.649999999999999,
+            "p99": 8.0,
+            "max": 8.0,
+            "min": 1.0
+          },
+          "depth_values": [
+            5.0,
+            5.0,
+            5.0,
+            7.0,
+            6.0,
+            6.0,
+            6.0,
+            6.0,
+            6.0,
+            5.0,
+            6.0,
+            7.0,
+            6.0,
+            6.0,
+            6.0,
+            6.0,
+            7.0,
+            7.0,
+            7.0,
+            7.0,
+            7.0,
+            7.0,
+            8.0,
+            7.0,
+            8.0,
+            5.0,
+            3.0,
+            1.0
+          ],
+          "nodes_total": 274436.0,
+          "elapsed_seconds": 16.899077899957774,
+          "decisions_with_nodes": 28,
+          "nodes_per_second": 16239.702640857447,
+          "missing_elapsed": 0
+        }
+      },
+      "timeout": false,
+      "illegal_move": false,
+      "exception": false,
+      "warnings": []
+    },
+    {
+      "run_id": "batch-s1-smoke-00014",
+      "path": "D:\\homework\\计算智能\\jc4004\\data\\runs\\batch-s1-smoke-00014.json",
+      "batch_id": "batch-s1-smoke",
+      "seed": 42006,
+      "opening_id": "op_06_egress_06",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "players": {
+        "attacker": "zdh-v3-context-search",
+        "defender": "zdh-v4-search"
+      },
+      "budget_seconds": 60.0,
+      "budget_source": "run",
+      "elapsed": {
+        "attacker": 17.36160440000822,
+        "defender": 16.933055399975274
+      },
+      "elapsed_sources": {
+        "attacker": "side_total",
+        "defender": "side_total"
+      },
+      "steps": {
+        "attacker": [
+          {
+            "ply": 7,
+            "elapsed": 0.6778179999964777,
+            "origin": "moves"
+          },
+          {
+            "ply": 9,
+            "elapsed": 0.6770935000095051,
+            "origin": "moves"
+          },
+          {
+            "ply": 11,
+            "elapsed": 0.6753448999952525,
+            "origin": "moves"
+          },
+          {
+            "ply": 13,
+            "elapsed": 0.6778123000112828,
+            "origin": "moves"
+          },
+          {
+            "ply": 15,
+            "elapsed": 0.67969700001413,
+            "origin": "moves"
+          },
+          {
+            "ply": 17,
+            "elapsed": 0.6799562999804039,
+            "origin": "moves"
+          },
+          {
+            "ply": 19,
+            "elapsed": 0.6752291000157129,
+            "origin": "moves"
+          },
+          {
+            "ply": 21,
+            "elapsed": 0.6779727000102866,
+            "origin": "moves"
+          },
+          {
+            "ply": 23,
+            "elapsed": 0.6772392999846488,
+            "origin": "moves"
+          },
+          {
+            "ply": 25,
+            "elapsed": 0.6755092999956105,
+            "origin": "moves"
+          },
+          {
+            "ply": 27,
+            "elapsed": 0.6797237000137102,
+            "origin": "moves"
+          },
+          {
+            "ply": 29,
+            "elapsed": 0.6750715999805834,
+            "origin": "moves"
+          },
+          {
+            "ply": 31,
+            "elapsed": 0.676474900014,
+            "origin": "moves"
+          },
+          {
+            "ply": 33,
+            "elapsed": 0.675407400005497,
+            "origin": "moves"
+          },
+          {
+            "ply": 35,
+            "elapsed": 0.6749301000090782,
+            "origin": "moves"
+          },
+          {
+            "ply": 37,
+            "elapsed": 0.6843695999996271,
+            "origin": "moves"
+          },
+          {
+            "ply": 39,
+            "elapsed": 0.6746909999928903,
+            "origin": "moves"
+          },
+          {
+            "ply": 41,
+            "elapsed": 0.67471999998088,
+            "origin": "moves"
+          },
+          {
+            "ply": 43,
+            "elapsed": 0.6824805999931414,
+            "origin": "moves"
+          },
+          {
+            "ply": 45,
+            "elapsed": 0.675708199996734,
+            "origin": "moves"
+          },
+          {
+            "ply": 47,
+            "elapsed": 0.6760195000097156,
+            "origin": "moves"
+          },
+          {
+            "ply": 49,
+            "elapsed": 0.6780397999973502,
+            "origin": "moves"
+          },
+          {
+            "ply": 51,
+            "elapsed": 0.6785866999998689,
+            "origin": "moves"
+          },
+          {
+            "ply": 53,
+            "elapsed": 0.6765718999959063,
+            "origin": "moves"
+          },
+          {
+            "ply": 55,
+            "elapsed": 0.46717039999202825,
+            "origin": "moves"
+          },
+          {
+            "ply": 57,
+            "elapsed": 0.5332276000117417,
+            "origin": "moves"
+          },
+          {
+            "ply": 59,
+            "elapsed": 0.08634470001561567,
+            "origin": "moves"
+          },
+          {
+            "ply": 61,
+            "elapsed": 0.01839429998653941,
+            "origin": "moves"
+          }
+        ],
+        "defender": [
+          {
+            "ply": 8,
+            "elapsed": 0.6759699999820441,
+            "origin": "moves"
+          },
+          {
+            "ply": 10,
+            "elapsed": 0.6808274999784771,
+            "origin": "moves"
+          },
+          {
+            "ply": 12,
+            "elapsed": 0.6766417999751866,
+            "origin": "moves"
+          },
+          {
+            "ply": 14,
+            "elapsed": 0.6809116000076756,
+            "origin": "moves"
+          },
+          {
+            "ply": 16,
+            "elapsed": 0.6807674000156112,
+            "origin": "moves"
+          },
+          {
+            "ply": 18,
+            "elapsed": 0.6753346000041347,
+            "origin": "moves"
+          },
+          {
+            "ply": 20,
+            "elapsed": 0.6800856000045314,
+            "origin": "moves"
+          },
+          {
+            "ply": 22,
+            "elapsed": 0.6762089999974705,
+            "origin": "moves"
+          },
+          {
+            "ply": 24,
+            "elapsed": 0.6748862999957055,
+            "origin": "moves"
+          },
+          {
+            "ply": 26,
+            "elapsed": 0.680151799984742,
+            "origin": "moves"
+          },
+          {
+            "ply": 28,
+            "elapsed": 0.6794212000095285,
+            "origin": "moves"
+          },
+          {
+            "ply": 30,
+            "elapsed": 0.6774936000001617,
+            "origin": "moves"
+          },
+          {
+            "ply": 32,
+            "elapsed": 0.6826886000053491,
+            "origin": "moves"
+          },
+          {
+            "ply": 34,
+            "elapsed": 0.6837870999879669,
+            "origin": "moves"
+          },
+          {
+            "ply": 36,
+            "elapsed": 0.6765840000007302,
+            "origin": "moves"
+          },
+          {
+            "ply": 38,
+            "elapsed": 0.6775304999900982,
+            "origin": "moves"
+          },
+          {
+            "ply": 40,
+            "elapsed": 0.6846340000047348,
+            "origin": "moves"
+          },
+          {
+            "ply": 42,
+            "elapsed": 0.674713900021743,
+            "origin": "moves"
+          },
+          {
+            "ply": 44,
+            "elapsed": 0.6746473999810405,
+            "origin": "moves"
+          },
+          {
+            "ply": 46,
+            "elapsed": 0.6747691000055056,
+            "origin": "moves"
+          },
+          {
+            "ply": 48,
+            "elapsed": 0.6760653000092134,
+            "origin": "moves"
+          },
+          {
+            "ply": 50,
+            "elapsed": 0.6789731000026222,
+            "origin": "moves"
+          },
+          {
+            "ply": 52,
+            "elapsed": 0.5881576999963727,
+            "origin": "moves"
+          },
+          {
+            "ply": 54,
+            "elapsed": 0.6769742000033148,
+            "origin": "moves"
+          },
+          {
+            "ply": 56,
+            "elapsed": 0.5573601000069175,
+            "origin": "moves"
+          },
+          {
+            "ply": 58,
+            "elapsed": 0.15091980001307093,
+            "origin": "moves"
+          },
+          {
+            "ply": 60,
+            "elapsed": 0.036178800015477464,
+            "origin": "moves"
+          },
+          {
+            "ply": 62,
+            "elapsed": 0.0003713999758474529,
+            "origin": "moves"
+          }
+        ]
+      },
+      "missing_steps": {
+        "attacker": 0,
+        "defender": 0
+      },
+      "side_move_counts": {
+        "attacker": 31,
+        "defender": 31
+      },
+      "telemetry": {
+        "attacker": {
+          "completed_depth": {
+            "n": 28,
+            "mean": 5.892857142857143,
+            "median": 6.0,
+            "p50": 6.0,
+            "p95": 7.649999999999999,
+            "p99": 8.0,
+            "max": 8.0,
+            "min": 2.0
+          },
+          "depth_values": [
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            7.0,
+            5.0,
+            7.0,
+            6.0,
+            5.0,
+            6.0,
+            6.0,
+            6.0,
+            7.0,
+            6.0,
+            6.0,
+            6.0,
+            6.0,
+            6.0,
+            6.0,
+            7.0,
+            6.0,
+            7.0,
+            7.0,
+            8.0,
+            8.0,
+            4.0,
+            2.0
+          ],
+          "nodes_total": 309527.0,
+          "elapsed_seconds": 17.36160440000822,
+          "decisions_with_nodes": 28,
+          "nodes_per_second": 17828.248638118577,
+          "missing_elapsed": 0
+        },
+        "defender": {
+          "completed_depth": {
+            "n": 28,
+            "mean": 6.0,
+            "median": 6.0,
+            "p50": 6.0,
+            "p95": 7.649999999999999,
+            "p99": 8.0,
+            "max": 8.0,
+            "min": 1.0
+          },
+          "depth_values": [
+            5.0,
+            5.0,
+            5.0,
+            7.0,
+            6.0,
+            6.0,
+            6.0,
+            6.0,
+            6.0,
+            5.0,
+            6.0,
+            7.0,
+            6.0,
+            6.0,
+            6.0,
+            6.0,
+            7.0,
+            7.0,
+            7.0,
+            7.0,
+            7.0,
+            7.0,
+            8.0,
+            7.0,
+            8.0,
+            5.0,
+            3.0,
+            1.0
+          ],
+          "nodes_total": 278212.0,
+          "elapsed_seconds": 16.933055399975274,
+          "decisions_with_nodes": 28,
+          "nodes_per_second": 16430.11219347964,
+          "missing_elapsed": 0
+        }
+      },
+      "timeout": false,
+      "illegal_move": false,
+      "exception": false,
+      "warnings": []
+    },
+    {
+      "run_id": "batch-s1-smoke-00015",
+      "path": "D:\\homework\\计算智能\\jc4004\\data\\runs\\batch-s1-smoke-00015.json",
+      "batch_id": "batch-s1-smoke",
+      "seed": 42007,
+      "opening_id": "op_06_press_10",
+      "result": "draw",
+      "end_reason": "repeated_position",
+      "players": {
+        "attacker": "zdh-v4-search",
+        "defender": "zdh-v3-context-search"
+      },
+      "budget_seconds": 60.0,
+      "budget_source": "run",
+      "elapsed": {
+        "attacker": 18.99779079997097,
+        "defender": 18.405715900065843
+      },
+      "elapsed_sources": {
+        "attacker": "side_total",
+        "defender": "side_total"
+      },
+      "steps": {
+        "attacker": [
+          {
+            "ply": 7,
+            "elapsed": 0.6785356999898795,
+            "origin": "moves"
+          },
+          {
+            "ply": 9,
+            "elapsed": 0.6753012999834027,
+            "origin": "moves"
+          },
+          {
+            "ply": 11,
+            "elapsed": 0.6778646000020672,
+            "origin": "moves"
+          },
+          {
+            "ply": 13,
+            "elapsed": 0.6768194999895059,
+            "origin": "moves"
+          },
+          {
+            "ply": 15,
+            "elapsed": 0.6786322999978438,
+            "origin": "moves"
+          },
+          {
+            "ply": 17,
+            "elapsed": 0.6758010000048671,
+            "origin": "moves"
+          },
+          {
+            "ply": 19,
+            "elapsed": 0.67539369998849,
+            "origin": "moves"
+          },
+          {
+            "ply": 21,
+            "elapsed": 0.6788597000122536,
+            "origin": "moves"
+          },
+          {
+            "ply": 23,
+            "elapsed": 0.6776360000076238,
+            "origin": "moves"
+          },
+          {
+            "ply": 25,
+            "elapsed": 0.678806900017662,
+            "origin": "moves"
+          },
+          {
+            "ply": 27,
+            "elapsed": 0.680173200002173,
+            "origin": "moves"
+          },
+          {
+            "ply": 29,
+            "elapsed": 0.6804588999948464,
+            "origin": "moves"
+          },
+          {
+            "ply": 31,
+            "elapsed": 0.6786667999986093,
+            "origin": "moves"
+          },
+          {
+            "ply": 33,
+            "elapsed": 0.684108900022693,
+            "origin": "moves"
+          },
+          {
+            "ply": 35,
+            "elapsed": 0.6757359000039287,
+            "origin": "moves"
+          },
+          {
+            "ply": 37,
+            "elapsed": 0.6754419000062626,
+            "origin": "moves"
+          },
+          {
+            "ply": 39,
+            "elapsed": 0.6769318000006024,
+            "origin": "moves"
+          },
+          {
+            "ply": 41,
+            "elapsed": 0.6803060999955051,
+            "origin": "moves"
+          },
+          {
+            "ply": 43,
+            "elapsed": 0.6759165999828838,
+            "origin": "moves"
+          },
+          {
+            "ply": 45,
+            "elapsed": 0.5647956000175327,
+            "origin": "moves"
+          },
+          {
+            "ply": 47,
+            "elapsed": 0.6781537999922875,
+            "origin": "moves"
+          },
+          {
+            "ply": 49,
+            "elapsed": 0.6789235000032932,
+            "origin": "moves"
+          },
+          {
+            "ply": 51,
+            "elapsed": 0.6786152999848127,
+            "origin": "moves"
+          },
+          {
+            "ply": 53,
+            "elapsed": 0.6772663000156172,
+            "origin": "moves"
+          },
+          {
+            "ply": 55,
+            "elapsed": 0.677423799992539,
+            "origin": "moves"
+          },
+          {
+            "ply": 57,
+            "elapsed": 0.6776365999830887,
+            "origin": "moves"
+          },
+          {
+            "ply": 59,
+            "elapsed": 0.6776937999820802,
+            "origin": "moves"
+          },
+          {
+            "ply": 61,
+            "elapsed": 0.6773065000015777,
+            "origin": "moves"
+          },
+          {
+            "ply": 63,
+            "elapsed": 0.12858479999704286,
+            "origin": "moves"
+          }
+        ],
+        "defender": [
+          {
+            "ply": 8,
+            "elapsed": 0.6787447000097018,
+            "origin": "moves"
+          },
+          {
+            "ply": 10,
+            "elapsed": 0.6758858000102919,
+            "origin": "moves"
+          },
+          {
+            "ply": 12,
+            "elapsed": 0.6832531999971252,
+            "origin": "moves"
+          },
+          {
+            "ply": 14,
+            "elapsed": 0.6772743999899831,
+            "origin": "moves"
+          },
+          {
+            "ply": 16,
+            "elapsed": 0.6797843999811448,
+            "origin": "moves"
+          },
+          {
+            "ply": 18,
+            "elapsed": 0.6776048000028823,
+            "origin": "moves"
+          },
+          {
+            "ply": 20,
+            "elapsed": 0.6761163000192028,
+            "origin": "moves"
+          },
+          {
+            "ply": 22,
+            "elapsed": 0.6846961000119336,
+            "origin": "moves"
+          },
+          {
+            "ply": 24,
+            "elapsed": 0.6858525999996345,
+            "origin": "moves"
+          },
+          {
+            "ply": 26,
+            "elapsed": 0.6751839999924414,
+            "origin": "moves"
+          },
+          {
+            "ply": 28,
+            "elapsed": 0.6770251000125427,
+            "origin": "moves"
+          },
+          {
+            "ply": 30,
+            "elapsed": 0.6808312000066508,
+            "origin": "moves"
+          },
+          {
+            "ply": 32,
+            "elapsed": 0.6775669000053313,
+            "origin": "moves"
+          },
+          {
+            "ply": 34,
+            "elapsed": 0.6806484999833629,
+            "origin": "moves"
+          },
+          {
+            "ply": 36,
+            "elapsed": 0.6779894000210334,
+            "origin": "moves"
+          },
+          {
+            "ply": 38,
+            "elapsed": 0.676464299991494,
+            "origin": "moves"
+          },
+          {
+            "ply": 40,
+            "elapsed": 0.6803100999968592,
+            "origin": "moves"
+          },
+          {
+            "ply": 42,
+            "elapsed": 0.678324500011513,
+            "origin": "moves"
+          },
+          {
+            "ply": 44,
+            "elapsed": 0.5300792999914847,
+            "origin": "moves"
+          },
+          {
+            "ply": 46,
+            "elapsed": 0.590522599988617,
+            "origin": "moves"
+          },
+          {
+            "ply": 48,
+            "elapsed": 0.6804428999894299,
+            "origin": "moves"
+          },
+          {
+            "ply": 50,
+            "elapsed": 0.6778866000240669,
+            "origin": "moves"
+          },
+          {
+            "ply": 52,
+            "elapsed": 0.6798387999879196,
+            "origin": "moves"
+          },
+          {
+            "ply": 54,
+            "elapsed": 0.6790408999950159,
+            "origin": "moves"
+          },
+          {
+            "ply": 56,
+            "elapsed": 0.6800573999935295,
+            "origin": "moves"
+          },
+          {
+            "ply": 58,
+            "elapsed": 0.6777935000136495,
+            "origin": "moves"
+          },
+          {
+            "ply": 60,
+            "elapsed": 0.6802903000207152,
+            "origin": "moves"
+          },
+          {
+            "ply": 62,
+            "elapsed": 0.19011930000851862,
+            "origin": "moves"
+          },
+          {
+            "ply": 64,
+            "elapsed": 0.11608800000976771,
+            "origin": "moves"
+          }
+        ]
+      },
+      "missing_steps": {
+        "attacker": 0,
+        "defender": 0
+      },
+      "side_move_counts": {
+        "attacker": 32,
+        "defender": 32
+      },
+      "telemetry": {
+        "attacker": {
+          "completed_depth": {
+            "n": 29,
+            "mean": 5.931034482758621,
+            "median": 6.0,
+            "p50": 6.0,
+            "p95": 7.600000000000001,
+            "p99": 8.0,
+            "max": 8.0,
+            "min": 4.0
+          },
+          "depth_values": [
+            5.0,
+            6.0,
+            5.0,
+            5.0,
+            6.0,
+            5.0,
+            4.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            6.0,
+            7.0,
+            6.0,
+            6.0,
+            7.0,
+            6.0,
+            7.0,
+            8.0,
+            7.0,
+            6.0,
+            5.0,
+            5.0,
+            6.0,
+            7.0,
+            7.0,
+            7.0,
+            8.0
+          ],
+          "nodes_total": 311027.0,
+          "elapsed_seconds": 18.99779079997097,
+          "decisions_with_nodes": 29,
+          "nodes_per_second": 16371.745708478653,
+          "missing_elapsed": 0
+        },
+        "defender": {
+          "completed_depth": {
+            "n": 29,
+            "mean": 5.896551724137931,
+            "median": 6.0,
+            "p50": 6.0,
+            "p95": 8.0,
+            "p99": 8.0,
+            "max": 8.0,
+            "min": 5.0
+          },
+          "depth_values": [
+            6.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            6.0,
+            5.0,
+            6.0,
+            5.0,
+            5.0,
+            6.0,
+            5.0,
+            6.0,
+            8.0,
+            8.0,
+            6.0,
+            6.0,
+            5.0,
+            6.0,
+            7.0,
+            7.0,
+            7.0,
+            8.0,
+            8.0
+          ],
+          "nodes_total": 263992.0,
+          "elapsed_seconds": 18.405715900065843,
+          "decisions_with_nodes": 29,
+          "nodes_per_second": 14342.93571808612,
+          "missing_elapsed": 0
+        }
+      },
+      "timeout": false,
+      "illegal_move": false,
+      "exception": false,
+      "warnings": []
+    },
+    {
+      "run_id": "batch-s1-smoke-00016",
+      "path": "D:\\homework\\计算智能\\jc4004\\data\\runs\\batch-s1-smoke-00016.json",
+      "batch_id": "batch-s1-smoke",
+      "seed": 42007,
+      "opening_id": "op_06_press_10",
+      "result": "draw",
+      "end_reason": "repeated_position",
+      "players": {
+        "attacker": "zdh-v3-context-search",
+        "defender": "zdh-v4-search"
+      },
+      "budget_seconds": 60.0,
+      "budget_source": "run",
+      "elapsed": {
+        "attacker": 15.475930999964476,
+        "defender": 16.00629520000075
+      },
+      "elapsed_sources": {
+        "attacker": "side_total",
+        "defender": "side_total"
+      },
+      "steps": {
+        "attacker": [
+          {
+            "ply": 7,
+            "elapsed": 0.6767383999831509,
+            "origin": "moves"
+          },
+          {
+            "ply": 9,
+            "elapsed": 0.675793700007489,
+            "origin": "moves"
+          },
+          {
+            "ply": 11,
+            "elapsed": 0.6790094999887515,
+            "origin": "moves"
+          },
+          {
+            "ply": 13,
+            "elapsed": 0.6754135999944992,
+            "origin": "moves"
+          },
+          {
+            "ply": 15,
+            "elapsed": 0.6766270999796689,
+            "origin": "moves"
+          },
+          {
+            "ply": 17,
+            "elapsed": 0.6760441999940667,
+            "origin": "moves"
+          },
+          {
+            "ply": 19,
+            "elapsed": 0.6775007000251208,
+            "origin": "moves"
+          },
+          {
+            "ply": 21,
+            "elapsed": 0.679031900013797,
+            "origin": "moves"
+          },
+          {
+            "ply": 23,
+            "elapsed": 0.6839686000021175,
+            "origin": "moves"
+          },
+          {
+            "ply": 25,
+            "elapsed": 0.6760181999998167,
+            "origin": "moves"
+          },
+          {
+            "ply": 27,
+            "elapsed": 0.6750483999785502,
+            "origin": "moves"
+          },
+          {
+            "ply": 29,
+            "elapsed": 0.6800119999970775,
+            "origin": "moves"
+          },
+          {
+            "ply": 31,
+            "elapsed": 0.6769907999841962,
+            "origin": "moves"
+          },
+          {
+            "ply": 33,
+            "elapsed": 0.679483000014443,
+            "origin": "moves"
+          },
+          {
+            "ply": 35,
+            "elapsed": 0.6842458000173792,
+            "origin": "moves"
+          },
+          {
+            "ply": 37,
+            "elapsed": 0.6783449999929871,
+            "origin": "moves"
+          },
+          {
+            "ply": 39,
+            "elapsed": 0.6830301999871153,
+            "origin": "moves"
+          },
+          {
+            "ply": 41,
+            "elapsed": 0.6812203000008594,
+            "origin": "moves"
+          },
+          {
+            "ply": 43,
+            "elapsed": 0.6813952999946196,
+            "origin": "moves"
+          },
+          {
+            "ply": 45,
+            "elapsed": 0.6767645000072662,
+            "origin": "moves"
+          },
+          {
+            "ply": 47,
+            "elapsed": 0.06069740001112223,
+            "origin": "moves"
+          },
+          {
+            "ply": 49,
+            "elapsed": 0.6668637999973726,
+            "origin": "moves"
+          },
+          {
+            "ply": 51,
+            "elapsed": 0.6883203999896068,
+            "origin": "moves"
+          },
+          {
+            "ply": 53,
+            "elapsed": 0.4873682000034023,
+            "origin": "moves"
+          }
+        ],
+        "defender": [
+          {
+            "ply": 8,
+            "elapsed": 0.6778211999917403,
+            "origin": "moves"
+          },
+          {
+            "ply": 10,
+            "elapsed": 0.6764465000014752,
+            "origin": "moves"
+          },
+          {
+            "ply": 12,
+            "elapsed": 0.6820394000096712,
+            "origin": "moves"
+          },
+          {
+            "ply": 14,
+            "elapsed": 0.6812948000151664,
+            "origin": "moves"
+          },
+          {
+            "ply": 16,
+            "elapsed": 0.6774294000060763,
+            "origin": "moves"
+          },
+          {
+            "ply": 18,
+            "elapsed": 0.6787680000124965,
+            "origin": "moves"
+          },
+          {
+            "ply": 20,
+            "elapsed": 0.6838364999857731,
+            "origin": "moves"
+          },
+          {
+            "ply": 22,
+            "elapsed": 0.6792964999913238,
+            "origin": "moves"
+          },
+          {
+            "ply": 24,
+            "elapsed": 0.6790745000180323,
+            "origin": "moves"
+          },
+          {
+            "ply": 26,
+            "elapsed": 0.6746603999927174,
+            "origin": "moves"
+          },
+          {
+            "ply": 28,
+            "elapsed": 0.6755205999943428,
+            "origin": "moves"
+          },
+          {
+            "ply": 30,
+            "elapsed": 0.6800944999849889,
+            "origin": "moves"
+          },
+          {
+            "ply": 32,
+            "elapsed": 0.6753496000019368,
+            "origin": "moves"
+          },
+          {
+            "ply": 34,
+            "elapsed": 0.675312200008193,
+            "origin": "moves"
+          },
+          {
+            "ply": 36,
+            "elapsed": 0.6780440000002272,
+            "origin": "moves"
+          },
+          {
+            "ply": 38,
+            "elapsed": 0.6781630000041332,
+            "origin": "moves"
+          },
+          {
+            "ply": 40,
+            "elapsed": 0.6837300999904983,
+            "origin": "moves"
+          },
+          {
+            "ply": 42,
+            "elapsed": 0.6745446999848355,
+            "origin": "moves"
+          },
+          {
+            "ply": 44,
+            "elapsed": 0.6825058999820612,
+            "origin": "moves"
+          },
+          {
+            "ply": 46,
+            "elapsed": 0.6822404999984428,
+            "origin": "moves"
+          },
+          {
+            "ply": 48,
+            "elapsed": 0.3885094000142999,
+            "origin": "moves"
+          },
+          {
+            "ply": 50,
+            "elapsed": 0.6801171000115573,
+            "origin": "moves"
+          },
+          {
+            "ply": 52,
+            "elapsed": 0.6790008000098169,
+            "origin": "moves"
+          },
+          {
+            "ply": 54,
+            "elapsed": 0.6824955999909434,
+            "origin": "moves"
+          }
+        ]
+      },
+      "missing_steps": {
+        "attacker": 0,
+        "defender": 0
+      },
+      "side_move_counts": {
+        "attacker": 27,
+        "defender": 27
+      },
+      "telemetry": {
+        "attacker": {
+          "completed_depth": {
+            "n": 24,
+            "mean": 5.708333333333333,
+            "median": 5.5,
+            "p50": 5.5,
+            "p95": 7.850000000000001,
+            "p99": 8.0,
+            "max": 8.0,
+            "min": 3.0
+          },
+          "depth_values": [
+            5.0,
+            6.0,
+            5.0,
+            5.0,
+            6.0,
+            5.0,
+            4.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            6.0,
+            7.0,
+            6.0,
+            5.0,
+            6.0,
+            7.0,
+            6.0,
+            7.0,
+            3.0,
+            8.0,
+            7.0,
+            8.0
+          ],
+          "nodes_total": 213768.0,
+          "elapsed_seconds": 15.475930999964476,
+          "decisions_with_nodes": 24,
+          "nodes_per_second": 13812.93312825514,
+          "missing_elapsed": 0
+        },
+        "defender": {
+          "completed_depth": {
+            "n": 24,
+            "mean": 5.416666666666667,
+            "median": 5.0,
+            "p50": 5.0,
+            "p95": 6.0,
+            "p99": 7.539999999999999,
+            "max": 8.0,
+            "min": 5.0
+          },
+          "depth_values": [
+            6.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            6.0,
+            5.0,
+            6.0,
+            5.0,
+            5.0,
+            6.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            8.0,
+            6.0,
+            6.0,
+            6.0
+          ],
+          "nodes_total": 192197.0,
+          "elapsed_seconds": 16.00629520000075,
+          "decisions_with_nodes": 24,
+          "nodes_per_second": 12007.588114455804,
+          "missing_elapsed": 0
+        }
+      },
+      "timeout": false,
+      "illegal_move": false,
+      "exception": false,
+      "warnings": []
+    },
+    {
+      "run_id": "batch-s1-smoke-00017",
+      "path": "D:\\homework\\计算智能\\jc4004\\data\\runs\\batch-s1-smoke-00017.json",
+      "batch_id": "batch-s1-smoke",
+      "seed": 42008,
+      "opening_id": "op_08_flank_05",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "players": {
+        "attacker": "zdh-v4-search",
+        "defender": "zdh-v3-context-search"
+      },
+      "budget_seconds": 60.0,
+      "budget_source": "run",
+      "elapsed": {
+        "attacker": 5.444354400038719,
+        "defender": 4.7918895999901
+      },
+      "elapsed_sources": {
+        "attacker": "side_total",
+        "defender": "side_total"
+      },
+      "steps": {
+        "attacker": [
+          {
+            "ply": 9,
+            "elapsed": 0.676355000003241,
+            "origin": "moves"
+          },
+          {
+            "ply": 11,
+            "elapsed": 0.6778234000084922,
+            "origin": "moves"
+          },
+          {
+            "ply": 13,
+            "elapsed": 0.6785228999797255,
+            "origin": "moves"
+          },
+          {
+            "ply": 15,
+            "elapsed": 0.676065000006929,
+            "origin": "moves"
+          },
+          {
+            "ply": 17,
+            "elapsed": 0.6768316999950912,
+            "origin": "moves"
+          },
+          {
+            "ply": 19,
+            "elapsed": 0.6754857000196353,
+            "origin": "moves"
+          },
+          {
+            "ply": 21,
+            "elapsed": 0.6884427000186406,
+            "origin": "moves"
+          },
+          {
+            "ply": 23,
+            "elapsed": 0.675326500000665,
+            "origin": "moves"
+          },
+          {
+            "ply": 25,
+            "elapsed": 0.019501500006299466,
+            "origin": "moves"
+          }
+        ],
+        "defender": [
+          {
+            "ply": 10,
+            "elapsed": 0.6757584000006318,
+            "origin": "moves"
+          },
+          {
+            "ply": 12,
+            "elapsed": 0.6872622999944724,
+            "origin": "moves"
+          },
+          {
+            "ply": 14,
+            "elapsed": 0.6765878000005614,
+            "origin": "moves"
+          },
+          {
+            "ply": 16,
+            "elapsed": 0.6764077999978326,
+            "origin": "moves"
+          },
+          {
+            "ply": 18,
+            "elapsed": 0.6753717999963555,
+            "origin": "moves"
+          },
+          {
+            "ply": 20,
+            "elapsed": 0.6780159999907482,
+            "origin": "moves"
+          },
+          {
+            "ply": 22,
+            "elapsed": 0.676203400013037,
+            "origin": "moves"
+          },
+          {
+            "ply": 24,
+            "elapsed": 0.04593749999185093,
+            "origin": "moves"
+          },
+          {
+            "ply": 26,
+            "elapsed": 0.0003446000046096742,
+            "origin": "moves"
+          }
+        ]
+      },
+      "missing_steps": {
+        "attacker": 0,
+        "defender": 0
+      },
+      "side_move_counts": {
+        "attacker": 13,
+        "defender": 13
+      },
+      "telemetry": {
+        "attacker": {
+          "completed_depth": {
+            "n": 9,
+            "mean": 4.777777777777778,
+            "median": 5.0,
+            "p50": 5.0,
+            "p95": 5.6,
+            "p99": 5.92,
+            "max": 6.0,
+            "min": 2.0
+          },
+          "depth_values": [
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            6.0,
+            5.0,
+            2.0
+          ],
+          "nodes_total": 93525.0,
+          "elapsed_seconds": 5.444354400038719,
+          "decisions_with_nodes": 9,
+          "nodes_per_second": 17178.345333164732,
+          "missing_elapsed": 0
+        },
+        "defender": {
+          "completed_depth": {
+            "n": 9,
+            "mean": 4.222222222222222,
+            "median": 5.0,
+            "p50": 5.0,
+            "p95": 5.0,
+            "p99": 5.0,
+            "max": 5.0,
+            "min": 1.0
+          },
+          "depth_values": [
+            4.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            3.0,
+            1.0
+          ],
+          "nodes_total": 76182.0,
+          "elapsed_seconds": 4.7918895999901,
+          "decisions_with_nodes": 9,
+          "nodes_per_second": 15898.112510805215,
+          "missing_elapsed": 0
+        }
+      },
+      "timeout": false,
+      "illegal_move": false,
+      "exception": false,
+      "warnings": []
+    },
+    {
+      "run_id": "batch-s1-smoke-00018",
+      "path": "D:\\homework\\计算智能\\jc4004\\data\\runs\\batch-s1-smoke-00018.json",
+      "batch_id": "batch-s1-smoke",
+      "seed": 42008,
+      "opening_id": "op_08_flank_05",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "players": {
+        "attacker": "zdh-v3-context-search",
+        "defender": "zdh-v4-search"
+      },
+      "budget_seconds": 60.0,
+      "budget_source": "run",
+      "elapsed": {
+        "attacker": 5.441679700015811,
+        "defender": 4.785383500013268
+      },
+      "elapsed_sources": {
+        "attacker": "side_total",
+        "defender": "side_total"
+      },
+      "steps": {
+        "attacker": [
+          {
+            "ply": 9,
+            "elapsed": 0.6804323999967892,
+            "origin": "moves"
+          },
+          {
+            "ply": 11,
+            "elapsed": 0.6781545999983791,
+            "origin": "moves"
+          },
+          {
+            "ply": 13,
+            "elapsed": 0.675846600002842,
+            "origin": "moves"
+          },
+          {
+            "ply": 15,
+            "elapsed": 0.6754545000148937,
+            "origin": "moves"
+          },
+          {
+            "ply": 17,
+            "elapsed": 0.6817105000081938,
+            "origin": "moves"
+          },
+          {
+            "ply": 19,
+            "elapsed": 0.6780805000162218,
+            "origin": "moves"
+          },
+          {
+            "ply": 21,
+            "elapsed": 0.6775336999853607,
+            "origin": "moves"
+          },
+          {
+            "ply": 23,
+            "elapsed": 0.6752923000021838,
+            "origin": "moves"
+          },
+          {
+            "ply": 25,
+            "elapsed": 0.019174599990947172,
+            "origin": "moves"
+          }
+        ],
+        "defender": [
+          {
+            "ply": 10,
+            "elapsed": 0.6770524999883492,
+            "origin": "moves"
+          },
+          {
+            "ply": 12,
+            "elapsed": 0.6833870999980718,
+            "origin": "moves"
+          },
+          {
+            "ply": 14,
+            "elapsed": 0.6762776999967173,
+            "origin": "moves"
+          },
+          {
+            "ply": 16,
+            "elapsed": 0.6755661999923177,
+            "origin": "moves"
+          },
+          {
+            "ply": 18,
+            "elapsed": 0.675131700001657,
+            "origin": "moves"
+          },
+          {
+            "ply": 20,
+            "elapsed": 0.6756363000022247,
+            "origin": "moves"
+          },
+          {
+            "ply": 22,
+            "elapsed": 0.6764052000071388,
+            "origin": "moves"
+          },
+          {
+            "ply": 24,
+            "elapsed": 0.04559900000458583,
+            "origin": "moves"
+          },
+          {
+            "ply": 26,
+            "elapsed": 0.0003278000222053379,
+            "origin": "moves"
+          }
+        ]
+      },
+      "missing_steps": {
+        "attacker": 0,
+        "defender": 0
+      },
+      "side_move_counts": {
+        "attacker": 13,
+        "defender": 13
+      },
+      "telemetry": {
+        "attacker": {
+          "completed_depth": {
+            "n": 9,
+            "mean": 4.777777777777778,
+            "median": 5.0,
+            "p50": 5.0,
+            "p95": 5.6,
+            "p99": 5.92,
+            "max": 6.0,
+            "min": 2.0
+          },
+          "depth_values": [
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            6.0,
+            5.0,
+            2.0
+          ],
+          "nodes_total": 93845.0,
+          "elapsed_seconds": 5.441679700015811,
+          "decisions_with_nodes": 9,
+          "nodes_per_second": 17245.59422336587,
+          "missing_elapsed": 0
+        },
+        "defender": {
+          "completed_depth": {
+            "n": 9,
+            "mean": 4.222222222222222,
+            "median": 5.0,
+            "p50": 5.0,
+            "p95": 5.0,
+            "p99": 5.0,
+            "max": 5.0,
+            "min": 1.0
+          },
+          "depth_values": [
+            4.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            3.0,
+            1.0
+          ],
+          "nodes_total": 75670.0,
+          "elapsed_seconds": 4.785383500013268,
+          "decisions_with_nodes": 9,
+          "nodes_per_second": 15812.734757786957,
+          "missing_elapsed": 0
+        }
+      },
+      "timeout": false,
+      "illegal_move": false,
+      "exception": false,
+      "warnings": []
+    },
+    {
+      "run_id": "batch-s1-smoke-00019",
+      "path": "D:\\homework\\计算智能\\jc4004\\data\\runs\\batch-s1-smoke-00019.json",
+      "batch_id": "batch-s1-smoke",
+      "seed": 42009,
+      "opening_id": "op_08_egress_09",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "players": {
+        "attacker": "zdh-v4-search",
+        "defender": "zdh-v3-context-search"
+      },
+      "budget_seconds": 60.0,
+      "budget_source": "run",
+      "elapsed": {
+        "attacker": 26.35852599996724,
+        "defender": 23.636202699883142
+      },
+      "elapsed_sources": {
+        "attacker": "side_total",
+        "defender": "side_total"
+      },
+      "steps": {
+        "attacker": [
+          {
+            "ply": 9,
+            "elapsed": 0.676266399997985,
+            "origin": "moves"
+          },
+          {
+            "ply": 11,
+            "elapsed": 0.6759032999980263,
+            "origin": "moves"
+          },
+          {
+            "ply": 13,
+            "elapsed": 0.6782950000197161,
+            "origin": "moves"
+          },
+          {
+            "ply": 15,
+            "elapsed": 0.6788568000192754,
+            "origin": "moves"
+          },
+          {
+            "ply": 17,
+            "elapsed": 0.6768436999991536,
+            "origin": "moves"
+          },
+          {
+            "ply": 19,
+            "elapsed": 0.6804182000050787,
+            "origin": "moves"
+          },
+          {
+            "ply": 21,
+            "elapsed": 0.6771161000069696,
+            "origin": "moves"
+          },
+          {
+            "ply": 23,
+            "elapsed": 0.6792795999790542,
+            "origin": "moves"
+          },
+          {
+            "ply": 25,
+            "elapsed": 0.6776240000035614,
+            "origin": "moves"
+          },
+          {
+            "ply": 27,
+            "elapsed": 0.6778417000023182,
+            "origin": "moves"
+          },
+          {
+            "ply": 29,
+            "elapsed": 0.6753984999959357,
+            "origin": "moves"
+          },
+          {
+            "ply": 31,
+            "elapsed": 0.6773299000051338,
+            "origin": "moves"
+          },
+          {
+            "ply": 33,
+            "elapsed": 0.6777862999879289,
+            "origin": "moves"
+          },
+          {
+            "ply": 35,
+            "elapsed": 0.6755501999869011,
+            "origin": "moves"
+          },
+          {
+            "ply": 37,
+            "elapsed": 0.6856448999897111,
+            "origin": "moves"
+          },
+          {
+            "ply": 39,
+            "elapsed": 0.6762244999990799,
+            "origin": "moves"
+          },
+          {
+            "ply": 41,
+            "elapsed": 0.6764876999950502,
+            "origin": "moves"
+          },
+          {
+            "ply": 43,
+            "elapsed": 0.6848160999943502,
+            "origin": "moves"
+          },
+          {
+            "ply": 45,
+            "elapsed": 0.6749800999823492,
+            "origin": "moves"
+          },
+          {
+            "ply": 47,
+            "elapsed": 0.6776730999990832,
+            "origin": "moves"
+          },
+          {
+            "ply": 49,
+            "elapsed": 0.6819032999919727,
+            "origin": "moves"
+          },
+          {
+            "ply": 51,
+            "elapsed": 0.6754016999911983,
+            "origin": "moves"
+          },
+          {
+            "ply": 53,
+            "elapsed": 0.6785483999992721,
+            "origin": "moves"
+          },
+          {
+            "ply": 55,
+            "elapsed": 0.45942769999965094,
+            "origin": "moves"
+          },
+          {
+            "ply": 57,
+            "elapsed": 0.5700247999920975,
+            "origin": "moves"
+          },
+          {
+            "ply": 59,
+            "elapsed": 0.6822714000009,
+            "origin": "moves"
+          },
+          {
+            "ply": 61,
+            "elapsed": 0.6800065999850631,
+            "origin": "moves"
+          },
+          {
+            "ply": 63,
+            "elapsed": 0.6806068000150844,
+            "origin": "moves"
+          },
+          {
+            "ply": 65,
+            "elapsed": 0.6800145000161137,
+            "origin": "moves"
+          },
+          {
+            "ply": 67,
+            "elapsed": 0.6248497999913525,
+            "origin": "moves"
+          },
+          {
+            "ply": 69,
+            "elapsed": 0.24701819999609143,
+            "origin": "moves"
+          },
+          {
+            "ply": 71,
+            "elapsed": 0.22104109998326749,
+            "origin": "moves"
+          },
+          {
+            "ply": 73,
+            "elapsed": 0.5630777000042144,
+            "origin": "moves"
+          },
+          {
+            "ply": 75,
+            "elapsed": 0.4025020000117365,
+            "origin": "moves"
+          },
+          {
+            "ply": 77,
+            "elapsed": 0.4621665999875404,
+            "origin": "moves"
+          },
+          {
+            "ply": 79,
+            "elapsed": 0.5550623000017367,
+            "origin": "moves"
+          },
+          {
+            "ply": 81,
+            "elapsed": 0.3326408000139054,
+            "origin": "moves"
+          },
+          {
+            "ply": 83,
+            "elapsed": 0.3950438000028953,
+            "origin": "moves"
+          },
+          {
+            "ply": 85,
+            "elapsed": 0.44909529999131337,
+            "origin": "moves"
+          },
+          {
+            "ply": 87,
+            "elapsed": 0.3465196999895852,
+            "origin": "moves"
+          },
+          {
+            "ply": 89,
+            "elapsed": 0.4447692999965511,
+            "origin": "moves"
+          },
+          {
+            "ply": 91,
+            "elapsed": 0.3032499000255484,
+            "origin": "moves"
+          },
+          {
+            "ply": 93,
+            "elapsed": 0.3068471000005957,
+            "origin": "moves"
+          },
+          {
+            "ply": 95,
+            "elapsed": 0.5825012999994215,
+            "origin": "moves"
+          },
+          {
+            "ply": 97,
+            "elapsed": 0.3430798000190407,
+            "origin": "moves"
+          },
+          {
+            "ply": 99,
+            "elapsed": 0.18816209997748956,
+            "origin": "moves"
+          },
+          {
+            "ply": 101,
+            "elapsed": 0.14031850002356805,
+            "origin": "moves"
+          },
+          {
+            "ply": 103,
+            "elapsed": 0.0854434999928344,
+            "origin": "moves"
+          },
+          {
+            "ply": 105,
+            "elapsed": 0.016375000006519258,
+            "origin": "moves"
+          },
+          {
+            "ply": 107,
+            "elapsed": 0.00022089999401941895,
+            "origin": "moves"
+          }
+        ],
+        "defender": [
+          {
+            "ply": 10,
+            "elapsed": 0.6754191999789327,
+            "origin": "moves"
+          },
+          {
+            "ply": 12,
+            "elapsed": 0.6752206000091974,
+            "origin": "moves"
+          },
+          {
+            "ply": 14,
+            "elapsed": 0.6807686999964062,
+            "origin": "moves"
+          },
+          {
+            "ply": 16,
+            "elapsed": 0.6753325000172481,
+            "origin": "moves"
+          },
+          {
+            "ply": 18,
+            "elapsed": 0.6768561999779195,
+            "origin": "moves"
+          },
+          {
+            "ply": 20,
+            "elapsed": 0.6778415000007953,
+            "origin": "moves"
+          },
+          {
+            "ply": 22,
+            "elapsed": 0.6775703000021167,
+            "origin": "moves"
+          },
+          {
+            "ply": 24,
+            "elapsed": 0.6812242000014521,
+            "origin": "moves"
+          },
+          {
+            "ply": 26,
+            "elapsed": 0.6783589999831747,
+            "origin": "moves"
+          },
+          {
+            "ply": 28,
+            "elapsed": 0.6760694999829866,
+            "origin": "moves"
+          },
+          {
+            "ply": 30,
+            "elapsed": 0.6787335999833886,
+            "origin": "moves"
+          },
+          {
+            "ply": 32,
+            "elapsed": 0.6776358999777585,
+            "origin": "moves"
+          },
+          {
+            "ply": 34,
+            "elapsed": 0.6793816999997944,
+            "origin": "moves"
+          },
+          {
+            "ply": 36,
+            "elapsed": 0.6862643999920692,
+            "origin": "moves"
+          },
+          {
+            "ply": 38,
+            "elapsed": 0.6809006000112277,
+            "origin": "moves"
+          },
+          {
+            "ply": 40,
+            "elapsed": 0.6808044000063092,
+            "origin": "moves"
+          },
+          {
+            "ply": 42,
+            "elapsed": 0.6832201000070199,
+            "origin": "moves"
+          },
+          {
+            "ply": 44,
+            "elapsed": 0.6822685000079218,
+            "origin": "moves"
+          },
+          {
+            "ply": 46,
+            "elapsed": 0.6751889000006486,
+            "origin": "moves"
+          },
+          {
+            "ply": 48,
+            "elapsed": 0.6762078999890946,
+            "origin": "moves"
+          },
+          {
+            "ply": 50,
+            "elapsed": 0.6752336999925319,
+            "origin": "moves"
+          },
+          {
+            "ply": 52,
+            "elapsed": 0.49511429999256507,
+            "origin": "moves"
+          },
+          {
+            "ply": 54,
+            "elapsed": 0.4763264000066556,
+            "origin": "moves"
+          },
+          {
+            "ply": 56,
+            "elapsed": 0.28472169997985475,
+            "origin": "moves"
+          },
+          {
+            "ply": 58,
+            "elapsed": 0.4592871000058949,
+            "origin": "moves"
+          },
+          {
+            "ply": 60,
+            "elapsed": 0.6920994000101928,
+            "origin": "moves"
+          },
+          {
+            "ply": 62,
+            "elapsed": 0.6925086000119336,
+            "origin": "moves"
+          },
+          {
+            "ply": 64,
+            "elapsed": 0.6923307999968529,
+            "origin": "moves"
+          },
+          {
+            "ply": 66,
+            "elapsed": 0.4398685999913141,
+            "origin": "moves"
+          },
+          {
+            "ply": 68,
+            "elapsed": 0.2065269000013359,
+            "origin": "moves"
+          },
+          {
+            "ply": 70,
+            "elapsed": 0.1749621000199113,
+            "origin": "moves"
+          },
+          {
+            "ply": 72,
+            "elapsed": 0.2297009999747388,
+            "origin": "moves"
+          },
+          {
+            "ply": 74,
+            "elapsed": 0.3436236999987159,
+            "origin": "moves"
+          },
+          {
+            "ply": 76,
+            "elapsed": 0.2636167999880854,
+            "origin": "moves"
+          },
+          {
+            "ply": 78,
+            "elapsed": 0.3048471999936737,
+            "origin": "moves"
+          },
+          {
+            "ply": 80,
+            "elapsed": 0.48691710000275634,
+            "origin": "moves"
+          },
+          {
+            "ply": 82,
+            "elapsed": 0.3355990999843925,
+            "origin": "moves"
+          },
+          {
+            "ply": 84,
+            "elapsed": 0.408918300003279,
+            "origin": "moves"
+          },
+          {
+            "ply": 86,
+            "elapsed": 0.28292620001593605,
+            "origin": "moves"
+          },
+          {
+            "ply": 88,
+            "elapsed": 0.3506999999808613,
+            "origin": "moves"
+          },
+          {
+            "ply": 90,
+            "elapsed": 0.2433520999911707,
+            "origin": "moves"
+          },
+          {
+            "ply": 92,
+            "elapsed": 0.18375759999617003,
+            "origin": "moves"
+          },
+          {
+            "ply": 94,
+            "elapsed": 0.35514250001870096,
+            "origin": "moves"
+          },
+          {
+            "ply": 96,
+            "elapsed": 0.3879717999952845,
+            "origin": "moves"
+          },
+          {
+            "ply": 98,
+            "elapsed": 0.10576510001556017,
+            "origin": "moves"
+          },
+          {
+            "ply": 100,
+            "elapsed": 0.22731339998426847,
+            "origin": "moves"
+          },
+          {
+            "ply": 102,
+            "elapsed": 0.23186709999572486,
+            "origin": "moves"
+          },
+          {
+            "ply": 104,
+            "elapsed": 0.027310700010275468,
+            "origin": "moves"
+          },
+          {
+            "ply": 106,
+            "elapsed": 0.002625699999043718,
+            "origin": "moves"
+          }
+        ]
+      },
+      "missing_steps": {
+        "attacker": 0,
+        "defender": 0
+      },
+      "side_move_counts": {
+        "attacker": 54,
+        "defender": 53
+      },
+      "telemetry": {
+        "attacker": {
+          "completed_depth": {
+            "n": 50,
+            "mean": 6.3,
+            "median": 6.0,
+            "p50": 6.0,
+            "p95": 8.0,
+            "p99": 8.0,
+            "max": 8.0,
+            "min": 1.0
+          },
+          "depth_values": [
+            5.0,
+            5.0,
+            4.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            6.0,
+            5.0,
+            6.0,
+            6.0,
+            5.0,
+            6.0,
+            6.0,
+            7.0,
+            7.0,
+            8.0,
+            8.0,
+            6.0,
+            6.0,
+            7.0,
+            7.0,
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            7.0,
+            8.0,
+            6.0,
+            5.0,
+            3.0,
+            1.0
+          ],
+          "nodes_total": 562620.0,
+          "elapsed_seconds": 26.35852599996724,
+          "decisions_with_nodes": 50,
+          "nodes_per_second": 21344.896144826125,
+          "missing_elapsed": 0
+        },
+        "defender": {
+          "completed_depth": {
+            "n": 49,
+            "mean": 6.489795918367347,
+            "median": 7.0,
+            "p50": 7.0,
+            "p95": 8.0,
+            "p99": 8.0,
+            "max": 8.0,
+            "min": 2.0
+          },
+          "depth_values": [
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            4.0,
+            6.0,
+            6.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            6.0,
+            6.0,
+            6.0,
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            7.0,
+            7.0,
+            7.0,
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            6.0,
+            4.0,
+            2.0
+          ],
+          "nodes_total": 446667.0,
+          "elapsed_seconds": 23.636202699883142,
+          "decisions_with_nodes": 49,
+          "nodes_per_second": 18897.578670799277,
+          "missing_elapsed": 0
+        }
+      },
+      "timeout": false,
+      "illegal_move": false,
+      "exception": false,
+      "warnings": []
+    },
+    {
+      "run_id": "batch-s1-smoke-00020",
+      "path": "D:\\homework\\计算智能\\jc4004\\data\\runs\\batch-s1-smoke-00020.json",
+      "batch_id": "batch-s1-smoke",
+      "seed": 42009,
+      "opening_id": "op_08_egress_09",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "players": {
+        "attacker": "zdh-v3-context-search",
+        "defender": "zdh-v4-search"
+      },
+      "budget_seconds": 60.0,
+      "budget_source": "run",
+      "elapsed": {
+        "attacker": 19.913698500022292,
+        "defender": 18.76215560003766
+      },
+      "elapsed_sources": {
+        "attacker": "side_total",
+        "defender": "side_total"
+      },
+      "steps": {
+        "attacker": [
+          {
+            "ply": 9,
+            "elapsed": 0.6757667000056244,
+            "origin": "moves"
+          },
+          {
+            "ply": 11,
+            "elapsed": 0.6780257000064012,
+            "origin": "moves"
+          },
+          {
+            "ply": 13,
+            "elapsed": 0.6787320000003092,
+            "origin": "moves"
+          },
+          {
+            "ply": 15,
+            "elapsed": 0.6770702000067104,
+            "origin": "moves"
+          },
+          {
+            "ply": 17,
+            "elapsed": 0.6778583000123035,
+            "origin": "moves"
+          },
+          {
+            "ply": 19,
+            "elapsed": 0.6853910000063479,
+            "origin": "moves"
+          },
+          {
+            "ply": 21,
+            "elapsed": 0.6805290000047535,
+            "origin": "moves"
+          },
+          {
+            "ply": 23,
+            "elapsed": 0.6756126999971457,
+            "origin": "moves"
+          },
+          {
+            "ply": 25,
+            "elapsed": 0.6782040999969468,
+            "origin": "moves"
+          },
+          {
+            "ply": 27,
+            "elapsed": 0.6766687000053935,
+            "origin": "moves"
+          },
+          {
+            "ply": 29,
+            "elapsed": 0.6748253999976441,
+            "origin": "moves"
+          },
+          {
+            "ply": 31,
+            "elapsed": 0.6766840000054799,
+            "origin": "moves"
+          },
+          {
+            "ply": 33,
+            "elapsed": 0.6769042999949306,
+            "origin": "moves"
+          },
+          {
+            "ply": 35,
+            "elapsed": 0.6763515000056941,
+            "origin": "moves"
+          },
+          {
+            "ply": 37,
+            "elapsed": 0.6773480999981984,
+            "origin": "moves"
+          },
+          {
+            "ply": 39,
+            "elapsed": 0.6852817999897525,
+            "origin": "moves"
+          },
+          {
+            "ply": 41,
+            "elapsed": 0.6750301999854855,
+            "origin": "moves"
+          },
+          {
+            "ply": 43,
+            "elapsed": 0.6778859999903943,
+            "origin": "moves"
+          },
+          {
+            "ply": 45,
+            "elapsed": 0.6747298000263982,
+            "origin": "moves"
+          },
+          {
+            "ply": 47,
+            "elapsed": 0.6759036000003107,
+            "origin": "moves"
+          },
+          {
+            "ply": 49,
+            "elapsed": 0.6758365000132471,
+            "origin": "moves"
+          },
+          {
+            "ply": 51,
+            "elapsed": 0.6778913000016473,
+            "origin": "moves"
+          },
+          {
+            "ply": 53,
+            "elapsed": 0.6742734999861568,
+            "origin": "moves"
+          },
+          {
+            "ply": 55,
+            "elapsed": 0.6759163000097033,
+            "origin": "moves"
+          },
+          {
+            "ply": 57,
+            "elapsed": 0.6780284999986179,
+            "origin": "moves"
+          },
+          {
+            "ply": 59,
+            "elapsed": 0.6742421000089962,
+            "origin": "moves"
+          },
+          {
+            "ply": 61,
+            "elapsed": 0.41462460000184365,
+            "origin": "moves"
+          },
+          {
+            "ply": 63,
+            "elapsed": 0.5379195999994408,
+            "origin": "moves"
+          },
+          {
+            "ply": 65,
+            "elapsed": 0.3278561999904923,
+            "origin": "moves"
+          },
+          {
+            "ply": 67,
+            "elapsed": 0.535561400000006,
+            "origin": "moves"
+          },
+          {
+            "ply": 69,
+            "elapsed": 0.330679600010626,
+            "origin": "moves"
+          },
+          {
+            "ply": 71,
+            "elapsed": 0.13030809999327175,
+            "origin": "moves"
+          },
+          {
+            "ply": 73,
+            "elapsed": 0.025336299993796274,
+            "origin": "moves"
+          },
+          {
+            "ply": 75,
+            "elapsed": 0.00042139997822232544,
+            "origin": "moves"
+          }
+        ],
+        "defender": [
+          {
+            "ply": 10,
+            "elapsed": 0.6798704999964684,
+            "origin": "moves"
+          },
+          {
+            "ply": 12,
+            "elapsed": 0.6882589000160806,
+            "origin": "moves"
+          },
+          {
+            "ply": 14,
+            "elapsed": 0.6860648000147194,
+            "origin": "moves"
+          },
+          {
+            "ply": 16,
+            "elapsed": 0.6763523000117857,
+            "origin": "moves"
+          },
+          {
+            "ply": 18,
+            "elapsed": 0.6767263000074308,
+            "origin": "moves"
+          },
+          {
+            "ply": 20,
+            "elapsed": 0.6776719999907073,
+            "origin": "moves"
+          },
+          {
+            "ply": 22,
+            "elapsed": 0.678615400014678,
+            "origin": "moves"
+          },
+          {
+            "ply": 24,
+            "elapsed": 0.6791541999846231,
+            "origin": "moves"
+          },
+          {
+            "ply": 26,
+            "elapsed": 0.6751131999772042,
+            "origin": "moves"
+          },
+          {
+            "ply": 28,
+            "elapsed": 0.6753582999808714,
+            "origin": "moves"
+          },
+          {
+            "ply": 30,
+            "elapsed": 0.6860531000129413,
+            "origin": "moves"
+          },
+          {
+            "ply": 32,
+            "elapsed": 0.6780321999976877,
+            "origin": "moves"
+          },
+          {
+            "ply": 34,
+            "elapsed": 0.6750672000052873,
+            "origin": "moves"
+          },
+          {
+            "ply": 36,
+            "elapsed": 0.678229300014209,
+            "origin": "moves"
+          },
+          {
+            "ply": 38,
+            "elapsed": 0.6773265000083484,
+            "origin": "moves"
+          },
+          {
+            "ply": 40,
+            "elapsed": 0.6744080999924336,
+            "origin": "moves"
+          },
+          {
+            "ply": 42,
+            "elapsed": 0.6798637000028975,
+            "origin": "moves"
+          },
+          {
+            "ply": 44,
+            "elapsed": 0.6744898000033572,
+            "origin": "moves"
+          },
+          {
+            "ply": 46,
+            "elapsed": 0.6759641999960877,
+            "origin": "moves"
+          },
+          {
+            "ply": 48,
+            "elapsed": 0.6744105000107083,
+            "origin": "moves"
+          },
+          {
+            "ply": 50,
+            "elapsed": 0.6762211000022944,
+            "origin": "moves"
+          },
+          {
+            "ply": 52,
+            "elapsed": 0.6747674999933224,
+            "origin": "moves"
+          },
+          {
+            "ply": 54,
+            "elapsed": 0.5901423999748658,
+            "origin": "moves"
+          },
+          {
+            "ply": 56,
+            "elapsed": 0.47439320001285523,
+            "origin": "moves"
+          },
+          {
+            "ply": 58,
+            "elapsed": 0.546197600022424,
+            "origin": "moves"
+          },
+          {
+            "ply": 60,
+            "elapsed": 0.29127720001270063,
+            "origin": "moves"
+          },
+          {
+            "ply": 62,
+            "elapsed": 0.42286479999893345,
+            "origin": "moves"
+          },
+          {
+            "ply": 64,
+            "elapsed": 0.23615139999310486,
+            "origin": "moves"
+          },
+          {
+            "ply": 66,
+            "elapsed": 0.4246487999917008,
+            "origin": "moves"
+          },
+          {
+            "ply": 68,
+            "elapsed": 0.25910369999473915,
+            "origin": "moves"
+          },
+          {
+            "ply": 70,
+            "elapsed": 0.5470573999918997,
+            "origin": "moves"
+          },
+          {
+            "ply": 72,
+            "elapsed": 0.04659610000089742,
+            "origin": "moves"
+          },
+          {
+            "ply": 74,
+            "elapsed": 0.005703900009393692,
+            "origin": "moves"
+          }
+        ]
+      },
+      "missing_steps": {
+        "attacker": 0,
+        "defender": 0
+      },
+      "side_move_counts": {
+        "attacker": 38,
+        "defender": 37
+      },
+      "telemetry": {
+        "attacker": {
+          "completed_depth": {
+            "n": 34,
+            "mean": 5.617647058823529,
+            "median": 5.0,
+            "p50": 5.0,
+            "p95": 8.0,
+            "p99": 8.0,
+            "max": 8.0,
+            "min": 1.0
+          },
+          "depth_values": [
+            5.0,
+            5.0,
+            4.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            4.0,
+            4.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            6.0,
+            6.0,
+            5.0,
+            6.0,
+            6.0,
+            6.0,
+            7.0,
+            7.0,
+            7.0,
+            7.0,
+            7.0,
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            5.0,
+            3.0,
+            1.0
+          ],
+          "nodes_total": 394388.0,
+          "elapsed_seconds": 19.913698500022292,
+          "decisions_with_nodes": 34,
+          "nodes_per_second": 19804.859453885903,
+          "missing_elapsed": 0
+        },
+        "defender": {
+          "completed_depth": {
+            "n": 33,
+            "mean": 6.090909090909091,
+            "median": 6.0,
+            "p50": 6.0,
+            "p95": 8.0,
+            "p99": 8.0,
+            "max": 8.0,
+            "min": 2.0
+          },
+          "depth_values": [
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            4.0,
+            6.0,
+            6.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            6.0,
+            6.0,
+            7.0,
+            6.0,
+            6.0,
+            6.0,
+            6.0,
+            7.0,
+            7.0,
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            4.0,
+            2.0
+          ],
+          "nodes_total": 339305.0,
+          "elapsed_seconds": 18.76215560003766,
+          "decisions_with_nodes": 33,
+          "nodes_per_second": 18084.542481852084,
+          "missing_elapsed": 0
+        }
+      },
+      "timeout": false,
+      "illegal_move": false,
+      "exception": false,
+      "warnings": []
+    }
+  ],
+  "groups": [
+    {
+      "side": "attacker",
+      "version": "zdh-v3-context-search",
+      "runs": 10,
+      "step": {
+        "n": 235,
+        "mean": 0.6066323893614104,
+        "median": 0.676474900014,
+        "p50": 0.676474900014,
+        "p95": 0.6830817699956242,
+        "p99": 0.6853538720007054,
+        "max": 0.6883203999896068,
+        "min": 0.0004099999787285924,
+        "missing": 0
+      },
+      "game": {
+        "n": 10,
+        "mean": 14.255861149993143,
+        "median": 15.35388204996707,
+        "p50": 15.35388204996707,
+        "p95": 19.812729525037867,
+        "p99": 19.893504705025407,
+        "max": 19.913698500022292,
+        "min": 5.441679700015811,
+        "missing": 0
+      },
+      "budget": {
+        "seconds": [
+          60.0
+        ],
+        "remaining": {
+          "n": 10,
+          "mean": 45.744138850006856,
+          "median": 44.64611795003293,
+          "p50": 44.64611795003293,
+          "p95": 53.05266368001758,
+          "p99": 54.257188975990864,
+          "max": 54.55832029998419,
+          "min": 40.08630149997771
+        },
+        "over_budget_games": 0
+      },
+      "telemetry": {
+        "depth": {
+          "n": 235,
+          "mean": 5.412765957446808,
+          "median": 5.0,
+          "p50": 5.0,
+          "p95": 8.0,
+          "p99": 8.0,
+          "max": 8.0,
+          "min": 1.0
+        },
+        "nodes_total": 2575274.0,
+        "elapsed_seconds": 142.55861149993143,
+        "decisions_with_nodes": 235,
+        "nodes_per_second": 18064.668089175648,
+        "missing_elapsed": 0
+      }
+    },
+    {
+      "side": "attacker",
+      "version": "zdh-v4-search",
+      "runs": 10,
+      "step": {
+        "n": 256,
+        "mean": 0.5958021593741023,
+        "median": 0.6762314499937929,
+        "p50": 0.6762314499937929,
+        "p95": 0.681893625005614,
+        "p99": 0.6857116349870921,
+        "max": 0.6884427000186406,
+        "min": 0.00022089999401941895,
+        "missing": 0
+      },
+      "game": {
+        "n": 10,
+        "mean": 15.25253527997702,
+        "median": 16.30597949998628,
+        "p50": 16.30597949998628,
+        "p95": 23.351556564948993,
+        "p99": 25.757132112963593,
+        "max": 26.35852599996724,
+        "min": 5.444354400038719,
+        "missing": 0
+      },
+      "budget": {
+        "seconds": [
+          60.0
+        ],
+        "remaining": {
+          "n": 10,
+          "mean": 44.74746472002298,
+          "median": 43.69402050001372,
+          "p50": 43.69402050001372,
+          "p95": 53.053310654971575,
+          "p99": 54.25517861096334,
+          "max": 54.55564559996128,
+          "min": 33.64147400003276
+        },
+        "over_budget_games": 0
+      },
+      "telemetry": {
+        "depth": {
+          "n": 256,
+          "mean": 5.58984375,
+          "median": 5.0,
+          "p50": 5.0,
+          "p95": 8.0,
+          "p99": 8.0,
+          "max": 8.0,
+          "min": 1.0
+        },
+        "nodes_total": 2830744.0,
+        "elapsed_seconds": 152.5253527997702,
+        "decisions_with_nodes": 256,
+        "nodes_per_second": 18559.17031522031,
+        "missing_elapsed": 0
+      }
+    },
+    {
+      "side": "defender",
+      "version": "zdh-v3-context-search",
+      "runs": 10,
+      "step": {
+        "n": 250,
+        "mean": 0.5803843803987838,
+        "median": 0.676561349988333,
+        "p50": 0.676561349988333,
+        "p95": 0.6843805550073739,
+        "p99": 0.6905669250065694,
+        "max": 0.6925086000119336,
+        "min": 0.0002736999886110425,
+        "missing": 0
+      },
+      "game": {
+        "n": 10,
+        "mean": 14.509609509969597,
+        "median": 15.614688149958965,
+        "p50": 15.614688149958965,
+        "p95": 21.821221299892933,
+        "p99": 23.2732064198851,
+        "max": 23.636202699883142,
+        "min": 4.7918895999901,
+        "missing": 0
+      },
+      "budget": {
+        "seconds": [
+          60.0
+        ],
+        "remaining": {
+          "n": 10,
+          "mean": 45.49039049003041,
+          "median": 44.385311850041035,
+          "p50": 44.385311850041035,
+          "p95": 53.68943703503028,
+          "p99": 54.90437572701398,
+          "max": 55.2081104000099,
+          "min": 36.36379730011686
+        },
+        "over_budget_games": 0
+      },
+      "telemetry": {
+        "depth": {
+          "n": 250,
+          "mean": 5.7,
+          "median": 5.0,
+          "p50": 5.0,
+          "p95": 8.0,
+          "p99": 8.0,
+          "max": 8.0,
+          "min": 1.0
+        },
+        "nodes_total": 2413962.0,
+        "elapsed_seconds": 145.09609509969596,
+        "decisions_with_nodes": 250,
+        "nodes_per_second": 16636.9880481026,
+        "missing_elapsed": 0
+      }
+    },
+    {
+      "side": "defender",
+      "version": "zdh-v4-search",
+      "runs": 10,
+      "step": {
+        "n": 229,
+        "mean": 0.6021138096078783,
+        "median": 0.6766748999943957,
+        "p50": 0.6766748999943957,
+        "p95": 0.6854409200139344,
+        "p99": 0.6878239040030166,
+        "max": 0.6882589000160806,
+        "min": 0.00029319999157451093,
+        "missing": 0
+      },
+      "game": {
+        "n": 10,
+        "mean": 13.788406240020413,
+        "median": 15.157531849996303,
+        "p50": 15.157531849996303,
+        "p95": 19.23005182000052,
+        "p99": 19.536311163976208,
+        "max": 19.61287599997013,
+        "min": 4.785383500013268,
+        "missing": 0
+      },
+      "budget": {
+        "seconds": [
+          60.0
+        ],
+        "remaining": {
+          "n": 10,
+          "mean": 46.211593759979586,
+          "median": 44.8424681500037,
+          "p50": 44.8424681500037,
+          "p95": 53.693588194965564,
+          "p99": 54.9104108389825,
+          "max": 55.21461649998673,
+          "min": 40.38712400002987
+        },
+        "over_budget_games": 0
+      },
+      "telemetry": {
+        "depth": {
+          "n": 229,
+          "mean": 5.545851528384279,
+          "median": 5.0,
+          "p50": 5.0,
+          "p95": 8.0,
+          "p99": 8.0,
+          "max": 8.0,
+          "min": 1.0
+        },
+        "nodes_total": 2241937.0,
+        "elapsed_seconds": 137.88406240020413,
+        "decisions_with_nodes": 229,
+        "nodes_per_second": 16259.58041106193,
+        "missing_elapsed": 0
+      }
+    }
+  ],
+  "slowest_steps": [
+    {
+      "run_id": "batch-s1-smoke-00019",
+      "batch_id": "batch-s1-smoke",
+      "ply": 62,
+      "side": "defender",
+      "version": "zdh-v3-context-search",
+      "elapsed_seconds": 0.6925086000119336,
+      "origin": "moves"
+    },
+    {
+      "run_id": "batch-s1-smoke-00019",
+      "batch_id": "batch-s1-smoke",
+      "ply": 64,
+      "side": "defender",
+      "version": "zdh-v3-context-search",
+      "elapsed_seconds": 0.6923307999968529,
+      "origin": "moves"
+    },
+    {
+      "run_id": "batch-s1-smoke-00019",
+      "batch_id": "batch-s1-smoke",
+      "ply": 60,
+      "side": "defender",
+      "version": "zdh-v3-context-search",
+      "elapsed_seconds": 0.6920994000101928,
+      "origin": "moves"
+    },
+    {
+      "run_id": "batch-s1-smoke-00003",
+      "batch_id": "batch-s1-smoke",
+      "ply": 44,
+      "side": "defender",
+      "version": "zdh-v3-context-search",
+      "elapsed_seconds": 0.6889719000027981,
+      "origin": "moves"
+    },
+    {
+      "run_id": "batch-s1-smoke-00017",
+      "batch_id": "batch-s1-smoke",
+      "ply": 21,
+      "side": "attacker",
+      "version": "zdh-v4-search",
+      "elapsed_seconds": 0.6884427000186406,
+      "origin": "moves"
+    },
+    {
+      "run_id": "batch-s1-smoke-00016",
+      "batch_id": "batch-s1-smoke",
+      "ply": 51,
+      "side": "attacker",
+      "version": "zdh-v3-context-search",
+      "elapsed_seconds": 0.6883203999896068,
+      "origin": "moves"
+    },
+    {
+      "run_id": "batch-s1-smoke-00020",
+      "batch_id": "batch-s1-smoke",
+      "ply": 12,
+      "side": "defender",
+      "version": "zdh-v4-search",
+      "elapsed_seconds": 0.6882589000160806,
+      "origin": "moves"
+    },
+    {
+      "run_id": "batch-s1-smoke-00010",
+      "batch_id": "batch-s1-smoke",
+      "ply": 12,
+      "side": "defender",
+      "version": "zdh-v4-search",
+      "elapsed_seconds": 0.6881340999971144,
+      "origin": "moves"
+    },
+    {
+      "run_id": "batch-s1-smoke-00012",
+      "batch_id": "batch-s1-smoke",
+      "ply": 16,
+      "side": "defender",
+      "version": "zdh-v4-search",
+      "elapsed_seconds": 0.6878899000003003,
+      "origin": "moves"
+    },
+    {
+      "run_id": "batch-s1-smoke-00004",
+      "batch_id": "batch-s1-smoke",
+      "ply": 8,
+      "side": "defender",
+      "version": "zdh-v4-search",
+      "elapsed_seconds": 0.6876542000100017,
+      "origin": "moves"
+    }
+  ],
+  "filter": {
+    "versions": [],
+    "roles": [],
+    "active": false,
+    "matched_runs": 20
+  },
+  "summary": {
+    "runs_analyzed": 20,
+    "runs_selected": 20,
+    "steps_measured": 970,
+    "game_side_samples": 40,
+    "timeouts": 0,
+    "over_budget_sides": 0,
+    "warnings": 0
+  },
+  "reliability": {
+    "scope": "input_data_runs_excluding_worker",
+    "denominator": 20,
+    "counts": {
+      "timeout": 0,
+      "illegal_move": 0,
+      "exception": 0
+    },
+    "rates": {
+      "timeout": {
+        "numerator": 0,
+        "denominator": 20,
+        "rate": 0.0
+      },
+      "illegal_move": {
+        "numerator": 0,
+        "denominator": 20,
+        "rate": 0.0
+      },
+      "exception": {
+        "numerator": 0,
+        "denominator": 20,
+        "rate": 0.0
+      }
+    }
+  },
+  "issues": [],
+  "warnings": [],
+  "assumptions": [
+    "逐步耗时优先取 moves[].elapsed_seconds；缺失时按 (side, ply) 用 decisions 补齐，不重复累计。",
+    "只有 run 完全没有 moves 时，才把 decisions 当作逐步样本，并标记为遗留格式。",
+    "每局总耗时优先取 attacker/defender_elapsed_seconds；缺失时才用完整逐步样本求和重建。",
+    "预算优先取 run.budget_seconds，其次 protocol.json 的 per_player_time_budget_seconds。",
+    "缺失耗时保持缺失，不按 0 填充；调度/worker 失败 run 不进入计时样本。",
+    "P50/P95/P99 使用线性插值，位置 (n-1)*p/100。",
+    "--version/--role 只筛计时分组与最慢步；全局可靠性始终按输入 run 统计。"
+  ]
+}

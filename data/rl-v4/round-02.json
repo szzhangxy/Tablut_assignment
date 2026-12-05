@@ -1,0 +1,34 @@
+{
+  "round": 2,
+  "rollout_checkpoint": 1,
+  "outcomes": {
+    "truncated": 77,
+    "repetition": 24,
+    "A": 94,
+    "D": 45
+  },
+  "anchor_games": 96,
+  "plies": 25420,
+  "rollout_seconds": 71.373,
+  "games_per_second": 3.363,
+  "new_labeled_positions": 2891,
+  "weights": [
+    1.1778500080108643,
+    1.4587204456329346,
+    -0.44430533051490784,
+    -0.14881707727909088,
+    -0.01659856177866459,
+    0.29681864380836487,
+    0.07248380035161972,
+    0.5884411931037903,
+    0.16207997500896454,
+    0.0011031858157366514,
+    0.4452870786190033
+  ],
+  "bias": 0.21482272446155548,
+  "train_positions": 4534,
+  "validation_positions": 1114,
+  "validation_loss": 0.6087472438812256,
+  "validation_brier": 0.1693393439054489,
+  "baseline_validation_loss": 0.6349327564239502
+}

@@ -1,0 +1,26 @@
+{
+  "files": 120,
+  "bad_files": 0,
+  "decisions": 4126,
+  "depth_hit": 526,
+  "bad_board": 0,
+  "bad_side": 0,
+  "no_signal": 20,
+  "exact_candidates": 26,
+  "samples": 24,
+  "d4_checked": 24,
+  "d4_rejected": 0,
+  "groups": [
+    "0588bef9c6dbe398",
+    "124796811db097e1"
+  ],
+  "ok": false,
+  "depth": 6,
+  "samples_raw": 3,
+  "group_count": 2,
+  "reason": "insufficient_data",
+  "need": {
+    "samples": 300,
+    "groups": 3
+  }
+}
