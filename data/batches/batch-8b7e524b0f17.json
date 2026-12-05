@@ -1,0 +1,39 @@
+{
+  "id": "batch-8b7e524b0f17",
+  "created_at": "2026-12-03T15:51:30+08:00",
+  "schedule": [
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-context-search",
+      "seed": 42
+    }
+  ],
+  "version_hashes": {
+    "zdh-v3-context-search": "8248d6e94e98c91114de59de746c5cdc59a19788b622f53386ae9e221b58ad67"
+  },
+  "completed_games": 1,
+  "total_games": 1,
+  "results": [
+    {
+      "id": "batch-8b7e524b0f17-00001",
+      "date": "2026-12-03T15:51:56+08:00",
+      "source": "observer",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-context-search",
+      "attacker_elapsed_seconds": 13.062879599965527,
+      "defender_elapsed_seconds": 11.143885400000727,
+      "plies": 61,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-8b7e524b0f17",
+      "seed": 42,
+      "exception": false,
+      "decision_count": 61
+    }
+  ],
+  "watch_live": true,
+  "status": "completed",
+  "finished_at": "2026-12-03T15:51:56+08:00"
+}

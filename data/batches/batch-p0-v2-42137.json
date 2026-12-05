@@ -1,0 +1,40 @@
+{
+  "id": "batch-p0-v2-42137",
+  "created_at": "2026-12-03T10:49:28+08:00",
+  "schedule": [
+    {
+      "attacker": "v2-p0-budget",
+      "defender": "random",
+      "seed": 42137
+    }
+  ],
+  "opening_id": "standard",
+  "status": "completed",
+  "results": [
+    {
+      "id": "batch-p0-v2-42137-00001",
+      "date": "2026-12-03T10:49:35+08:00",
+      "source": "observer",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "attacker": "v2-p0-budget",
+      "defender": "random",
+      "attacker_elapsed_seconds": 6.754813700012164,
+      "defender_elapsed_seconds": 0.0005144999886397272,
+      "plies": 21,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-p0-v2-42137",
+      "seed": 42137,
+      "exception": false,
+      "decision_count": 11
+    }
+  ],
+  "completed_games": 1,
+  "total_games": 1,
+  "version_hashes": {
+    "random": "1ac80f2a8e1e04b34e07182f986fb545d7d192c68ec960c176f75ac40168fc17",
+    "v2-p0-budget": "1fc973f2d8372f23bde85086593ee9d523a71a8febac2402ca3a01fff0f2ac11"
+  },
+  "finished_at": "2026-12-03T10:49:35+08:00"
+}

@@ -1,0 +1,155 @@
+{
+  "id": "batch-p0-v2-smoke",
+  "created_at": "2026-12-03T10:49:35+08:00",
+  "schedule": [
+    {
+      "attacker": "v2-p0-budget",
+      "defender": "random",
+      "seed": 42017
+    },
+    {
+      "attacker": "random",
+      "defender": "v2-p0-budget",
+      "seed": 42017
+    },
+    {
+      "attacker": "v2-p0-budget",
+      "defender": "random",
+      "seed": 42018
+    },
+    {
+      "attacker": "random",
+      "defender": "v2-p0-budget",
+      "seed": 42018
+    },
+    {
+      "attacker": "v2-p0-budget",
+      "defender": "random",
+      "seed": 42019
+    },
+    {
+      "attacker": "random",
+      "defender": "v2-p0-budget",
+      "seed": 42019
+    }
+  ],
+  "opening_id": "standard",
+  "status": "completed",
+  "results": [
+    {
+      "id": "batch-p0-v2-smoke-00001",
+      "date": "2026-12-03T10:49:40+08:00",
+      "source": "observer",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "attacker": "v2-p0-budget",
+      "defender": "random",
+      "attacker_elapsed_seconds": 4.728175700001884,
+      "defender_elapsed_seconds": 0.0003882000019075349,
+      "plies": 15,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-p0-v2-smoke",
+      "seed": 42017,
+      "exception": false,
+      "decision_count": 8
+    },
+    {
+      "id": "batch-p0-v2-smoke-00002",
+      "date": "2026-12-03T10:49:44+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "random",
+      "defender": "v2-p0-budget",
+      "attacker_elapsed_seconds": 0.0005089000042062253,
+      "defender_elapsed_seconds": 2.7947944000043208,
+      "plies": 12,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-p0-v2-smoke",
+      "seed": 42017,
+      "exception": false,
+      "decision_count": 6
+    },
+    {
+      "id": "batch-p0-v2-smoke-00003",
+      "date": "2026-12-03T10:49:52+08:00",
+      "source": "observer",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "attacker": "v2-p0-budget",
+      "defender": "random",
+      "attacker_elapsed_seconds": 7.557499200003804,
+      "defender_elapsed_seconds": 0.0006211000145412982,
+      "plies": 25,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-p0-v2-smoke",
+      "seed": 42018,
+      "exception": false,
+      "decision_count": 13
+    },
+    {
+      "id": "batch-p0-v2-smoke-00004",
+      "date": "2026-12-03T10:49:54+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "random",
+      "defender": "v2-p0-budget",
+      "attacker_elapsed_seconds": 0.0003964999923482537,
+      "defender_elapsed_seconds": 2.028548899994348,
+      "plies": 8,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-p0-v2-smoke",
+      "seed": 42018,
+      "exception": false,
+      "decision_count": 4
+    },
+    {
+      "id": "batch-p0-v2-smoke-00005",
+      "date": "2026-12-03T10:49:59+08:00",
+      "source": "observer",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "attacker": "v2-p0-budget",
+      "defender": "random",
+      "attacker_elapsed_seconds": 4.728278200011118,
+      "defender_elapsed_seconds": 0.000334700001985766,
+      "plies": 15,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-p0-v2-smoke",
+      "seed": 42019,
+      "exception": false,
+      "decision_count": 8
+    },
+    {
+      "id": "batch-p0-v2-smoke-00006",
+      "date": "2026-12-03T10:50:01+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "random",
+      "defender": "v2-p0-budget",
+      "attacker_elapsed_seconds": 0.0002700999903026968,
+      "defender_elapsed_seconds": 1.3516398000065237,
+      "plies": 6,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-p0-v2-smoke",
+      "seed": 42019,
+      "exception": false,
+      "decision_count": 3
+    }
+  ],
+  "completed_games": 6,
+  "total_games": 6,
+  "version_hashes": {
+    "random": "1ac80f2a8e1e04b34e07182f986fb545d7d192c68ec960c176f75ac40168fc17",
+    "v2-p0-budget": "1fc973f2d8372f23bde85086593ee9d523a71a8febac2402ca3a01fff0f2ac11"
+  },
+  "finished_at": "2026-12-03T10:50:01+08:00"
+}

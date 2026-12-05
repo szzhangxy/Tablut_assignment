@@ -126,6 +126,11 @@ py -3.12 -B tools/observer/server.py
 
 训练脚本需要 Python 3.9 + PyTorch/CUDA（本机 RTX 4060 验证过）；**课程 3.12 环境只需标准库**。
 
+**训练数据**：全部 3,757 份对局记录以压缩包形式随仓库分发在
+[`data/datasets/`](data/datasets/README.md)（43.2 MB，解压后 511 MB），解压到 `data/runs/`
+即可供 `label_v4_search.py` / `v4_style_models.py` / `train_ordering.py` 直接使用；
+`data/batches/` 的 46 个批次 JSON 已直接入库。
+
 ## 4. 常用命令
 
 ```powershell

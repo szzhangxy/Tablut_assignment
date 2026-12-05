@@ -1,0 +1,155 @@
+{
+  "id": "batch-zdh-v3-context-smoke",
+  "created_at": "2026-12-03T12:06:02+08:00",
+  "schedule": [
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "v1-telemetry",
+      "seed": 42020
+    },
+    {
+      "attacker": "v1-telemetry",
+      "defender": "zdh-v3-context-search",
+      "seed": 42020
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "v1-telemetry",
+      "seed": 42021
+    },
+    {
+      "attacker": "v1-telemetry",
+      "defender": "zdh-v3-context-search",
+      "seed": 42021
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "v1-telemetry",
+      "seed": 42022
+    },
+    {
+      "attacker": "v1-telemetry",
+      "defender": "zdh-v3-context-search",
+      "seed": 42022
+    }
+  ],
+  "opening_id": "standard",
+  "status": "completed",
+  "results": [
+    {
+      "id": "batch-zdh-v3-context-smoke-00001",
+      "date": "2026-12-03T12:06:40+08:00",
+      "source": "observer",
+      "result": "draw",
+      "end_reason": "repeated_position",
+      "attacker": "zdh-v3-context-search",
+      "defender": "v1-telemetry",
+      "attacker_elapsed_seconds": 9.59356830001343,
+      "defender_elapsed_seconds": 27.42274360002193,
+      "plies": 29,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-zdh-v3-context-smoke",
+      "seed": 42020,
+      "exception": false,
+      "decision_count": 29
+    },
+    {
+      "id": "batch-zdh-v3-context-smoke-00002",
+      "date": "2026-12-03T12:07:05+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "v1-telemetry",
+      "defender": "zdh-v3-context-search",
+      "attacker_elapsed_seconds": 18.033991000018432,
+      "defender_elapsed_seconds": 6.5749009999854024,
+      "plies": 24,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-zdh-v3-context-smoke",
+      "seed": 42020,
+      "exception": false,
+      "decision_count": 24
+    },
+    {
+      "id": "batch-zdh-v3-context-smoke-00003",
+      "date": "2026-12-03T12:08:05+08:00",
+      "source": "observer",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "attacker": "zdh-v3-context-search",
+      "defender": "v1-telemetry",
+      "attacker_elapsed_seconds": 17.156452400013222,
+      "defender_elapsed_seconds": 42.7030628999928,
+      "plies": 55,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-zdh-v3-context-smoke",
+      "seed": 42021,
+      "exception": false,
+      "decision_count": 55
+    },
+    {
+      "id": "batch-zdh-v3-context-smoke-00004",
+      "date": "2026-12-03T12:08:23+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "v1-telemetry",
+      "defender": "zdh-v3-context-search",
+      "attacker_elapsed_seconds": 12.016680699991412,
+      "defender_elapsed_seconds": 4.746027800021693,
+      "plies": 16,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-zdh-v3-context-smoke",
+      "seed": 42021,
+      "exception": false,
+      "decision_count": 16
+    },
+    {
+      "id": "batch-zdh-v3-context-smoke-00005",
+      "date": "2026-12-03T12:09:23+08:00",
+      "source": "observer",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "attacker": "zdh-v3-context-search",
+      "defender": "v1-telemetry",
+      "attacker_elapsed_seconds": 17.231983599995147,
+      "defender_elapsed_seconds": 42.71961410001677,
+      "plies": 55,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-zdh-v3-context-smoke",
+      "seed": 42022,
+      "exception": false,
+      "decision_count": 55
+    },
+    {
+      "id": "batch-zdh-v3-context-smoke-00006",
+      "date": "2026-12-03T12:09:58+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "v1-telemetry",
+      "defender": "zdh-v3-context-search",
+      "attacker_elapsed_seconds": 24.042771499967785,
+      "defender_elapsed_seconds": 10.15821190000861,
+      "plies": 32,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-zdh-v3-context-smoke",
+      "seed": 42022,
+      "exception": false,
+      "decision_count": 32
+    }
+  ],
+  "completed_games": 6,
+  "total_games": 6,
+  "version_hashes": {
+    "v1-telemetry": "2ce5f85050a99df67170392c5c2b4a64099b1143765c89b89ff5c2020693675c",
+    "zdh-v3-context-search": "8248d6e94e98c91114de59de746c5cdc59a19788b622f53386ae9e221b58ad67"
+  },
+  "finished_at": "2026-12-03T12:09:58+08:00"
+}

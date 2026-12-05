@@ -1,0 +1,333 @@
+{
+  "id": "batch-d39d41462016",
+  "created_at": "2026-12-03T17:06:39+08:00",
+  "schedule": [
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 42
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 43
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 44
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 45
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 46
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 47
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 48
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 49
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 50
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 51
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 52
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 53
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 54
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 55
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 56
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 57
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 58
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 59
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 60
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 61
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 62
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 63
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 64
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 65
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 66
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 67
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 68
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 69
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 70
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 71
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 72
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 73
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 74
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 75
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 76
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 77
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 78
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 79
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 80
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 81
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 82
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 83
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 84
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 85
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 86
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 87
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 88
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 89
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 90
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 91
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 92
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 93
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 94
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 95
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 96
+    },
+    {
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "seed": 97
+    }
+  ],
+  "version_hashes": {
+    "zdh-v3-context-search": "8248d6e94e98c91114de59de746c5cdc59a19788b622f53386ae9e221b58ad67",
+    "zdh-v3-classic-search": "8248d6e94e98c91114de59de746c5cdc59a19788b622f53386ae9e221b58ad67"
+  },
+  "completed_games": 2,
+  "total_games": 56,
+  "results": [
+    {
+      "id": "batch-d39d41462016-00001",
+      "date": "2026-12-03T17:07:06+08:00",
+      "source": "observer",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "attacker_elapsed_seconds": 13.725587799985078,
+      "defender_elapsed_seconds": 13.089357799981371,
+      "plies": 47,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-d39d41462016",
+      "seed": 42,
+      "exception": false,
+      "decision_count": 47
+    },
+    {
+      "id": "batch-d39d41462016-00002",
+      "date": "2026-12-03T17:07:27+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-v3-context-search",
+      "defender": "zdh-v3-classic-search",
+      "attacker_elapsed_seconds": 10.249367300013546,
+      "defender_elapsed_seconds": 9.835629999957746,
+      "plies": 34,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-d39d41462016",
+      "seed": 43,
+      "exception": false,
+      "decision_count": 34
+    }
+  ],
+  "watch_live": false,
+  "status": "cancelled",
+  "finished_at": "2026-12-03T17:07:27+08:00"
+}

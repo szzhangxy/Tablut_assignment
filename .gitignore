@@ -4,10 +4,11 @@ __pycache__/
 venv/
 .pytest_cache/
 *.zip
+# 训练数据包例外：data/datasets 下的压缩包是要分发给大家的（见其 README）
+!/data/datasets/*.zip
 *.tmp
 *.live
 /data/observations.csv
-/data/batches/
 /data/human-games/
 /data/runs/*
 !/data/runs/B-04.json
