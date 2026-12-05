@@ -212,6 +212,13 @@ E1 / E2 的用时 `p95` 为 42.81 s / 42.62 s，超本轮设定的舒适线（�
 
 ## 8. 复现清单
 
+**运行环境**：课程要求 Python 3.12，环境由课程提供。本机实际使用的解释器是
+`jc4004\.venv\Scripts\python.exe`（Python **3.12.7**，由 `F:\software\anaconda3\python.exe -m venv` 创建），
+课程依赖清单见 `required_files/requirements.txt`。提交件只 `import math, random, time`，
+评测时**不需要安装任何第三方包**；训练脚本才需要 torch/tensorflow。
+
+下列命令写成 `py -3.12`；本机执行时替换为 `jc4004\.venv\Scripts\python.exe`，参数不变。
+
 ```powershell
 # 1. 回归
 py -3.12 -B -m unittest discover -s tests -p "test_*.py" -v

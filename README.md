@@ -1,7 +1,7 @@
 # JC4004 Tablut
 
 9×9 Tablut 课程机器人，以及用于对弈、复盘、批量评测和训练的本地工具。机器人与全部工具
-只依赖 Python 3.12 标准库（训练脚本可选使用 GPU，见 §5）。
+只依赖 Python 3.12 标准库（训练脚本可选使用 GPU，见 §5 文档索引）。
 
 **当前提交件：[`submission/v5/TeamXX.py`](submission/v5/TeamXX.py)**，
 SHA-256 `c2071743f67a54117a8029a193d20dc36191873ce70b036f0a11021df281a52a`。
@@ -9,7 +9,35 @@ SHA-256 `c2071743f67a54117a8029a193d20dc36191873ce70b036f0a11021df281a52a`。
 
 > 提交前需把文件名与文件内的 `XX` 换成实际组号（`SHA256SUMS.txt` 同步改文件名，内容不要动）。
 
-## 1. 启动面板
+## 1. 运行环境与启动面板
+
+### 1.1 解释器位置
+
+课程要求 **Python 3.12**，环境由课程提供；依赖清单见
+[required_files/requirements.txt](required_files/requirements.txt)。
+
+| 项 | 位置 / 值 |
+| --- | --- |
+| 本机开发用解释器 | `jc4004\.venv\Scripts\python.exe` |
+| 该环境的 Python 版本 | **3.12.7** |
+| 创建方式 | `F:\software\anaconda3\python.exe -m venv .venv`（见 `.venv\pyvenv.cfg`） |
+| 课程提供的依赖 | `required_files/requirements.txt`（torch / tensorflow / numpy / pandas 等） |
+
+`.venv/` 被 `.gitignore` 排除、**不随仓库分发**。子机或组员机器上：
+
+- 若 `py -3.12` 可用，直接用 `py -3.12 -B <脚本>`；
+- 否则请先准备一个 3.12 环境，或在本机用课程提供的解释器另建一份：
+  `python.exe -m venv .venv`（Python 版本必须是 3.12）。
+
+**本文档与 `docs/` 里的命令统一写成 `py -3.12 -B ...`；在本机实际执行时把它替换成
+`jc4004\.venv\Scripts\python.exe -B ...`，其余参数不变。**
+
+### 1.2 提交件的依赖
+
+`submission/v5/TeamXX.py` 只 `import math, random, time` —— 纯标准库，**评测时不需要安装
+任何第三方包**。训练脚本（`tools/ml/`）才需要 §1.1 里的 torch/tensorflow。
+
+### 1.3 启动面板
 
 Windows 上双击 [启动观察面板.bat](启动观察面板.bat)，或在仓库根目录运行：
 
@@ -135,6 +163,8 @@ py -3.12 -B experiments/build_v4_optimization.py --only timev5 timev5pvs v5role 
 | [V4 优化与验收](docs/zdh-v4-optimization-results.md) | 单因素矩阵与监督排序（含 58.97% 的勘误） |
 | [V4 权重调优](docs/zdh-v4-weight-tuning.md) | 权重方向初筛与留出复核 |
 | [V4 强化学习验证](docs/zdh-v4-rl-results.md) | 自对弈值修正三轮实验与续训记录 |
+| [已归档模型索引](docs/zdh-archived-versions.md) | 27 个移出仓库的废弃版本：结论、SHA 与取回方法 |
+| [V4 第二轮计划](docs/zdh-v4-round2-plan.txt) | 单因素实验矩阵与门槛（纯文本） |
 
 ## 6. 提交
 
