@@ -1,0 +1,118 @@
+{
+  "gate": "stage-0 referee cross-check",
+  "passed": true,
+  "games": 2000,
+  "expected_games": 2000,
+  "half_moves_checked": 204199,
+  "avg_plies": 102.1,
+  "results": {
+    "D": 1645,
+    "A": 317,
+    "draw": 38
+  },
+  "end_reasons": {
+    "win": 1962,
+    "repetition": 38
+  },
+  "consistent": true,
+  "errors": [],
+  "shards": [
+    {
+      "file": "gate-shard-0.json",
+      "games": 250,
+      "half_moves": 25025,
+      "elapsed_sec": 229.63,
+      "all_consistent": true,
+      "results": {
+        "D": 206,
+        "A": 42,
+        "draw": 2
+      }
+    },
+    {
+      "file": "gate-shard-1.json",
+      "games": 250,
+      "half_moves": 26586,
+      "elapsed_sec": 238.86,
+      "all_consistent": true,
+      "results": {
+        "D": 199,
+        "A": 49,
+        "draw": 2
+      }
+    },
+    {
+      "file": "gate-shard-2.json",
+      "games": 250,
+      "half_moves": 26047,
+      "elapsed_sec": 236.04,
+      "all_consistent": true,
+      "results": {
+        "D": 213,
+        "A": 30,
+        "draw": 7
+      }
+    },
+    {
+      "file": "gate-shard-3.json",
+      "games": 250,
+      "half_moves": 25928,
+      "elapsed_sec": 232.71,
+      "all_consistent": true,
+      "results": {
+        "D": 216,
+        "A": 30,
+        "draw": 4
+      }
+    },
+    {
+      "file": "gate-shard-4.json",
+      "games": 250,
+      "half_moves": 24101,
+      "elapsed_sec": 217.31,
+      "all_consistent": true,
+      "results": {
+        "D": 205,
+        "A": 37,
+        "draw": 8
+      }
+    },
+    {
+      "file": "gate-shard-5.json",
+      "games": 250,
+      "half_moves": 23666,
+      "elapsed_sec": 211.7,
+      "all_consistent": true,
+      "results": {
+        "D": 211,
+        "draw": 3,
+        "A": 36
+      }
+    },
+    {
+      "file": "gate-shard-6.json",
+      "games": 250,
+      "half_moves": 27006,
+      "elapsed_sec": 245.33,
+      "all_consistent": true,
+      "results": {
+        "D": 203,
+        "A": 43,
+        "draw": 4
+      }
+    },
+    {
+      "file": "gate-shard-7.json",
+      "games": 250,
+      "half_moves": 25840,
+      "elapsed_sec": 234.94,
+      "all_consistent": true,
+      "results": {
+        "D": 192,
+        "draw": 8,
+        "A": 50
+      }
+    }
+  ],
+  "engine_id": null
+}

@@ -1,0 +1,8284 @@
+{
+  "id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+  "created_at": "2026-12-07T19:30:31+08:00",
+  "schedule": [
+    {
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "seed": 42000,
+      "opening_id": "rel60_02_press_01",
+      "opening_seed": 200003,
+      "attacker_bot_seed": 274851953,
+      "defender_bot_seed": 1879383774
+    },
+    {
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "seed": 42000,
+      "opening_id": "rel60_02_press_01",
+      "opening_seed": 200003,
+      "attacker_bot_seed": 1879383774,
+      "defender_bot_seed": 274851953
+    },
+    {
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "seed": 42001,
+      "opening_id": "rel60_02_flank_05",
+      "opening_seed": 200008,
+      "attacker_bot_seed": 1338234883,
+      "defender_bot_seed": 1329750106
+    },
+    {
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "seed": 42001,
+      "opening_id": "rel60_02_flank_05",
+      "opening_seed": 200008,
+      "attacker_bot_seed": 1329750106,
+      "defender_bot_seed": 1338234883
+    },
+    {
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "seed": 42002,
+      "opening_id": "rel60_02_egress_09",
+      "opening_seed": 200012,
+      "attacker_bot_seed": 1262793125,
+      "defender_bot_seed": 1609668528
+    },
+    {
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "seed": 42002,
+      "opening_id": "rel60_02_egress_09",
+      "opening_seed": 200012,
+      "attacker_bot_seed": 1609668528,
+      "defender_bot_seed": 1262793125
+    },
+    {
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "seed": 42003,
+      "opening_id": "rel60_02_press_13",
+      "opening_seed": 200017,
+      "attacker_bot_seed": 1633580009,
+      "defender_bot_seed": 1686286616
+    },
+    {
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "seed": 42003,
+      "opening_id": "rel60_02_press_13",
+      "opening_seed": 200017,
+      "attacker_bot_seed": 1686286616,
+      "defender_bot_seed": 1633580009
+    },
+    {
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "seed": 42004,
+      "opening_id": "rel60_04_flank_02",
+      "opening_seed": 200022,
+      "attacker_bot_seed": 1578529583,
+      "defender_bot_seed": 838144000
+    },
+    {
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "seed": 42004,
+      "opening_id": "rel60_04_flank_02",
+      "opening_seed": 200022,
+      "attacker_bot_seed": 838144000,
+      "defender_bot_seed": 1578529583
+    },
+    {
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "seed": 42005,
+      "opening_id": "rel60_04_press_07",
+      "opening_seed": 200027,
+      "attacker_bot_seed": 863007880,
+      "defender_bot_seed": 1357006364
+    },
+    {
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "seed": 42005,
+      "opening_id": "rel60_04_press_07",
+      "opening_seed": 200027,
+      "attacker_bot_seed": 1357006364,
+      "defender_bot_seed": 863007880
+    },
+    {
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "seed": 42006,
+      "opening_id": "rel60_04_flank_11",
+      "opening_seed": 200031,
+      "attacker_bot_seed": 2115973169,
+      "defender_bot_seed": 212706481
+    },
+    {
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "seed": 42006,
+      "opening_id": "rel60_04_flank_11",
+      "opening_seed": 200031,
+      "attacker_bot_seed": 212706481,
+      "defender_bot_seed": 2115973169
+    },
+    {
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "seed": 42007,
+      "opening_id": "rel60_04_egress_15",
+      "opening_seed": 200036,
+      "attacker_bot_seed": 651045765,
+      "defender_bot_seed": 1731712383
+    },
+    {
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "seed": 42007,
+      "opening_id": "rel60_04_egress_15",
+      "opening_seed": 200036,
+      "attacker_bot_seed": 1731712383,
+      "defender_bot_seed": 651045765
+    },
+    {
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "seed": 42008,
+      "opening_id": "rel60_06_press_04",
+      "opening_seed": 200040,
+      "attacker_bot_seed": 562477815,
+      "defender_bot_seed": 1512672646
+    },
+    {
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "seed": 42008,
+      "opening_id": "rel60_06_press_04",
+      "opening_seed": 200040,
+      "attacker_bot_seed": 1512672646,
+      "defender_bot_seed": 562477815
+    },
+    {
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "seed": 42009,
+      "opening_id": "rel60_06_flank_08",
+      "opening_seed": 200044,
+      "attacker_bot_seed": 389887879,
+      "defender_bot_seed": 1303666218
+    },
+    {
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "seed": 42009,
+      "opening_id": "rel60_06_flank_08",
+      "opening_seed": 200044,
+      "attacker_bot_seed": 1303666218,
+      "defender_bot_seed": 389887879
+    },
+    {
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "seed": 42010,
+      "opening_id": "rel60_06_egress_12",
+      "opening_seed": 200049,
+      "attacker_bot_seed": 1268830128,
+      "defender_bot_seed": 1808932663
+    },
+    {
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "seed": 42010,
+      "opening_id": "rel60_06_egress_12",
+      "opening_seed": 200049,
+      "attacker_bot_seed": 1808932663,
+      "defender_bot_seed": 1268830128
+    },
+    {
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "seed": 42011,
+      "opening_id": "rel60_08_press_01",
+      "opening_seed": 200054,
+      "attacker_bot_seed": 1714309260,
+      "defender_bot_seed": 356277005
+    },
+    {
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "seed": 42011,
+      "opening_id": "rel60_08_press_01",
+      "opening_seed": 200054,
+      "attacker_bot_seed": 356277005,
+      "defender_bot_seed": 1714309260
+    },
+    {
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "seed": 42012,
+      "opening_id": "rel60_08_egress_06",
+      "opening_seed": 200061,
+      "attacker_bot_seed": 101880792,
+      "defender_bot_seed": 1755460149
+    },
+    {
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "seed": 42012,
+      "opening_id": "rel60_08_egress_06",
+      "opening_seed": 200061,
+      "attacker_bot_seed": 1755460149,
+      "defender_bot_seed": 101880792
+    },
+    {
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "seed": 42013,
+      "opening_id": "rel60_08_press_10",
+      "opening_seed": 200067,
+      "attacker_bot_seed": 137892470,
+      "defender_bot_seed": 365125545
+    },
+    {
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "seed": 42013,
+      "opening_id": "rel60_08_press_10",
+      "opening_seed": 200067,
+      "attacker_bot_seed": 365125545,
+      "defender_bot_seed": 137892470
+    },
+    {
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "seed": 42014,
+      "opening_id": "rel60_08_flank_14",
+      "opening_seed": 200072,
+      "attacker_bot_seed": 569641586,
+      "defender_bot_seed": 1679902687
+    },
+    {
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "seed": 42014,
+      "opening_id": "rel60_08_flank_14",
+      "opening_seed": 200072,
+      "attacker_bot_seed": 1679902687,
+      "defender_bot_seed": 569641586
+    },
+    {
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "seed": 42015,
+      "opening_id": "relx40_02_egress_03",
+      "opening_seed": 220018,
+      "attacker_bot_seed": 1854255354,
+      "defender_bot_seed": 54554449
+    },
+    {
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "seed": 42015,
+      "opening_id": "relx40_02_egress_03",
+      "opening_seed": 220018,
+      "attacker_bot_seed": 54554449,
+      "defender_bot_seed": 1854255354
+    },
+    {
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "seed": 42016,
+      "opening_id": "relx40_02_press_07",
+      "opening_seed": 220029,
+      "attacker_bot_seed": 339760542,
+      "defender_bot_seed": 1787890685
+    },
+    {
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "seed": 42016,
+      "opening_id": "relx40_02_press_07",
+      "opening_seed": 220029,
+      "attacker_bot_seed": 1787890685,
+      "defender_bot_seed": 339760542
+    },
+    {
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "seed": 42017,
+      "opening_id": "relx40_04_press_01",
+      "opening_seed": 220037,
+      "attacker_bot_seed": 2098797783,
+      "defender_bot_seed": 837886523
+    },
+    {
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "seed": 42017,
+      "opening_id": "relx40_04_press_01",
+      "opening_seed": 220037,
+      "attacker_bot_seed": 837886523,
+      "defender_bot_seed": 2098797783
+    },
+    {
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "seed": 42018,
+      "opening_id": "relx40_04_flank_05",
+      "opening_seed": 220041,
+      "attacker_bot_seed": 108230563,
+      "defender_bot_seed": 1057259248
+    },
+    {
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "seed": 42018,
+      "opening_id": "relx40_04_flank_05",
+      "opening_seed": 220041,
+      "attacker_bot_seed": 1057259248,
+      "defender_bot_seed": 108230563
+    },
+    {
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "seed": 42019,
+      "opening_id": "relx40_04_egress_09",
+      "opening_seed": 220045,
+      "attacker_bot_seed": 934474746,
+      "defender_bot_seed": 1644740626
+    },
+    {
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "seed": 42019,
+      "opening_id": "relx40_04_egress_09",
+      "opening_seed": 220045,
+      "attacker_bot_seed": 1644740626,
+      "defender_bot_seed": 934474746
+    },
+    {
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "seed": 42020,
+      "opening_id": "relx40_06_egress_03",
+      "opening_seed": 220050,
+      "attacker_bot_seed": 957144592,
+      "defender_bot_seed": 484101408
+    },
+    {
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "seed": 42020,
+      "opening_id": "relx40_06_egress_03",
+      "opening_seed": 220050,
+      "attacker_bot_seed": 484101408,
+      "defender_bot_seed": 957144592
+    },
+    {
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "seed": 42021,
+      "opening_id": "relx40_06_flank_08",
+      "opening_seed": 220057,
+      "attacker_bot_seed": 21298207,
+      "defender_bot_seed": 569655943
+    },
+    {
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "seed": 42021,
+      "opening_id": "relx40_06_flank_08",
+      "opening_seed": 220057,
+      "attacker_bot_seed": 569655943,
+      "defender_bot_seed": 21298207
+    },
+    {
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "seed": 42022,
+      "opening_id": "relx40_08_flank_02",
+      "opening_seed": 220061,
+      "attacker_bot_seed": 955135339,
+      "defender_bot_seed": 1708086839
+    },
+    {
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "seed": 42022,
+      "opening_id": "relx40_08_flank_02",
+      "opening_seed": 220061,
+      "attacker_bot_seed": 1708086839,
+      "defender_bot_seed": 955135339
+    },
+    {
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "seed": 42023,
+      "opening_id": "relx40_08_egress_06",
+      "opening_seed": 220066,
+      "attacker_bot_seed": 461997809,
+      "defender_bot_seed": 1972694839
+    },
+    {
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "seed": 42023,
+      "opening_id": "relx40_08_egress_06",
+      "opening_seed": 220066,
+      "attacker_bot_seed": 1972694839,
+      "defender_bot_seed": 461997809
+    },
+    {
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "seed": 42024,
+      "opening_id": "relx40_08_press_10",
+      "opening_seed": 220071,
+      "attacker_bot_seed": 513084615,
+      "defender_bot_seed": 1726850325
+    },
+    {
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "seed": 42024,
+      "opening_id": "relx40_08_press_10",
+      "opening_seed": 220071,
+      "attacker_bot_seed": 1726850325,
+      "defender_bot_seed": 513084615
+    }
+  ],
+  "status": "completed",
+  "results": [
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00001",
+      "date": "2026-12-07T19:31:04+08:00",
+      "source": "observer",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 26.719979999936186,
+      "defender_elapsed_seconds": 6.569217100040987,
+      "plies": 29,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42000,
+      "opening_id": "rel60_02_press_01",
+      "opening_plies": 2,
+      "exception": false,
+      "decision_count": 27
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00002",
+      "date": "2026-12-07T19:30:37+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 1.4963587999809533,
+      "defender_elapsed_seconds": 4.685919699899387,
+      "plies": 12,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42000,
+      "opening_id": "rel60_02_press_01",
+      "opening_plies": 2,
+      "exception": false,
+      "decision_count": 10
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00003",
+      "date": "2026-12-07T19:30:49+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 14.285351699916646,
+      "defender_elapsed_seconds": 3.4275194999645464,
+      "plies": 20,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42001,
+      "opening_id": "rel60_02_flank_05",
+      "opening_plies": 2,
+      "exception": false,
+      "decision_count": 18
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00004",
+      "date": "2026-12-07T19:30:44+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 3.151917399954982,
+      "defender_elapsed_seconds": 9.491860600013752,
+      "plies": 22,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42001,
+      "opening_id": "rel60_02_flank_05",
+      "opening_plies": 2,
+      "exception": false,
+      "decision_count": 20
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00005",
+      "date": "2026-12-07T19:30:54+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 13.561127199965995,
+      "defender_elapsed_seconds": 2.2867287000408396,
+      "plies": 16,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42002,
+      "opening_id": "rel60_02_egress_09",
+      "opening_plies": 2,
+      "exception": false,
+      "decision_count": 14
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00006",
+      "date": "2026-12-07T19:31:06+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 3.9217274998663925,
+      "defender_elapsed_seconds": 17.657801600114908,
+      "plies": 26,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42002,
+      "opening_id": "rel60_02_egress_09",
+      "opening_plies": 2,
+      "exception": false,
+      "decision_count": 24
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00007",
+      "date": "2026-12-07T19:31:10+08:00",
+      "source": "observer",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 15.660927599994466,
+      "defender_elapsed_seconds": 4.9911210999125615,
+      "plies": 21,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42003,
+      "opening_id": "rel60_02_press_13",
+      "opening_plies": 2,
+      "exception": false,
+      "decision_count": 19
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00008",
+      "date": "2026-12-07T19:32:21+08:00",
+      "source": "observer",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 39.509905099635944,
+      "defender_elapsed_seconds": 47.97111409966601,
+      "plies": 151,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42003,
+      "opening_id": "rel60_02_press_13",
+      "opening_plies": 2,
+      "exception": false,
+      "decision_count": 149
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00009",
+      "date": "2026-12-07T19:31:55+08:00",
+      "source": "observer",
+      "result": "draw",
+      "end_reason": "repeated_position",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 37.0166426000651,
+      "defender_elapsed_seconds": 12.42050550004933,
+      "plies": 49,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42004,
+      "opening_id": "rel60_04_flank_02",
+      "opening_plies": 4,
+      "exception": false,
+      "decision_count": 45
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00010",
+      "date": "2026-12-07T19:31:34+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 4.497619399917312,
+      "defender_elapsed_seconds": 23.601351400080603,
+      "plies": 38,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42004,
+      "opening_id": "rel60_04_flank_02",
+      "opening_plies": 4,
+      "exception": false,
+      "decision_count": 34
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00011",
+      "date": "2026-12-07T19:31:53+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 32.599311099911574,
+      "defender_elapsed_seconds": 9.514804700040258,
+      "plies": 48,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42005,
+      "opening_id": "rel60_04_press_07",
+      "opening_plies": 4,
+      "exception": false,
+      "decision_count": 44
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00012",
+      "date": "2026-12-07T19:32:01+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 4.444918100023642,
+      "defender_elapsed_seconds": 20.21838440001011,
+      "plies": 32,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42005,
+      "opening_id": "rel60_04_press_07",
+      "opening_plies": 4,
+      "exception": false,
+      "decision_count": 28
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00013",
+      "date": "2026-12-07T19:32:12+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 13.799989299965091,
+      "defender_elapsed_seconds": 4.411510700010695,
+      "plies": 26,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42006,
+      "opening_id": "rel60_04_flank_11",
+      "opening_plies": 4,
+      "exception": false,
+      "decision_count": 22
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00014",
+      "date": "2026-12-07T19:32:24+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 6.003065599943511,
+      "defender_elapsed_seconds": 22.662770699884277,
+      "plies": 36,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42006,
+      "opening_id": "rel60_04_flank_11",
+      "opening_plies": 4,
+      "exception": false,
+      "decision_count": 32
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00015",
+      "date": "2026-12-07T19:32:30+08:00",
+      "source": "observer",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 23.05196530005196,
+      "defender_elapsed_seconds": 5.103225399972871,
+      "plies": 27,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42007,
+      "opening_id": "rel60_04_egress_15",
+      "opening_plies": 4,
+      "exception": false,
+      "decision_count": 23
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00016",
+      "date": "2026-12-07T19:32:48+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 6.018124299996998,
+      "defender_elapsed_seconds": 29.519219099951442,
+      "plies": 46,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42007,
+      "opening_id": "rel60_04_egress_15",
+      "opening_plies": 4,
+      "exception": false,
+      "decision_count": 42
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00017",
+      "date": "2026-12-07T19:32:48+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 20.510673999961,
+      "defender_elapsed_seconds": 5.005447500036098,
+      "plies": 34,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42008,
+      "opening_id": "rel60_06_press_04",
+      "opening_plies": 6,
+      "exception": false,
+      "decision_count": 28
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00018",
+      "date": "2026-12-07T19:32:46+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 4.118855799897574,
+      "defender_elapsed_seconds": 17.09539179992862,
+      "plies": 32,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42008,
+      "opening_id": "rel60_06_press_04",
+      "opening_plies": 6,
+      "exception": false,
+      "decision_count": 26
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00019",
+      "date": "2026-12-07T19:33:05+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 27.98773410008289,
+      "defender_elapsed_seconds": 6.471145700023044,
+      "plies": 36,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42009,
+      "opening_id": "rel60_06_flank_08",
+      "opening_plies": 6,
+      "exception": false,
+      "decision_count": 30
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00020",
+      "date": "2026-12-07T19:32:55+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 1.5337344999425113,
+      "defender_elapsed_seconds": 7.203285199881066,
+      "plies": 20,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42009,
+      "opening_id": "rel60_06_flank_08",
+      "opening_plies": 6,
+      "exception": false,
+      "decision_count": 14
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00021",
+      "date": "2026-12-07T19:33:49+08:00",
+      "source": "observer",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 45.43396250013029,
+      "defender_elapsed_seconds": 14.836394099984318,
+      "plies": 87,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42010,
+      "opening_id": "rel60_06_egress_12",
+      "opening_plies": 6,
+      "exception": false,
+      "decision_count": 81
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00022",
+      "date": "2026-12-07T19:33:11+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 3.665972300048452,
+      "defender_elapsed_seconds": 19.061207000049762,
+      "plies": 36,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42010,
+      "opening_id": "rel60_06_egress_12",
+      "opening_plies": 6,
+      "exception": false,
+      "decision_count": 30
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00023",
+      "date": "2026-12-07T19:33:52+08:00",
+      "source": "observer",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 42.11423020012444,
+      "defender_elapsed_seconds": 13.517837599851191,
+      "plies": 73,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42011,
+      "opening_id": "rel60_08_press_01",
+      "opening_plies": 8,
+      "exception": false,
+      "decision_count": 65
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00024",
+      "date": "2026-12-07T19:33:32+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 6.237991800066084,
+      "defender_elapsed_seconds": 20.372704199980944,
+      "plies": 36,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42011,
+      "opening_id": "rel60_08_press_01",
+      "opening_plies": 8,
+      "exception": false,
+      "decision_count": 28
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00025",
+      "date": "2026-12-07T19:34:00+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 37.00330510002095,
+      "defender_elapsed_seconds": 10.754108600143809,
+      "plies": 54,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42012,
+      "opening_id": "rel60_08_egress_06",
+      "opening_plies": 8,
+      "exception": false,
+      "decision_count": 46
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00026",
+      "date": "2026-12-07T19:33:55+08:00",
+      "source": "observer",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 3.7761742000002414,
+      "defender_elapsed_seconds": 18.498107400140725,
+      "plies": 31,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42012,
+      "opening_id": "rel60_08_egress_06",
+      "opening_plies": 8,
+      "exception": false,
+      "decision_count": 23
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00027",
+      "date": "2026-12-07T19:34:43+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 42.039736500009894,
+      "defender_elapsed_seconds": 11.828001599991694,
+      "plies": 62,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42013,
+      "opening_id": "rel60_08_press_10",
+      "opening_plies": 8,
+      "exception": false,
+      "decision_count": 54
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00028",
+      "date": "2026-12-07T19:34:21+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 4.470534799969755,
+      "defender_elapsed_seconds": 24.13099080004031,
+      "plies": 42,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42013,
+      "opening_id": "rel60_08_press_10",
+      "opening_plies": 8,
+      "exception": false,
+      "decision_count": 34
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00029",
+      "date": "2026-12-07T19:34:29+08:00",
+      "source": "observer",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 26.190598500077613,
+      "defender_elapsed_seconds": 6.9386899001547135,
+      "plies": 37,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42014,
+      "opening_id": "rel60_08_flank_14",
+      "opening_plies": 8,
+      "exception": false,
+      "decision_count": 29
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00030",
+      "date": "2026-12-07T19:34:19+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 2.873791899997741,
+      "defender_elapsed_seconds": 15.480948500044178,
+      "plies": 34,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42014,
+      "opening_id": "rel60_08_flank_14",
+      "opening_plies": 8,
+      "exception": false,
+      "decision_count": 26
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00031",
+      "date": "2026-12-07T19:34:55+08:00",
+      "source": "observer",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 27.816238500119653,
+      "defender_elapsed_seconds": 7.40391449991148,
+      "plies": 35,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42015,
+      "opening_id": "relx40_02_egress_03",
+      "opening_plies": 2,
+      "exception": false,
+      "decision_count": 33
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00032",
+      "date": "2026-12-07T19:34:35+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 3.302281599957496,
+      "defender_elapsed_seconds": 9.729324999963865,
+      "plies": 24,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42015,
+      "opening_id": "relx40_02_egress_03",
+      "opening_plies": 2,
+      "exception": false,
+      "decision_count": 22
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00033",
+      "date": "2026-12-07T19:36:02+08:00",
+      "source": "observer",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 48.550938100146595,
+      "defender_elapsed_seconds": 43.947217599547,
+      "plies": 165,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42016,
+      "opening_id": "relx40_02_press_07",
+      "opening_plies": 2,
+      "exception": false,
+      "decision_count": 163
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00034",
+      "date": "2026-12-07T19:34:55+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 3.111080700007733,
+      "defender_elapsed_seconds": 17.112763200013433,
+      "plies": 26,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42016,
+      "opening_id": "relx40_02_press_07",
+      "opening_plies": 2,
+      "exception": false,
+      "decision_count": 24
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00035",
+      "date": "2026-12-07T19:35:13+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 22.786226600059308,
+      "defender_elapsed_seconds": 6.67350659990916,
+      "plies": 34,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42017,
+      "opening_id": "relx40_04_press_01",
+      "opening_plies": 4,
+      "exception": false,
+      "decision_count": 30
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00036",
+      "date": "2026-12-07T19:35:15+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 3.143490199930966,
+      "defender_elapsed_seconds": 16.017318799975328,
+      "plies": 28,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42017,
+      "opening_id": "relx40_04_press_01",
+      "opening_plies": 4,
+      "exception": false,
+      "decision_count": 24
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00037",
+      "date": "2026-12-07T19:36:08+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 47.46983090013964,
+      "defender_elapsed_seconds": 24.590321800031234,
+      "plies": 114,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42018,
+      "opening_id": "relx40_04_flank_05",
+      "opening_plies": 4,
+      "exception": false,
+      "decision_count": 110
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00038",
+      "date": "2026-12-07T19:35:38+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 3.4194043999304995,
+      "defender_elapsed_seconds": 20.584062899870332,
+      "plies": 34,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42018,
+      "opening_id": "relx40_04_flank_05",
+      "opening_plies": 4,
+      "exception": false,
+      "decision_count": 30
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00039",
+      "date": "2026-12-07T19:36:12+08:00",
+      "source": "observer",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 40.188331699813716,
+      "defender_elapsed_seconds": 16.67873109987704,
+      "plies": 65,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42019,
+      "opening_id": "relx40_04_egress_09",
+      "opening_plies": 4,
+      "exception": false,
+      "decision_count": 61
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00040",
+      "date": "2026-12-07T19:35:53+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 1.8909162001218647,
+      "defender_elapsed_seconds": 12.258269800047856,
+      "plies": 22,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42019,
+      "opening_id": "relx40_04_egress_09",
+      "opening_plies": 4,
+      "exception": false,
+      "decision_count": 18
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00041",
+      "date": "2026-12-07T19:36:18+08:00",
+      "source": "observer",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 19.56698640011018,
+      "defender_elapsed_seconds": 4.681055499997456,
+      "plies": 29,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42020,
+      "opening_id": "relx40_06_egress_03",
+      "opening_plies": 6,
+      "exception": false,
+      "decision_count": 23
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00042",
+      "date": "2026-12-07T19:37:00+08:00",
+      "source": "observer",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 13.64008849998936,
+      "defender_elapsed_seconds": 43.61823520011967,
+      "plies": 79,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42020,
+      "opening_id": "relx40_06_egress_03",
+      "opening_plies": 6,
+      "exception": false,
+      "decision_count": 73
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00043",
+      "date": "2026-12-07T19:36:43+08:00",
+      "source": "observer",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 26.192374799924437,
+      "defender_elapsed_seconds": 7.667663099942729,
+      "plies": 33,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42021,
+      "opening_id": "relx40_06_flank_08",
+      "opening_plies": 6,
+      "exception": false,
+      "decision_count": 27
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00044",
+      "date": "2026-12-07T19:36:38+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 4.318574999982957,
+      "defender_elapsed_seconds": 21.309092599956784,
+      "plies": 40,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42021,
+      "opening_id": "relx40_06_flank_08",
+      "opening_plies": 6,
+      "exception": false,
+      "decision_count": 34
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00045",
+      "date": "2026-12-07T19:37:24+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 47.32612589985365,
+      "defender_elapsed_seconds": 17.862603700370528,
+      "plies": 110,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42022,
+      "opening_id": "relx40_08_flank_02",
+      "opening_plies": 8,
+      "exception": false,
+      "decision_count": 102
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00046",
+      "date": "2026-12-07T19:37:23+08:00",
+      "source": "observer",
+      "result": "draw",
+      "end_reason": "repeated_position",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 8.051768799952697,
+      "defender_elapsed_seconds": 35.87317990005249,
+      "plies": 53,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42022,
+      "opening_id": "relx40_08_flank_02",
+      "opening_plies": 8,
+      "exception": false,
+      "decision_count": 45
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00047",
+      "date": "2026-12-07T19:37:25+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 33.21803819993511,
+      "defender_elapsed_seconds": 8.477693699998781,
+      "plies": 46,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42023,
+      "opening_id": "relx40_08_egress_06",
+      "opening_plies": 8,
+      "exception": false,
+      "decision_count": 38
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00048",
+      "date": "2026-12-07T19:37:17+08:00",
+      "source": "observer",
+      "result": "draw",
+      "end_reason": "repeated_position",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 2.547609900124371,
+      "defender_elapsed_seconds": 14.128248900000472,
+      "plies": 22,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42023,
+      "opening_id": "relx40_08_egress_06",
+      "opening_plies": 8,
+      "exception": false,
+      "decision_count": 14
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00049",
+      "date": "2026-12-07T19:38:18+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 42.61326149996603,
+      "defender_elapsed_seconds": 17.02899300021818,
+      "plies": 78,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42024,
+      "opening_id": "relx40_08_press_10",
+      "opening_plies": 8,
+      "exception": false,
+      "decision_count": 70
+    },
+    {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00050",
+      "date": "2026-12-07T19:37:36+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 3.052182700135745,
+      "defender_elapsed_seconds": 9.288910900068004,
+      "plies": 26,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42024,
+      "opening_id": "relx40_08_press_10",
+      "opening_plies": 8,
+      "exception": false,
+      "decision_count": 18
+    }
+  ],
+  "results_by_run": {
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00001": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00001",
+      "date": "2026-12-07T19:31:04+08:00",
+      "source": "observer",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 26.719979999936186,
+      "defender_elapsed_seconds": 6.569217100040987,
+      "plies": 29,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42000,
+      "opening_id": "rel60_02_press_01",
+      "opening_plies": 2,
+      "exception": false,
+      "decision_count": 27
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00002": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00002",
+      "date": "2026-12-07T19:30:37+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 1.4963587999809533,
+      "defender_elapsed_seconds": 4.685919699899387,
+      "plies": 12,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42000,
+      "opening_id": "rel60_02_press_01",
+      "opening_plies": 2,
+      "exception": false,
+      "decision_count": 10
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00003": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00003",
+      "date": "2026-12-07T19:30:49+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 14.285351699916646,
+      "defender_elapsed_seconds": 3.4275194999645464,
+      "plies": 20,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42001,
+      "opening_id": "rel60_02_flank_05",
+      "opening_plies": 2,
+      "exception": false,
+      "decision_count": 18
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00004": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00004",
+      "date": "2026-12-07T19:30:44+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 3.151917399954982,
+      "defender_elapsed_seconds": 9.491860600013752,
+      "plies": 22,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42001,
+      "opening_id": "rel60_02_flank_05",
+      "opening_plies": 2,
+      "exception": false,
+      "decision_count": 20
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00005": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00005",
+      "date": "2026-12-07T19:30:54+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 13.561127199965995,
+      "defender_elapsed_seconds": 2.2867287000408396,
+      "plies": 16,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42002,
+      "opening_id": "rel60_02_egress_09",
+      "opening_plies": 2,
+      "exception": false,
+      "decision_count": 14
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00006": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00006",
+      "date": "2026-12-07T19:31:06+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 3.9217274998663925,
+      "defender_elapsed_seconds": 17.657801600114908,
+      "plies": 26,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42002,
+      "opening_id": "rel60_02_egress_09",
+      "opening_plies": 2,
+      "exception": false,
+      "decision_count": 24
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00007": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00007",
+      "date": "2026-12-07T19:31:10+08:00",
+      "source": "observer",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 15.660927599994466,
+      "defender_elapsed_seconds": 4.9911210999125615,
+      "plies": 21,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42003,
+      "opening_id": "rel60_02_press_13",
+      "opening_plies": 2,
+      "exception": false,
+      "decision_count": 19
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00008": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00008",
+      "date": "2026-12-07T19:32:21+08:00",
+      "source": "observer",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 39.509905099635944,
+      "defender_elapsed_seconds": 47.97111409966601,
+      "plies": 151,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42003,
+      "opening_id": "rel60_02_press_13",
+      "opening_plies": 2,
+      "exception": false,
+      "decision_count": 149
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00009": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00009",
+      "date": "2026-12-07T19:31:55+08:00",
+      "source": "observer",
+      "result": "draw",
+      "end_reason": "repeated_position",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 37.0166426000651,
+      "defender_elapsed_seconds": 12.42050550004933,
+      "plies": 49,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42004,
+      "opening_id": "rel60_04_flank_02",
+      "opening_plies": 4,
+      "exception": false,
+      "decision_count": 45
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00010": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00010",
+      "date": "2026-12-07T19:31:34+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 4.497619399917312,
+      "defender_elapsed_seconds": 23.601351400080603,
+      "plies": 38,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42004,
+      "opening_id": "rel60_04_flank_02",
+      "opening_plies": 4,
+      "exception": false,
+      "decision_count": 34
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00011": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00011",
+      "date": "2026-12-07T19:31:53+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 32.599311099911574,
+      "defender_elapsed_seconds": 9.514804700040258,
+      "plies": 48,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42005,
+      "opening_id": "rel60_04_press_07",
+      "opening_plies": 4,
+      "exception": false,
+      "decision_count": 44
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00012": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00012",
+      "date": "2026-12-07T19:32:01+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 4.444918100023642,
+      "defender_elapsed_seconds": 20.21838440001011,
+      "plies": 32,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42005,
+      "opening_id": "rel60_04_press_07",
+      "opening_plies": 4,
+      "exception": false,
+      "decision_count": 28
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00013": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00013",
+      "date": "2026-12-07T19:32:12+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 13.799989299965091,
+      "defender_elapsed_seconds": 4.411510700010695,
+      "plies": 26,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42006,
+      "opening_id": "rel60_04_flank_11",
+      "opening_plies": 4,
+      "exception": false,
+      "decision_count": 22
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00014": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00014",
+      "date": "2026-12-07T19:32:24+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 6.003065599943511,
+      "defender_elapsed_seconds": 22.662770699884277,
+      "plies": 36,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42006,
+      "opening_id": "rel60_04_flank_11",
+      "opening_plies": 4,
+      "exception": false,
+      "decision_count": 32
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00015": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00015",
+      "date": "2026-12-07T19:32:30+08:00",
+      "source": "observer",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 23.05196530005196,
+      "defender_elapsed_seconds": 5.103225399972871,
+      "plies": 27,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42007,
+      "opening_id": "rel60_04_egress_15",
+      "opening_plies": 4,
+      "exception": false,
+      "decision_count": 23
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00016": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00016",
+      "date": "2026-12-07T19:32:48+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 6.018124299996998,
+      "defender_elapsed_seconds": 29.519219099951442,
+      "plies": 46,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42007,
+      "opening_id": "rel60_04_egress_15",
+      "opening_plies": 4,
+      "exception": false,
+      "decision_count": 42
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00017": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00017",
+      "date": "2026-12-07T19:32:48+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 20.510673999961,
+      "defender_elapsed_seconds": 5.005447500036098,
+      "plies": 34,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42008,
+      "opening_id": "rel60_06_press_04",
+      "opening_plies": 6,
+      "exception": false,
+      "decision_count": 28
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00018": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00018",
+      "date": "2026-12-07T19:32:46+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 4.118855799897574,
+      "defender_elapsed_seconds": 17.09539179992862,
+      "plies": 32,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42008,
+      "opening_id": "rel60_06_press_04",
+      "opening_plies": 6,
+      "exception": false,
+      "decision_count": 26
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00019": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00019",
+      "date": "2026-12-07T19:33:05+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 27.98773410008289,
+      "defender_elapsed_seconds": 6.471145700023044,
+      "plies": 36,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42009,
+      "opening_id": "rel60_06_flank_08",
+      "opening_plies": 6,
+      "exception": false,
+      "decision_count": 30
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00020": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00020",
+      "date": "2026-12-07T19:32:55+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 1.5337344999425113,
+      "defender_elapsed_seconds": 7.203285199881066,
+      "plies": 20,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42009,
+      "opening_id": "rel60_06_flank_08",
+      "opening_plies": 6,
+      "exception": false,
+      "decision_count": 14
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00021": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00021",
+      "date": "2026-12-07T19:33:49+08:00",
+      "source": "observer",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 45.43396250013029,
+      "defender_elapsed_seconds": 14.836394099984318,
+      "plies": 87,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42010,
+      "opening_id": "rel60_06_egress_12",
+      "opening_plies": 6,
+      "exception": false,
+      "decision_count": 81
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00022": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00022",
+      "date": "2026-12-07T19:33:11+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 3.665972300048452,
+      "defender_elapsed_seconds": 19.061207000049762,
+      "plies": 36,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42010,
+      "opening_id": "rel60_06_egress_12",
+      "opening_plies": 6,
+      "exception": false,
+      "decision_count": 30
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00023": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00023",
+      "date": "2026-12-07T19:33:52+08:00",
+      "source": "observer",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 42.11423020012444,
+      "defender_elapsed_seconds": 13.517837599851191,
+      "plies": 73,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42011,
+      "opening_id": "rel60_08_press_01",
+      "opening_plies": 8,
+      "exception": false,
+      "decision_count": 65
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00024": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00024",
+      "date": "2026-12-07T19:33:32+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 6.237991800066084,
+      "defender_elapsed_seconds": 20.372704199980944,
+      "plies": 36,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42011,
+      "opening_id": "rel60_08_press_01",
+      "opening_plies": 8,
+      "exception": false,
+      "decision_count": 28
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00025": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00025",
+      "date": "2026-12-07T19:34:00+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 37.00330510002095,
+      "defender_elapsed_seconds": 10.754108600143809,
+      "plies": 54,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42012,
+      "opening_id": "rel60_08_egress_06",
+      "opening_plies": 8,
+      "exception": false,
+      "decision_count": 46
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00026": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00026",
+      "date": "2026-12-07T19:33:55+08:00",
+      "source": "observer",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 3.7761742000002414,
+      "defender_elapsed_seconds": 18.498107400140725,
+      "plies": 31,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42012,
+      "opening_id": "rel60_08_egress_06",
+      "opening_plies": 8,
+      "exception": false,
+      "decision_count": 23
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00027": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00027",
+      "date": "2026-12-07T19:34:43+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 42.039736500009894,
+      "defender_elapsed_seconds": 11.828001599991694,
+      "plies": 62,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42013,
+      "opening_id": "rel60_08_press_10",
+      "opening_plies": 8,
+      "exception": false,
+      "decision_count": 54
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00028": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00028",
+      "date": "2026-12-07T19:34:21+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 4.470534799969755,
+      "defender_elapsed_seconds": 24.13099080004031,
+      "plies": 42,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42013,
+      "opening_id": "rel60_08_press_10",
+      "opening_plies": 8,
+      "exception": false,
+      "decision_count": 34
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00029": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00029",
+      "date": "2026-12-07T19:34:29+08:00",
+      "source": "observer",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 26.190598500077613,
+      "defender_elapsed_seconds": 6.9386899001547135,
+      "plies": 37,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42014,
+      "opening_id": "rel60_08_flank_14",
+      "opening_plies": 8,
+      "exception": false,
+      "decision_count": 29
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00030": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00030",
+      "date": "2026-12-07T19:34:19+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 2.873791899997741,
+      "defender_elapsed_seconds": 15.480948500044178,
+      "plies": 34,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42014,
+      "opening_id": "rel60_08_flank_14",
+      "opening_plies": 8,
+      "exception": false,
+      "decision_count": 26
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00031": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00031",
+      "date": "2026-12-07T19:34:55+08:00",
+      "source": "observer",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 27.816238500119653,
+      "defender_elapsed_seconds": 7.40391449991148,
+      "plies": 35,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42015,
+      "opening_id": "relx40_02_egress_03",
+      "opening_plies": 2,
+      "exception": false,
+      "decision_count": 33
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00032": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00032",
+      "date": "2026-12-07T19:34:35+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 3.302281599957496,
+      "defender_elapsed_seconds": 9.729324999963865,
+      "plies": 24,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42015,
+      "opening_id": "relx40_02_egress_03",
+      "opening_plies": 2,
+      "exception": false,
+      "decision_count": 22
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00033": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00033",
+      "date": "2026-12-07T19:36:02+08:00",
+      "source": "observer",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 48.550938100146595,
+      "defender_elapsed_seconds": 43.947217599547,
+      "plies": 165,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42016,
+      "opening_id": "relx40_02_press_07",
+      "opening_plies": 2,
+      "exception": false,
+      "decision_count": 163
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00034": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00034",
+      "date": "2026-12-07T19:34:55+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 3.111080700007733,
+      "defender_elapsed_seconds": 17.112763200013433,
+      "plies": 26,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42016,
+      "opening_id": "relx40_02_press_07",
+      "opening_plies": 2,
+      "exception": false,
+      "decision_count": 24
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00035": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00035",
+      "date": "2026-12-07T19:35:13+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 22.786226600059308,
+      "defender_elapsed_seconds": 6.67350659990916,
+      "plies": 34,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42017,
+      "opening_id": "relx40_04_press_01",
+      "opening_plies": 4,
+      "exception": false,
+      "decision_count": 30
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00036": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00036",
+      "date": "2026-12-07T19:35:15+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 3.143490199930966,
+      "defender_elapsed_seconds": 16.017318799975328,
+      "plies": 28,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42017,
+      "opening_id": "relx40_04_press_01",
+      "opening_plies": 4,
+      "exception": false,
+      "decision_count": 24
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00037": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00037",
+      "date": "2026-12-07T19:36:08+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 47.46983090013964,
+      "defender_elapsed_seconds": 24.590321800031234,
+      "plies": 114,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42018,
+      "opening_id": "relx40_04_flank_05",
+      "opening_plies": 4,
+      "exception": false,
+      "decision_count": 110
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00038": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00038",
+      "date": "2026-12-07T19:35:38+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 3.4194043999304995,
+      "defender_elapsed_seconds": 20.584062899870332,
+      "plies": 34,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42018,
+      "opening_id": "relx40_04_flank_05",
+      "opening_plies": 4,
+      "exception": false,
+      "decision_count": 30
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00039": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00039",
+      "date": "2026-12-07T19:36:12+08:00",
+      "source": "observer",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 40.188331699813716,
+      "defender_elapsed_seconds": 16.67873109987704,
+      "plies": 65,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42019,
+      "opening_id": "relx40_04_egress_09",
+      "opening_plies": 4,
+      "exception": false,
+      "decision_count": 61
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00040": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00040",
+      "date": "2026-12-07T19:35:53+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 1.8909162001218647,
+      "defender_elapsed_seconds": 12.258269800047856,
+      "plies": 22,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42019,
+      "opening_id": "relx40_04_egress_09",
+      "opening_plies": 4,
+      "exception": false,
+      "decision_count": 18
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00041": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00041",
+      "date": "2026-12-07T19:36:18+08:00",
+      "source": "observer",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 19.56698640011018,
+      "defender_elapsed_seconds": 4.681055499997456,
+      "plies": 29,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42020,
+      "opening_id": "relx40_06_egress_03",
+      "opening_plies": 6,
+      "exception": false,
+      "decision_count": 23
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00042": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00042",
+      "date": "2026-12-07T19:37:00+08:00",
+      "source": "observer",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 13.64008849998936,
+      "defender_elapsed_seconds": 43.61823520011967,
+      "plies": 79,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42020,
+      "opening_id": "relx40_06_egress_03",
+      "opening_plies": 6,
+      "exception": false,
+      "decision_count": 73
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00043": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00043",
+      "date": "2026-12-07T19:36:43+08:00",
+      "source": "observer",
+      "result": "attacker_win",
+      "end_reason": "king_captured",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 26.192374799924437,
+      "defender_elapsed_seconds": 7.667663099942729,
+      "plies": 33,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42021,
+      "opening_id": "relx40_06_flank_08",
+      "opening_plies": 6,
+      "exception": false,
+      "decision_count": 27
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00044": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00044",
+      "date": "2026-12-07T19:36:38+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 4.318574999982957,
+      "defender_elapsed_seconds": 21.309092599956784,
+      "plies": 40,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42021,
+      "opening_id": "relx40_06_flank_08",
+      "opening_plies": 6,
+      "exception": false,
+      "decision_count": 34
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00045": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00045",
+      "date": "2026-12-07T19:37:24+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 47.32612589985365,
+      "defender_elapsed_seconds": 17.862603700370528,
+      "plies": 110,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42022,
+      "opening_id": "relx40_08_flank_02",
+      "opening_plies": 8,
+      "exception": false,
+      "decision_count": 102
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00046": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00046",
+      "date": "2026-12-07T19:37:23+08:00",
+      "source": "observer",
+      "result": "draw",
+      "end_reason": "repeated_position",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 8.051768799952697,
+      "defender_elapsed_seconds": 35.87317990005249,
+      "plies": 53,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42022,
+      "opening_id": "relx40_08_flank_02",
+      "opening_plies": 8,
+      "exception": false,
+      "decision_count": 45
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00047": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00047",
+      "date": "2026-12-07T19:37:25+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 33.21803819993511,
+      "defender_elapsed_seconds": 8.477693699998781,
+      "plies": 46,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42023,
+      "opening_id": "relx40_08_egress_06",
+      "opening_plies": 8,
+      "exception": false,
+      "decision_count": 38
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00048": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00048",
+      "date": "2026-12-07T19:37:17+08:00",
+      "source": "observer",
+      "result": "draw",
+      "end_reason": "repeated_position",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 2.547609900124371,
+      "defender_elapsed_seconds": 14.128248900000472,
+      "plies": 22,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42023,
+      "opening_id": "relx40_08_egress_06",
+      "opening_plies": 8,
+      "exception": false,
+      "decision_count": 14
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00049": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00049",
+      "date": "2026-12-07T19:38:18+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-rl-ctx-att-4h-agg",
+      "defender": "zdh-v4-search",
+      "attacker_elapsed_seconds": 42.61326149996603,
+      "defender_elapsed_seconds": 17.02899300021818,
+      "plies": 78,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42024,
+      "opening_id": "relx40_08_press_10",
+      "opening_plies": 8,
+      "exception": false,
+      "decision_count": 70
+    },
+    "batch-rl-ctx-att-4h-agg-vs-v4-50-00050": {
+      "id": "batch-rl-ctx-att-4h-agg-vs-v4-50-00050",
+      "date": "2026-12-07T19:37:36+08:00",
+      "source": "observer",
+      "result": "defender_win",
+      "end_reason": "king_escaped",
+      "attacker": "zdh-v4-search",
+      "defender": "zdh-rl-ctx-att-4h-agg",
+      "attacker_elapsed_seconds": 3.052182700135745,
+      "defender_elapsed_seconds": 9.288910900068004,
+      "plies": 26,
+      "timeout": false,
+      "illegal_move": false,
+      "batch_id": "batch-rl-ctx-att-4h-agg-vs-v4-50",
+      "seed": 42024,
+      "opening_id": "relx40_08_press_10",
+      "opening_plies": 8,
+      "exception": false,
+      "decision_count": 18
+    }
+  },
+  "completed_games": 50,
+  "total_games": 50,
+  "version_hashes": {
+    "zdh-rl-ctx-att-4h-agg": "fc6d92e5493cca121385fbac987837e75ee417eb5cbc55c587aceea6f75b7175",
+    "zdh-v4-search": "4a3c481bf423ae538c025ddaceb64cbde3cc2c3df1f229416c96d806985dd945"
+  },
+  "workers": {
+    "requested": 4,
+    "effective": 4,
+    "auto": false,
+    "limit": 8,
+    "cpu_count": 32,
+    "reserved_cpus": 1
+  },
+  "opening_set": {
+    "path": "D:\\homework\\计算智能\\jc4004\\experiments\\openings-release-100.json",
+    "sha256": "6bd155263c2a17f61d753df7c8bb3a75cbaf4dafc8457ee96145b9623879473b",
+    "count": 100,
+    "frozen": true,
+    "openings": [
+      {
+        "opening_id": "rel60_02_press_01",
+        "plies": 2,
+        "opening_seed": 200003,
+        "d4_canonical_hash": "2aeefcf246a40ef8",
+        "moves": [
+          [
+            [
+              0,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              7
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_02_flank_02",
+        "plies": 2,
+        "opening_seed": 200004,
+        "d4_canonical_hash": "1ce52aa9e5fb14bc",
+        "moves": [
+          [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_02_egress_03",
+        "plies": 2,
+        "opening_seed": 200005,
+        "d4_canonical_hash": "15f57de17b6e4027",
+        "moves": [
+          [
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              6
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_02_press_04",
+        "plies": 2,
+        "opening_seed": 200006,
+        "d4_canonical_hash": "369d19a0fa511de6",
+        "moves": [
+          [
+            [
+              8,
+              5
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_02_flank_05",
+        "plies": 2,
+        "opening_seed": 200008,
+        "d4_canonical_hash": "0afe34819a78ead0",
+        "moves": [
+          [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              2
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_02_egress_06",
+        "plies": 2,
+        "opening_seed": 200009,
+        "d4_canonical_hash": "1d396f3101bd7df9",
+        "moves": [
+          [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              8
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_02_press_07",
+        "plies": 2,
+        "opening_seed": 200010,
+        "d4_canonical_hash": "05276c316c76ddb8",
+        "moves": [
+          [
+            [
+              0,
+              5
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_02_flank_08",
+        "plies": 2,
+        "opening_seed": 200011,
+        "d4_canonical_hash": "2711f1fb9db2a382",
+        "moves": [
+          [
+            [
+              5,
+              8
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              8
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_02_egress_09",
+        "plies": 2,
+        "opening_seed": 200012,
+        "d4_canonical_hash": "3266e6795205c0bf",
+        "moves": [
+          [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_02_press_10",
+        "plies": 2,
+        "opening_seed": 200014,
+        "d4_canonical_hash": "05161019fd6eecdf",
+        "moves": [
+          [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              6
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_02_flank_11",
+        "plies": 2,
+        "opening_seed": 200015,
+        "d4_canonical_hash": "3c11999007c5cb13",
+        "moves": [
+          [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              6
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_02_egress_12",
+        "plies": 2,
+        "opening_seed": 200016,
+        "d4_canonical_hash": "3f480fc45c7f7ca7",
+        "moves": [
+          [
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_02_press_13",
+        "plies": 2,
+        "opening_seed": 200017,
+        "d4_canonical_hash": "154550f301b983ea",
+        "moves": [
+          [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              7
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_02_flank_14",
+        "plies": 2,
+        "opening_seed": 200018,
+        "d4_canonical_hash": "42fe070b9c9b9d25",
+        "moves": [
+          [
+            [
+              5,
+              8
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_02_egress_15",
+        "plies": 2,
+        "opening_seed": 200020,
+        "d4_canonical_hash": "0d69c2f28218aad8",
+        "moves": [
+          [
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              8
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_04_press_01",
+        "plies": 4,
+        "opening_seed": 200021,
+        "d4_canonical_hash": "3bb978facb07f0eb",
+        "moves": [
+          [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_04_flank_02",
+        "plies": 4,
+        "opening_seed": 200022,
+        "d4_canonical_hash": "70a92405e57f5d22",
+        "moves": [
+          [
+            [
+              0,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              4,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_04_egress_03",
+        "plies": 4,
+        "opening_seed": 200023,
+        "d4_canonical_hash": "04c72d123743529c",
+        "moves": [
+          [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_04_press_04",
+        "plies": 4,
+        "opening_seed": 200024,
+        "d4_canonical_hash": "144cd80815ae9e03",
+        "moves": [
+          [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          [
+            [
+              4,
+              2
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_04_flank_05",
+        "plies": 4,
+        "opening_seed": 200025,
+        "d4_canonical_hash": "033c175fe5de2302",
+        "moves": [
+          [
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_04_egress_06",
+        "plies": 4,
+        "opening_seed": 200026,
+        "d4_canonical_hash": "707de78e43425582",
+        "moves": [
+          [
+            [
+              0,
+              5
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_04_press_07",
+        "plies": 4,
+        "opening_seed": 200027,
+        "d4_canonical_hash": "2a8562ce2a621190",
+        "moves": [
+          [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              8
+            ]
+          ],
+          [
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              8
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_04_flank_08",
+        "plies": 4,
+        "opening_seed": 200028,
+        "d4_canonical_hash": "1b484791c275115f",
+        "moves": [
+          [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              8
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_04_egress_09",
+        "plies": 4,
+        "opening_seed": 200029,
+        "d4_canonical_hash": "13bffa8ca5cacd53",
+        "moves": [
+          [
+            [
+              8,
+              3
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              6
+            ]
+          ],
+          [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              6
+            ],
+            [
+              2,
+              8
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_04_press_10",
+        "plies": 4,
+        "opening_seed": 200030,
+        "d4_canonical_hash": "20fd385097824ecc",
+        "moves": [
+          [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              8
+            ]
+          ],
+          [
+            [
+              8,
+              5
+            ],
+            [
+              6,
+              5
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_04_flank_11",
+        "plies": 4,
+        "opening_seed": 200031,
+        "d4_canonical_hash": "2e511e82e1b82b32",
+        "moves": [
+          [
+            [
+              0,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              4,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              5,
+              8
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_04_egress_12",
+        "plies": 4,
+        "opening_seed": 200032,
+        "d4_canonical_hash": "07bf1f1e5972590f",
+        "moves": [
+          [
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          [
+            [
+              4,
+              2
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              8,
+              5
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              6
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_04_press_13",
+        "plies": 4,
+        "opening_seed": 200034,
+        "d4_canonical_hash": "0966e510cf1737c1",
+        "moves": [
+          [
+            [
+              0,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              8,
+              5
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          [
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              6
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_04_flank_14",
+        "plies": 4,
+        "opening_seed": 200035,
+        "d4_canonical_hash": "01bb6e69573fdf9e",
+        "moves": [
+          [
+            [
+              8,
+              3
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              8,
+              5
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              6
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_04_egress_15",
+        "plies": 4,
+        "opening_seed": 200036,
+        "d4_canonical_hash": "17164eaf8c0c48be",
+        "moves": [
+          [
+            [
+              0,
+              5
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              3,
+              5
+            ],
+            [
+              3,
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_06_press_01",
+        "plies": 6,
+        "opening_seed": 200037,
+        "d4_canonical_hash": "109109188e2db5f0",
+        "moves": [
+          [
+            [
+              5,
+              8
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              5
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              8,
+              3
+            ],
+            [
+              6,
+              3
+            ]
+          ],
+          [
+            [
+              3,
+              2
+            ],
+            [
+              2,
+              2
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_06_flank_02",
+        "plies": 6,
+        "opening_seed": 200038,
+        "d4_canonical_hash": "1148568c64ded3e4",
+        "moves": [
+          [
+            [
+              5,
+              8
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          [
+            [
+              8,
+              3
+            ],
+            [
+              6,
+              3
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_06_egress_03",
+        "plies": 6,
+        "opening_seed": 200039,
+        "d4_canonical_hash": "22c36e5ca0696e56",
+        "moves": [
+          [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              7
+            ]
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              7
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          [
+            [
+              4,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_06_press_04",
+        "plies": 6,
+        "opening_seed": 200040,
+        "d4_canonical_hash": "7f0b7afec896346b",
+        "moves": [
+          [
+            [
+              0,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          [
+            [
+              8,
+              3
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          [
+            [
+              3,
+              5
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          [
+            [
+              4,
+              2
+            ],
+            [
+              2,
+              2
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_06_flank_05",
+        "plies": 6,
+        "opening_seed": 200041,
+        "d4_canonical_hash": "4c60d129197d3320",
+        "moves": [
+          [
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          [
+            [
+              4,
+              2
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              5,
+              8
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          [
+            [
+              2,
+              3
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_06_egress_06",
+        "plies": 6,
+        "opening_seed": 200042,
+        "d4_canonical_hash": "2e9ad172e052bf15",
+        "moves": [
+          [
+            [
+              8,
+              5
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              5
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_06_press_07",
+        "plies": 6,
+        "opening_seed": 200043,
+        "d4_canonical_hash": "2ce36c8a857473ec",
+        "moves": [
+          [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              2
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              5
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          [
+            [
+              3,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_06_flank_08",
+        "plies": 6,
+        "opening_seed": 200044,
+        "d4_canonical_hash": "1c9052f9995837e4",
+        "moves": [
+          [
+            [
+              5,
+              8
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              3,
+              2
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_06_egress_09",
+        "plies": 6,
+        "opening_seed": 200045,
+        "d4_canonical_hash": "20229fa7486f2a82",
+        "moves": [
+          [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          [
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            [
+              4,
+              3
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          [
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          [
+            [
+              3,
+              3
+            ],
+            [
+              0,
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_06_press_10",
+        "plies": 6,
+        "opening_seed": 200046,
+        "d4_canonical_hash": "18e2cea06ce441bd",
+        "moves": [
+          [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          [
+            [
+              8,
+              3
+            ],
+            [
+              6,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              5
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_06_flank_11",
+        "plies": 6,
+        "opening_seed": 200048,
+        "d4_canonical_hash": "2aea5849cbf4e8eb",
+        "moves": [
+          [
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              4
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              6
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_06_egress_12",
+        "plies": 6,
+        "opening_seed": 200049,
+        "d4_canonical_hash": "057243841398736a",
+        "moves": [
+          [
+            [
+              5,
+              8
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          [
+            [
+              8,
+              5
+            ],
+            [
+              6,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              5
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_06_press_13",
+        "plies": 6,
+        "opening_seed": 200050,
+        "d4_canonical_hash": "344e72a209957e96",
+        "moves": [
+          [
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          [
+            [
+              4,
+              2
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            [
+              8,
+              3
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_06_flank_14",
+        "plies": 6,
+        "opening_seed": 200052,
+        "d4_canonical_hash": "05c54eb67125d23f",
+        "moves": [
+          [
+            [
+              8,
+              3
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              4,
+              2
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_06_egress_15",
+        "plies": 6,
+        "opening_seed": 200053,
+        "d4_canonical_hash": "4ce7b2899ef129c8",
+        "moves": [
+          [
+            [
+              0,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          [
+            [
+              8,
+              5
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              7
+            ]
+          ],
+          [
+            [
+              1,
+              4
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            [
+              4,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_08_press_01",
+        "plies": 8,
+        "opening_seed": 200054,
+        "d4_canonical_hash": "23b7c30792dc50c3",
+        "moves": [
+          [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              2
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          [
+            [
+              0,
+              5
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          [
+            [
+              4,
+              4
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          [
+            [
+              4,
+              2
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            [
+              4,
+              7
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          [
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_08_flank_02",
+        "plies": 8,
+        "opening_seed": 200055,
+        "d4_canonical_hash": "11ae1d9c9a04dea0",
+        "moves": [
+          [
+            [
+              0,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              4,
+              2
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              2
+            ]
+          ],
+          [
+            [
+              3,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              8,
+              3
+            ],
+            [
+              6,
+              3
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              2
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_08_egress_03",
+        "plies": 8,
+        "opening_seed": 200056,
+        "d4_canonical_hash": "0e364e21c4941a86",
+        "moves": [
+          [
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              8
+            ]
+          ],
+          [
+            [
+              5,
+              8
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              8
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          [
+            [
+              8,
+              3
+            ],
+            [
+              7,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_08_press_04",
+        "plies": 8,
+        "opening_seed": 200058,
+        "d4_canonical_hash": "0d7f2020c13ae1da",
+        "moves": [
+          [
+            [
+              0,
+              5
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          [
+            [
+              4,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              8,
+              3
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              3,
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_08_flank_05",
+        "plies": 8,
+        "opening_seed": 200060,
+        "d4_canonical_hash": "33d6269b6ed44c2d",
+        "moves": [
+          [
+            [
+              0,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              8
+            ]
+          ],
+          [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              8
+            ],
+            [
+              2,
+              7
+            ]
+          ],
+          [
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          [
+            [
+              2,
+              7
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          [
+            [
+              8,
+              5
+            ],
+            [
+              6,
+              5
+            ]
+          ],
+          [
+            [
+              4,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_08_egress_06",
+        "plies": 8,
+        "opening_seed": 200061,
+        "d4_canonical_hash": "02a8871ea0b43135",
+        "moves": [
+          [
+            [
+              5,
+              8
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              8
+            ]
+          ],
+          [
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              8
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            [
+              8,
+              5
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              8
+            ]
+          ],
+          [
+            [
+              8,
+              3
+            ],
+            [
+              6,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              8
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_08_press_07",
+        "plies": 8,
+        "opening_seed": 200062,
+        "d4_canonical_hash": "2498b14af3d6c33d",
+        "moves": [
+          [
+            [
+              0,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              4,
+              2
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              5
+            ]
+          ],
+          [
+            [
+              3,
+              2
+            ],
+            [
+              6,
+              2
+            ]
+          ],
+          [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          [
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_08_flank_08",
+        "plies": 8,
+        "opening_seed": 200063,
+        "d4_canonical_hash": "13070c647fe8cc05",
+        "moves": [
+          [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              5
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          [
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          [
+            [
+              3,
+              5
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_08_egress_09",
+        "plies": 8,
+        "opening_seed": 200065,
+        "d4_canonical_hash": "0d50bb08a2471748",
+        "moves": [
+          [
+            [
+              8,
+              3
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              7
+            ]
+          ],
+          [
+            [
+              8,
+              5
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              7
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          [
+            [
+              5,
+              8
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              7
+            ]
+          ],
+          [
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          [
+            [
+              2,
+              7
+            ],
+            [
+              2,
+              6
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_08_press_10",
+        "plies": 8,
+        "opening_seed": 200067,
+        "d4_canonical_hash": "08df8ecb69e70f67",
+        "moves": [
+          [
+            [
+              5,
+              8
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          [
+            [
+              0,
+              5
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          [
+            [
+              3,
+              7
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          [
+            [
+              4,
+              2
+            ],
+            [
+              6,
+              2
+            ]
+          ],
+          [
+            [
+              3,
+              6
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_08_flank_11",
+        "plies": 8,
+        "opening_seed": 200069,
+        "d4_canonical_hash": "1dbac241ede1ea24",
+        "moves": [
+          [
+            [
+              5,
+              8
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              8
+            ]
+          ],
+          [
+            [
+              8,
+              5
+            ],
+            [
+              6,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              8
+            ],
+            [
+              2,
+              7
+            ]
+          ],
+          [
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              7
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          [
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_08_egress_12",
+        "plies": 8,
+        "opening_seed": 200070,
+        "d4_canonical_hash": "5b9b01aba89e88f6",
+        "moves": [
+          [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              5,
+              8
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              8
+            ]
+          ],
+          [
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              8
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            [
+              8,
+              3
+            ],
+            [
+              7,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_08_press_13",
+        "plies": 8,
+        "opening_seed": 200071,
+        "d4_canonical_hash": "0d10b71871e8b51c",
+        "moves": [
+          [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          [
+            [
+              5,
+              8
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          [
+            [
+              4,
+              3
+            ],
+            [
+              6,
+              3
+            ]
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          [
+            [
+              3,
+              5
+            ],
+            [
+              3,
+              7
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_08_flank_14",
+        "plies": 8,
+        "opening_seed": 200072,
+        "d4_canonical_hash": "0481763bcbf537c0",
+        "moves": [
+          [
+            [
+              8,
+              5
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              8,
+              3
+            ],
+            [
+              6,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              8
+            ]
+          ],
+          [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              8
+            ],
+            [
+              2,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "rel60_08_egress_15",
+        "plies": 8,
+        "opening_seed": 200074,
+        "d4_canonical_hash": "6a147ba31cbb196f",
+        "moves": [
+          [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              8
+            ]
+          ],
+          [
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              8
+            ],
+            [
+              2,
+              7
+            ]
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              4,
+              2
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            [
+              3,
+              5
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            [
+              2,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "relx40_02_press_01",
+        "plies": 2,
+        "opening_seed": 220004,
+        "d4_canonical_hash": "147a37e1d982b4f3",
+        "moves": [
+          [
+            [
+              0,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              8
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "relx40_02_flank_02",
+        "plies": 2,
+        "opening_seed": 220009,
+        "d4_canonical_hash": "1d37eb6527915d78",
+        "moves": [
+          [
+            [
+              8,
+              5
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "relx40_02_egress_03",
+        "plies": 2,
+        "opening_seed": 220018,
+        "d4_canonical_hash": "223619ea4fd29873",
+        "moves": [
+          [
+            [
+              0,
+              5
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          [
+            [
+              4,
+              2
+            ],
+            [
+              2,
+              2
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "relx40_02_press_04",
+        "plies": 2,
+        "opening_seed": 220022,
+        "d4_canonical_hash": "073bb85d3478a244",
+        "moves": [
+          [
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "relx40_02_flank_05",
+        "plies": 2,
+        "opening_seed": 220023,
+        "d4_canonical_hash": "67b9ce06fc01a1e5",
+        "moves": [
+          [
+            [
+              5,
+              8
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              6
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "relx40_02_egress_06",
+        "plies": 2,
+        "opening_seed": 220026,
+        "d4_canonical_hash": "237fddef69b293bc",
+        "moves": [
+          [
+            [
+              8,
+              5
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "relx40_02_press_07",
+        "plies": 2,
+        "opening_seed": 220029,
+        "d4_canonical_hash": "113a341206d921c7",
+        "moves": [
+          [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              2
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "relx40_02_flank_08",
+        "plies": 2,
+        "opening_seed": 220032,
+        "d4_canonical_hash": "12f8a56dedcec82b",
+        "moves": [
+          [
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "relx40_02_egress_09",
+        "plies": 2,
+        "opening_seed": 220035,
+        "d4_canonical_hash": "247f9c7754879dbc",
+        "moves": [
+          [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "relx40_02_press_10",
+        "plies": 2,
+        "opening_seed": 220036,
+        "d4_canonical_hash": "13d1e17e4e977dac",
+        "moves": [
+          [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              7
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "relx40_04_press_01",
+        "plies": 4,
+        "opening_seed": 220037,
+        "d4_canonical_hash": "0ba7e0da5acf27b8",
+        "moves": [
+          [
+            [
+              5,
+              8
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "relx40_04_flank_02",
+        "plies": 4,
+        "opening_seed": 220038,
+        "d4_canonical_hash": "094d7a7c197d4577",
+        "moves": [
+          [
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              2
+            ],
+            [
+              0,
+              2
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "relx40_04_egress_03",
+        "plies": 4,
+        "opening_seed": 220039,
+        "d4_canonical_hash": "089c6a1d9c4c53c2",
+        "moves": [
+          [
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              7
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "relx40_04_press_04",
+        "plies": 4,
+        "opening_seed": 220040,
+        "d4_canonical_hash": "027f58ca6cbb429f",
+        "moves": [
+          [
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              8
+            ]
+          ],
+          [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              8
+            ],
+            [
+              2,
+              6
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "relx40_04_flank_05",
+        "plies": 4,
+        "opening_seed": 220041,
+        "d4_canonical_hash": "782f7444cdec5f45",
+        "moves": [
+          [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              8
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "relx40_04_egress_06",
+        "plies": 4,
+        "opening_seed": 220042,
+        "d4_canonical_hash": "1c497536f161670f",
+        "moves": [
+          [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            [
+              4,
+              2
+            ],
+            [
+              6,
+              2
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "relx40_04_press_07",
+        "plies": 4,
+        "opening_seed": 220043,
+        "d4_canonical_hash": "178ff3897cfd2cb8",
+        "moves": [
+          [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              8,
+              5
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "relx40_04_flank_08",
+        "plies": 4,
+        "opening_seed": 220044,
+        "d4_canonical_hash": "1c2be778e542048a",
+        "moves": [
+          [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              7
+            ]
+          ],
+          [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              7
+            ],
+            [
+              2,
+              6
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "relx40_04_egress_09",
+        "plies": 4,
+        "opening_seed": 220045,
+        "d4_canonical_hash": "0bf6c059a2b74845",
+        "moves": [
+          [
+            [
+              8,
+              3
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              7
+            ]
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              7
+            ],
+            [
+              3,
+              7
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "relx40_04_press_10",
+        "plies": 4,
+        "opening_seed": 220046,
+        "d4_canonical_hash": "01d838e6db869030",
+        "moves": [
+          [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              2
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              8,
+              3
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          [
+            [
+              3,
+              2
+            ],
+            [
+              0,
+              2
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "relx40_06_press_01",
+        "plies": 6,
+        "opening_seed": 220048,
+        "d4_canonical_hash": "0f669ad822ef75b7",
+        "moves": [
+          [
+            [
+              0,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              4,
+              2
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              8,
+              3
+            ],
+            [
+              6,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          [
+            [
+              8,
+              5
+            ],
+            [
+              6,
+              5
+            ]
+          ],
+          [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "relx40_06_flank_02",
+        "plies": 6,
+        "opening_seed": 220049,
+        "d4_canonical_hash": "09e5b56542c23cdf",
+        "moves": [
+          [
+            [
+              5,
+              8
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          [
+            [
+              0,
+              5
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "relx40_06_egress_03",
+        "plies": 6,
+        "opening_seed": 220050,
+        "d4_canonical_hash": "066a3c2cabcc587a",
+        "moves": [
+          [
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              8
+            ]
+          ],
+          [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              8
+            ],
+            [
+              2,
+              6
+            ]
+          ],
+          [
+            [
+              8,
+              3
+            ],
+            [
+              6,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              6
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "relx40_06_press_04",
+        "plies": 6,
+        "opening_seed": 220051,
+        "d4_canonical_hash": "1a4d29ca39fe392c",
+        "moves": [
+          [
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              7
+            ]
+          ],
+          [
+            [
+              5,
+              8
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          [
+            [
+              4,
+              4
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "relx40_06_flank_05",
+        "plies": 6,
+        "opening_seed": 220054,
+        "d4_canonical_hash": "0ae8746d7195589f",
+        "moves": [
+          [
+            [
+              0,
+              5
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          [
+            [
+              4,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "relx40_06_egress_06",
+        "plies": 6,
+        "opening_seed": 220055,
+        "d4_canonical_hash": "175cdfc7f18c3ac2",
+        "moves": [
+          [
+            [
+              8,
+              3
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              4,
+              2
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              5,
+              8
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          [
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "relx40_06_press_07",
+        "plies": 6,
+        "opening_seed": 220056,
+        "d4_canonical_hash": "3382a70093239312",
+        "moves": [
+          [
+            [
+              5,
+              8
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "relx40_06_flank_08",
+        "plies": 6,
+        "opening_seed": 220057,
+        "d4_canonical_hash": "033b4051734cd3fe",
+        "moves": [
+          [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          [
+            [
+              5,
+              8
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              7
+            ]
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              7
+            ],
+            [
+              2,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "relx40_06_egress_09",
+        "plies": 6,
+        "opening_seed": 220058,
+        "d4_canonical_hash": "14b1dec77e270111",
+        "moves": [
+          [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          [
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              4
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            [
+              2,
+              5
+            ],
+            [
+              2,
+              6
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "relx40_06_press_10",
+        "plies": 6,
+        "opening_seed": 220059,
+        "d4_canonical_hash": "391a7f5ea884e39e",
+        "moves": [
+          [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "relx40_08_press_01",
+        "plies": 8,
+        "opening_seed": 220060,
+        "d4_canonical_hash": "130d8eeeba8a46cb",
+        "moves": [
+          [
+            [
+              5,
+              8
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              3
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          [
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              8,
+              3
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "relx40_08_flank_02",
+        "plies": 8,
+        "opening_seed": 220061,
+        "d4_canonical_hash": "0c813340f76db178",
+        "moves": [
+          [
+            [
+              0,
+              5
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          [
+            [
+              4,
+              2
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            [
+              8,
+              3
+            ],
+            [
+              6,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "relx40_08_egress_03",
+        "plies": 8,
+        "opening_seed": 220062,
+        "d4_canonical_hash": "5748883b1d95be91",
+        "moves": [
+          [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          [
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          [
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          [
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "relx40_08_press_04",
+        "plies": 8,
+        "opening_seed": 220063,
+        "d4_canonical_hash": "289cf578528cb4dd",
+        "moves": [
+          [
+            [
+              0,
+              5
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              2
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          [
+            [
+              3,
+              6
+            ],
+            [
+              0,
+              6
+            ]
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "relx40_08_flank_05",
+        "plies": 8,
+        "opening_seed": 220065,
+        "d4_canonical_hash": "0c5fc139d6554ed7",
+        "moves": [
+          [
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          [
+            [
+              4,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              5,
+              8
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          [
+            [
+              8,
+              5
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "relx40_08_egress_06",
+        "plies": 8,
+        "opening_seed": 220066,
+        "d4_canonical_hash": "053e3cd36319697e",
+        "moves": [
+          [
+            [
+              8,
+              3
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              7
+            ]
+          ],
+          [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              7
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          [
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            [
+              2,
+              5
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "relx40_08_press_07",
+        "plies": 8,
+        "opening_seed": 220067,
+        "d4_canonical_hash": "0b9e202dfcd87148",
+        "moves": [
+          [
+            [
+              5,
+              8
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          [
+            [
+              0,
+              5
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          [
+            [
+              3,
+              5
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          [
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "relx40_08_flank_08",
+        "plies": 8,
+        "opening_seed": 220069,
+        "d4_canonical_hash": "14a29bcd810db95c",
+        "moves": [
+          [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              3
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          [
+            [
+              0,
+              5
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "relx40_08_egress_09",
+        "plies": 8,
+        "opening_seed": 220070,
+        "d4_canonical_hash": "1411181d720ac234",
+        "moves": [
+          [
+            [
+              8,
+              3
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              5,
+              8
+            ],
+            [
+              5,
+              7
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              8
+            ]
+          ]
+        ]
+      },
+      {
+        "opening_id": "relx40_08_press_10",
+        "plies": 8,
+        "opening_seed": 220071,
+        "d4_canonical_hash": "1c537a34350cb240",
+        "moves": [
+          [
+            [
+              5,
+              8
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              5
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          [
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            [
+              4,
+              2
+            ],
+            [
+              5,
+              2
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  "finished_at": "2026-12-07T19:38:18+08:00"
+}

@@ -1,6 +1,7 @@
 __pycache__/
 *.py[cod]
 .venv/
+.pylibs/
 venv/
 .pytest_cache/
 *.zip

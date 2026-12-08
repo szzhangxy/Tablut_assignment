@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "ckpt": "D:\\homework\\计算智能\\rl-work\\base_ckpt.pt",
+    "iteration": 1099,
+    "games_finished": 131741,
+    "has_encoder": false
+  },
+  "seed": 777,
+  "greedy": true,
+  "use_profile": false,
+  "opponents": {
+    "v5-depth2": {
+      "opponent": "v5-depth2",
+      "games": 16,
+      "scored": 16,
+      "score_rate": 0.125,
+      "attack_rate": 0.25,
+      "defend_rate": 0.0,
+      "attack_games": 8,
+      "defend_games": 8,
+      "avg_plies": 34.9,
+      "draw_rate": 0.125,
+      "avg_captures": 7.06,
+      "avg_king_moves": 1.81,
+      "faults": 0,
+      "results": {
+        "D": 5,
+        "A": 9,
+        "draw": 2
+      },
+      "elapsed_sec": 7.5
+    }
+  }
+}

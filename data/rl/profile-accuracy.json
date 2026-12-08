@@ -1,0 +1,18 @@
+{
+  "checkpoint": "ckpt_final.pt",
+  "styles": [
+    "style-aggressive",
+    "style-conservative",
+    "style-tactical"
+  ],
+  "positions": 947,
+  "chance": 0.3333,
+  "accuracy_overall": 0.3168,
+  "accuracy_first_plies": 0.3333,
+  "first_plies_positions": 216,
+  "per_style": {
+    "0": 0.0,
+    "1": 1.0,
+    "2": 0.0
+  }
+}

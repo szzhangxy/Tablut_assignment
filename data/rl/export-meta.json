@@ -1,0 +1,14 @@
+{
+  "checkpoint": "base_ckpt.pt",
+  "iteration": 1099,
+  "games_finished": 131741,
+  "total_half_moves": 4509696,
+  "n_arrays": 28,
+  "weights_sha256": "04bb7633d3a059319b09821776a5b1e6c0e741a6eb33f8994a19f8045bac746d",
+  "version_id": "zdh-rl-v1",
+  "weights_name": "tablut_rl_weights.npz",
+  "weights_sha": "04bb7633d3a05931",
+  "ckpt": "base_ckpt.pt",
+  "games": 131741,
+  "verify_max_dlogit": 1.9073486328125e-05
+}

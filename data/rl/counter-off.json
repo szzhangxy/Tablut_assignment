@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "ckpt": "D:\\homework\\计算智能\\rl-work\\counter-v1\\ckpt_final.pt",
+    "iteration": 199,
+    "games_finished": 20009,
+    "has_encoder": true
+  },
+  "seed": 777,
+  "greedy": true,
+  "use_profile": false,
+  "opponents": {
+    "model:D:\\homework\\计算智能\\rl-work\\style-aggressive\\ckpt_final.pt": {
+      "opponent": "model:D:\\homework\\计算智能\\rl-work\\style-aggressive\\ckpt_final.pt",
+      "games": 40,
+      "scored": 40,
+      "score_rate": 0.4625,
+      "attack_rate": 0.825,
+      "defend_rate": 0.1,
+      "attack_games": 20,
+      "defend_games": 20,
+      "avg_plies": 39.1,
+      "draw_rate": 0.275,
+      "avg_captures": 5.65,
+      "avg_king_moves": 1.25,
+      "faults": 0,
+      "results": {
+        "A": 29,
+        "draw": 11
+      },
+      "elapsed_sec": 5.3
+    },
+    "model:D:\\homework\\计算智能\\rl-work\\style-tactical\\ckpt_final.pt": {
+      "opponent": "model:D:\\homework\\计算智能\\rl-work\\style-tactical\\ckpt_final.pt",
+      "games": 40,
+      "scored": 40,
+      "score_rate": 0.475,
+      "attack_rate": 0.8,
+      "defend_rate": 0.15,
+      "attack_games": 20,
+      "defend_games": 20,
+      "avg_plies": 44.5,
+      "draw_rate": 0.3,
+      "avg_captures": 6.58,
+      "avg_king_moves": 0.55,
+      "faults": 0,
+      "results": {
+        "draw": 12,
+        "A": 27,
+        "D": 1
+      },
+      "elapsed_sec": 6.1
+    },
+    "random": {
+      "opponent": "random",
+      "games": 40,
+      "scored": 40,
+      "score_rate": 1.0,
+      "attack_rate": 1.0,
+      "defend_rate": 1.0,
+      "attack_games": 20,
+      "defend_games": 20,
+      "avg_plies": 17.2,
+      "draw_rate": 0.0,
+      "avg_captures": 2.1,
+      "avg_king_moves": 0.85,
+      "faults": 0,
+      "results": {
+        "A": 20,
+        "D": 20
+      },
+      "elapsed_sec": 1.2
+    }
+  }
+}

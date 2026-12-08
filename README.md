@@ -53,7 +53,7 @@ py -3.12 -B tools/observer/server.py
 
 ## 2. 模型现状
 
-仓库内保留 **21 个版本目录**（`bots/versions/`），另有 **27 个已废弃实验移出仓库**。
+仓库内保留 **22 个版本目录**（`bots/versions/`），另有 **27 个已废弃实验移出仓库**。
 模型文件不随仓库分发，但每一条的结论、SHA 与取回方法都记在
 [已归档模型索引](docs/zdh-archived-versions.md) 里。
 
@@ -71,6 +71,7 @@ py -3.12 -B tools/observer/server.py
 | `zdh-v4-ml` / `zdh-v4-stage1` / `zdh-v4-order-time` / `zdh-v4-phase` / `zdh-v4-opt-fullorder` | 工具依赖 | 训练脚本、`profile_v4.py` 与部分测试需要的历史内核 |
 | `zdh-style-aggressive` / `-balanced` / `-conservative` | opponent | 训练导出的三类风格对手，E3-B 用 |
 | `zdh-v4-search-aa` | alias | 与 `zdh-v4-search` 逐字节相同，只为让 arena 能跑 A-vs-A 噪声底 |
+| `zdh-rl-joint-v3-4h-agg` / `zdh-rl-pol-att-10h-agg` | candidate | 强化学习（NN 先验 + PVS 深搜 + 双因子压力 + 上下文注意力）；对 `zdh-v4-search` 最高 **69.50%**，对 `zdh-v5-release` **51.0%–59.0%**，内战 `pol-att-10h-agg` **52.00%** 胜出，全部 0 故障 |
 | `random` / `v0-original` / `v1-telemetry` / `zdh-p0-budget` / `v2-p0-budget` | baseline | 课程随机基线与项目原始版本（溯源用） |
 
 ### 2.2 各代模型的结论
@@ -87,6 +88,7 @@ py -3.12 -B tools/observer/server.py
 | v4-coeff-rl | 8 个评估系数的终端奖励策略梯度 | 80 局确认 46.88%，未晋级 |
 | v4-profile | 对手画像（可关闭） | 四原型大多判「均衡」+ 单步 0.53–0.84 ms 超 0.5 ms 门槛，未晋级 |
 | **v5（发布）** | 重写时间分配器 + 尾部保留 + PVS + 奇偶修复 | **深度 4.03 层（+0.73）、利用率 38%、对冻结版 200 局 67.25%**，全部 0 故障 |
+| v5-rl（深度+压力+注意力） | `TablutNet` + NN 先验 PVS 深搜 + 双因子压力 + 未落地伏笔记忆 + 策略空间注意力 | **对 `zdh-v4-search` 最高 69.50%（100 局），对 `zdh-v5-release` 51.0%–59.0%（50 局）**，全部 0 故障 |
 
 一句话总结这条曲线：**瓶颈从来不是评估函数不够花哨，而是每手只给了 0.6 秒**。v4 之前所有
 权重/排序/学习类改动都在这个浅地基上做，因此测不出收益；v5 先把时间放开，深度才真正上去。
@@ -126,6 +128,25 @@ py -3.12 -B tools/observer/server.py
 
 训练脚本需要 Python 3.9 + PyTorch/CUDA（本机 RTX 4060 验证过）；**课程 3.12 环境只需标准库**。
 
+### 3.4 强化学习流水线（`tools/rl/`）
+
+从零开始的策略价值网络（2592 维动作空间、16 平面观测、D4 增广、PPO）、
+风格分化、对手画像与导出工具。设计与数字见
+[RL 流水线设计](docs/zdh-rl-plan.md) 与 [RL 结果](docs/zdh-rl-results.md)；
+动作空间/对称性/观测布局的不变量测试在 [`tests/test_rl_env.py`](tests/test_rl_env.py)。
+运行产物写到工作区根的 `..\rl-work\`（沙箱内进程无法写入仓库内部目录，见设计文件 §1.3）。
+
+```powershell
+# 阶段 0 门控：BatchEnv 与官方裁判逐手对拍 2000 局
+pwsh -File tools\rl\run_referee_gate.ps1 -Games 2000 -Shards 8
+py -3.12 -B -m tools.rl.gate_summary --expect-games 2000
+
+# 阶段 1 训练 / 分级评测 / 导出
+F:\software\anaconda3\envs\AI\python.exe -m tools.rl.train_ppo --iters 1600
+F:\software\anaconda3\envs\AI\python.exe -m tools.rl.eval_gate --ckpt <ckpt> --opponents random,greedy1,v5-depth1,v5-depth2
+F:\software\anaconda3\envs\AI\python.exe -m tools.rl.export_bot --ckpt <ckpt> --version-id zdh-rl-v1
+```
+
 **训练数据**：全部 3,757 份对局记录以压缩包形式随仓库分发在
 [`data/datasets/`](data/datasets/README.md)（43.2 MB，解压后 511 MB），解压到 `data/runs/`
 即可供 `label_v4_search.py` / `v4_style_models.py` / `train_ordering.py` 直接使用；
@@ -162,6 +183,9 @@ py -3.12 -B experiments/build_v4_optimization.py --only timev5 timev5pvs v5role 
 | 文档 | 内容 |
 | --- | --- |
 | [V5 验收记录](docs/zdh-v5-results.md) | **当前提交件的完整证据链**：门控逐条判定、长局压力测试、偏差与勘误 |
+| [RL 流水线设计](docs/zdh-rl-plan.md) | 强化学习的动作空间、观测平面、对手池、目录与偏离说明 |
+| [RL 结果](docs/zdh-rl-results.md) | 阶段 0–5 汇总：2000 局裁判对拍、门控与后续融合进展 |
+| [RL 深度与压力实验](docs/zdh-rl-depth-pressure-results.md) | NN+PVS 深度搜索、双因子压力系统、联合训练与上下文注意力实测对比 |
 | [V5 报告资料](docs/zdh-v5-report-material.md) | 可直接改写进课程报告的方法、实验矩阵与结论 |
 | [V4 计划](docs/zdh-v4-plan.md) | V4 的模块设计、实验矩阵与统计口径 |
 | [V4 结果](docs/zdh-v4-results.md) | V4 冻结过程与训练门槛 |

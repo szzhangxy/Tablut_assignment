@@ -1,0 +1,97 @@
+{
+  "meta": {
+    "ckpt": "D:\\homework\\计算智能\\rl-work\\base_ckpt.pt",
+    "iteration": 1099,
+    "games_finished": 131741,
+    "has_encoder": false
+  },
+  "seed": 20261206,
+  "greedy": true,
+  "use_profile": false,
+  "opponents": {
+    "random": {
+      "opponent": "random",
+      "games": 80,
+      "scored": 80,
+      "score_rate": 1.0,
+      "attack_rate": 1.0,
+      "defend_rate": 1.0,
+      "attack_games": 40,
+      "defend_games": 40,
+      "avg_plies": 16.5,
+      "draw_rate": 0.0,
+      "avg_captures": 2.54,
+      "avg_king_moves": 1.25,
+      "faults": 0,
+      "results": {
+        "A": 40,
+        "D": 40
+      },
+      "elapsed_sec": 2.4
+    },
+    "greedy1": {
+      "opponent": "greedy1",
+      "games": 80,
+      "scored": 80,
+      "score_rate": 0.7625,
+      "attack_rate": 0.9125,
+      "defend_rate": 0.6125,
+      "attack_games": 40,
+      "defend_games": 40,
+      "avg_plies": 12.6,
+      "draw_rate": 0.1,
+      "avg_captures": 3.14,
+      "avg_king_moves": 2.52,
+      "faults": 0,
+      "results": {
+        "draw": 8,
+        "D": 24,
+        "A": 48
+      },
+      "elapsed_sec": 2.4
+    },
+    "v5-depth1": {
+      "opponent": "v5-depth1",
+      "games": 80,
+      "scored": 80,
+      "score_rate": 0.775,
+      "attack_rate": 0.8375,
+      "defend_rate": 0.7125,
+      "attack_games": 40,
+      "defend_games": 40,
+      "avg_plies": 12.2,
+      "draw_rate": 0.075,
+      "avg_captures": 3.31,
+      "avg_king_moves": 2.48,
+      "faults": 0,
+      "results": {
+        "draw": 6,
+        "D": 32,
+        "A": 42
+      },
+      "elapsed_sec": 2.9
+    },
+    "v5-depth2": {
+      "opponent": "v5-depth2",
+      "games": 80,
+      "scored": 76,
+      "score_rate": 0.0855,
+      "attack_rate": 0.1625,
+      "defend_rate": 0.0,
+      "attack_games": 40,
+      "defend_games": 36,
+      "avg_plies": 45.9,
+      "draw_rate": 0.1184,
+      "avg_captures": 7.36,
+      "avg_king_moves": 1.23,
+      "faults": 4,
+      "results": {
+        "D": 29,
+        "truncated": 4,
+        "A": 38,
+        "draw": 9
+      },
+      "elapsed_sec": 36.3
+    }
+  }
+}

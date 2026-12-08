@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "ckpt": "D:\\homework\\计算智能\\rl-work\\style-tactical\\ckpt_final.pt",
+    "iteration": 149,
+    "games_finished": 13871,
+    "has_encoder": false
+  },
+  "seed": 777,
+  "greedy": true,
+  "use_profile": false,
+  "opponents": {
+    "random": {
+      "opponent": "random",
+      "games": 60,
+      "scored": 60,
+      "score_rate": 1.0,
+      "attack_rate": 1.0,
+      "defend_rate": 1.0,
+      "attack_games": 30,
+      "defend_games": 30,
+      "avg_plies": 16.3,
+      "draw_rate": 0.0,
+      "avg_captures": 2.73,
+      "avg_king_moves": 0.68,
+      "faults": 0,
+      "results": {
+        "A": 30,
+        "D": 30
+      },
+      "elapsed_sec": 1.8
+    },
+    "greedy1": {
+      "opponent": "greedy1",
+      "games": 60,
+      "scored": 60,
+      "score_rate": 0.6583,
+      "attack_rate": 0.8833,
+      "defend_rate": 0.4333,
+      "attack_games": 30,
+      "defend_games": 30,
+      "avg_plies": 17.9,
+      "draw_rate": 0.15,
+      "avg_captures": 3.92,
+      "avg_king_moves": 2.47,
+      "faults": 0,
+      "results": {
+        "A": 39,
+        "D": 12,
+        "draw": 9
+      },
+      "elapsed_sec": 3.8
+    }
+  }
+}

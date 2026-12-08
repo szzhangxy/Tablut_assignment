@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "ckpt": "D:\\homework\\计算智能\\rl-work\\ppo-base\\ckpt_latest.pt",
+    "iteration": 349,
+    "games_finished": 63401
+  },
+  "seed": 777,
+  "greedy": true,
+  "opponents": {
+    "random": {
+      "opponent": "random",
+      "games": 40,
+      "scored": 40,
+      "score_rate": 0.95,
+      "attack_rate": 0.925,
+      "defend_rate": 0.975,
+      "attack_games": 20,
+      "defend_games": 20,
+      "avg_plies": 19.4,
+      "draw_rate": 0.1,
+      "avg_captures": 2.5,
+      "avg_king_moves": 1.08,
+      "faults": 0,
+      "results": {
+        "A": 17,
+        "D": 19,
+        "draw": 4
+      },
+      "elapsed_sec": 1.5
+    },
+    "greedy1": {
+      "opponent": "greedy1",
+      "games": 40,
+      "scored": 40,
+      "score_rate": 0.4,
+      "attack_rate": 0.3,
+      "defend_rate": 0.5,
+      "attack_games": 20,
+      "defend_games": 20,
+      "avg_plies": 14.4,
+      "draw_rate": 0.1,
+      "avg_captures": 4.4,
+      "avg_king_moves": 2.4,
+      "faults": 0,
+      "results": {
+        "D": 22,
+        "A": 14,
+        "draw": 4
+      },
+      "elapsed_sec": 1.5
+    }
+  }
+}
