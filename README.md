@@ -182,6 +182,7 @@ py -3.12 -B experiments/build_v4_optimization.py --only timev5 timev5pvs v5role 
 
 | 文档 | 内容 |
 | --- | --- |
+| [各阶段最终版本索引](docs/final-versions-summary.md) | **各阶段最终定型版本清单、路径、核心改动与结论汇总** |
 | [V5 验收记录](docs/zdh-v5-results.md) | **当前提交件的完整证据链**：门控逐条判定、长局压力测试、偏差与勘误 |
 | [RL 流水线设计](docs/zdh-rl-plan.md) | 强化学习的动作空间、观测平面、对手池、目录与偏离说明 |
 | [RL 结果](docs/zdh-rl-results.md) | 阶段 0–5 汇总：2000 局裁判对拍、门控与后续融合进展 |
